@@ -10,6 +10,12 @@ Der Admin-Bereich liegt unter **`/admin`** und ist für Mitarbeiter:innen ohne P
 
 Ist `ADMIN_PASSWORD` nicht gesetzt, zeigt die Login-Seite einen Hinweis und verweigert jede Anmeldung. Die Absicherung passiert in `src/proxy.ts` (für `/admin/*` und `/api/admin/*`) **und** zusätzlich in jeder Server Action (`requireAdmin()`).
 
+## Bestellungen im Alltag
+
+- **Heute liefern** (`/admin/lieferungen`, `?tag=morgen` für morgen): bezahlte Lieferungen des Tages als Karten nach Zeitfenster – Adresse öffnet Google Maps, Telefon ruft an, Knöpfe „Unterwegs“ und „Zugestellt“ (Kund:in bekommt die Status-Mail). Erledigte stehen unten.
+- **Bestellungen** (`/admin/bestellungen?ansicht=…`): `aktuell` (Standard: bezahlt, ab heute plus Überfällige der letzten 7 Tage), `heute`, `morgen`, `kommende` (ab übermorgen), `ohne-partner`, `nicht-bestaetigt`, `unbezahlt`, `alle`; dazu „Abgebrochene Kasse“. Sortiert nach Liefertag. Am Handy Karten statt Tabelle. Export und „Unbezahlte bereinigen“ unter „Mehr …“.
+- Navigation und Übersicht zeigen die Zähler (Heute, Morgen, Ohne Partner, Nicht bestätigt). Regeln: `src/lib/order-views.ts`.
+
 ## Was kann bearbeitet werden?
 
 | Bereich | URL | Datei |
