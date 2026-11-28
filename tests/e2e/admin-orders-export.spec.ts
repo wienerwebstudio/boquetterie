@@ -15,6 +15,7 @@ test("Bestellungen exportieren (CSV, Positionen, JSON)", async ({ page, playwrig
   await page.getByRole("button", { name: "Anmelden" }).click();
   await expect(page).toHaveURL(/\/admin\/bestellungen$/);
 
+  await page.getByText("Mehr …").click();
   const link = page.getByRole("link", { name: /Export Bestellungen \(CSV\)/ });
   await expect(link).toBeVisible();
   const [download] = await Promise.all([page.waitForEvent("download"), link.click()]);

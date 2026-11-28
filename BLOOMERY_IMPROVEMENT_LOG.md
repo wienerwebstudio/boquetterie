@@ -414,3 +414,11 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 - Danach auf Wunsch PDF statt Excel: „Abrechnung als PDF“ (Bestellnummer, Liefertag, Status, Budget netto, Summe; ein Abschnitt je Partner, Seitenumbruch bei vielen Aufträgen). Excel bleibt als kleiner Link. Neue Abhängigkeit `pdf-lib`. Tests: Unit `partner-pdf.test.ts`, E2E Download. 693 Unit, 78 E2E grün.
 
 - PDF zusätzlich mit Bestelldatum und Akzeptiert-Datum (Partner-Bestätigung, Wiener Zeit; Altbestand „vor Portal-Start“).
+
+## 2026-11-28 – Admin: Lieferungen übersichtlicher
+- Navigation, Gruppe „Bestellungen“: Heute liefern, Morgen, Kommende, Ohne Partner, Nicht bestätigt, Alle Bestellungen – mit Zählern (Heute/Morgen gelb, Ohne Partner/Nicht bestätigt rot). Aktive Einträge berücksichtigen die Query (`?ansicht=`).
+- `/admin/lieferungen` (+ `?tag=morgen`): bezahlte Lieferungen eines Tages als Karten nach Zeitfenster – Adresse → Google Maps, Telefon → Anruf, Strauß/Extras/Grußtext, Partner-Status, Knöpfe „Unterwegs“/„Zugestellt“ (gleiche Aktion wie „Status ändern“, Kundenmail inklusive). Erledigte unten.
+- Bestellungen: Tabs Aktuell (Standard: ab heute + Überfällige 7 Tage, nach Liefertag) · Heute · Morgen · Kommende · Ohne Partner · Nicht bestätigt · Nicht bezahlt · Alle · Abgebrochene Kasse; Liefertag als erste Spalte mit „Heute/Morgen/in 3 Tagen“; Handy: Karten statt Tabelle, nach Tag gruppiert; Export & „Unbezahlte bereinigen“ unter „Mehr …“; Suche einklappbar. Alte Links (`?status=…`, `?q=`) funktionieren weiter.
+- Übersicht: Kacheln Heute liefern · Ohne Partner · Nicht bestätigt.
+- Logik rein in `src/lib/order-views.ts` (Unit-Test), E2E `admin-deliveries.spec.ts`. 697 Unit, 79 E2E grün.
+

@@ -6,6 +6,8 @@ import { getLocalNow } from "@/lib/delivery";
 import { formatDateLong } from "@/lib/format";
 import { AdminShell } from "@/components/admin/admin-shell";
 import { countNewInbox } from "@/lib/custom-requests";
+import { getOrders } from "@/lib/cms";
+import { openToday, viewCounts } from "@/lib/order-views";
 import "../globals.css";
 import "./admin.css";
 import { fontVariables } from "@/app/fonts";
@@ -28,14 +30,22 @@ function greetingFor(minutes: number) {
 /** Admin root layout – separate from the storefront (German only, no shop chrome). */
 export default async function AdminLayout({ children }: { children: ReactNode }) {
   const [authed, settings] = await Promise.all([isAdminAuthenticated(), getSettings()]);
-  const newRequests = authed ? await countNewInbox() : 0;
   const now = getLocalNow(settings.timezone);
+  const [newRequests, orders] = authed ? await Promise.all([countNewInbox(), getOrders()]) : [0, []];
+  const counts = viewCounts(orders, now.date);
+  const badges = {
+    "/admin/anfragen": newRequests,
+    "/admin/lieferungen": openToday(orders, now.date),
+    "/admin/lieferungen?tag=morgen": counts.morgen,
+    "/admin/bestellungen?ansicht=ohne-partner": counts["ohne-partner"],
+    "/admin/bestellungen?ansicht=nicht-bestaetigt": counts["nicht-bestaetigt"],
+  };
   return (
     <html lang="de-AT" className={`${fontVariables} h-full`}>
       <body className="flex min-h-full flex-col">
         <div id="bl-admin" className="flex-1 font-sans">
           {authed ? (
-            <AdminShell brandName={settings.brand.name} greeting={greetingFor(now.minutes)} today={formatDateLong(now.date)} badges={{ "/admin/anfragen": newRequests }}>
+            <AdminShell brandName={settings.brand.name} greeting={greetingFor(now.minutes)} today={formatDateLong(now.date)} badges={badges}>
               {children}
             </AdminShell>
           ) : (

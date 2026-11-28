@@ -1,18 +1,23 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import {
   LayoutDashboard, ShoppingBag, Flower2, Layers, Sparkles, Gift, Truck, Ticket, MessageCircleQuestionMark,
-  Star, MessageSquareText, Repeat, Inbox, PanelsTopLeft, FileText, Globe, Images, Settings, Mail, BellRing, Menu, X, LogOut, ExternalLink, Wallet, Store, Send, FileSignature, HandCoins, BarChart3,
+  Star, MessageSquareText, Repeat, Inbox, PanelsTopLeft, FileText, Globe, Images, Settings, Mail, BellRing, Menu, X, LogOut, ExternalLink, Wallet, Store, Send, FileSignature, HandCoins, BarChart3, CalendarDays, CalendarRange, UserX, Hourglass,
 } from "lucide-react";
 import { cn } from "@/lib/format";
 
 const NAV: { href: string; label: string; icon: typeof LayoutDashboard; group?: string }[] = [
   { href: "/admin", label: "Übersicht", icon: LayoutDashboard },
-  { href: "/admin/bestellungen", label: "Bestellungen", icon: ShoppingBag },
   { href: "/admin/analytics", label: "Analytics", icon: BarChart3 },
+  { href: "/admin/lieferungen", label: "Heute liefern", icon: Truck, group: "Bestellungen" },
+  { href: "/admin/lieferungen?tag=morgen", label: "Morgen", icon: CalendarDays },
+  { href: "/admin/bestellungen?ansicht=kommende", label: "Kommende", icon: CalendarRange },
+  { href: "/admin/bestellungen?ansicht=ohne-partner", label: "Ohne Partner", icon: UserX },
+  { href: "/admin/bestellungen?ansicht=nicht-bestaetigt", label: "Nicht bestätigt", icon: Hourglass },
+  { href: "/admin/bestellungen", label: "Alle Bestellungen", icon: ShoppingBag },
   { href: "/admin/produkte", label: "Produkte", icon: Flower2, group: "Sortiment" },
   { href: "/admin/kategorien", label: "Kategorien", icon: Layers },
   { href: "/admin/anlaesse", label: "Anlässe", icon: Sparkles },
@@ -38,10 +43,14 @@ const NAV: { href: string; label: string; icon: typeof LayoutDashboard; group?: 
   { href: "/admin/erinnerungen", label: "Erinnerungen", icon: BellRing },
 ];
 
+/** Badges that mean "something is waiting" – red instead of amber. */
+const ALERT_BADGES = ["/admin/bestellungen?ansicht=ohne-partner", "/admin/bestellungen?ansicht=nicht-bestaetigt"];
+
 /** Accent hue per nav group (see admin.css `[data-accent]`). The first, unnamed group is the start area. */
 export type AdminAccent = "emerald" | "sky" | "violet" | "amber" | "coral" | "rose" | "teal";
 const GROUP_ACCENTS: Record<string, AdminAccent> = {
   "": "emerald",
+  Bestellungen: "teal",
   Sortiment: "rose",
   Verkauf: "amber",
   Inhalte: "violet",
@@ -59,7 +68,11 @@ const NAV_RESOLVED = (() => {
   });
 })();
 
-function isActive(pathname: string, href: string) {
+/** Nav entries with a query ("?ansicht=…") are active only with that query; the plain path only when none of them is. */
+function isActive(pathname: string, href: string, search: URLSearchParams = new URLSearchParams()) {
+  const [path, query] = href.split("?");
+  if (query) return pathname === path && [...new URLSearchParams(query)].every(([k, v]) => search.get(k) === v);
+  if (NAV.some((n) => n.href.startsWith(`${href}?`) && isActive(pathname, n.href, search))) return false;
   if (href === "/admin") return pathname === "/admin";
   if (href === "/admin/bewertungen") return pathname === href || (pathname.startsWith(href + "/") && !pathname.startsWith(href + "/eingereicht"));
   return pathname === href || pathname.startsWith(href + "/");
@@ -81,6 +94,7 @@ function BrandMark({ brandName }: { brandName: string }) {
 
 export function AdminShell({ children, brandName, greeting, today, badges }: { children: ReactNode; brandName: string; greeting?: string; today?: string; /** Counts shown next to nav entries, e.g. new requests. */ badges?: Record<string, number> }) {
   const pathname = usePathname();
+  const search = useSearchParams();
   const [open, setOpen] = useState(false);
   useEffect(() => {
     if (!open) return;
@@ -89,12 +103,12 @@ export function AdminShell({ children, brandName, greeting, today, badges }: { c
     return () => document.removeEventListener("keydown", onKey);
   }, [open]);
 
-  const current = NAV_RESOLVED.find((item) => isActive(pathname, item.href));
+  const current = NAV_RESOLVED.find((item) => isActive(pathname, item.href, search));
 
   const nav = (
     <nav aria-label="Admin-Navigation" className="flex flex-col gap-0.5 px-3 py-3">
       {NAV_RESOLVED.map((item) => {
-        const active = isActive(pathname, item.href);
+        const active = isActive(pathname, item.href, search);
         const Icon = item.icon;
         return (
           <div key={item.href} data-accent={item.accent}>
@@ -118,7 +132,7 @@ export function AdminShell({ children, brandName, greeting, today, badges }: { c
               </span>
               <span className="min-w-0 flex-1 leading-snug">{item.label}</span>
               {badges?.[item.href] ? (
-                <span className="ms-auto rounded-full bg-[#f59e0b] px-2 py-0.5 text-[11.5px] font-bold tabular-nums text-[#1f1300]" aria-label={`${badges[item.href]} neu`} data-testid={`nav-badge-${item.href.split("/").pop()}`}>{badges[item.href]}</span>
+                <span className={cn("ms-auto rounded-full px-2 py-0.5 text-[11.5px] font-bold tabular-nums", ALERT_BADGES.includes(item.href) ? "bg-[#e5484d] text-white" : "bg-[#f59e0b] text-[#1f1300]")} aria-label={`${badges[item.href]} ${ALERT_BADGES.includes(item.href) ? "offen" : "neu"}`} data-testid={`nav-badge-${item.href.split("/").pop()}`}>{badges[item.href]}</span>
               ) : null}
             </Link>
           </div>

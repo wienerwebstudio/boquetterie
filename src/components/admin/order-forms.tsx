@@ -240,3 +240,28 @@ export function LineBudgetForm({ orderId, rows }: { orderId: string; rows: Budge
     </form>
   );
 }
+
+/** "Unterwegs" / "Zugestellt" right on a delivery card (Heute liefern). Same action as "Status ändern". */
+export function QuickStatusButtons({ orderId, status }: { orderId: string; status: OrderStatus }) {
+  const [state, action, pending] = useActionState<OrderActionState, FormData>(updateOrderStatus, null);
+  if (status === "delivered" || status === "cancelled" || status === "undeliverable") return null;
+  return (
+    <div className="space-y-2">
+      {state && <Banner tone={state.ok ? "success" : "error"}>{state.message}</Banner>}
+      <div className="flex flex-wrap gap-2">
+        {status !== "in_transit" && (
+          <form action={action}>
+            <input type="hidden" name="id" value={orderId} />
+            <input type="hidden" name="status" value="in_transit" />
+            <Button type="submit" size="sm" variant="outline" loading={pending}>Unterwegs</Button>
+          </form>
+        )}
+        <form action={action} onSubmit={(e) => { if (!confirm("Als zugestellt markieren? Die Kund:in bekommt eine Mail.")) e.preventDefault(); }}>
+          <input type="hidden" name="id" value={orderId} />
+          <input type="hidden" name="status" value="delivered" />
+          <Button type="submit" size="sm" loading={pending}>Zugestellt</Button>
+        </form>
+      </div>
+    </div>
+  );
+}

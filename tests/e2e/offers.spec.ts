@@ -170,7 +170,7 @@ test.describe("Angebote @slow", () => {
     await expect(page.getByText(/Budget gespeichert/)).toBeVisible();
     await expect(page.getByTestId("order-budget")).toHaveText(/30,00/);
     await expect(page.getByTestId("line-budget")).toHaveText(/Partner-Budget: €\s30,00/);
-    await page.goto("/admin/bestellungen");
+    await page.goto("/admin/bestellungen?ansicht=alle");
     await expect(page.getByRole("columnheader", { name: "Budget" })).toBeVisible();
   });
 });

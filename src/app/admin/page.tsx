@@ -1,10 +1,11 @@
 import Link from "next/link";
 import {
-  ArrowUpRight, BarChart3, CalendarOff, Clock, Compass, Flower2, Mail, MailCheck, PanelsTopLeft, Plus, ShoppingBag, Ticket, Truck, Zap,
+  AlertTriangle, ArrowUpRight, BarChart3, Hourglass, CalendarOff, Clock, Compass, Flower2, Mail, MailCheck, PanelsTopLeft, Plus, ShoppingBag, Ticket, Truck, Zap,
 } from "lucide-react";
 import { FOUND_VIA_OPTIONS } from "@/lib/found-via";
 import { getAllProducts, getNewsletterSubscribers, getOrders, getSettings } from "@/lib/cms";
 import { getLocalNow } from "@/lib/delivery";
+import { openToday, viewCounts } from "@/lib/order-views";
 import { cn, formatDateShort, formatDateTime, formatPrice } from "@/lib/format";
 import { Banner, Card, EmptyState, Stat, Table, Td, Th, type Accent } from "@/components/admin/controls";
 import { StatusBadge } from "@/components/admin/status-badge";
@@ -51,6 +52,8 @@ export default async function AdminOverviewPage() {
   const ordersToday = orders.filter((o) => localDateOf(o.createdAt, settings.timezone) === now.date);
   const openOrders = orders.filter((o) => isOpenOrder(o, settings));
   const deliveriesToday = orders.filter((o) => o.delivery.date === now.date && isOpenOrder(o, settings));
+  const views = viewCounts(orders, now.date);
+  const toDeliverToday = openToday(orders, now.date);
   const latest = [...orders].sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 8);
   const answered = orders.filter((o) => o.foundVia);
   const foundViaTotal = answered.length;
@@ -108,6 +111,12 @@ export default async function AdminOverviewPage() {
           </div>
         </div>
       </section>
+
+      <div className="mb-4 grid gap-4 sm:grid-cols-3" data-testid="work-tiles">
+        <Stat label="Heute liefern" value={toDeliverToday} hint={views.morgen ? `Morgen: ${views.morgen}` : "Morgen: keine"} href="/admin/lieferungen" icon={Truck} accent="emerald" />
+        <Stat label="Ohne Partner" value={views["ohne-partner"]} hint={views["ohne-partner"] ? "Bitte einem Partner zuweisen" : "Alles zugewiesen"} href="/admin/bestellungen?ansicht=ohne-partner" icon={AlertTriangle} accent={views["ohne-partner"] ? "rose" : "teal"} />
+        <Stat label="Nicht bestätigt" value={views["nicht-bestaetigt"]} hint={views["nicht-bestaetigt"] ? "Partner hat noch nicht akzeptiert" : "Alles bestätigt"} href="/admin/bestellungen?ansicht=nicht-bestaetigt" icon={Hourglass} accent={views["nicht-bestaetigt"] ? "amber" : "teal"} />
+      </div>
 
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <Stat label="Bestellungen heute" value={ordersToday.length} hint="Eingegangen seit Mitternacht" href="/admin/bestellungen" icon={ShoppingBag} accent="sky" />
