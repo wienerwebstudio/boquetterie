@@ -161,7 +161,7 @@ const product: NonNullable<PartialMessages["product"]> = {
     step1: "Wysyłasz niezobowiązujące zapytanie z wybranym terminem i adresem.",
     step2: "Sprawdzamy dostępność i zwykle odzywamy się w ciągu 1–2 godzin.",
     step3: "Płacisz wygodnie przez link, który ci wyślemy.",
-    step4: "Kwiaty są zamawiane specjalnie – dostawa następuje zwykle 2–3 dni po twoim zapytaniu.",
+    step4: "Kwiaty są zamawiane specjalnie dla ciebie.",
     cta: "Wyślij zapytanie",
     ctaNote: "Bezpłatnie i bez zobowiązań.",
     instantTitle: "Wolisz jeszcze dziś?",

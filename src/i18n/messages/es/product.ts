@@ -161,7 +161,7 @@ const product: NonNullable<PartialMessages["product"]> = {
     step1: "Envías una solicitud sin compromiso con la fecha que prefieras y la dirección.",
     step2: "Comprobamos la disponibilidad y, por lo general, te respondemos en 1–2 horas.",
     step3: "Pagas cómodamente con el enlace que te enviamos.",
-    step4: "Las flores se encargan expresamente – la entrega suele ser 2–3 días después de tu solicitud.",
+    step4: "Las flores se encargan expresamente para ti.",
     cta: "Enviar solicitud",
     ctaNote: "Gratis y sin compromiso.",
     instantTitle: "¿Mejor hoy?",

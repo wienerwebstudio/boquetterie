@@ -15,7 +15,7 @@ const home: NonNullable<PartialMessages["home"]> = {
   requestOnly: {
     eyebrow: "La comandă",
     title: "Buchete deosebite",
-    text: "Aceste buchete nu le avem zilnic în oferta noastră – le poți comanda la cerere, cu livrare de obicei în 2–3 zile. Tot restul îl comanzi imediat, ca de obicei.",
+    text: "Aceste buchete nu le avem zilnic în oferta noastră – le poți comanda la cerere. Tot restul îl comanzi imediat, ca de obicei.",
     link: "Vezi toate",
   },
   occasions: {

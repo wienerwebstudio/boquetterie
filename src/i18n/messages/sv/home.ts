@@ -15,7 +15,7 @@ const home: NonNullable<PartialMessages["home"]> = {
   requestOnly: {
     eyebrow: "På beställning",
     title: "Särskilda buketter",
-    text: "De här buketterna har vi inte i sortimentet varje dag – du kan beställa dem på förfrågan, och de levereras oftast inom 2–3 dagar. Allt annat beställer du direkt som vanligt.",
+    text: "De här buketterna har vi inte i sortimentet varje dag – du kan beställa dem på förfrågan. Allt annat beställer du direkt som vanligt.",
     link: "Visa alla",
   },
   occasions: {

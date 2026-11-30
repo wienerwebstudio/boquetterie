@@ -434,3 +434,4 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 - Tests: Unit `request-only.test.ts`, E2E `request-only.spec.ts`. 708 Unit, 82 E2E grün.
 
 - Danach (Owners): auch in „Alle Blumen“ (hinter den sofort bestellbaren, mit „Auf Anfrage“), nicht in Regel-Kategorien. Texte ohne Partner-Floristik: „Diese Sträuße haben wir nicht täglich im Sortiment …“ (Startseite + Kategorie, alle Sprachen; Migration `2026-11-30-request-only-no-partner`).
+- Danach (Owners): keine Lieferzeit „2–3 Tage“ mehr (Startseite, Kategorie, Schritt 4; Migration `2026-11-30-request-only-no-delivery-time`). Auch in passenden Kollektionen (Rosen, Pastell, Bunt …). Reihenfolge in allen Listen: sofort bestellbare Sträuße → auf Bestellung → Topfpflanzen → Trauerfloristik (`listGroup`).

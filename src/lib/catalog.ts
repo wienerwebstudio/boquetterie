@@ -107,8 +107,6 @@ export function isPricePending(p: Pick<Product, "pricePending">) {
 }
 
 export function matchesCategory(p: Product, category: Category) {
-  // Bouquets "auf Bestellung": in their own category and in "Alle Blumen" (marked "Auf Anfrage"), never in rule or price lists.
-  if (p.requestOnly) return p.category === category.slug || category.slug === "alle";
   if (category.slug === "alle") return true;
   const r = category.rule ?? {};
   if (p.category === category.slug) return true;
@@ -145,15 +143,27 @@ export function applyFilter(products: Product[], f: ProductFilter, categories: C
   });
 }
 
+/**
+ * Order of the groups in every list (owners): bouquets that can be ordered right away, then
+ * bouquets "auf Bestellung", then potted plants, then funeral flowers.
+ */
+export function listGroup(p: Pick<Product, "requestOnly" | "category">): number {
+  if (p.requestOnly) return 1;
+  if (p.category === "pflanzen") return 2;
+  if (p.category === "trauer") return 3;
+  return 0;
+}
+
 export function sortProducts(products: Product[], sort: SortValue) {
   const arr = [...products];
+  const group = (a: Product, b: Product) => listGroup(a) - listGroup(b);
   switch (sort) {
     // Products without a price yet go last in both directions.
     case "price-asc": return arr.sort((a, b) => Number(isPricePending(a)) - Number(isPricePending(b)) || a.basePrice - b.basePrice);
     case "price-desc": return arr.sort((a, b) => Number(isPricePending(a)) - Number(isPricePending(b)) || b.basePrice - a.basePrice);
-    case "new": return arr.sort((a, b) => Number(b.isNew) - Number(a.isNew) || (a.sortOrder ?? 0) - (b.sortOrder ?? 0));
-    case "bestseller": return arr.sort((a, b) => Number(b.bestseller) - Number(a.bestseller) || (a.sortOrder ?? 0) - (b.sortOrder ?? 0));
-    default: return arr.sort((a, b) => (a.sortOrder ?? 0) - (b.sortOrder ?? 0));
+    case "new": return arr.sort((a, b) => group(a, b) || Number(b.isNew) - Number(a.isNew) || (a.sortOrder ?? 0) - (b.sortOrder ?? 0));
+    case "bestseller": return arr.sort((a, b) => group(a, b) || Number(b.bestseller) - Number(a.bestseller) || (a.sortOrder ?? 0) - (b.sortOrder ?? 0));
+    default: return arr.sort((a, b) => group(a, b) || (a.sortOrder ?? 0) - (b.sortOrder ?? 0));
   }
 }
 

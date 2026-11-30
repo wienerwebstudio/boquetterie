@@ -161,7 +161,7 @@ const product: NonNullable<PartialMessages["product"]> = {
     step1: "Pošljete nezavezujoče povpraševanje z želenim terminom in naslovom.",
     step2: "Preverimo razpoložljivost in se vam praviloma oglasimo v 1–2 urah.",
     step3: "Udobno plačate prek povezave, ki vam jo pošljemo.",
-    step4: "Cvetje naročimo posebej – dostava je običajno 2–3 dni po vašem povpraševanju.",
+    step4: "Cvetje naročimo posebej za vas.",
     cta: "Pošljite povpraševanje",
     ctaNote: "Brezplačno in nezavezujoče.",
     instantTitle: "Raje še danes?",

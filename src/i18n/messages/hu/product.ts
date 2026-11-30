@@ -161,7 +161,7 @@ const product: NonNullable<PartialMessages["product"]> = {
     step1: "Elküldöd a kötelezettség nélküli kérésedet a kívánt dátummal és címmel.",
     step2: "Ellenőrizzük az elérhetőséget, és általában 1–2 órán belül jelentkezünk.",
     step3: "Kényelmesen fizetsz a linken keresztül, amelyet elküldünk neked.",
-    step4: "A virágokat külön rendeljük meg – a kiszállítás többnyire 2–3 nappal a kérésed után történik.",
+    step4: "A virágokat külön neked rendeljük meg.",
     cta: "Kérés küldése",
     ctaNote: "Ingyenes és kötelezettség nélküli.",
     instantTitle: "Inkább még ma?",

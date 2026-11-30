@@ -161,7 +161,7 @@ const product: NonNullable<PartialMessages["product"]> = {
     step1: "Dërgoni një kërkesë pa detyrim me datën e dëshiruar dhe adresën.",
     step2: "Kontrollojmë disponueshmërinë dhe zakonisht ju kontaktojmë brenda 1–2 orësh.",
     step3: "Paguani lehtësisht përmes lidhjes që ju dërgojmë.",
-    step4: "Lulet porositen enkas – dërgesa bëhet zakonisht 2–3 ditë pas kërkesës suaj.",
+    step4: "Lulet porositen enkas për ju.",
     cta: "Dërgoni kërkesën",
     ctaNote: "Falas dhe pa detyrim.",
     instantTitle: "Më mirë sot?",

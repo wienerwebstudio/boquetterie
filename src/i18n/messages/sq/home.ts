@@ -15,7 +15,7 @@ const home: NonNullable<PartialMessages["home"]> = {
   requestOnly: {
     eyebrow: "Me porosi",
     title: "Buqeta të veçanta",
-    text: "Këto buqeta nuk i kemi çdo ditë në ofertën tonë – mund t'i porositni me kërkesë, zakonisht dërgohen brenda 2–3 ditësh. Gjithçka tjetër e porositni menjëherë si zakonisht.",
+    text: "Këto buqeta nuk i kemi çdo ditë në ofertën tonë – mund t'i porositni me kërkesë. Gjithçka tjetër e porositni menjëherë si zakonisht.",
     link: "Shikoni të gjitha",
   },
   occasions: {

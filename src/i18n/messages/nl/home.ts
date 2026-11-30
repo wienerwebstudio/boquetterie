@@ -15,7 +15,7 @@ const home: NonNullable<PartialMessages["home"]> = {
   requestOnly: {
     eyebrow: "Op bestelling",
     title: "Bijzondere boeketten",
-    text: "Deze boeketten hebben we niet elke dag in ons assortiment – je bestelt ze op aanvraag, meestal bezorgd binnen 2–3 dagen. Al het andere bestel je zoals gewoonlijk direct.",
+    text: "Deze boeketten hebben we niet elke dag in ons assortiment – je bestelt ze op aanvraag. Al het andere bestel je zoals gewoonlijk direct.",
     link: "Alles bekijken",
   },
   occasions: {

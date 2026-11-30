@@ -15,7 +15,7 @@ const home: NonNullable<PartialMessages["home"]> = {
   requestOnly: {
     eyebrow: "Rendelésre",
     title: "Különleges csokrok",
-    text: "Ezek a csokrok nem minden nap szerepelnek a kínálatunkban – kérésre rendelheted meg őket, a kiszállítás többnyire 2–3 napon belül történik. Minden mást a megszokott módon azonnal megrendelhetsz.",
+    text: "Ezek a csokrok nem minden nap szerepelnek a kínálatunkban – kérésre rendelheted meg őket. Minden mást a megszokott módon azonnal megrendelhetsz.",
     link: "Összes megtekintése",
   },
   occasions: {

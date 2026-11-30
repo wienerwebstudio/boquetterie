@@ -161,7 +161,7 @@ const product: NonNullable<PartialMessages["product"]> = {
     step1: "Je stuurt een vrijblijvende aanvraag met je gewenste datum en adres.",
     step2: "We controleren de beschikbaarheid en laten meestal binnen 1–2 uur van ons horen.",
     step3: "Je betaalt eenvoudig via de link die we je sturen.",
-    step4: "De bloemen worden speciaal besteld – de bezorging volgt meestal 2–3 dagen na je aanvraag.",
+    step4: "De bloemen worden speciaal voor je besteld.",
     cta: "Aanvraag versturen",
     ctaNote: "Gratis en vrijblijvend.",
     instantTitle: "Liever vandaag?",

@@ -161,7 +161,7 @@ const product: NonNullable<PartialMessages["product"]> = {
     step1: "Lähetät sitoumuksettoman tiedustelun, jossa kerrot toivotun ajankohdan ja osoitteen.",
     step2: "Tarkistamme saatavuuden ja otamme yleensä yhteyttä 1–2 tunnin kuluessa.",
     step3: "Maksat helposti lähettämämme linkin kautta.",
-    step4: "Kukat tilataan erikseen – toimitus tapahtuu useimmiten 2–3 päivää tiedustelusi jälkeen.",
+    step4: "Kukat tilataan erikseen sinua varten.",
     cta: "Lähetä tiedustelu",
     ctaNote: "Maksuton ja sitoumukseton.",
     instantTitle: "Mieluummin tänään?",

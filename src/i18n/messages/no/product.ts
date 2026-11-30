@@ -150,7 +150,7 @@ const product: NonNullable<PartialMessages["product"]> = {
     step1: "Du sender en uforpliktende forespørsel med ønsket dato og adresse.",
     step2: "Vi sjekker tilgjengeligheten og svarer som regel innen 1–2 timer.",
     step3: "Du betaler enkelt via lenken vi sender deg.",
-    step4: "Blomstene bestilles inn spesielt – levering skjer vanligvis 2–3 dager etter forespørselen din.",
+    step4: "Blomstene bestilles inn spesielt til deg.",
     cta: "Send forespørsel",
     ctaNote: "Gratis og uforpliktende.",
     instantTitle: "Heller i dag?",

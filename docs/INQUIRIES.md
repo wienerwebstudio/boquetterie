@@ -73,8 +73,8 @@ Gespeichert werden Name, E-Mail, optional Telefon, die Angaben zur Anfrage, opti
 ## Sträuße „auf Bestellung“ (Partner L'Art)
 
 - Produkte mit `requestOnly: true` (Admin → Produkt → „Nur auf Anfrage“), Kategorie `auf-bestellung` (`src/lib/request-only.ts`). Eine Größe „Wie abgebildet“, Preis = Partnerpreis + 20 %, auf ,90 aufgerundet.
-- Shop: in der eigenen Kategorie (mit Hinweis „Lieber heute? Zum Sortiment“), in „Alle Blumen“ (hinter den sofort bestellbaren) und im Startseiten-Block „Besondere Sträuße“; nie in Regel-Kategorien, Bestsellern, Empfehlungen oder dem Geschenkfinder. In der Suche nach den sofort bestellbaren. Karte: Abzeichen „Auf Anfrage“ statt „Heute/Morgen lieferbar“.
-- Produktseite: statt Konfigurator „Anfrage senden“ → `/anfrage?produkt=<slug>` (Strauß vorausgewählt), Ablauf in 4 Schritten (Antwort meist in 1–2 Stunden, Lieferung meist 2–3 Tage nach der Anfrage), Hinweis „Vase nicht dabei“. Die Bestell-API lehnt solche Produkte ab (`resolveLines`).
+- Shop: in der eigenen Kategorie (mit Hinweis „Lieber heute? Zum Sortiment“), in „Alle Blumen“ und passenden Kollektionen (Rosen, Pastell, Bunt …) und im Startseiten-Block „Besondere Sträuße“. Reihenfolge überall (`listGroup` in `catalog.ts`): sofort bestellbare Sträuße → auf Bestellung → Topfpflanzen → Trauerfloristik. Nie unter Bestsellern, Empfehlungen oder dem Geschenkfinder. In der Suche nach den sofort bestellbaren. Karte: Abzeichen „Auf Anfrage“ statt „Heute/Morgen lieferbar“.
+- Produktseite: statt Konfigurator „Anfrage senden“ → `/anfrage?produkt=<slug>` (Strauß vorausgewählt), Ablauf in 4 Schritten (Antwort meist in 1–2 Stunden; keine Lieferzeit-Angabe), Hinweis „Vase nicht dabei“. Die Bestell-API lehnt solche Produkte ab (`resolveLines`).
 - Ablauf im Team: Anfrage → Verfügbarkeit beim Partner prüfen → „Angebot erstellen“ (Strauß und Preis vorausgefüllt, Partner-Budget aus der Budget-Liste) → Kund:in zahlt per Link → Bestellung dem Partner zuweisen.
 - Datenbank: Migration `2026-11-30-request-only-bouquets` übernimmt fehlende Produkte, die Kategorie und die Übersetzungen aus dem Repository (`fromRepo`), ohne Admin-Änderungen zu überschreiben.
 

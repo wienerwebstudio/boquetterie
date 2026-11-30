@@ -13,9 +13,11 @@ test("Sträuße auf Bestellung: eigene Kategorie, Anfrage statt Warenkorb", asyn
   await expect(cards.last()).toContainText("Auf Anfrage");
   await expect(cards.first()).not.toContainText("Auf Anfrage");
   await expect(cards.filter({ hasText: "Sunshine Safari" })).toHaveCount(1);
+  // Matching collections too (Rosé Harmonie has roses) – again after the bouquets that can be ordered now.
   await gotoPage(page, "/blumen/rosen");
-  await expect(page.locator("article").first()).toBeVisible();
-  await expect(page.locator("article").filter({ hasText: "Auf Anfrage" })).toHaveCount(0);
+  const roses = page.locator("article");
+  await expect(roses.first()).not.toContainText("Auf Anfrage");
+  await expect(roses.last()).toContainText("Rosé Harmonie");
 
   await gotoPage(page, "/blumen/auf-bestellung");
   await expect(page.getByRole("heading", { level: 1, name: "Besondere Sträuße auf Bestellung" })).toBeVisible();

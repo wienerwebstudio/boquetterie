@@ -15,7 +15,7 @@ const home: NonNullable<PartialMessages["home"]> = {
   requestOnly: {
     eyebrow: "Por encargo",
     title: "Ramos especiales",
-    text: "Estos ramos no los tenemos a diario en nuestro surtido – puedes encargarlos bajo petición, con entrega normalmente en 2–3 días. Todo lo demás lo pides al momento, como siempre.",
+    text: "Estos ramos no los tenemos a diario en nuestro surtido – puedes encargarlos bajo petición. Todo lo demás lo pides al momento, como siempre.",
     link: "Ver todos",
   },
   occasions: {

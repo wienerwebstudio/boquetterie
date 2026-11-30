@@ -161,7 +161,7 @@ const product: NonNullable<PartialMessages["product"]> = {
     step1: "Trimiți o cerere fără obligații, cu data dorită și adresa.",
     step2: "Verificăm disponibilitatea și revenim de obicei în 1–2 ore.",
     step3: "Plătești comod prin linkul pe care ți-l trimitem.",
-    step4: "Florile sunt comandate special – livrarea are loc de obicei la 2–3 zile după cererea ta.",
+    step4: "Florile sunt comandate special pentru tine.",
     cta: "Trimite cererea",
     ctaNote: "Gratuit și fără obligații.",
     instantTitle: "Preferi azi?",

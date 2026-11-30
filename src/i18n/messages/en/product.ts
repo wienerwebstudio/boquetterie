@@ -161,7 +161,7 @@ const product: NonNullable<PartialMessages["product"]> = {
     step1: "Send a no-obligation enquiry with your preferred date and address.",
     step2: "We check availability and usually get back to you within 1–2 hours.",
     step3: "Pay easily via the link we send you.",
-    step4: "The flowers are ordered in especially – delivery is usually 2–3 days after your enquiry.",
+    step4: "The flowers are ordered in especially for you.",
     cta: "Send an enquiry",
     ctaNote: "Free and without obligation.",
     instantTitle: "Rather have it today?",

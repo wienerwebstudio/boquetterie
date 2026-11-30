@@ -161,7 +161,7 @@ const product: NonNullable<PartialMessages["product"]> = {
     step1: "İstediğiniz tarih ve adresle bağlayıcı olmayan bir talep gönderirsiniz.",
     step2: "Uygunluğu kontrol eder ve genellikle 1–2 saat içinde size döneriz.",
     step3: "Size gönderdiğimiz bağlantı üzerinden kolayca ödeme yaparsınız.",
-    step4: "Çiçekler özel olarak sipariş edilir – teslimat çoğunlukla talebinizden 2–3 gün sonra yapılır.",
+    step4: "Çiçekler sizin için özel olarak sipariş edilir.",
     cta: "Talep gönder",
     ctaNote: "Ücretsiz ve bağlayıcı değil.",
     instantTitle: "Bugün mü istiyorsunuz?",

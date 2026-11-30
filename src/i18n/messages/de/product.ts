@@ -162,7 +162,7 @@ const product = {
     step1: "Du sendest eine unverbindliche Anfrage mit Wunschtermin und Adresse.",
     step2: "Wir prüfen die Verfügbarkeit und melden uns in der Regel innerhalb von 1–2 Stunden.",
     step3: "Du zahlst bequem über den Link, den wir dir schicken.",
-    step4: "Die Blumen werden eigens bestellt – geliefert wird meist 2–3 Tage nach deiner Anfrage.",
+    step4: "Die Blumen werden eigens für dich bestellt.",
     cta: "Anfrage senden",
     ctaNote: "Kostenlos und unverbindlich.",
     instantTitle: "Lieber heute?",

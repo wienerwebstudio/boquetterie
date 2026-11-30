@@ -161,7 +161,7 @@ const product: NonNullable<PartialMessages["product"]> = {
     step1: "Pošaljete neobavezujući upit sa željenim terminom i adresom.",
     step2: "Provjerimo dostupnost i obično vam se javimo u roku od 1–2 sata.",
     step3: "Jednostavno platite putem linka koji vam pošaljemo.",
-    step4: "Cvijeće se posebno naručuje – dostava je najčešće 2–3 dana nakon vašeg upita.",
+    step4: "Cvijeće se posebno naručuje za vas.",
     cta: "Pošalji upit",
     ctaNote: "Besplatno i bez obaveze.",
     instantTitle: "Radije danas?",

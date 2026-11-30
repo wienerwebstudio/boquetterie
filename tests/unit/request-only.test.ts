@@ -4,11 +4,11 @@ vi.mock("next/server", () => ({ after: () => undefined }));
 import fs from "node:fs";
 import path from "node:path";
 import type { Category, Product } from "@/types";
-import { applyFilter, matchesCategory, search } from "@/lib/catalog";
+import { applyFilter, listGroup, matchesCategory, search, sortProducts } from "@/lib/catalog";
 import { addMissingTranslations, appendMissingFromRepo, CONTENT_MIGRATIONS, migrateDocument, runContentMigrations } from "@/lib/content-migrations";
 import { resolveLines } from "@/lib/orders";
 import { REQUEST_ONLY_CATEGORY } from "@/lib/request-only";
-import { REQUEST_ONLY_INTRO } from "@/lib/content-updates-request-only";
+import { REQUEST_ONLY_INTRO, REQUEST_ONLY_INTRO_NO_DAYS } from "@/lib/content-updates-request-only";
 import type { DocumentStore } from "@/lib/store";
 
 const read = <T,>(name: string) => JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", `${name}.json`), "utf8")) as T;
@@ -31,14 +31,21 @@ describe("bouquets auf Bestellung", () => {
     expect(partner.find((p) => p.slug === "rose-amour")?.sizes[0].price).toBe(106.9); // 89 € → 106,80 → 106,90
   });
 
-  it("in their own category and in „Alle Blumen“ – never in rule categories or price lists", () => {
-    const sunshine = partner.find((p) => p.slug === "sunshine-safari")!;
-    expect(matchesCategory(sunshine, cat(REQUEST_ONLY_CATEGORY))).toBe(true);
-    expect(applyFilter(products, { category: "alle" }, categories).filter((p) => p.requestOnly)).toHaveLength(17);
-    for (const slug of ["rosen", "unter-40", "pastell", "bunt"]) expect(matchesCategory(partner.find((p) => p.slug === "rose-harmonie")!, cat(slug))).toBe(false);
-    expect(applyFilter(products, {}, categories).some((p) => p.requestOnly)).toBe(false);
-    expect(applyFilter(products, { category: "rosen" }, categories).some((p) => p.requestOnly)).toBe(false);
+  it("in their own category, in „Alle Blumen“ and in matching collections – listed after bouquets that can be ordered right away", () => {
+    const harmonie = partner.find((p) => p.slug === "rose-harmonie")!;
+    expect(matchesCategory(harmonie, cat(REQUEST_ONLY_CATEGORY))).toBe(true);
+    expect(matchesCategory(harmonie, cat("alle"))).toBe(true);
+    expect(matchesCategory(harmonie, cat("rosen"))).toBe(true); // tag "rosen"
+    expect(matchesCategory(harmonie, cat("unter-40"))).toBe(true); // 36,90
+    expect(matchesCategory(partner.find((p) => p.slug === "sunshine-safari")!, cat("unter-40"))).toBe(false);
     expect(applyFilter(products, { category: REQUEST_ONLY_CATEGORY }, categories)).toHaveLength(17);
+    // Order: bouquets now → auf Bestellung → plants → funeral flowers.
+    const list = sortProducts(applyFilter(products, { category: "alle" }, categories), "recommended");
+    const groups = list.map(listGroup);
+    expect(groups).toEqual([...groups].sort((a, b) => a - b));
+    expect(new Set(groups)).toEqual(new Set([0, 1, 2, 3]));
+    // Never without a category (gift finder, landing pages) and never among bestsellers.
+    expect(applyFilter(products, {}, categories).some((p) => p.requestOnly)).toBe(false);
   });
 
   it("search finds them, but after bouquets that can be ordered right away", () => {
@@ -88,5 +95,12 @@ describe("migration 2026-11-30-request-only-no-partner", () => {
     expect(migrateDocument(m, "i18n-en", en).categories[REQUEST_ONLY_CATEGORY].intro).toBe(REQUEST_ONLY_INTRO.en[1]);
     expect(REQUEST_ONLY_INTRO.de[1]).not.toMatch(/Partner/);
     expect(REQUEST_ONLY_INTRO.en[1]).not.toMatch(/partner/i);
+    // …and then without the delivery time.
+    const m2 = CONTENT_MIGRATIONS.find((x) => x.id === "2026-11-30-request-only-no-delivery-time")!;
+    expect(Object.keys(REQUEST_ONLY_INTRO_NO_DAYS)).toHaveLength(25);
+    expect(REQUEST_ONLY_INTRO_NO_DAYS.de[0]).toBe(REQUEST_ONLY_INTRO.de[1]);
+    const final = migrateDocument(m2, "categories", migrateDocument(m, "categories", stored));
+    expect(final[0].intro).toBe(REQUEST_ONLY_INTRO_NO_DAYS.de[1]);
+    for (const [, to] of Object.values(REQUEST_ONLY_INTRO_NO_DAYS)) expect(to).not.toContain("2–3");
   });
 });
