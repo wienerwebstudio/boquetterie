@@ -7,9 +7,15 @@ import { gotoPage } from "./helpers";
  * Never in the normal shop list.
  */
 test("Sträuße auf Bestellung: eigene Kategorie, Anfrage statt Warenkorb", async ({ page }) => {
+  // In "Alle Blumen" too – marked "Auf Anfrage", after the bouquets that can be ordered right away.
   await gotoPage(page, "/blumen");
+  const cards = page.locator("article");
+  await expect(cards.last()).toContainText("Auf Anfrage");
+  await expect(cards.first()).not.toContainText("Auf Anfrage");
+  await expect(cards.filter({ hasText: "Sunshine Safari" })).toHaveCount(1);
+  await gotoPage(page, "/blumen/rosen");
   await expect(page.locator("article").first()).toBeVisible();
-  await expect(page.getByRole("link", { name: /Sunshine Safari/ })).toHaveCount(0);
+  await expect(page.locator("article").filter({ hasText: "Auf Anfrage" })).toHaveCount(0);
 
   await gotoPage(page, "/blumen/auf-bestellung");
   await expect(page.getByRole("heading", { level: 1, name: "Besondere Sträuße auf Bestellung" })).toBeVisible();

@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 import { gotoPage } from "./helpers";
 
 /** Products that carry the colour "rosa" in the E2E catalog (tests/fixtures/content/products.json). */
-const ROSA = ["Blush", "Pavlova", "Petit", "Sakura", "Rose Garden", "Confetti"];
+const ROSA = ["Blush", "Pavlova", "Petit", "Sakura", "Rose Garden", "Confetti", "Rosé Harmonie"]; // + a bouquet "auf Bestellung" (also in "Alle Blumen")
 
 test.describe("Shop-Listing", () => {
   test("?farbe=rosa zeigt nur passende Sträuße und den Filter-Chip", async ({ page }) => {

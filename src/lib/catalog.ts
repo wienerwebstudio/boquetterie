@@ -107,8 +107,8 @@ export function isPricePending(p: Pick<Product, "pricePending">) {
 }
 
 export function matchesCategory(p: Product, category: Category) {
-  // Bouquets "auf Bestellung" only in their own category – never in "Alle", rule or price lists.
-  if (p.requestOnly) return p.category === category.slug;
+  // Bouquets "auf Bestellung": in their own category and in "Alle Blumen" (marked "Auf Anfrage"), never in rule or price lists.
+  if (p.requestOnly) return p.category === category.slug || category.slug === "alle";
   if (category.slug === "alle") return true;
   const r = category.rule ?? {};
   if (p.category === category.slug) return true;

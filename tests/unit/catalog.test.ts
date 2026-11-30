@@ -78,8 +78,7 @@ describe("applyFilter", () => {
 
 describe("matchesCategory", () => {
   it("'alle' matches everything", () => {
-    expect(shopProducts.every((p) => matchesCategory(p, categoryBySlug("alle")))).toBe(true);
-    expect(products.filter((p) => p.requestOnly).some((p) => matchesCategory(p, categoryBySlug("alle")))).toBe(false);
+    expect(products.every((p) => matchesCategory(p, categoryBySlug("alle")))).toBe(true);
   });
 
   it("'unter-40' is a price rule", () => {

@@ -15,6 +15,7 @@ import { LANDING_PAGES_WAVE1 } from "@/lib/landing-pages-wave1";
  * needs no migrations. Applied ids are kept in the data document `content-migrations`.
  */
 import { REQUEST_ONLY_CATEGORY } from "@/lib/request-only";
+import { REQUEST_ONLY_INTRO } from "@/lib/content-updates-request-only";
 import { LIVE_LOCALES } from "@/i18n/config";
 
 export interface ContentMigration {
@@ -419,6 +420,11 @@ export const CONTENT_MIGRATIONS: ContentMigration[] = [
       categories: (stored, repo) => appendMissingFromRepo(stored, repo, "slug", (c) => c.slug === REQUEST_ONLY_CATEGORY),
       ...Object.fromEntries(LIVE_LOCALES.filter((l) => l !== "de").map((l) => [`i18n-${l}`, (stored: unknown, repo: unknown) => addMissingTranslations(stored, repo, (id) => id.startsWith("p-lart-"), [REQUEST_ONLY_CATEGORY])])),
     },
+  },
+  {
+    // Category intro without the partner florist: "not in our range every day" (owners, 30.11.2026).
+    id: "2026-11-30-request-only-no-partner",
+    replace: Object.fromEntries(Object.entries(REQUEST_ONLY_INTRO).map(([l, pair]) => [l === "de" ? "categories" : `i18n-${l}`, [pair]])),
   },
 ];
 

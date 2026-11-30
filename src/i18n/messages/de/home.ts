@@ -14,7 +14,7 @@ const home = {
   requestOnly: {
     eyebrow: "Auf Bestellung",
     title: "Besondere Sträuße",
-    text: "Von unserer Partner-Floristik eigens für dich gebunden – auf Anfrage, geliefert meist in 2–3 Tagen. Alles andere bestellst du wie gewohnt sofort.",
+    text: "Diese Sträuße haben wir nicht täglich im Sortiment – du kannst sie auf Anfrage bestellen, geliefert wird meist in 2–3 Tagen. Alles andere bestellst du wie gewohnt sofort.",
     link: "Alle ansehen",
   },
   occasions: {

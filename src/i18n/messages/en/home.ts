@@ -15,7 +15,7 @@ const home: NonNullable<PartialMessages["home"]> = {
   requestOnly: {
     eyebrow: "Made to order",
     title: "Special bouquets",
-    text: "Tied especially for you by our partner florist – on request, usually delivered within 2–3 days. Everything else you order straight away, as usual.",
+    text: "We don’t have these bouquets in our range every day – you can order them on request, usually delivered within 2–3 days. Everything else you order straight away, as usual.",
     link: "View all",
   },
   occasions: {

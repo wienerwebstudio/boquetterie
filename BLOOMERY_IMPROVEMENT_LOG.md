@@ -433,3 +433,4 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 - Migration `2026-11-30-request-only-bouquets` mit neuem `fromRepo`-Mechanismus (fehlende Produkte/Kategorie/Übersetzungen aus dem Repo). Partner-Budgets: JSON zum Import im Admin → Floristen-Budget (nicht im Repo).
 - Tests: Unit `request-only.test.ts`, E2E `request-only.spec.ts`. 708 Unit, 82 E2E grün.
 
+- Danach (Owners): auch in „Alle Blumen“ (hinter den sofort bestellbaren, mit „Auf Anfrage“), nicht in Regel-Kategorien. Texte ohne Partner-Floristik: „Diese Sträuße haben wir nicht täglich im Sortiment …“ (Startseite + Kategorie, alle Sprachen; Migration `2026-11-30-request-only-no-partner`).

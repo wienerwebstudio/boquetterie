@@ -35,7 +35,7 @@ export async function ShopPage({ category, categories, settings, searchParams }:
       </header>
       <CategoryStrip categories={categories} active={category.slug} className="mt-7 sm:mt-8" />
       <div className="mt-8 border-t border-line pt-8 sm:mt-10 sm:pt-10">
-        <ShopListing searchParams={searchParams} pathname={pathname} fixed={isAll ? {} : { category: category.slug }} />
+        <ShopListing searchParams={searchParams} pathname={pathname} fixed={{ category: category.slug }} />
       </div>
     </div>
   );

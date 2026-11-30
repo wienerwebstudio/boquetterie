@@ -5,9 +5,10 @@ import fs from "node:fs";
 import path from "node:path";
 import type { Category, Product } from "@/types";
 import { applyFilter, matchesCategory, search } from "@/lib/catalog";
-import { addMissingTranslations, appendMissingFromRepo, CONTENT_MIGRATIONS, runContentMigrations } from "@/lib/content-migrations";
+import { addMissingTranslations, appendMissingFromRepo, CONTENT_MIGRATIONS, migrateDocument, runContentMigrations } from "@/lib/content-migrations";
 import { resolveLines } from "@/lib/orders";
 import { REQUEST_ONLY_CATEGORY } from "@/lib/request-only";
+import { REQUEST_ONLY_INTRO } from "@/lib/content-updates-request-only";
 import type { DocumentStore } from "@/lib/store";
 
 const read = <T,>(name: string) => JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", `${name}.json`), "utf8")) as T;
@@ -30,10 +31,11 @@ describe("bouquets auf Bestellung", () => {
     expect(partner.find((p) => p.slug === "rose-amour")?.sizes[0].price).toBe(106.9); // 89 € → 106,80 → 106,90
   });
 
-  it("only in their own category – never in the shop, rule categories or price lists", () => {
+  it("in their own category and in „Alle Blumen“ – never in rule categories or price lists", () => {
     const sunshine = partner.find((p) => p.slug === "sunshine-safari")!;
     expect(matchesCategory(sunshine, cat(REQUEST_ONLY_CATEGORY))).toBe(true);
-    for (const slug of ["alle", "rosen", "unter-40", "pastell", "bunt"]) expect(matchesCategory(partner.find((p) => p.slug === "rose-harmonie")!, cat(slug))).toBe(false);
+    expect(applyFilter(products, { category: "alle" }, categories).filter((p) => p.requestOnly)).toHaveLength(17);
+    for (const slug of ["rosen", "unter-40", "pastell", "bunt"]) expect(matchesCategory(partner.find((p) => p.slug === "rose-harmonie")!, cat(slug))).toBe(false);
     expect(applyFilter(products, {}, categories).some((p) => p.requestOnly)).toBe(false);
     expect(applyFilter(products, { category: "rosen" }, categories).some((p) => p.requestOnly)).toBe(false);
     expect(applyFilter(products, { category: REQUEST_ONLY_CATEGORY }, categories)).toHaveLength(17);
@@ -73,5 +75,18 @@ describe("migration 2026-11-30-request-only-bouquets", () => {
     await runContentMigrations(store, CONTENT_MIGRATIONS, repo);
     expect((docs.get("content/products") as Product[]).filter((p) => p.requestOnly)).toHaveLength(17);
     expect((docs.get("content/categories") as Category[]).map((c) => c.slug)).toEqual(["alle", REQUEST_ONLY_CATEGORY]);
+  });
+});
+
+describe("migration 2026-11-30-request-only-no-partner", () => {
+  it("replaces the partner wording of the category intro in every language – nothing about a partner remains", () => {
+    const m = CONTENT_MIGRATIONS.find((x) => x.id === "2026-11-30-request-only-no-partner")!;
+    expect(Object.keys(REQUEST_ONLY_INTRO)).toHaveLength(25);
+    const stored = [{ slug: REQUEST_ONLY_CATEGORY, intro: REQUEST_ONLY_INTRO.de[0] }];
+    expect(migrateDocument(m, "categories", stored)).toEqual([{ slug: REQUEST_ONLY_CATEGORY, intro: REQUEST_ONLY_INTRO.de[1] }]);
+    const en = { categories: { [REQUEST_ONLY_CATEGORY]: { intro: REQUEST_ONLY_INTRO.en[0] } } };
+    expect(migrateDocument(m, "i18n-en", en).categories[REQUEST_ONLY_CATEGORY].intro).toBe(REQUEST_ONLY_INTRO.en[1]);
+    expect(REQUEST_ONLY_INTRO.de[1]).not.toMatch(/Partner/);
+    expect(REQUEST_ONLY_INTRO.en[1]).not.toMatch(/partner/i);
   });
 });

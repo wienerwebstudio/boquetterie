@@ -15,7 +15,7 @@ const home: NonNullable<PartialMessages["home"]> = {
   requestOnly: {
     eyebrow: "Sur commande",
     title: "Bouquets d’exception",
-    text: "Composés spécialement pour vous par notre fleuriste partenaire – sur demande, livrés le plus souvent en 2–3 jours. Tout le reste se commande immédiatement, comme d’habitude.",
+    text: "Ces bouquets ne figurent pas tous les jours dans notre sélection – vous pouvez les commander sur demande, ils sont livrés le plus souvent en 2–3 jours. Tout le reste se commande immédiatement, comme d’habitude.",
     link: "Tout voir",
   },
   occasions: {
