@@ -19,6 +19,7 @@ import { Bestsellers } from "@/components/home/bestsellers";
 import { Collections } from "@/components/home/collections";
 import { HowItWorks } from "@/components/home/how-it-works";
 import { Seasonal } from "@/components/home/seasonal";
+import { RequestOnlyTeaser } from "@/components/home/request-only-teaser";
 import { Editorial } from "@/components/home/editorial";
 import { SubscriptionTeaser } from "@/components/home/subscription-teaser";
 import { Reviews } from "@/components/home/reviews";
@@ -44,7 +45,7 @@ export default async function HomePage() {
     getAllProducts(),
   ]);
   // Hero facts are derived from live data, so they can't drift from the catalog or the zones.
-  const priced = allProducts.filter((p) => p.active && !isPricePending(p));
+  const priced = allProducts.filter((p) => p.active && !isPricePending(p) && !p.requestOnly);
   const activeZones = zones.filter((z) => z.active);
   const heroFacts = [
     ...(priced.length ? [fmt(m.home.heroFacts.bouquetsFrom, { price: price(Math.min(...priced.map((p) => p.basePrice))) })] : []),
@@ -75,6 +76,7 @@ export default async function HomePage() {
       <OccasionGrid content={home.occasions} occasions={homeOccasions} />
       <GiftFinderEntry />
       <Collections content={home.collections} categories={homeCollections} />
+      <RequestOnlyTeaser products={allProducts.filter((p) => p.active && p.requestOnly).sort((a, b) => (a.sortOrder ?? 999) - (b.sortOrder ?? 999)).slice(0, 4)} />
       <Seasonal content={home.seasonal} products={seasonalProducts.slice(0, 3)} />
       <HowItWorks content={home.howItWorks} />
       <Editorial content={home.editorial} />

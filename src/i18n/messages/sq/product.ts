@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Pothuajse. Lulet janë produkte natyrore: sipas stinës, një lloj ose nuancë ngjyre mund të ndryshojë. Luleshitorja jonë partnere kujdeset që stili dhe gama e ngjyrave të ruhen.",
   },
 
+  requestOnly: {
+    badge: "Me kërkesë",
+    exact: "Merrni pikërisht këtë buqetë – të lidhur si në foto, pa zgjedhje madhësie.",
+    howTitle: "Si funksionon",
+    step1: "Dërgoni një kërkesë pa detyrim me datën e dëshiruar dhe adresën.",
+    step2: "Kontrollojmë disponueshmërinë dhe zakonisht ju kontaktojmë brenda 1–2 orësh.",
+    step3: "Paguani lehtësisht përmes lidhjes që ju dërgojmë.",
+    step4: "Lulet porositen enkas – dërgesa bëhet zakonisht 2–3 ditë pas kërkesës suaj.",
+    cta: "Dërgoni kërkesën",
+    ctaNote: "Falas dhe pa detyrim.",
+    instantTitle: "Më mirë sot?",
+    instantText: "Të gjitha buqetat e ofertës sonë mund t'i porositni menjëherë – shumë prej tyre mund të dërgohen që sot.",
+    instantCta: "Te oferta",
+    looksExact: "Po – pikërisht kjo buqetë përgatitet për porosinë tuaj. Vetëm vazoja në foto nuk përfshihet.",
+  },
+
   pricePending: {
     status: "Çmimi së shpejti",
     sizes: "Madhësitë",

@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Aproape. Florile sunt produse naturale: în funcție de sezon, un soi sau o nuanță de culoare poate diferi. Florăria noastră parteneră are grijă să păstreze stilul și paleta de culori.",
   },
 
+  requestOnly: {
+    badge: "La cerere",
+    exact: "Primești exact acest buchet – legat ca în fotografie, fără alegerea mărimii.",
+    howTitle: "Cum funcționează",
+    step1: "Trimiți o cerere fără obligații, cu data dorită și adresa.",
+    step2: "Verificăm disponibilitatea și revenim de obicei în 1–2 ore.",
+    step3: "Plătești comod prin linkul pe care ți-l trimitem.",
+    step4: "Florile sunt comandate special – livrarea are loc de obicei la 2–3 zile după cererea ta.",
+    cta: "Trimite cererea",
+    ctaNote: "Gratuit și fără obligații.",
+    instantTitle: "Preferi azi?",
+    instantText: "Toate buchetele din oferta noastră le poți comanda imediat – multe pot fi livrate chiar azi.",
+    instantCta: "Spre ofertă",
+    looksExact: "Da – exact acest buchet este realizat pentru comanda ta. Doar vaza din fotografie nu este inclusă.",
+  },
+
   pricePending: {
     status: "Prețul urmează",
     sizes: "Mărimi",

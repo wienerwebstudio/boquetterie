@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Presque. Les fleurs sont des produits naturels : selon la saison, une variété ou une nuance de couleur peut varier. Notre fleuriste partenaire veille à conserver le style et l’univers de couleurs.",
   },
 
+  requestOnly: {
+    badge: "Sur demande",
+    exact: "Vous recevez exactement ce bouquet – composé comme sur la photo, sans choix de taille.",
+    howTitle: "Comment ça marche",
+    step1: "Vous envoyez une demande sans engagement avec la date souhaitée et l’adresse.",
+    step2: "Nous vérifions la disponibilité et vous répondons en général sous 1–2 heures.",
+    step3: "Vous payez facilement via le lien que nous vous envoyons.",
+    step4: "Les fleurs sont commandées spécialement – la livraison a lieu le plus souvent 2–3 jours après votre demande.",
+    cta: "Envoyer une demande",
+    ctaNote: "Gratuit et sans engagement.",
+    instantTitle: "Plutôt aujourd’hui ?",
+    instantText: "Tous les bouquets de notre sélection peuvent être commandés immédiatement – beaucoup sont encore livrables aujourd’hui.",
+    instantCta: "Voir la sélection",
+    looksExact: "Oui – c’est exactement ce bouquet qui est composé pour votre commande. Seul le vase de la photo n’est pas inclus.",
+  },
+
   pricePending: {
     status: "Prix à venir",
     sizes: "Tailles",

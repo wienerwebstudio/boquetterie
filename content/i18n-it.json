@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Corona dell'Avvento in oro con candele e nastri dorati, vista laterale",
         "/images/products/sortiment/adventskraenze-10.jpg": "Corona dell'Avvento in rosa con candele rosa e nastri bordeaux, vista laterale"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Girasoli, strelitzie e cardi",
+      "shortDescription": "Un grande bouquet esotico pieno di sole – con strelitzie, girasoli e un verde di carattere.",
+      "description": "Sunshine Safari unisce girasoli di un giallo luminoso a strelitzie arancioni (uccelli del paradiso), cardi blu, allium, ortensia e una grande foglia che cattura lo sguardo. Colori caldi e forme sorprendenti ne fanno un bouquet di carattere – per i compleanni e per chi ama regalare qualcosa di speciale.",
+      "flowers": [
+        "Girasoli",
+        "Strelitzie",
+        "Cardi",
+        "Allium",
+        "Ortensie"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – girasoli, strelitzie e cardi",
+        "description": "Sunshine Safari: un grande bouquet esotico pieno di sole – con strelitzie, girasoli e un verde di carattere. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Grande bouquet con girasoli, strelitzie arancioni, cardi blu e una grande foglia verde in carta rosa"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Rose ramificate rosa tenue e crema",
+      "shortDescription": "Un bouquet rigoglioso di innumerevoli piccole rose in rosa tenue e crema.",
+      "description": "Rosé Amour è composto da rose ramificate rosa tenue e color crema – tanti piccoli fiori e boccioli, legati in una forma fitta e tonda. Avvolto in carta rosa acceso, ha un effetto romantico e rigoglioso, perfetto per un compleanno, un anniversario o una sorpresa affettuosa.",
+      "flowers": [
+        "Rose ramificate"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Rosé Amour – rose ramificate rosa tenue e crema",
+        "description": "Rosé Amour: un bouquet rigoglioso di innumerevoli piccole rose in rosa tenue e crema. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Bouquet tondo di rose ramificate rosa tenue e color crema in carta fucsia"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Rose fucsia ed eustoma",
+      "shortDescription": "Un fucsia intenso incontra delicate tonalità pastello – un bouquet elegante e romantico.",
+      "description": "Velvet Kiss unisce espressive rose fucsia a eustoma (lisianthus) rosa e bianco crema e a boccioli verde chiaro. Legato in una raffinata carta rosa con fiocco – un bouquet lussuoso per compleanni, anniversari e momenti speciali.",
+      "flowers": [
+        "Rose",
+        "Eustoma"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – rose fucsia ed eustoma",
+        "description": "Velvet Kiss: un fucsia intenso incontra delicate tonalità pastello – un bouquet elegante e romantico. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Bouquet di rose fucsia ed eustoma rosa e bianco in carta rosa scuro con fiocco"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Peonie, ortensia e gypsophila",
+      "shortDescription": "Peonie fucsia, ortensia delicata e fiori bianchi – intenso nei colori e romantico.",
+      "description": "Pink Passion unisce peonie fucsia a ortensia rosa tenue, fiori bianchi, accenti verde chiaro e gypsophila rosa. Avvolto in carta rosa tenue – un regalo allegro per un compleanno, un anniversario o semplicemente così.",
+      "flowers": [
+        "Peonie",
+        "Ortensie",
+        "Gypsophila"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Pink Passion – peonie, ortensia e gypsophila",
+        "description": "Pink Passion: peonie fucsia, ortensia delicata e fiori bianchi – intenso nei colori e romantico. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Bouquet di peonie fucsia, ortensia rosa, fiori bianchi e gypsophila in carta rosa"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Ortensie e rose ramificate rosa",
+      "shortDescription": "Ortensie rigogliose in rosé e fucsia con delicate rose ramificate – grande e romantico.",
+      "description": "Pink Romance unisce rigogliose ortensie rosa e fucsia a rose ramificate rosa tenue, alstroemerie e piccoli accenti bianchi. Legato in carta rosa tenue con fiocco – un grande bouquet romantico per un compleanno, un anniversario o come messaggio d'amore.",
+      "flowers": [
+        "Ortensie",
+        "Rose ramificate",
+        "Alstroemerie"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Pink Romance – ortensie e rose ramificate rosa",
+        "description": "Pink Romance: ortensie rigogliose in rosé e fucsia con delicate rose ramificate – grande e romantico. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Grande bouquet di ortensie rosa e fucsia con rose ramificate rosa in carta rosa tenue"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Rose albicocca, gerbere e margherite",
+      "shortDescription": "Un bouquet leggero in albicocca, crema e rosa.",
+      "description": "Rosézauber unisce rose da giardino color albicocca a gerbere color crema, margherite bianche, alstroemerie rosa e verde fresco. Delicate tonalità pastello in carta rosa – un regalo raffinato per un compleanno o per dire grazie.",
+      "flowers": [
+        "Rose",
+        "Gerbere",
+        "Margherite",
+        "Alstroemerie"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Rosézauber – rose albicocca, gerbere e margherite",
+        "description": "Rosézauber: un bouquet leggero in albicocca, crema e rosa. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Bouquet tondo di rose color albicocca, gerbere color crema e margherite bianche in carta rosa"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 rose bianco crema dall'Ecuador",
+      "shortDescription": "25 grandi rose ecuadoriane bianco crema – semplici, raffinate e senza tempo.",
+      "description": "Ivory Elegance è composto da 25 rose dell'Ecuador in un delicato bianco crema, con grandi corolle e steli lunghi. Legato con un fiocco – un bouquet elegante per un compleanno, un anniversario o una sorpresa di stile.",
+      "flowers": [
+        "Rose"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 rose bianco crema dall'Ecuador",
+        "description": "Ivory Elegance: 25 grandi rose ecuadoriane bianco crema – semplici, raffinate e senza tempo. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Bouquet di 25 rose bianco crema con fiocco"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Violacciocche viola e lilla",
+      "shortDescription": "Violacciocche profumate in viola e lilla – romantiche e leggere.",
+      "description": "Violette Eleganz è un bouquet di rigogliose violacciocche viola e lilla tenue, con tanti piccoli fiori. Legato in carta rosa tenue con fiocchi viola e bianchi – un regalo per compleanni e occasioni speciali.",
+      "flowers": [
+        "Violacciocche"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – violacciocche viola e lilla",
+        "description": "Violette Eleganz: violacciocche profumate in viola e lilla – romantiche e leggere. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Bouquet di violacciocche viola e lilla in carta rosa con fiocchi viola"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Fiori bianchi di camomilla",
+      "shortDescription": "Un grande bouquet arioso di innumerevoli piccoli fiori di camomilla.",
+      "description": "Kamillenzauber è composto da delicati fiori bianchi di camomilla con il cuore giallo sole – naturale, giocoso ed estivo. Legato in carta bianca con fiocco, è ideale per chi ama i fiori naturali: per un compleanno, per dire grazie o semplicemente così.",
+      "flowers": [
+        "Camomilla"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – fiori bianchi di camomilla",
+        "description": "Kamillenzauber: un grande bouquet arioso di innumerevoli piccoli fiori di camomilla. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Grande bouquet di fiori bianchi di camomilla in carta bianca con fiocco"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Rose fucsia ed eustoma bianco",
+      "shortDescription": "Rose ecuadoriane fucsia e fiori bianchi – piccolo, raffinato e romantico.",
+      "description": "Rosé Harmonie unisce rose dell'Ecuador fucsia della varietà Country Blues a eustoma (lisianthus) bianco. Legato in carta bianca con fiocco – un regalo per esprimere amore e gratitudine.",
+      "flowers": [
+        "Rose",
+        "Eustoma"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – rose fucsia ed eustoma bianco",
+        "description": "Rosé Harmonie: rose ecuadoriane fucsia e fiori bianchi – piccolo, raffinato e romantico. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Bouquet slanciato di rose fucsia ed eustoma bianco in carta bianca"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Rose ramificate, garofani, alstroemerie ed eucalipto",
+      "shortDescription": "Un bouquet romantico in rosa pastello, bianco e verde argento.",
+      "description": "Blütenpoesie unisce rose ramificate rosa, garofani bianchi, alstroemerie ed eucalipto verde argento. In carta rosa con un fiocco sottile – un regalo raffinato per un compleanno, un anniversario o la festa della mamma.",
+      "flowers": [
+        "Rose ramificate",
+        "Garofani",
+        "Alstroemerie",
+        "Eucalipto"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – rose ramificate, garofani, alstroemerie ed eucalipto",
+        "description": "Blütenpoesie: un bouquet romantico in rosa pastello, bianco e verde argento. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Bouquet di rose ramificate rosa, garofani bianchi, alstroemerie ed eucalipto in carta rosa con fiocco"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Rose arancioni e solidago",
+      "shortDescription": "Rose arancioni e solidago giallo oro – caldo, moderno e pieno di energia.",
+      "description": "Sonnenglanz unisce rose di un arancione luminoso a solidago giallo oro e fresco fogliame verde. Legato in carta verde scuro con fiocco marrone – un regalo per un compleanno, per dire grazie o per un buon inizio.",
+      "flowers": [
+        "Rose",
+        "Solidago"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – rose arancioni e solidago",
+        "description": "Sonnenglanz: rose arancioni e solidago giallo oro – caldo, moderno e pieno di energia. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Bouquet di rose arancioni e solidago giallo in carta verde scuro con fiocco marrone"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Fiori lilla, limonium ed eucalipto",
+      "shortDescription": "Un bouquet giocoso in lilla, lavanda e bianco.",
+      "description": "Lavendeltraum unisce fiori lilla e bianchi a un limonium finissimo e a eucalipto fresco. Legato in carta chiara con fiocco rosa – un regalo per un compleanno, la festa della mamma o semplicemente così.",
+      "flowers": [
+        "Eustoma",
+        "Limonium",
+        "Eucalipto"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – fiori lilla, limonium ed eucalipto",
+        "description": "Lavendeltraum: un bouquet giocoso in lilla, lavanda e bianco. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Bouquet di fiori lilla e bianchi, limonium ed eucalipto in carta chiara con fiocco rosa"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Rose rosa tenue ed eustoma bianco",
+      "shortDescription": "Rose rosa tenue con lisianthus bianco – luminoso, elegante e romantico.",
+      "description": "Zarte Romantik unisce rose rosa tenue a eustoma (lisianthus) bianco in un bouquet leggero ed elegante. Legato in carta chiara – per un compleanno, un anniversario, un matrimonio o come sorpresa affettuosa.",
+      "flowers": [
+        "Rose",
+        "Eustoma"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – rose rosa tenue ed eustoma bianco",
+        "description": "Zarte Romantik: rose rosa tenue con lisianthus bianco – luminoso, elegante e romantico. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Bouquet tondo di rose rosa tenue ed eustoma bianco in carta chiara"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Rose rosso intenso ed eucalipto",
+      "shortDescription": "Rose rosso intenso con eucalipto argentato – la classica dichiarazione d'amore.",
+      "description": "Pure Liebe Eukalyptus unisce vellutate rose rosso intenso a eucalipto verde argento. Legato in carta bordeaux con fiocco di raso – per San Valentino, un anniversario o una dichiarazione d'amore.",
+      "flowers": [
+        "Rose",
+        "Eucalipto"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – rose rosso intenso ed eucalipto",
+        "description": "Pure Liebe Eukalyptus: rose rosso intenso con eucalipto argentato – la classica dichiarazione d'amore. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Bouquet di rose rosso intenso ed eucalipto in carta bordeaux con fiocco"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Gerbere rosa, alstroemerie ed eucalipto",
+      "shortDescription": "Allegre gerbere rosa con alstroemerie – fresco e tenero.",
+      "description": "Rosa Blütentraum unisce delicate gerbere rosa ad alstroemerie ed eucalipto decorativo in un incarto rosa. Un regalo allegro per un compleanno, per dire grazie, per la festa della mamma o come piccola sorpresa.",
+      "flowers": [
+        "Gerbere",
+        "Alstroemerie",
+        "Eucalipto"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – gerbere rosa, alstroemerie ed eucalipto",
+        "description": "Rosa Blütentraum: allegre gerbere rosa con alstroemerie – fresco e tenero. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Bouquet di gerbere rosa e alstroemerie con eucalipto in carta rosa"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Rose rosa, crisantemi bianchi ed eucalipto",
+      "shortDescription": "Rose rosa e crisantemi bianchi – delicato, luminoso e affettuoso.",
+      "description": "Rosa Harmonie unisce rose rosa a crisantemi bianchi e verde di eucalipto. Legato in carta bianca con fiocco rosa e bianco – per un compleanno, per dire grazie o per un anniversario.",
+      "flowers": [
+        "Rose",
+        "Crisantemi",
+        "Eucalipto"
+      ],
+      "care": [
+        "Aggiungi ogni giorno acqua fresca nel vaso.",
+        "Se necessario, taglia di nuovo gli steli in obliquo.",
+        "Non metterlo in pieno sole né accanto al termosifone."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – rose rosa, crisantemi bianchi ed eucalipto",
+        "description": "Rosa Harmonie: rose rosa e crisantemi bianchi – delicato, luminoso e affettuoso. Su ordinazione, consegna a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Come in foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Bouquet di rose rosa e crisantemi bianchi con eucalipto in carta bianca"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Corone dell'Avvento con consegna a Vienna",
         "description": "Corone dell'Avvento composte a mano in diversi colori e misure – con consegna a Vienna."
+      }
+    },
+    "auf-bestellung": {
+      "name": "Su ordinazione",
+      "headline": "Bouquet speciali su ordinazione",
+      "intro": "Questi bouquet vengono composti dal nostro fiorista partner apposta per te: i fiori vengono ordinati appositamente. Invii una richiesta e di solito ti rispondiamo entro 1–2 ore con la disponibilità e il link di pagamento. La consegna avviene per lo più 2–3 giorni dopo. Tutti i bouquet del nostro assortimento si possono ordinare subito.",
+      "seo": {
+        "title": "Bouquet speciali su ordinazione – fiori a Vienna",
+        "description": "Bouquet speciali su ordinazione: esattamente come in foto, composti a mano e consegnati a Vienna. Invia una richiesta e ricevi il link di pagamento."
       }
     }
   },

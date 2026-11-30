@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Majdnem. A virágok természetes termékek: évszaktól függően egy fajta vagy színárnyalat eltérhet. Partner virágkötészetünk ügyel arra, hogy a stílus és a színvilág megmaradjon.",
   },
 
+  requestOnly: {
+    badge: "Kérésre",
+    exact: "Pontosan ezt a csokrot kapod – úgy kötve, ahogy a fotón látod, méretválasztás nélkül.",
+    howTitle: "Így működik",
+    step1: "Elküldöd a kötelezettség nélküli kérésedet a kívánt dátummal és címmel.",
+    step2: "Ellenőrizzük az elérhetőséget, és általában 1–2 órán belül jelentkezünk.",
+    step3: "Kényelmesen fizetsz a linken keresztül, amelyet elküldünk neked.",
+    step4: "A virágokat külön rendeljük meg – a kiszállítás többnyire 2–3 nappal a kérésed után történik.",
+    cta: "Kérés küldése",
+    ctaNote: "Ingyenes és kötelezettség nélküli.",
+    instantTitle: "Inkább még ma?",
+    instantText: "A kínálatunkban szereplő összes csokrot azonnal megrendelheted – sok közülük még ma kiszállítható.",
+    instantCta: "A kínálathoz",
+    looksExact: "Igen – pontosan ez a csokor készül el a rendeléshez. Csak a fotón látható váza nem része.",
+  },
+
   pricePending: {
     status: "Az ár hamarosan",
     sizes: "Méretek",

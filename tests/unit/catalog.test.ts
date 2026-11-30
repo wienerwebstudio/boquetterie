@@ -5,10 +5,12 @@ import {
 import { categories, categoryBySlug, makeProduct, occasions, productBySlug, products } from "./fixtures";
 
 const slugs = (list: { slug: string }[]) => list.map((p) => p.slug);
+/** The fixtures also hold two bouquets "auf Bestellung" – they never appear in shop lists (tests/unit/request-only.test.ts). */
+const shopProducts = products.filter((p) => !p.requestOnly);
 
 describe("applyFilter", () => {
   it("returns every active product without filters", () => {
-    expect(applyFilter(products, {})).toHaveLength(products.filter((p) => p.active).length);
+    expect(applyFilter(products, {})).toHaveLength(shopProducts.filter((p) => p.active).length);
     const withInactive = [...products, makeProduct({ active: false })];
     expect(slugs(applyFilter(withInactive, {}))).not.toContain("test");
   });
@@ -67,7 +69,7 @@ describe("applyFilter", () => {
 
   it("applies category rules and free-text queries", () => {
     expect(slugs(applyFilter(products, { category: "unter-40" }, categories)).every((s) => productBySlug(s).basePrice <= 40)).toBe(true);
-    expect(applyFilter(products, { category: "does-not-exist" }, categories)).toHaveLength(products.length); // unknown category → no restriction
+    expect(applyFilter(products, { category: "does-not-exist" }, categories)).toHaveLength(shopProducts.length); // unknown category → no restriction
     const q = applyFilter(products, { query: "lavendel" });
     expect(slugs(q)).toContain("lavande");
     expect(applyFilter(products, { query: "xyzzy" })).toEqual([]);
@@ -76,7 +78,8 @@ describe("applyFilter", () => {
 
 describe("matchesCategory", () => {
   it("'alle' matches everything", () => {
-    expect(products.every((p) => matchesCategory(p, categoryBySlug("alle")))).toBe(true);
+    expect(shopProducts.every((p) => matchesCategory(p, categoryBySlug("alle")))).toBe(true);
+    expect(products.filter((p) => p.requestOnly).some((p) => matchesCategory(p, categoryBySlug("alle")))).toBe(false);
   });
 
   it("'unter-40' is a price rule", () => {
@@ -119,12 +122,12 @@ describe("matchesCategory", () => {
 
 describe("sortProducts", () => {
   it("sorts by price in both directions without mutating the input", () => {
-    const copy = [...products];
-    const asc = sortProducts(products, "price-asc");
+    const copy = [...shopProducts];
+    const asc = sortProducts(shopProducts, "price-asc");
     expect(asc[0].slug).toBe("petit");
     expect(asc.at(-1)?.slug).toBe("noir");
-    expect(sortProducts(products, "price-desc")[0].slug).toBe("noir");
-    expect(products).toEqual(copy);
+    expect(sortProducts(shopProducts, "price-desc")[0].slug).toBe("noir");
+    expect(shopProducts).toEqual(copy);
   });
 
   it("puts new / bestseller products first, then keeps the editorial order", () => {

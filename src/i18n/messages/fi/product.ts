@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Melkein. Kukat ovat luonnontuotteita: sesongista riippuen jokin lajike tai värisävy voi poiketa. Yhteistyökukkakauppamme huolehtii siitä, että tyyli ja värimaailma säilyvät.",
   },
 
+  requestOnly: {
+    badge: "Pyynnöstä",
+    exact: "Saat juuri tämän kimpun – sidottuna kuten kuvassa, ilman koon valintaa.",
+    howTitle: "Näin se toimii",
+    step1: "Lähetät sitoumuksettoman tiedustelun, jossa kerrot toivotun ajankohdan ja osoitteen.",
+    step2: "Tarkistamme saatavuuden ja otamme yleensä yhteyttä 1–2 tunnin kuluessa.",
+    step3: "Maksat helposti lähettämämme linkin kautta.",
+    step4: "Kukat tilataan erikseen – toimitus tapahtuu useimmiten 2–3 päivää tiedustelusi jälkeen.",
+    cta: "Lähetä tiedustelu",
+    ctaNote: "Maksuton ja sitoumukseton.",
+    instantTitle: "Mieluummin tänään?",
+    instantText: "Kaikki valikoimamme kimput voit tilata heti – monet niistä voidaan toimittaa vielä tänään.",
+    instantCta: "Valikoimaan",
+    looksExact: "Kyllä – juuri tämä kimppu sidotaan tilaustasi varten. Vain kuvassa näkyvä maljakko ei sisälly.",
+  },
+
   pricePending: {
     status: "Hinta tulossa",
     sizes: "Koot",

@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Adventskrans i guld med guldfärgade ljus och band, från sidan",
         "/images/products/sortiment/adventskraenze-10.jpg": "Adventskrans i rosa med rosa ljus och bordeauxfärgade band, från sidan"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Solrosor, strelitzior & tistlar",
+      "shortDescription": "En stor, exotisk bukett full av sol – med strelitzior, solrosor och karaktärsfull grönska.",
+      "description": "Sunshine Safari förenar lysande gula solrosor med orange strelitzior (paradisfågelblommor), blå tistlar, allium, hortensia och ett stort blad som blickfång. Varma färger och spännande former gör buketten till ett statement – till födelsedagar och för alla som gärna ger bort något särskilt.",
+      "flowers": [
+        "Solrosor",
+        "Strelitzior",
+        "Tistlar",
+        "Allium",
+        "Hortensior"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – solrosor, strelitzior & tistlar",
+        "description": "Sunshine Safari: en stor, exotisk bukett full av sol – med strelitzior, solrosor och karaktärsfull grönska. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Stor bukett med solrosor, orange strelitzior, blå tistlar och ett stort grönt blad i rosa papper"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Ljusrosa & krämvita grenrosor",
+      "shortDescription": "En frodig bukett av otaliga små rosor i ljusrosa och krämvitt.",
+      "description": "Rosé Amour består av ljusrosa och krämvita grenrosor – många små blommor och knoppar, tätt och runt bundna. Inslagen i klarrosa papper blir den romantisk och frodig, passande till födelsedag, årsdag eller en kärleksfull överraskning.",
+      "flowers": [
+        "Grenrosor"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Rosé Amour – ljusrosa & krämvita grenrosor",
+        "description": "Rosé Amour: en frodig bukett av otaliga små rosor i ljusrosa och krämvitt. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Rund bukett med ljusrosa och krämvita grenrosor i cerise papper"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Cerise rosor & eustoma",
+      "shortDescription": "Kraftig cerise möter mjuka pastelltoner – en elegant, romantisk bukett.",
+      "description": "Velvet Kiss förenar uttrycksfulla cerise rosor med rosa och krämvit eustoma (lisianthus) och ljusgröna knoppar. Bunden i elegant rosa papper med rosett – en lyxig bukett till födelsedagar, årsdagar och speciella stunder.",
+      "flowers": [
+        "Rosor",
+        "Eustoma"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – cerise rosor & eustoma",
+        "description": "Velvet Kiss: kraftig cerise möter mjuka pastelltoner – en elegant, romantisk bukett. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Bukett med cerise rosor och rosa-vit eustoma i mörkrosa papper med rosett"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Pioner, hortensia & brudslöja",
+      "shortDescription": "Cerise pioner, skir hortensia och vita blommor – färgstark och romantisk.",
+      "description": "Pink Passion förenar cerise pioner med ljusrosa hortensia, vita blommor, ljusgröna inslag och rosa brudslöja. Inslagen i ljusrosa papper – en glad present till födelsedag, årsdag eller bara för att.",
+      "flowers": [
+        "Pioner",
+        "Hortensior",
+        "Brudslöja"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Pink Passion – pioner, hortensia & brudslöja",
+        "description": "Pink Passion: cerise pioner, skir hortensia och vita blommor – färgstark och romantisk. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Bukett med cerise pioner, rosa hortensia, vita blommor och brudslöja i rosa papper"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Hortensior & rosa grenrosor",
+      "shortDescription": "Frodiga hortensior i gammelrosa och cerise med skira grenrosor – stor och romantisk.",
+      "description": "Pink Romance förenar frodiga rosa och cerise hortensior med ljusrosa grenrosor, alstroemeria och små vita inslag. Bunden i ljusrosa papper med rosett – en stor, romantisk bukett till födelsedag, årsdag eller som kärleksbudskap.",
+      "flowers": [
+        "Hortensior",
+        "Grenrosor",
+        "Alstroemeria"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Pink Romance – hortensior & rosa grenrosor",
+        "description": "Pink Romance: frodiga hortensior i gammelrosa och cerise med skira grenrosor – stor och romantisk. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Stor bukett med rosa och cerise hortensior och rosa grenrosor i ljusrosa papper"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Aprikosrosor, gerbera & margeriter",
+      "shortDescription": "En lätt bukett i aprikos, krämvitt och rosa.",
+      "description": "Rosézauber förenar aprikosfärgade trädgårdsrosor med krämvita gerbera, vita margeriter, rosa alstroemeria och frisk grönska. Mjuka pastelltoner i rosa papper – en stilfull present till födelsedag eller som tack.",
+      "flowers": [
+        "Rosor",
+        "Gerbera",
+        "Margeriter",
+        "Alstroemeria"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Rosézauber – aprikosrosor, gerbera & margeriter",
+        "description": "Rosézauber: en lätt bukett i aprikos, krämvitt och rosa. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Rund bukett med aprikosfärgade rosor, krämvita gerbera och vita margeriter i rosa papper"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 krämvita rosor från Ecuador",
+      "shortDescription": "25 stora, krämvita rosor från Ecuador – enkel, exklusiv och tidlös.",
+      "description": "Ivory Elegance består av 25 rosor från Ecuador i skirt krämvitt, med stora blommor och långa stjälkar. Bunden med rosett – en elegant bukett till födelsedag, årsdag eller som stilfull överraskning.",
+      "flowers": [
+        "Rosor"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 krämvita rosor från Ecuador",
+        "description": "Ivory Elegance: 25 stora, krämvita rosor från Ecuador – enkel, exklusiv och tidlös. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Bukett med 25 krämvita rosor och rosett"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Violetta & syrenfärgade lövkojor",
+      "shortDescription": "Doftande lövkojor i violett och syren – romantisk och lätt.",
+      "description": "Violette Eleganz är en bukett med frodiga violetta och ljust syrenfärgade lövkojor med många små blommor. Bunden i ljusrosa papper med violetta och vita rosetter – en present till födelsedagar och speciella tillfällen.",
+      "flowers": [
+        "Lövkojor"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – violetta & syrenfärgade lövkojor",
+        "description": "Violette Eleganz: doftande lövkojor i violett och syren – romantisk och lätt. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Bukett med violetta och syrenfärgade lövkojor i rosa papper med violetta rosetter"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Vita kamomillblommor",
+      "shortDescription": "En stor, luftig bukett av otaliga små kamomillblommor.",
+      "description": "Kamillenzauber består av skira vita kamomillblommor med solgul mitt – naturlig, lekfull och somrig. Bunden i vitt papper med rosett, perfekt för alla som älskar naturliga blommor: till födelsedag, som tack eller bara för att.",
+      "flowers": [
+        "Kamomill"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – vita kamomillblommor",
+        "description": "Kamillenzauber: en stor, luftig bukett av otaliga små kamomillblommor. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Stor bukett med vita kamomillblommor i vitt papper med rosett"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Cerise rosor & vit eustoma",
+      "shortDescription": "Cerise rosor från Ecuador och vita blommor – liten, fin och romantisk.",
+      "description": "Rosé Harmonie förenar cerise rosor från Ecuador av sorten Country Blues med vit eustoma (lisianthus). Bunden i vitt papper med rosett – en present för att visa kärlek och tacksamhet.",
+      "flowers": [
+        "Rosor",
+        "Eustoma"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – cerise rosor & vit eustoma",
+        "description": "Rosé Harmonie: cerise rosor från Ecuador och vita blommor – liten, fin och romantisk. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Smal bukett med cerise rosor och vit eustoma i vitt papper"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Grenrosor, nejlikor, alstroemeria & eukalyptus",
+      "shortDescription": "En romantisk bukett i pastellrosa, vitt och silvergrönt.",
+      "description": "Blütenpoesie förenar rosa grenrosor, vita nejlikor, alstroemeria och silvergrön eukalyptus. I rosa papper med fin rosett – en stilfull present till födelsedag, årsdag eller morsdag.",
+      "flowers": [
+        "Grenrosor",
+        "Nejlikor",
+        "Alstroemeria",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – grenrosor, nejlikor, alstroemeria & eukalyptus",
+        "description": "Blütenpoesie: en romantisk bukett i pastellrosa, vitt och silvergrönt. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Bukett med rosa grenrosor, vita nejlikor, alstroemeria och eukalyptus i rosa papper med rosett"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Orange rosor & solidago",
+      "shortDescription": "Orange rosor och guldgul solidago – varm, modern och full av energi.",
+      "description": "Sonnenglanz förenar lysande orange rosor med guldgul solidago och frisk bladgrönska. Bunden i mörkgrönt papper med brun rosett – en present till födelsedag, som tack eller för en bra start.",
+      "flowers": [
+        "Rosor",
+        "Solidago"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – orange rosor & solidago",
+        "description": "Sonnenglanz: orange rosor och guldgul solidago – varm, modern och full av energi. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Bukett med orange rosor och gul solidago i mörkgrönt papper med brun rosett"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Lila blommor, limonium & eukalyptus",
+      "shortDescription": "En lekfull bukett i lila, lavendel och vitt.",
+      "description": "Lavendeltraum förenar lila och vita blommor med filigranfin limonium och frisk eukalyptus. Bunden i ljust papper med rosa rosett – en present till födelsedag, morsdag eller bara för att.",
+      "flowers": [
+        "Eustoma",
+        "Limonium",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – lila blommor, limonium & eukalyptus",
+        "description": "Lavendeltraum: en lekfull bukett i lila, lavendel och vitt. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Bukett med lila och vita blommor, limonium och eukalyptus i ljust papper med rosa rosett"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Ljusrosa rosor & vit eustoma",
+      "shortDescription": "Ljusrosa rosor med vit lisianthus – ljus, elegant och romantisk.",
+      "description": "Zarte Romantik förenar ljusrosa rosor med vit eustoma (lisianthus) i en lätt, elegant bukett. Bunden i ljust papper – till födelsedag, årsdag, bröllop eller som kärleksfull överraskning.",
+      "flowers": [
+        "Rosor",
+        "Eustoma"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – ljusrosa rosor & vit eustoma",
+        "description": "Zarte Romantik: ljusrosa rosor med vit lisianthus – ljus, elegant och romantisk. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Rund bukett med ljusrosa rosor och vit eustoma i ljust papper"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Djupröda rosor & eukalyptus",
+      "shortDescription": "Djupröda rosor med silvrig eukalyptus – den klassiska kärleksförklaringen.",
+      "description": "Pure Liebe Eukalyptus förenar sammetslena, djupröda rosor med silvergrön eukalyptus. Bunden i vinrött papper med satinrosett – till alla hjärtans dag, årsdag eller en kärleksförklaring.",
+      "flowers": [
+        "Rosor",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – djupröda rosor & eukalyptus",
+        "description": "Pure Liebe Eukalyptus: djupröda rosor med silvrig eukalyptus – den klassiska kärleksförklaringen. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Bukett med djupröda rosor och eukalyptus i vinrött papper med rosett"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Rosa gerbera, alstroemeria & eukalyptus",
+      "shortDescription": "Glada rosa gerbera med alstroemeria – fräsch och öm.",
+      "description": "Rosa Blütentraum förenar skira rosa gerbera med alstroemeria och dekorativ eukalyptus i rosa omslag. En glad present till födelsedag, som tack, till morsdag eller som en liten överraskning.",
+      "flowers": [
+        "Gerbera",
+        "Alstroemeria",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – rosa gerbera, alstroemeria & eukalyptus",
+        "description": "Rosa Blütentraum: glada rosa gerbera med alstroemeria – fräsch och öm. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Bukett med rosa gerbera och alstroemeria med eukalyptus i rosa papper"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Rosa rosor, vita krysantemum & eukalyptus",
+      "shortDescription": "Rosa rosor och vita krysantemum – skir, ljus och kärleksfull.",
+      "description": "Rosa Harmonie förenar rosa rosor med vita krysantemum och eukalyptusgrönt. Bunden i vitt papper med rosa-vit rosett – till födelsedag, som tack eller till årsdagen.",
+      "flowers": [
+        "Rosor",
+        "Krysantemum",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Fyll på med färskt vatten i vasen varje dag.",
+        "Snitta stjälkarna snett på nytt vid behov.",
+        "Ställ inte buketten i stark sol eller bredvid ett element."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – rosa rosor, vita krysantemum & eukalyptus",
+        "description": "Rosa Harmonie: rosa rosor och vita krysantemum – skir, ljus och kärleksfull. På beställning, leverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på bilden"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Bukett med rosa rosor och vita krysantemum med eukalyptus i vitt papper"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Adventskransar med leverans i Wien",
         "description": "Handbundna adventskransar i flera färger och storlekar – med leverans i Wien."
+      }
+    },
+    "auf-bestellung": {
+      "name": "På beställning",
+      "headline": "Särskilda buketter på beställning",
+      "intro": "De här buketterna binds av vår partnerflorist särskilt för dig – blommorna beställs hem just för dem. Du skickar en förfrågan, och vi hör oftast av oss inom 1–2 timmar med besked om tillgänglighet och en betalningslänk. Leveransen sker oftast 2–3 dagar senare. Alla buketter i vårt sortiment kan du beställa direkt.",
+      "seo": {
+        "title": "Särskilda buketter på beställning – blommor i Wien",
+        "description": "Särskilda buketter på beställning: precis som på bilden, handbundna och levererade i Wien. Skicka en förfrågan och få en betalningslänk."
       }
     }
   },

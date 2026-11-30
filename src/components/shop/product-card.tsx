@@ -33,7 +33,7 @@ export function ProductCard({ product, priority = false, className, sizesAttr = 
           {badges.slice(0, 1).map((b) => (
             <Badge key={b.kind} tone={b.kind === "bestseller" ? "forest" : b.kind === "new" ? "rose" : "sand"}><CardBadgeText kind={b.kind} /></Badge>
           ))}
-          <DeliveryBadge sameDayCapable={product.sameDayCapable} deliverable={product.deliverable} />
+          {product.requestOnly ? <Badge tone="sand"><CardText name="requestOnly" /></Badge> : <DeliveryBadge sameDayCapable={product.sameDayCapable} deliverable={product.deliverable} />}
         </div>
         <FavoriteButton slug={product.slug} name={product.name} className="absolute right-3 top-3" />
         <div className="absolute inset-x-3 bottom-3 hidden translate-y-2 opacity-0 transition-all duration-300 ease-[var(--ease-soft)] group-hover:translate-y-0 group-hover:opacity-100 md:block">
@@ -47,7 +47,7 @@ export function ProductCard({ product, priority = false, className, sizesAttr = 
           {isPricePending(product) ? (
             <p className="shrink-0 text-[13px] text-ink-muted"><CardText name="pricePending" /></p>
           ) : (
-            <p className="shrink-0 text-[14px] tabular-nums text-ink"><span className="text-[12px] text-ink-muted"><CardPriceFrom /></span><span className="font-semibold"><CardPrice value={lowestPrice(product)} /></span></p>
+            <p className="shrink-0 text-[14px] tabular-nums text-ink">{product.sizes.length > 1 && <span className="text-[12px] text-ink-muted"><CardPriceFrom /></span>}<span className="font-semibold"><CardPrice value={lowestPrice(product)} /></span></p>
           )}
         </div>
         <p className="line-clamp-1 text-[13.5px] text-ink-muted">{product.tagline}</p>

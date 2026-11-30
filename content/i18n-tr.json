@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Altın rengi mum ve kurdelelerle altın tonlarında Advent çelengi, yandan",
         "/images/products/sortiment/adventskraenze-10.jpg": "Pembe mumlar ve bordo kurdelelerle pembe tonlarında Advent çelengi, yandan"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Ayçiçekleri, starliçeler ve devedikenleri",
+      "shortDescription": "Starliçeler, ayçiçekleri ve dikkat çekici yeşilliklerle güneş dolu, büyük ve egzotik bir buket.",
+      "description": "Sunshine Safari, parlak sarı ayçiçeklerini turuncu starliçeler (cennet kuşu çiçekleri), mavi devedikenleri, allium, ortanca ve göz alıcı büyük bir yaprakla buluşturuyor. Sıcak renkleri ve ilgi çekici formlarıyla iddialı bir buket – doğum günleri için ve özel bir şey hediye etmeyi seven herkes için.",
+      "flowers": [
+        "Ayçiçekleri",
+        "Starliçe (cennet kuşu çiçeği)",
+        "Devedikenleri",
+        "Allium",
+        "Ortancalar"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – ayçiçekleri, starliçeler ve devedikenleri",
+        "description": "Sunshine Safari: starliçeler, ayçiçekleri ve dikkat çekici yeşilliklerle güneş dolu, büyük ve egzotik bir buket. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Pembe kâğıtta ayçiçekleri, turuncu starliçeler, mavi devedikenleri ve büyük yeşil bir yapraktan oluşan büyük buket"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Açık pembe ve krem sprey güller",
+      "shortDescription": "Açık pembe ve krem tonlarında sayısız küçük gül çiçeğinden oluşan gösterişli bir buket.",
+      "description": "Rosé Amour, açık pembe ve krem rengi sprey güllerden oluşuyor – çok sayıda küçük çiçek ve tomurcuk, sık ve yuvarlak bağlanmış. Canlı pembe kâğıda sarılı haliyle romantik ve gösterişli; doğum günü, yıl dönümü ya da sevgi dolu bir sürpriz için çok yakışır.",
+      "flowers": [
+        "Sprey güller"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Rosé Amour – açık pembe ve krem sprey güller",
+        "description": "Rosé Amour: açık pembe ve krem tonlarında sayısız küçük gül çiçeğinden oluşan gösterişli bir buket. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Pembe kâğıtta açık pembe ve krem sprey güllerden oluşan yuvarlak buket"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Fuşya güller ve eustoma",
+      "shortDescription": "Canlı fuşya, yumuşak pastel tonlarla buluşuyor – zarif ve romantik bir buket.",
+      "description": "Velvet Kiss, etkileyici fuşya gülleri pembe ve krem beyazı eustoma (lisianthus) ve açık yeşil tomurcuklarla bir araya getiriyor. Kurdeleli şık pembe kâğıda bağlanmış – doğum günleri, yıl dönümleri ve özel anlar için lüks bir buket.",
+      "flowers": [
+        "Güller",
+        "Eustoma"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – fuşya güller ve eustoma",
+        "description": "Velvet Kiss: canlı fuşya, yumuşak pastel tonlarla buluşuyor – zarif ve romantik bir buket. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Kurdeleli koyu pembe kâğıtta fuşya güller ve pembe-beyaz eustomadan oluşan buket"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Şakayıklar, ortanca ve cipso",
+      "shortDescription": "Fuşya şakayıklar, narin ortanca ve beyaz çiçekler – canlı renkli ve romantik.",
+      "description": "Pink Passion, fuşya şakayıkları açık pembe ortanca, beyaz çiçekler, açık yeşil dokunuşlar ve pembe cipsoyla buluşturuyor. Açık pembe kâğıda sarılı – doğum günü, yıl dönümü için ya da sebepsiz yere neşeli bir hediye.",
+      "flowers": [
+        "Şakayıklar",
+        "Ortancalar",
+        "Cipso"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Pink Passion – şakayıklar, ortanca ve cipso",
+        "description": "Pink Passion: fuşya şakayıklar, narin ortanca ve beyaz çiçekler – canlı renkli ve romantik. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Pembe kâğıtta fuşya şakayıklar, pembe ortanca, beyaz çiçekler ve cipsodan oluşan buket"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Ortancalar ve pembe sprey güller",
+      "shortDescription": "Pembe ve fuşya tonlarında gür ortancalar ve narin sprey güller – büyük ve romantik.",
+      "description": "Pink Romance, gür pembe ve fuşya ortancaları açık pembe sprey güller, alstroemerialar ve küçük beyaz dokunuşlarla buluşturuyor. Kurdeleli açık pembe kâğıda bağlanmış – doğum günü, yıl dönümü için ya da bir aşk mesajı olarak büyük, romantik bir buket.",
+      "flowers": [
+        "Ortancalar",
+        "Sprey güller",
+        "Alstroemeria"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Pink Romance – ortancalar ve pembe sprey güller",
+        "description": "Pink Romance: pembe ve fuşya tonlarında gür ortancalar ve narin sprey güller – büyük ve romantik. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Açık pembe kâğıtta pembe ve fuşya ortancalar ile pembe sprey güllerden oluşan büyük buket"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Kayısı rengi güller, gerbera ve margaritler",
+      "shortDescription": "Kayısı, krem ve pembe tonlarında hafif bir buket.",
+      "description": "Rosézauber, kayısı rengi bahçe güllerini krem rengi gerberalar, beyaz margaritler, pembe alstroemerialar ve taze yeşilliklerle buluşturuyor. Pembe kâğıtta yumuşak pastel tonlar – doğum günü için ya da teşekkür olarak şık bir hediye.",
+      "flowers": [
+        "Güller",
+        "Gerbera",
+        "Margaritler",
+        "Alstroemeria"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Rosézauber – kayısı rengi güller, gerbera ve margaritler",
+        "description": "Rosézauber: kayısı, krem ve pembe tonlarında hafif bir buket. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Pembe kâğıtta kayısı rengi güller, krem rengi gerberalar ve beyaz margaritlerden oluşan yuvarlak buket"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 krem beyazı Ekvador gülü",
+      "shortDescription": "25 büyük, krem beyazı Ekvador gülü – sade, asil ve zamansız.",
+      "description": "Ivory Elegance, büyük çiçekli ve uzun saplı, yumuşak krem beyazı 25 Ekvador gülünden oluşuyor. Kurdeleyle bağlanmış – doğum günü, yıl dönümü için ya da şık bir sürpriz olarak zarif bir buket.",
+      "flowers": [
+        "Güller"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 krem beyazı Ekvador gülü",
+        "description": "Ivory Elegance: 25 büyük, krem beyazı Ekvador gülü – sade, asil ve zamansız. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Kurdeleli, 25 krem beyazı gülden oluşan buket"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Mor ve leylak rengi şebboylar",
+      "shortDescription": "Mor ve leylak tonlarında mis kokulu şebboylar – romantik ve hafif.",
+      "description": "Violette Eleganz, çok sayıda küçük çiçeğe sahip gür mor ve açık leylak rengi şebboylardan oluşan bir buket. Mor ve beyaz kurdelelerle açık pembe kâğıda bağlanmış – doğum günleri ve özel günler için bir hediye.",
+      "flowers": [
+        "Şebboylar"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – mor ve leylak rengi şebboylar",
+        "description": "Violette Eleganz: mor ve leylak tonlarında mis kokulu şebboylar – romantik ve hafif. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Mor kurdeleli pembe kâğıtta mor ve leylak rengi şebboylardan oluşan buket"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Beyaz papatyalar",
+      "shortDescription": "Sayısız küçük papatyadan oluşan büyük, ferah bir buket.",
+      "description": "Kamillenzauber, ortası güneş sarısı narin beyaz papatyalardan oluşuyor – doğal, neşeli ve yaz havasında. Kurdeleli beyaz kâğıda bağlanmış; doğal çiçekleri seven herkes için ideal: doğum günü için, teşekkür olarak ya da sebepsiz yere.",
+      "flowers": [
+        "Papatya"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – beyaz papatyalar",
+        "description": "Kamillenzauber: sayısız küçük papatyadan oluşan büyük, ferah bir buket. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Kurdeleli beyaz kâğıtta beyaz papatyalardan oluşan büyük buket"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Fuşya güller ve beyaz eustoma",
+      "shortDescription": "Fuşya Ekvador gülleri ve beyaz çiçekler – küçük, zarif ve romantik.",
+      "description": "Rosé Harmonie, Country Blues çeşidi fuşya Ekvador güllerini beyaz eustoma (lisianthus) ile buluşturuyor. Kurdeleli beyaz kâğıda bağlanmış – sevgi ve teşekkürü ifade etmek için bir hediye.",
+      "flowers": [
+        "Güller",
+        "Eustoma"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – fuşya güller ve beyaz eustoma",
+        "description": "Rosé Harmonie: fuşya Ekvador gülleri ve beyaz çiçekler – küçük, zarif ve romantik. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Beyaz kâğıtta fuşya güller ve beyaz eustomadan oluşan ince buket"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Sprey güller, karanfiller, alstroemeria ve okaliptüs",
+      "shortDescription": "Pastel pembe, beyaz ve gümüş yeşili tonlarında romantik bir buket.",
+      "description": "Blütenpoesie, pembe sprey gülleri beyaz karanfiller, alstroemerialar ve gümüşi yeşil okaliptüsle buluşturuyor. İnce kurdeleli pembe kâğıtta – doğum günü, yıl dönümü ya da Anneler Günü için şık bir hediye.",
+      "flowers": [
+        "Sprey güller",
+        "Karanfiller",
+        "Alstroemeria",
+        "Okaliptüs"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – sprey güller, karanfiller, alstroemeria ve okaliptüs",
+        "description": "Blütenpoesie: pastel pembe, beyaz ve gümüş yeşili tonlarında romantik bir buket. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Kurdeleli pembe kâğıtta pembe sprey güller, beyaz karanfiller, alstroemeria ve okaliptüsten oluşan buket"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Turuncu güller ve solidago",
+      "shortDescription": "Turuncu güller ve altın sarısı solidago – sıcak, modern ve enerji dolu.",
+      "description": "Sonnenglanz, parlak turuncu gülleri altın sarısı solidago ve taze yapraklarla buluşturuyor. Kahverengi kurdeleli koyu yeşil kâğıda bağlanmış – doğum günü için, teşekkür olarak ya da iyi bir başlangıç için bir hediye.",
+      "flowers": [
+        "Güller",
+        "Solidago"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – turuncu güller ve solidago",
+        "description": "Sonnenglanz: turuncu güller ve altın sarısı solidago – sıcak, modern ve enerji dolu. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Kahverengi kurdeleli koyu yeşil kâğıtta turuncu güller ve sarı solidagodan oluşan buket"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Mor çiçekler, limonyum ve okaliptüs",
+      "shortDescription": "Mor, lavanta ve beyaz tonlarında neşeli bir buket.",
+      "description": "Lavendeltraum, mor ve beyaz çiçekleri zarif limonyum ve taze okaliptüsle buluşturuyor. Pembe kurdeleli açık renk kâğıda bağlanmış – doğum günü, Anneler Günü için ya da sebepsiz yere bir hediye.",
+      "flowers": [
+        "Eustoma",
+        "Limonyum",
+        "Okaliptüs"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – mor çiçekler, limonyum ve okaliptüs",
+        "description": "Lavendeltraum: mor, lavanta ve beyaz tonlarında neşeli bir buket. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Pembe kurdeleli açık renk kâğıtta mor ve beyaz çiçekler, limonyum ve okaliptüsten oluşan buket"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Açık pembe güller ve beyaz eustoma",
+      "shortDescription": "Açık pembe güller ve beyaz lisianthus – aydınlık, zarif ve romantik.",
+      "description": "Zarte Romantik, açık pembe gülleri beyaz eustoma (lisianthus) ile hafif ve zarif bir bukette buluşturuyor. Açık renk kâğıda bağlanmış – doğum günü, yıl dönümü, düğün için ya da sevgi dolu bir sürpriz olarak.",
+      "flowers": [
+        "Güller",
+        "Eustoma"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – açık pembe güller ve beyaz eustoma",
+        "description": "Zarte Romantik: açık pembe güller ve beyaz lisianthus – aydınlık, zarif ve romantik. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Açık renk kâğıtta açık pembe güller ve beyaz eustomadan oluşan yuvarlak buket"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Koyu kırmızı güller ve okaliptüs",
+      "shortDescription": "Gümüşi okaliptüsle koyu kırmızı güller – klasik bir aşk ilanı.",
+      "description": "Pure Liebe Eukalyptus, kadifemsi koyu kırmızı gülleri gümüşi yeşil okaliptüsle buluşturuyor. Saten kurdeleli bordo kâğıda bağlanmış – Sevgililer Günü, yıl dönümü ya da bir aşk ilanı için.",
+      "flowers": [
+        "Güller",
+        "Okaliptüs"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – koyu kırmızı güller ve okaliptüs",
+        "description": "Pure Liebe Eukalyptus: gümüşi okaliptüsle koyu kırmızı güller – klasik bir aşk ilanı. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Kurdeleli bordo kâğıtta koyu kırmızı güller ve okaliptüsten oluşan buket"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Pembe gerbera, alstroemeria ve okaliptüs",
+      "shortDescription": "Alstroemerialarla neşeli pembe gerberalar – taze ve şefkatli.",
+      "description": "Rosa Blütentraum, narin pembe gerberaları alstroemerialar ve dekoratif okaliptüsle pembe bir ambalajda buluşturuyor. Doğum günü için, teşekkür olarak, Anneler Günü'nde ya da küçük bir sürpriz olarak neşeli bir hediye.",
+      "flowers": [
+        "Gerbera",
+        "Alstroemeria",
+        "Okaliptüs"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – pembe gerbera, alstroemeria ve okaliptüs",
+        "description": "Rosa Blütentraum: alstroemerialarla neşeli pembe gerberalar – taze ve şefkatli. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Pembe kâğıtta okaliptüslü pembe gerberalar ve alstroemerialardan oluşan buket"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Pembe güller, beyaz kasımpatılar ve okaliptüs",
+      "shortDescription": "Pembe güller ve beyaz kasımpatılar – narin, aydınlık ve sevgi dolu.",
+      "description": "Rosa Harmonie, pembe gülleri beyaz kasımpatılar ve okaliptüs yeşilliğiyle buluşturuyor. Pembe-beyaz kurdeleli beyaz kâğıda bağlanmış – doğum günü için, teşekkür olarak ya da yıl dönümü için.",
+      "flowers": [
+        "Güller",
+        "Kasımpatılar",
+        "Okaliptüs"
+      ],
+      "care": [
+        "Vazoya her gün taze su koyun.",
+        "Gerekirse sapları yeniden çapraz kesin.",
+        "Doğrudan güneş alan bir yere veya kaloriferin yanına koymayın."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – pembe güller, beyaz kasımpatılar ve okaliptüs",
+        "description": "Rosa Harmonie: pembe güller ve beyaz kasımpatılar – narin, aydınlık ve sevgi dolu. Siparişe özel, Viyana'da teslimat."
+      },
+      "sizes": {
+        "m": {
+          "label": "Fotoğraftaki gibi"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Beyaz kâğıtta okaliptüslü pembe güller ve beyaz kasımpatılardan oluşan buket"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Viyana'da Advent çelengi teslimatı",
         "description": "Birçok renk ve boyda elde hazırlanmış Advent çelenkleri – Viyana'da teslim edilir."
+      }
+    },
+    "auf-bestellung": {
+      "name": "Siparişe özel",
+      "headline": "Siparişe özel seçkin buketler",
+      "intro": "Bu buketleri partner çiçekçimiz sizin için özel olarak hazırlıyor – çiçekler bunun için ayrıca sipariş ediliyor. Siz bir talep gönderiyorsunuz, biz de genellikle 1–2 saat içinde uygunluk bilgisi ve ödeme bağlantısıyla size dönüyoruz. Teslimat çoğunlukla 2–3 gün sonra yapılır. Ürünlerimizdeki tüm buketleri ise hemen sipariş edebilirsiniz.",
+      "seo": {
+        "title": "Siparişe özel seçkin buketler – Viyana'da çiçek",
+        "description": "Siparişe özel seçkin buketler: tam fotoğraftaki gibi, elde hazırlanır ve Viyana'da teslim edilir. Talep gönderin, ödeme bağlantısını alın."
       }
     }
   },

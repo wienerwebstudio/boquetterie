@@ -12,6 +12,12 @@ const home: NonNullable<PartialMessages["home"]> = {
     eyebrow: "Valikoima",
     allLink: "Kaikki kukat",
   },
+  requestOnly: {
+    eyebrow: "Tilauksesta",
+    title: "Erityiset kimput",
+    text: "Yhteistyökukkakauppamme sitoo ne juuri sinulle – tiedustelusta, toimitus useimmiten 2–3 päivässä. Kaiken muun tilaat tuttuun tapaan heti.",
+    link: "Katso kaikki",
+  },
   occasions: {
     eyebrow: "Valitse tilaisuuden mukaan",
     allLink: "Kaikki tilaisuudet",

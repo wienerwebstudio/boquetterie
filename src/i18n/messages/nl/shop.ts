@@ -90,6 +90,7 @@ const shop: NonNullable<PartialMessages["shop"]> = {
     priceFrom: "vanaf",
     sameDay: "Vandaag leverbaar",
     nextDay: "Morgen leverbaar",
+    requestOnly: "Op aanvraag",
     addFavorite: "{name} aan favorieten toevoegen",
     removeFavorite: "{name} uit favorieten verwijderen",
   },

@@ -50,7 +50,7 @@ export function productLd(product: Product, settings: SiteSettings) {
       lowPrice: Math.min(...prices).toFixed(2),
       highPrice: Math.max(...prices).toFixed(2),
       offerCount: product.sizes.length,
-      availability: !ordersPaused() && (product.stock === null || product.stock > 0) ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+      availability: ordersPaused() || (product.stock !== null && product.stock <= 0) ? "https://schema.org/OutOfStock" : product.requestOnly ? "https://schema.org/PreOrder" : "https://schema.org/InStock",
       url: `${settings.seo.siteUrl}/produkt/${product.slug}`,
     } }),
     ...(product.rating && product.rating.count > 0 && {

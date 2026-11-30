@@ -4826,5 +4826,1182 @@
         "image": "/images/products/sortiment/adventskraenze-5.jpg"
       }
     ]
+  },
+  {
+    "id": "p-lart-sunshine-safari",
+    "slug": "sunshine-safari",
+    "name": "Sunshine Safari",
+    "tagline": "Sonnenblumen, Strelitzien & Disteln",
+    "shortDescription": "Ein großer, exotischer Strauß voller Sonne – mit Strelitzien, Sonnenblumen und markantem Grün.",
+    "description": "Sunshine Safari verbindet leuchtend gelbe Sonnenblumen mit orangefarbenen Strelitzien (Paradiesvogelblumen), blauen Disteln, Allium, Hortensie und einem großen Blatt als Blickfang. Warme Farben und spannende Formen machen ihn zum Statement – für Geburtstage und alle, die gern etwas Besonderes verschenken.",
+    "flowers": [
+      "Sonnenblumen",
+      "Strelitzien",
+      "Disteln",
+      "Allium",
+      "Hortensien"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/sunshine-safari-1.jpg",
+        "alt": "Großer Strauß mit Sonnenblumen, orangefarbenen Strelitzien, blauen Disteln und einem großen grünen Blatt in rosa Papier",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "geburtstag",
+      "danke",
+      "einfach-so"
+    ],
+    "colors": [
+      "gelb",
+      "orange",
+      "gruen",
+      "lila"
+    ],
+    "styles": [
+      "wild",
+      "modern"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "sonnenblumen",
+      "strelitzie",
+      "paradiesvogelblume",
+      "exotisch",
+      "statement",
+      "bunt",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 144.9
+      }
+    ],
+    "basePrice": 144.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Sunshine Safari – Sonnenblumen, Strelitzien & Disteln",
+      "description": "Sunshine Safari: Ein großer, exotischer Strauß voller Sonne – mit Strelitzien, Sonnenblumen und markantem Grün. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 200
+  },
+  {
+    "id": "p-lart-rose-amour",
+    "slug": "rose-amour",
+    "name": "Rosé Amour",
+    "tagline": "Zartrosa & cremefarbene Sprayrosen",
+    "shortDescription": "Ein üppiger Strauß aus unzähligen kleinen Rosenblüten in zartem Rosa und Creme.",
+    "description": "Rosé Amour besteht aus zartrosa und cremefarbenen Sprayrosen – viele kleine Blüten und Knospen, dicht und rund gebunden. In leuchtend rosa Papier verpackt wirkt er romantisch und üppig, passend zu Geburtstag, Jahrestag oder einer liebevollen Überraschung.",
+    "flowers": [
+      "Sprayrosen"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/rose-amour-1.jpg",
+        "alt": "Runder Strauß aus zartrosa und cremefarbenen Sprayrosen in pinkem Papier",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "liebe",
+      "geburtstag",
+      "jahrestag"
+    ],
+    "colors": [
+      "rosa",
+      "creme"
+    ],
+    "styles": [
+      "romantisch"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "rosen",
+      "rosa rosen",
+      "romantik",
+      "pastell",
+      "rosa",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 106.9
+      }
+    ],
+    "basePrice": 106.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Rosé Amour – Zartrosa & cremefarbene Sprayrosen",
+      "description": "Rosé Amour: Ein üppiger Strauß aus unzähligen kleinen Rosenblüten in zartem Rosa und Creme. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 201
+  },
+  {
+    "id": "p-lart-velvet-kiss",
+    "slug": "velvet-kiss",
+    "name": "Velvet Kiss",
+    "tagline": "Pinke Rosen & Eustoma",
+    "shortDescription": "Kräftiges Pink trifft zarte Pastelltöne – ein eleganter, romantischer Strauß.",
+    "description": "Velvet Kiss vereint ausdrucksstarke pinkfarbene Rosen mit rosa und cremeweißem Eustoma (Lisianthus) und hellgrünen Knospen. In edles rosa Papier mit Schleife gebunden – ein luxuriöser Strauß für Geburtstage, Jahrestage und besondere Momente.",
+    "flowers": [
+      "Rosen",
+      "Eustoma"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/velvet-kiss-1.jpg",
+        "alt": "Strauß aus pinken Rosen und rosa-weißem Eustoma in dunkelrosa Papier mit Schleife",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "liebe",
+      "geburtstag",
+      "jahrestag"
+    ],
+    "colors": [
+      "rosa",
+      "rot",
+      "weiss"
+    ],
+    "styles": [
+      "romantisch",
+      "elegant"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "rosen",
+      "pink",
+      "romantik",
+      "premium",
+      "rosa",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 118.9
+      }
+    ],
+    "basePrice": 118.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Velvet Kiss – Pinke Rosen & Eustoma",
+      "description": "Velvet Kiss: Kräftiges Pink trifft zarte Pastelltöne – ein eleganter, romantischer Strauß. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 202
+  },
+  {
+    "id": "p-lart-pink-passion",
+    "slug": "pink-passion",
+    "name": "Pink Passion",
+    "tagline": "Pfingstrosen, Hortensie & Schleierkraut",
+    "shortDescription": "Pinke Pfingstrosen, zarte Hortensie und weiße Blüten – farbstark und romantisch.",
+    "description": "Pink Passion vereint pinkfarbene Pfingstrosen mit zartrosa Hortensie, weißen Blüten, hellgrünen Akzenten und rosa Schleierkraut. In zartrosa Papier verpackt – ein fröhliches Geschenk zum Geburtstag, Jahrestag oder einfach so.",
+    "flowers": [
+      "Pfingstrosen",
+      "Hortensien",
+      "Schleierkraut"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/pink-passion-1.jpg",
+        "alt": "Strauß aus pinken Pfingstrosen, rosa Hortensie, weißen Blüten und Schleierkraut in rosa Papier",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "geburtstag",
+      "liebe",
+      "einfach-so"
+    ],
+    "colors": [
+      "rosa",
+      "weiss",
+      "gruen"
+    ],
+    "styles": [
+      "romantisch",
+      "froehlich"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "pfingstrosen",
+      "hortensie",
+      "pink",
+      "rosa",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 48.9
+      }
+    ],
+    "basePrice": 48.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Pink Passion – Pfingstrosen, Hortensie & Schleierkraut",
+      "description": "Pink Passion: Pinke Pfingstrosen, zarte Hortensie und weiße Blüten – farbstark und romantisch. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 203
+  },
+  {
+    "id": "p-lart-pink-romance",
+    "slug": "pink-romance",
+    "name": "Pink Romance",
+    "tagline": "Hortensien & rosa Sprayrosen",
+    "shortDescription": "Üppige Hortensien in Rosé und Pink mit zarten Sprayrosen – groß und romantisch.",
+    "description": "Pink Romance vereint üppige rosa und pinke Hortensien mit zartrosa Sprayrosen, Alstroemerien und kleinen weißen Akzenten. In zartrosa Papier mit Schleife gebunden – ein großer, romantischer Strauß für Geburtstag, Jahrestag oder als Liebesbotschaft.",
+    "flowers": [
+      "Hortensien",
+      "Sprayrosen",
+      "Alstroemerien"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/pink-romance-1.jpg",
+        "alt": "Großer Strauß aus rosa und pinken Hortensien mit rosa Sprayrosen in zartrosa Papier",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "liebe",
+      "geburtstag",
+      "jahrestag"
+    ],
+    "colors": [
+      "rosa",
+      "lila"
+    ],
+    "styles": [
+      "romantisch"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "hortensie",
+      "rosen",
+      "pink",
+      "rosa",
+      "premium",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 120.9
+      }
+    ],
+    "basePrice": 120.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Pink Romance – Hortensien & rosa Sprayrosen",
+      "description": "Pink Romance: Üppige Hortensien in Rosé und Pink mit zarten Sprayrosen – groß und romantisch. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 204
+  },
+  {
+    "id": "p-lart-rosezauber",
+    "slug": "rosezauber",
+    "name": "Rosézauber",
+    "tagline": "Apricot-Rosen, Gerbera & Margeriten",
+    "shortDescription": "Ein leichter Strauß in Apricot, Creme und Rosa.",
+    "description": "Rosézauber verbindet apricotfarbene Gartenrosen mit cremefarbenen Gerbera, weißen Margeriten, rosa Alstroemerien und frischem Grün. Sanfte Pastelltöne in rosa Papier – ein stilvolles Geschenk zum Geburtstag oder als Dankeschön.",
+    "flowers": [
+      "Rosen",
+      "Gerbera",
+      "Margeriten",
+      "Alstroemerien"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/rosezauber-1.jpg",
+        "alt": "Runder Strauß aus apricotfarbenen Rosen, cremefarbenen Gerbera und weißen Margeriten in rosa Papier",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "geburtstag",
+      "danke",
+      "einfach-so"
+    ],
+    "colors": [
+      "rosa",
+      "creme",
+      "weiss",
+      "orange"
+    ],
+    "styles": [
+      "romantisch",
+      "natuerlich"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "rosen",
+      "gerbera",
+      "apricot",
+      "pastell",
+      "rosa",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 42.9
+      }
+    ],
+    "basePrice": 42.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Rosézauber – Apricot-Rosen, Gerbera & Margeriten",
+      "description": "Rosézauber: Ein leichter Strauß in Apricot, Creme und Rosa. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 205
+  },
+  {
+    "id": "p-lart-ivory-elegance",
+    "slug": "ivory-elegance",
+    "name": "Ivory Elegance",
+    "tagline": "25 cremeweiße Rosen aus Ecuador",
+    "shortDescription": "25 große, cremeweiße Ecuador-Rosen – schlicht, edel und zeitlos.",
+    "description": "Ivory Elegance besteht aus 25 Ecuador-Rosen in zartem Cremeweiß mit großen Blüten und langen Stielen. Mit Schleife gebunden – ein eleganter Strauß zum Geburtstag, Jahrestag oder als stilvolle Überraschung.",
+    "flowers": [
+      "Rosen"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/ivory-elegance-1.jpg",
+        "alt": "Strauß aus 25 cremeweißen Rosen mit Schleife",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "liebe",
+      "jahrestag",
+      "hochzeit",
+      "geburtstag"
+    ],
+    "colors": [
+      "weiss",
+      "creme"
+    ],
+    "styles": [
+      "elegant",
+      "klassisch"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "rosen",
+      "weisse rosen",
+      "weiss",
+      "premium",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 120.9
+      }
+    ],
+    "basePrice": 120.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Ivory Elegance – 25 cremeweiße Rosen aus Ecuador",
+      "description": "Ivory Elegance: 25 große, cremeweiße Ecuador-Rosen – schlicht, edel und zeitlos. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 206
+  },
+  {
+    "id": "p-lart-violette-eleganz",
+    "slug": "violette-eleganz",
+    "name": "Violette Eleganz",
+    "tagline": "Violette & fliederfarbene Levkojen",
+    "shortDescription": "Duftende Levkojen in Violett und Flieder – romantisch und leicht.",
+    "description": "Violette Eleganz ist ein Strauß aus üppigen violetten und zart fliederfarbenen Levkojen mit vielen kleinen Blüten. In zartrosa Papier gebunden, mit violetten und weißen Schleifen – ein Geschenk für Geburtstage und besondere Anlässe.",
+    "flowers": [
+      "Levkojen"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/violette-eleganz-1.jpg",
+        "alt": "Strauß aus violetten und fliederfarbenen Levkojen in rosa Papier mit violetten Schleifen",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "geburtstag",
+      "einfach-so",
+      "danke"
+    ],
+    "colors": [
+      "lila",
+      "rosa"
+    ],
+    "styles": [
+      "romantisch",
+      "elegant"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "lila",
+      "levkojen",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 54.9
+      }
+    ],
+    "basePrice": 54.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Violette Eleganz – Violette & fliederfarbene Levkojen",
+      "description": "Violette Eleganz: Duftende Levkojen in Violett und Flieder – romantisch und leicht. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 207
+  },
+  {
+    "id": "p-lart-kamillenzauber",
+    "slug": "kamillenzauber",
+    "name": "Kamillenzauber",
+    "tagline": "Weiße Kamillenblüten",
+    "shortDescription": "Ein großer, luftiger Strauß aus unzähligen kleinen Kamillenblüten.",
+    "description": "Kamillenzauber besteht aus zarten weißen Kamillenblüten mit sonnengelber Mitte – natürlich, verspielt und sommerlich. In weißes Papier mit Schleife gebunden, ideal für alle, die natürliche Blumen lieben: zum Geburtstag, als Dankeschön oder einfach so.",
+    "flowers": [
+      "Kamille"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/kamillenzauber-1.jpg",
+        "alt": "Großer Strauß aus weißen Kamillenblüten in weißem Papier mit Schleife",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "geburtstag",
+      "danke",
+      "einfach-so"
+    ],
+    "colors": [
+      "weiss",
+      "gelb"
+    ],
+    "styles": [
+      "natuerlich",
+      "froehlich"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "kamille",
+      "weiss",
+      "natuerlich",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 70.9
+      }
+    ],
+    "basePrice": 70.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Kamillenzauber – Weiße Kamillenblüten",
+      "description": "Kamillenzauber: Ein großer, luftiger Strauß aus unzähligen kleinen Kamillenblüten. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 208
+  },
+  {
+    "id": "p-lart-rose-harmonie",
+    "slug": "rose-harmonie",
+    "name": "Rosé Harmonie",
+    "tagline": "Pinke Rosen & weißes Eustoma",
+    "shortDescription": "Pinke Ecuador-Rosen und weiße Blüten – klein, fein und romantisch.",
+    "description": "Rosé Harmonie verbindet pinkfarbene Ecuador-Rosen der Sorte Country Blues mit weißem Eustoma (Lisianthus). In weißes Papier mit Schleife gebunden – ein Geschenk, um Liebe und Dank auszudrücken.",
+    "flowers": [
+      "Rosen",
+      "Eustoma"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/rose-harmonie-1.jpg",
+        "alt": "Schlanker Strauß aus pinken Rosen und weißem Eustoma in weißem Papier",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "liebe",
+      "danke",
+      "geburtstag"
+    ],
+    "colors": [
+      "rosa",
+      "weiss"
+    ],
+    "styles": [
+      "romantisch",
+      "elegant"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "rosen",
+      "rosa rosen",
+      "pink",
+      "rosa",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 36.9
+      }
+    ],
+    "basePrice": 36.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Rosé Harmonie – Pinke Rosen & weißes Eustoma",
+      "description": "Rosé Harmonie: Pinke Ecuador-Rosen und weiße Blüten – klein, fein und romantisch. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 209
+  },
+  {
+    "id": "p-lart-blutenpoesie",
+    "slug": "blutenpoesie",
+    "name": "Blütenpoesie",
+    "tagline": "Sprayrosen, Nelken, Alstroemerien & Eukalyptus",
+    "shortDescription": "Ein romantischer Strauß in Pastellrosa, Weiß und Silbergrün.",
+    "description": "Blütenpoesie vereint rosa Sprayrosen, weiße Nelken, Alstroemerien und silbrig-grünen Eukalyptus. In rosa Papier mit feiner Schleife – ein stilvolles Geschenk zum Geburtstag, Jahrestag oder Muttertag.",
+    "flowers": [
+      "Sprayrosen",
+      "Nelken",
+      "Alstroemerien",
+      "Eukalyptus"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/blutenpoesie-1.jpg",
+        "alt": "Strauß aus rosa Sprayrosen, weißen Nelken, Alstroemerien und Eukalyptus in rosa Papier mit Schleife",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "geburtstag",
+      "jahrestag",
+      "danke"
+    ],
+    "colors": [
+      "rosa",
+      "weiss",
+      "gruen"
+    ],
+    "styles": [
+      "romantisch",
+      "elegant"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "rosen",
+      "pastell",
+      "muttertag",
+      "mama",
+      "rosa",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 60.9
+      }
+    ],
+    "basePrice": 60.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Blütenpoesie – Sprayrosen, Nelken, Alstroemerien & Eukalyptus",
+      "description": "Blütenpoesie: Ein romantischer Strauß in Pastellrosa, Weiß und Silbergrün. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 210
+  },
+  {
+    "id": "p-lart-sonnenglanz",
+    "slug": "sonnenglanz",
+    "name": "Sonnenglanz",
+    "tagline": "Orange Rosen & Solidago",
+    "shortDescription": "Orange Rosen und goldgelbes Solidago – warm, modern und voller Energie.",
+    "description": "Sonnenglanz verbindet leuchtend orangefarbene Rosen mit goldgelbem Solidago und frischem Blattgrün. In dunkelgrünes Papier mit brauner Schleife gebunden – ein Geschenk zum Geburtstag, als Dankeschön oder für einen guten Start.",
+    "flowers": [
+      "Rosen",
+      "Solidago"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/sonnenglanz-1.jpg",
+        "alt": "Strauß aus orangefarbenen Rosen und gelbem Solidago in dunkelgrünem Papier mit brauner Schleife",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "geburtstag",
+      "danke",
+      "einfach-so"
+    ],
+    "colors": [
+      "orange",
+      "gelb",
+      "gruen"
+    ],
+    "styles": [
+      "modern",
+      "froehlich"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "rosen",
+      "orange",
+      "gelb",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 54.9
+      }
+    ],
+    "basePrice": 54.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Sonnenglanz – Orange Rosen & Solidago",
+      "description": "Sonnenglanz: Orange Rosen und goldgelbes Solidago – warm, modern und voller Energie. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 211
+  },
+  {
+    "id": "p-lart-lavendeltraum",
+    "slug": "lavendeltraum",
+    "name": "Lavendeltraum",
+    "tagline": "Lila Blüten, Limonium & Eukalyptus",
+    "shortDescription": "Ein verspielter Strauß in Lila, Lavendel und Weiß.",
+    "description": "Lavendeltraum verbindet lila und weiße Blüten mit filigranem Limonium und frischem Eukalyptus. In helles Papier mit rosa Schleife gebunden – ein Geschenk zum Geburtstag, Muttertag oder einfach so.",
+    "flowers": [
+      "Eustoma",
+      "Limonium",
+      "Eukalyptus"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/lavendeltraum-1.jpg",
+        "alt": "Strauß aus lila und weißen Blüten, Limonium und Eukalyptus in hellem Papier mit rosa Schleife",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "geburtstag",
+      "einfach-so",
+      "danke"
+    ],
+    "colors": [
+      "lila",
+      "weiss",
+      "gruen"
+    ],
+    "styles": [
+      "romantisch",
+      "natuerlich"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "lila",
+      "pastell",
+      "muttertag",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 42.9
+      }
+    ],
+    "basePrice": 42.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Lavendeltraum – Lila Blüten, Limonium & Eukalyptus",
+      "description": "Lavendeltraum: Ein verspielter Strauß in Lila, Lavendel und Weiß. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 212
+  },
+  {
+    "id": "p-lart-zarte-romantik",
+    "slug": "zarte-romantik",
+    "name": "Zarte Romantik",
+    "tagline": "Zartrosa Rosen & weißes Eustoma",
+    "shortDescription": "Zartrosa Rosen mit weißem Lisianthus – hell, elegant und romantisch.",
+    "description": "Zarte Romantik vereint zartrosa Rosen mit weißem Eustoma (Lisianthus) zu einem leichten, eleganten Strauß. In helles Papier gebunden – zum Geburtstag, Jahrestag, zur Hochzeit oder als liebevolle Überraschung.",
+    "flowers": [
+      "Rosen",
+      "Eustoma"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/zarte-romantik-1.jpg",
+        "alt": "Runder Strauß aus zartrosa Rosen und weißem Eustoma in hellem Papier",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "liebe",
+      "hochzeit",
+      "jahrestag",
+      "geburtstag"
+    ],
+    "colors": [
+      "rosa",
+      "weiss"
+    ],
+    "styles": [
+      "romantisch",
+      "elegant"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "rosen",
+      "rosa rosen",
+      "pastell",
+      "rosa",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 66.9
+      }
+    ],
+    "basePrice": 66.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Zarte Romantik – Zartrosa Rosen & weißes Eustoma",
+      "description": "Zarte Romantik: Zartrosa Rosen mit weißem Lisianthus – hell, elegant und romantisch. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 213
+  },
+  {
+    "id": "p-lart-pure-liebe-eukalyptus",
+    "slug": "pure-liebe-eukalyptus",
+    "name": "Pure Liebe Eukalyptus",
+    "tagline": "Tiefrote Rosen & Eukalyptus",
+    "shortDescription": "Tiefrote Rosen mit silbrigem Eukalyptus – der klassische Liebesbeweis.",
+    "description": "Pure Liebe Eukalyptus verbindet samtige, tiefrote Rosen mit silbrig-grünem Eukalyptus. In burgunderrotes Papier mit Satinschleife gebunden – für Valentinstag, Jahrestag oder eine Liebeserklärung.",
+    "flowers": [
+      "Rosen",
+      "Eukalyptus"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg",
+        "alt": "Strauß aus tiefroten Rosen und Eukalyptus in burgunderrotem Papier mit Schleife",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "liebe",
+      "jahrestag",
+      "geburtstag"
+    ],
+    "colors": [
+      "rot",
+      "gruen"
+    ],
+    "styles": [
+      "romantisch",
+      "klassisch"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "rosen",
+      "rote rosen",
+      "rot",
+      "valentinstag",
+      "romantik",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 60.9
+      }
+    ],
+    "basePrice": 60.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Pure Liebe Eukalyptus – Tiefrote Rosen & Eukalyptus",
+      "description": "Pure Liebe Eukalyptus: Tiefrote Rosen mit silbrigem Eukalyptus – der klassische Liebesbeweis. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 214
+  },
+  {
+    "id": "p-lart-rosa-blutentraum",
+    "slug": "rosa-blutentraum",
+    "name": "Rosa Blütentraum",
+    "tagline": "Rosa Gerbera, Alstroemerien & Eukalyptus",
+    "shortDescription": "Fröhliche rosa Gerbera mit Alstroemerien – frisch und zärtlich.",
+    "description": "Rosa Blütentraum vereint zarte rosa Gerbera mit Alstroemerien und dekorativem Eukalyptus in rosa Verpackung. Ein fröhliches Geschenk zum Geburtstag, als Dankeschön, zum Muttertag oder als kleine Überraschung.",
+    "flowers": [
+      "Gerbera",
+      "Alstroemerien",
+      "Eukalyptus"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/rosa-blutentraum-1.jpg",
+        "alt": "Strauß aus rosa Gerbera und Alstroemerien mit Eukalyptus in rosa Papier",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "geburtstag",
+      "danke",
+      "einfach-so"
+    ],
+    "colors": [
+      "rosa",
+      "gruen"
+    ],
+    "styles": [
+      "froehlich",
+      "romantisch"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "gerbera",
+      "rosa",
+      "pink",
+      "muttertag",
+      "mama",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 42.9
+      }
+    ],
+    "basePrice": 42.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Rosa Blütentraum – Rosa Gerbera, Alstroemerien & Eukalyptus",
+      "description": "Rosa Blütentraum: Fröhliche rosa Gerbera mit Alstroemerien – frisch und zärtlich. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 215
+  },
+  {
+    "id": "p-lart-rosa-harmonie",
+    "slug": "rosa-harmonie",
+    "name": "Rosa Harmonie",
+    "tagline": "Rosa Rosen, weiße Chrysanthemen & Eukalyptus",
+    "shortDescription": "Rosa Rosen und weiße Chrysanthemen – zart, hell und liebevoll.",
+    "description": "Rosa Harmonie verbindet rosa Rosen mit weißen Chrysanthemen und Eukalyptusgrün. In weißes Papier mit rosa-weißer Schleife gebunden – zum Geburtstag, als Dankeschön oder zum Jahrestag.",
+    "flowers": [
+      "Rosen",
+      "Chrysanthemen",
+      "Eukalyptus"
+    ],
+    "care": [
+      "Täglich frisches Wasser in die Vase geben.",
+      "Stiele bei Bedarf schräg nachschneiden.",
+      "Nicht in die pralle Sonne oder neben die Heizung stellen."
+    ],
+    "images": [
+      {
+        "src": "/images/products/auf-bestellung/rosa-harmonie-1.jpg",
+        "alt": "Strauß aus rosa Rosen und weißen Chrysanthemen mit Eukalyptus in weißem Papier",
+        "kind": "front"
+      }
+    ],
+    "category": "auf-bestellung",
+    "occasions": [
+      "geburtstag",
+      "danke",
+      "jahrestag"
+    ],
+    "colors": [
+      "rosa",
+      "weiss",
+      "gruen"
+    ],
+    "styles": [
+      "romantisch",
+      "elegant"
+    ],
+    "seasons": [
+      "ganzjaehrig"
+    ],
+    "tags": [
+      "rosen",
+      "rosa rosen",
+      "rosa",
+      "auf bestellung"
+    ],
+    "sizes": [
+      {
+        "id": "m",
+        "label": "Wie abgebildet",
+        "price": 60.9
+      }
+    ],
+    "basePrice": 60.9,
+    "stock": null,
+    "deliverable": true,
+    "bestseller": false,
+    "isNew": false,
+    "sameDayCapable": false,
+    "requestOnly": true,
+    "active": true,
+    "seo": {
+      "title": "Rosa Harmonie – Rosa Rosen, weiße Chrysanthemen & Eukalyptus",
+      "description": "Rosa Harmonie: Rosa Rosen und weiße Chrysanthemen – zart, hell und liebevoll. Auf Bestellung, Lieferung in Wien."
+    },
+    "sortOrder": 216
   }
 ]

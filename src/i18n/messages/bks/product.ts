@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Skoro. Cvijeće je prirodni proizvod: zavisno od sezone, neka sorta ili nijansa boje može se razlikovati. Naša partnerska cvjećarnica pazi da stil i paleta boja ostanu isti.",
   },
 
+  requestOnly: {
+    badge: "Na upit",
+    exact: "Dobijate upravo ovaj buket – aranžiran kao na fotografiji, bez izbora veličine.",
+    howTitle: "Kako to funkcioniše",
+    step1: "Pošaljete neobavezujući upit sa željenim terminom i adresom.",
+    step2: "Provjerimo dostupnost i obično vam se javimo u roku od 1–2 sata.",
+    step3: "Jednostavno platite putem linka koji vam pošaljemo.",
+    step4: "Cvijeće se posebno naručuje – dostava je najčešće 2–3 dana nakon vašeg upita.",
+    cta: "Pošalji upit",
+    ctaNote: "Besplatno i bez obaveze.",
+    instantTitle: "Radije danas?",
+    instantText: "Sve bukete iz naše ponude možete naručiti odmah – mnogi se mogu dostaviti još danas.",
+    instantCta: "Pogledajte ponudu",
+    looksExact: "Da – upravo ovaj buket se veže za vašu narudžbu. Samo vaza sa fotografije nije uključena.",
+  },
+
   pricePending: {
     status: "Cijena uskoro",
     sizes: "Veličine",

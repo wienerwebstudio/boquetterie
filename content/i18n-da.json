@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Adventskrans i guld med guldfarvede lys og sløjfer, set fra siden",
         "/images/products/sortiment/adventskraenze-10.jpg": "Adventskrans i lyserødt med lyserøde lys og bordeauxfarvede sløjfer, set fra siden"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Solsikker, strelitzia & tidsler",
+      "shortDescription": "En stor, eksotisk buket fuld af sol – med strelitzia, solsikker og markant grønt.",
+      "description": "Sunshine Safari forener lysende gule solsikker med orange strelitzia (paradisfugleblomst), blå tidsler, allium, hortensia og et stort blad som blikfang. Varme farver og spændende former gør den til et statement – til fødselsdage og alle, der gerne giver noget særligt.",
+      "flowers": [
+        "Solsikker",
+        "Strelitzia",
+        "Tidsler",
+        "Allium",
+        "Hortensiaer"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – solsikker, strelitzia & tidsler",
+        "description": "Sunshine Safari: en stor, eksotisk buket fuld af sol – med strelitzia, solsikker og markant grønt. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Stor buket med solsikker, orange strelitzia, blå tidsler og et stort grønt blad i lyserødt papir"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Blegrosa & cremefarvede grenroser",
+      "shortDescription": "En fyldig buket af utallige små roseblomster i blegrosa og creme.",
+      "description": "Rosé Amour består af blegrosa og cremefarvede grenroser – mange små blomster og knopper, tæt og rundt bundet. Pakket i lysende lyserødt papir virker den romantisk og fyldig og passer til fødselsdag, mærkedag eller en kærlig overraskelse.",
+      "flowers": [
+        "Grenroser"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Rosé Amour – blegrosa & cremefarvede grenroser",
+        "description": "Rosé Amour: en fyldig buket af utallige små roseblomster i blegrosa og creme. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Rund buket af blegrosa og cremefarvede grenroser i pink papir"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Pink roser & eustoma",
+      "shortDescription": "Kraftig pink møder bløde pasteltoner – en elegant, romantisk buket.",
+      "description": "Velvet Kiss forener udtryksfulde pink roser med lyserød og cremehvid eustoma (lisianthus) og lysegrønne knopper. Bundet i fornemt lyserødt papir med sløjfe – en luksuriøs buket til fødselsdage, mærkedage og særlige øjeblikke.",
+      "flowers": [
+        "Roser",
+        "Eustoma"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – pink roser & eustoma",
+        "description": "Velvet Kiss: kraftig pink møder bløde pasteltoner – en elegant, romantisk buket. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Buket af pink roser og lyserød og hvid eustoma i mørkerosa papir med sløjfe"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Pæoner, hortensia & brudeslør",
+      "shortDescription": "Pink pæoner, blid hortensia og hvide blomster – farvestærk og romantisk.",
+      "description": "Pink Passion forener pink pæoner med blegrosa hortensia, hvide blomster, lysegrønne detaljer og lyserødt brudeslør. Pakket i blegrosa papir – en glad gave til fødselsdag, mærkedag eller bare fordi.",
+      "flowers": [
+        "Pæoner",
+        "Hortensiaer",
+        "Brudeslør"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Pink Passion – pæoner, hortensia & brudeslør",
+        "description": "Pink Passion: pink pæoner, blid hortensia og hvide blomster – farvestærk og romantisk. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Buket af pink pæoner, lyserød hortensia, hvide blomster og brudeslør i lyserødt papir"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Hortensiaer & lyserøde grenroser",
+      "shortDescription": "Fyldige hortensiaer i rosé og pink med fine grenroser – stor og romantisk.",
+      "description": "Pink Romance forener fyldige lyserøde og pink hortensiaer med blegrosa grenroser, alstroemeria og små hvide detaljer. Bundet i blegrosa papir med sløjfe – en stor, romantisk buket til fødselsdag, mærkedag eller som kærlighedshilsen.",
+      "flowers": [
+        "Hortensiaer",
+        "Grenroser",
+        "Alstroemeria"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Pink Romance – hortensiaer & lyserøde grenroser",
+        "description": "Pink Romance: fyldige hortensiaer i rosé og pink med fine grenroser – stor og romantisk. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Stor buket af lyserøde og pink hortensiaer med lyserøde grenroser i blegrosa papir"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Abrikosroser, gerbera & margueritter",
+      "shortDescription": "En let buket i abrikos, creme og lyserødt.",
+      "description": "Rosézauber forener abrikosfarvede haveroser med cremefarvede gerbera, hvide margueritter, lyserøde alstroemeria og frisk grønt. Bløde pasteltoner i lyserødt papir – en stilfuld gave til fødselsdag eller som tak.",
+      "flowers": [
+        "Roser",
+        "Gerbera",
+        "Margueritter",
+        "Alstroemeria"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Rosézauber – abrikosroser, gerbera & margueritter",
+        "description": "Rosézauber: en let buket i abrikos, creme og lyserødt. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Rund buket af abrikosfarvede roser, cremefarvede gerbera og hvide margueritter i lyserødt papir"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 cremehvide roser fra Ecuador",
+      "shortDescription": "25 store, cremehvide roser fra Ecuador – enkel, fornem og tidløs.",
+      "description": "Ivory Elegance består af 25 roser fra Ecuador i blid cremehvid med store blomster og lange stilke. Bundet med sløjfe – en elegant buket til fødselsdag, mærkedag eller som en stilfuld overraskelse.",
+      "flowers": [
+        "Roser"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 cremehvide roser fra Ecuador",
+        "description": "Ivory Elegance: 25 store, cremehvide roser fra Ecuador – enkel, fornem og tidløs. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Buket af 25 cremehvide roser med sløjfe"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Violette & syrenfarvede levkøjer",
+      "shortDescription": "Duftende levkøjer i violet og syren – romantisk og let.",
+      "description": "Violette Eleganz er en buket af fyldige violette og lyst syrenfarvede levkøjer med mange små blomster. Bundet i blegrosa papir med violette og hvide sløjfer – en gave til fødselsdage og særlige anledninger.",
+      "flowers": [
+        "Levkøjer"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – violette & syrenfarvede levkøjer",
+        "description": "Violette Eleganz: duftende levkøjer i violet og syren – romantisk og let. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Buket af violette og syrenfarvede levkøjer i lyserødt papir med violette sløjfer"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Hvide kamilleblomster",
+      "shortDescription": "En stor, luftig buket af utallige små kamilleblomster.",
+      "description": "Kamillenzauber består af fine hvide kamilleblomster med solgul midte – naturlig, legende og sommerlig. Bundet i hvidt papir med sløjfe, ideel til alle, der elsker naturlige blomster: til fødselsdag, som tak eller bare fordi.",
+      "flowers": [
+        "Kamille"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – hvide kamilleblomster",
+        "description": "Kamillenzauber: en stor, luftig buket af utallige små kamilleblomster. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Stor buket af hvide kamilleblomster i hvidt papir med sløjfe"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Pink roser & hvid eustoma",
+      "shortDescription": "Pink roser fra Ecuador og hvide blomster – lille, fin og romantisk.",
+      "description": "Rosé Harmonie forener pink roser fra Ecuador af sorten Country Blues med hvid eustoma (lisianthus). Bundet i hvidt papir med sløjfe – en gave, der udtrykker kærlighed og taknemmelighed.",
+      "flowers": [
+        "Roser",
+        "Eustoma"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – pink roser & hvid eustoma",
+        "description": "Rosé Harmonie: pink roser fra Ecuador og hvide blomster – lille, fin og romantisk. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Slank buket af pink roser og hvid eustoma i hvidt papir"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Grenroser, nelliker, alstroemeria & eukalyptus",
+      "shortDescription": "En romantisk buket i pastelrosa, hvidt og sølvgrønt.",
+      "description": "Blütenpoesie forener lyserøde grenroser, hvide nelliker, alstroemeria og sølvgrøn eukalyptus. I lyserødt papir med fin sløjfe – en stilfuld gave til fødselsdag, mærkedag eller mors dag.",
+      "flowers": [
+        "Grenroser",
+        "Nelliker",
+        "Alstroemeria",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – grenroser, nelliker, alstroemeria & eukalyptus",
+        "description": "Blütenpoesie: en romantisk buket i pastelrosa, hvidt og sølvgrønt. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Buket af lyserøde grenroser, hvide nelliker, alstroemeria og eukalyptus i lyserødt papir med sløjfe"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Orange roser & solidago",
+      "shortDescription": "Orange roser og gyldengul solidago – varm, moderne og fuld af energi.",
+      "description": "Sonnenglanz forener lysende orange roser med gyldengul solidago og frisk bladgrønt. Bundet i mørkegrønt papir med brun sløjfe – en gave til fødselsdag, som tak eller til en god start.",
+      "flowers": [
+        "Roser",
+        "Solidago"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – orange roser & solidago",
+        "description": "Sonnenglanz: orange roser og gyldengul solidago – varm, moderne og fuld af energi. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Buket af orange roser og gul solidago i mørkegrønt papir med brun sløjfe"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Lilla blomster, limonium & eukalyptus",
+      "shortDescription": "En legende buket i lilla, lavendel og hvidt.",
+      "description": "Lavendeltraum forener lilla og hvide blomster med filigranfin limonium og frisk eukalyptus. Bundet i lyst papir med lyserød sløjfe – en gave til fødselsdag, mors dag eller bare fordi.",
+      "flowers": [
+        "Eustoma",
+        "Limonium",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – lilla blomster, limonium & eukalyptus",
+        "description": "Lavendeltraum: en legende buket i lilla, lavendel og hvidt. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Buket af lilla og hvide blomster, limonium og eukalyptus i lyst papir med lyserød sløjfe"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Blegrosa roser & hvid eustoma",
+      "shortDescription": "Blegrosa roser med hvid lisianthus – lys, elegant og romantisk.",
+      "description": "Zarte Romantik forener blegrosa roser med hvid eustoma (lisianthus) til en let, elegant buket. Bundet i lyst papir – til fødselsdag, mærkedag, bryllup eller som en kærlig overraskelse.",
+      "flowers": [
+        "Roser",
+        "Eustoma"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – blegrosa roser & hvid eustoma",
+        "description": "Zarte Romantik: blegrosa roser med hvid lisianthus – lys, elegant og romantisk. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Rund buket af blegrosa roser og hvid eustoma i lyst papir"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Dybrøde roser & eukalyptus",
+      "shortDescription": "Dybrøde roser med sølvskinnende eukalyptus – det klassiske kærlighedsbevis.",
+      "description": "Pure Liebe Eukalyptus forener fløjlsbløde, dybrøde roser med sølvgrøn eukalyptus. Bundet i bordeauxrødt papir med satinsløjfe – til valentinsdag, mærkedag eller en kærlighedserklæring.",
+      "flowers": [
+        "Roser",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – dybrøde roser & eukalyptus",
+        "description": "Pure Liebe Eukalyptus: dybrøde roser med sølvskinnende eukalyptus – det klassiske kærlighedsbevis. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Buket af dybrøde roser og eukalyptus i bordeauxrødt papir med sløjfe"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Lyserøde gerbera, alstroemeria & eukalyptus",
+      "shortDescription": "Glade lyserøde gerbera med alstroemeria – frisk og øm.",
+      "description": "Rosa Blütentraum forener blide lyserøde gerbera med alstroemeria og dekorativ eukalyptus i lyserød indpakning. En glad gave til fødselsdag, som tak, til mors dag eller som en lille overraskelse.",
+      "flowers": [
+        "Gerbera",
+        "Alstroemeria",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – lyserøde gerbera, alstroemeria & eukalyptus",
+        "description": "Rosa Blütentraum: glade lyserøde gerbera med alstroemeria – frisk og øm. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Buket af lyserøde gerbera og alstroemeria med eukalyptus i lyserødt papir"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Lyserøde roser, hvide krysantemum & eukalyptus",
+      "shortDescription": "Lyserøde roser og hvide krysantemum – blid, lys og kærlig.",
+      "description": "Rosa Harmonie forener lyserøde roser med hvide krysantemum og eukalyptusgrønt. Bundet i hvidt papir med lyserød og hvid sløjfe – til fødselsdag, som tak eller til mærkedag.",
+      "flowers": [
+        "Roser",
+        "Krysantemum",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Kom frisk vand i vasen hver dag.",
+        "Skær stilkene skråt til efter behov.",
+        "Stil ikke buketten i bagende sol eller ved radiatoren."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – lyserøde roser, hvide krysantemum & eukalyptus",
+        "description": "Rosa Harmonie: lyserøde roser og hvide krysantemum – blid, lys og kærlig. På bestilling, levering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Som på billedet"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Buket af lyserøde roser og hvide krysantemum med eukalyptus i hvidt papir"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Adventskranse med levering i Wien",
         "description": "Håndbundne adventskranse i flere farver og størrelser – leveret i Wien."
+      }
+    },
+    "auf-bestellung": {
+      "name": "På bestilling",
+      "headline": "Særlige buketter på bestilling",
+      "intro": "Disse buketter binder vores partnerblomsterbinder specielt til dig – blomsterne bestilles hjem til netop dem. Du sender en forespørgsel, og vi vender som regel tilbage inden for 1–2 timer med tilgængelighed og betalingslink. Levering sker oftest 2–3 dage senere. Alle buketter i vores sortiment kan bestilles med det samme.",
+      "seo": {
+        "title": "Særlige buketter på bestilling – blomster i Wien",
+        "description": "Særlige buketter på bestilling: præcis som på billedet, bundet i hånden og leveret i Wien. Send en forespørgsel, og få et betalingslink."
       }
     }
   },

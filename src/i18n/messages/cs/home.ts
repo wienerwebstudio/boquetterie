@@ -12,6 +12,12 @@ const home: NonNullable<PartialMessages["home"]> = {
     eyebrow: "Sortiment",
     allLink: "Všechny květiny",
   },
+  requestOnly: {
+    eyebrow: "Na objednávku",
+    title: "Výjimečné kytice",
+    text: "Naše partnerské květinářství je váže na míru právě pro vás – na poptávku, s doručením většinou do 2–3 dnů. Vše ostatní objednáte jako obvykle ihned.",
+    link: "Zobrazit vše",
+  },
   occasions: {
     eyebrow: "Nákup podle příležitosti",
     allLink: "Všechny příležitosti",

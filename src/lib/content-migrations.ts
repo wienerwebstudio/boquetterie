@@ -14,6 +14,9 @@ import { LANDING_PAGES_WAVE1 } from "@/lib/landing-pages-wave1";
  * The repository's `/content` files already contain the result, so the JSON store
  * needs no migrations. Applied ids are kept in the data document `content-migrations`.
  */
+import { REQUEST_ONLY_CATEGORY } from "@/lib/request-only";
+import { LIVE_LOCALES } from "@/i18n/config";
+
 export interface ContentMigration {
   id: string;
   /** Document name → exact text replacements, applied to every string in it. */
@@ -27,6 +30,11 @@ export interface ContentMigration {
   pagesFromRepo?: string[];
   /** Document name → function that returns the changed document (same object when nothing changed). */
   transform?: Record<string, (doc: unknown) => unknown>;
+  /**
+   * Document name → merge with the repository's version of the document (e.g. add new products
+   * from `content/products.json` that the database does not have yet). Same object = unchanged.
+   */
+  fromRepo?: Record<string, (stored: unknown, repo: unknown) => unknown>;
 }
 
 export const CONTENT_MIGRATIONS: ContentMigration[] = [
@@ -97,7 +105,7 @@ export const CONTENT_MIGRATIONS: ContentMigration[] = [
       settings: (doc) => setFields(doc, { sameDayEnabled: true }),
       "delivery-zones": (doc) =>
         mapList(doc, (z) => (typeof z.id === "string" && z.id.startsWith("wien-") ? setFields(z, { sameDay: true, sameDayCutoff: "19:00", cutoff: "23:59" }) : z)),
-      products: (doc) => mapList(doc, (p) => setFields(p, { sameDayCapable: true })),
+      products: (doc) => mapList(doc, (p) => (p.requestOnly ? p : setFields(p, { sameDayCapable: true }))),
     },
   },
   {
@@ -403,7 +411,45 @@ export const CONTENT_MIGRATIONS: ContentMigration[] = [
     id: "2026-11-24-imprint-company-data",
     transform: { pages: (doc) => mapList(doc, withImprintCompanyData) },
   },
+  {
+    // 17 bouquets of the partner L'Art "auf Bestellung" (request only) + their category, in all languages (30.11.2026).
+    id: "2026-11-30-request-only-bouquets",
+    fromRepo: {
+      products: (stored, repo) => appendMissingFromRepo(stored, repo, "id", (p) => p.requestOnly === true),
+      categories: (stored, repo) => appendMissingFromRepo(stored, repo, "slug", (c) => c.slug === REQUEST_ONLY_CATEGORY),
+      ...Object.fromEntries(LIVE_LOCALES.filter((l) => l !== "de").map((l) => [`i18n-${l}`, (stored: unknown, repo: unknown) => addMissingTranslations(stored, repo, (id) => id.startsWith("p-lart-"), [REQUEST_ONLY_CATEGORY])])),
+    },
+  },
 ];
+
+/** Items of the repository list (matched by `key`) that `pick` selects and the stored list lacks are appended. */
+export function appendMissingFromRepo<T>(stored: T, repo: unknown, key: "id" | "slug", pick: (item: Obj) => boolean): T {
+  if (!Array.isArray(stored) || !Array.isArray(repo)) return stored;
+  const have = new Set(stored.map((x) => (x && typeof x === "object" ? (x as Obj)[key] : undefined)));
+  const missing = (repo as Obj[]).filter((x) => x && typeof x === "object" && pick(x) && !have.has(x[key]));
+  return (missing.length ? [...stored, ...missing.map((x) => structuredClone(x))] : stored) as T;
+}
+
+/** Translation document: product entries (by id) and category entries (by slug) from the repository that are missing. */
+export function addMissingTranslations<T>(stored: T, repo: unknown, productIds: (id: string) => boolean, categorySlugs: string[]): T {
+  if (!stored || typeof stored !== "object" || !repo || typeof repo !== "object") return stored;
+  const s = stored as Obj;
+  const r = repo as Obj;
+  let changed = false;
+  const next: Obj = { ...s };
+  for (const [part, wanted] of [["products", productIds], ["categories", (id: string) => categorySlugs.includes(id)]] as const) {
+    const from = (r[part] ?? {}) as Obj;
+    const into = { ...((s[part] ?? {}) as Obj) };
+    let partChanged = false;
+    for (const [id, value] of Object.entries(from)) {
+      if (!wanted(id) || id in into) continue;
+      into[id] = structuredClone(value);
+      partChanged = true;
+    }
+    if (partChanged) { next[part] = into; changed = true; }
+  }
+  return (changed ? next : stored) as T;
+}
 
 export const IMPRINT_OWNER = ["Tunahan Ceylan – Blumora", "Einzelunternehmen", "Bachgasse 22/11, 1160 Wien, Österreich"];
 export const IMPRINT_COMPANY_DATA = ["Unternehmensgegenstand: Online-Handel mit Blumen und Pflanzen", "UID-Nummer: ATU78696902", "GISA-Zahl: 35336518", "Gewerbewortlaut: Handelsgewerbe mit Ausnahme der reglementierten Handelsgewerbe (freies Gewerbe)", "Gewerbebehörde: Magistrat der Stadt Wien", "Kammer: Wirtschaftskammer Wien", "Blattlinie: Information über das Sortiment und die Leistungen des Onlineshops Blumora."];
@@ -936,6 +982,12 @@ export async function runContentMigrations(store: DocumentStore, migrations = CO
         const next = replacePlaceholderPages(stored, fromRepo, m.pagesFromRepo);
         if (next !== stored) await store.set("content", "pages", next);
       }
+    }
+    for (const [name, merge] of Object.entries(m.fromRepo ?? {})) {
+      const [stored, fromRepo] = await Promise.all([store.get<unknown>("content", name), repo.get<unknown>("content", name)]);
+      if (stored === null || fromRepo === null) continue;
+      const next = merge(stored, fromRepo);
+      if (next !== stored) await store.set("content", name, next);
     }
     applied.push(m.id);
     await store.set("data", APPLIED_DOC, applied);

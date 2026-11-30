@@ -107,6 +107,8 @@ export function isPricePending(p: Pick<Product, "pricePending">) {
 }
 
 export function matchesCategory(p: Product, category: Category) {
+  // Bouquets "auf Bestellung" only in their own category – never in "Alle", rule or price lists.
+  if (p.requestOnly) return p.category === category.slug;
   if (category.slug === "alle") return true;
   const r = category.rule ?? {};
   if (p.category === category.slug) return true;
@@ -126,6 +128,7 @@ export function applyFilter(products: Product[], f: ProductFilter, categories: C
   return products.filter((p) => {
     if (!p.active) return false;
     if (category && !matchesCategory(p, category)) return false;
+    if (p.requestOnly && !category) return false;
     if (!some(f.occasions, p.occasions)) return false;
     if (!some(f.colors, p.colors)) return false;
     if (!some(f.styles, p.styles)) return false;
@@ -231,7 +234,8 @@ export function search(query: string, products: Product[], occasions: Occasion[]
   const scored = products
     .map((p) => ({ p, s: scoreProduct(p, q) }))
     .filter((x) => x.s > 0)
-    .sort((a, b) => b.s - a.s || Number(b.p.bestseller) - Number(a.p.bestseller))
+    // Bouquets "auf Bestellung" after everything that can be ordered right away.
+    .sort((a, b) => Number(Boolean(a.p.requestOnly)) - Number(Boolean(b.p.requestOnly)) || b.s - a.s || Number(b.p.bestseller) - Number(a.p.bestseller))
     .slice(0, limit)
     .map((x) => x.p);
   const occ = occasions.filter((o) => terms.some((t) => normalize(o.name).includes(t) || o.slug.includes(t))).slice(0, 4);

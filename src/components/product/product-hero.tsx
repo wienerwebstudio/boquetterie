@@ -4,6 +4,7 @@ import type { Extra, Product, ProductColorOption, ProductSize, SiteSettings } fr
 import { ProductGallery, type GalleryFocus } from "./gallery";
 import { ProductConfigurator } from "./configurator";
 import { PricePendingPanel } from "./price-pending";
+import { RequestOnlyPanel } from "./request-only-panel";
 import { defaultSize } from "@/lib/cart-helpers";
 import { useI18n } from "@/i18n/client";
 import { events, track } from "@/components/analytics/track";
@@ -42,7 +43,9 @@ export function ProductHero({ product, extras, greetingCard }: { product: Produc
     <div className="grid grid-cols-[minmax(0,1fr)] gap-10 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:gap-14 xl:gap-20">
       <ProductGallery images={product.images} name={product.name} focus={focus} />
       <div className="lg:sticky lg:top-28 lg:self-start">
-        {product.pricePending ? (
+        {product.requestOnly ? (
+          <RequestOnlyPanel product={product} />
+        ) : product.pricePending ? (
           <PricePendingPanel product={product} />
         ) : (
           <ProductConfigurator product={product} extras={extras} greetingCard={greetingCard} onSizeChange={setSize} onColorChange={setColor} />

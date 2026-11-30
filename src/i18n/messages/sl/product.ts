@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Skoraj. Cvetje je naravni izdelek: glede na sezono se lahko posamezna sorta ali barvni odtenek razlikuje. Naša partnerska cvetličarna pazi, da se slog in barvni svet ohranita.",
   },
 
+  requestOnly: {
+    badge: "Na povpraševanje",
+    exact: "Prejmete natanko ta šopek – vezan kot na fotografiji, brez izbire velikosti.",
+    howTitle: "Kako poteka",
+    step1: "Pošljete nezavezujoče povpraševanje z želenim terminom in naslovom.",
+    step2: "Preverimo razpoložljivost in se vam praviloma oglasimo v 1–2 urah.",
+    step3: "Udobno plačate prek povezave, ki vam jo pošljemo.",
+    step4: "Cvetje naročimo posebej – dostava je običajno 2–3 dni po vašem povpraševanju.",
+    cta: "Pošljite povpraševanje",
+    ctaNote: "Brezplačno in nezavezujoče.",
+    instantTitle: "Raje še danes?",
+    instantText: "Vse šopke iz naše ponudbe lahko naročite takoj – veliko jih lahko dostavimo še danes.",
+    instantCta: "K ponudbi",
+    looksExact: "Da – prav ta šopek se zveže za vaše naročilo. Le vaza s fotografije ni vključena.",
+  },
+
   pricePending: {
     status: "Cena sledi",
     sizes: "Velikosti",

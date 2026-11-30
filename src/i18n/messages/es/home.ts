@@ -12,6 +12,12 @@ const home: NonNullable<PartialMessages["home"]> = {
     eyebrow: "Surtido",
     allLink: "Todas las flores",
   },
+  requestOnly: {
+    eyebrow: "Por encargo",
+    title: "Ramos especiales",
+    text: "Atados especialmente para ti por nuestra floristería asociada – bajo petición, con entrega normalmente en 2–3 días. Todo lo demás lo pides al momento, como siempre.",
+    link: "Ver todos",
+  },
   occasions: {
     eyebrow: "Comprar por ocasión",
     allLink: "Todas las ocasiones",

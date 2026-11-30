@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Nästan. Blommor är naturprodukter: beroende på säsong kan en sort eller en färgnyans avvika. Vår partnerflorist ser till att stil och färgvärld bevaras.",
   },
 
+  requestOnly: {
+    badge: "På förfrågan",
+    exact: "Du får exakt den här buketten – bunden som på bilden, utan storleksval.",
+    howTitle: "Så fungerar det",
+    step1: "Du skickar en förfrågan utan förpliktelser med önskat datum och adress.",
+    step2: "Vi kontrollerar tillgängligheten och hör oftast av oss inom 1–2 timmar.",
+    step3: "Du betalar enkelt via länken som vi skickar till dig.",
+    step4: "Blommorna beställs särskilt – leveransen sker oftast 2–3 dagar efter din förfrågan.",
+    cta: "Skicka förfrågan",
+    ctaNote: "Kostnadsfritt och utan förpliktelser.",
+    instantTitle: "Hellre i dag?",
+    instantText: "Alla buketter i vårt sortiment kan du beställa direkt – många kan levereras redan i dag.",
+    instantCta: "Till sortimentet",
+    looksExact: "Ja – precis den här buketten binds för din beställning. Endast vasen på bilden ingår inte.",
+  },
+
   pricePending: {
     status: "Pris kommer",
     sizes: "Storlekar",

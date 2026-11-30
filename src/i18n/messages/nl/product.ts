@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Bijna. Bloemen zijn natuurproducten: afhankelijk van het seizoen kan een soort of kleurnuance afwijken. Onze partnerbloemist zorgt ervoor dat stijl en kleurenpalet behouden blijven.",
   },
 
+  requestOnly: {
+    badge: "Op aanvraag",
+    exact: "Je krijgt precies dit boeket – gebonden zoals op de foto, zonder keuze in formaat.",
+    howTitle: "Zo werkt het",
+    step1: "Je stuurt een vrijblijvende aanvraag met je gewenste datum en adres.",
+    step2: "We controleren de beschikbaarheid en laten meestal binnen 1–2 uur van ons horen.",
+    step3: "Je betaalt eenvoudig via de link die we je sturen.",
+    step4: "De bloemen worden speciaal besteld – de bezorging volgt meestal 2–3 dagen na je aanvraag.",
+    cta: "Aanvraag versturen",
+    ctaNote: "Gratis en vrijblijvend.",
+    instantTitle: "Liever vandaag?",
+    instantText: "Alle boeketten uit ons assortiment kun je direct bestellen – veel ervan kunnen vandaag nog worden bezorgd.",
+    instantCta: "Naar het assortiment",
+    looksExact: "Ja – precies dit boeket wordt voor je bestelling gebonden. Alleen de vaas op de foto is niet inbegrepen.",
+  },
+
   pricePending: {
     status: "Prijs volgt",
     sizes: "Formaten",

@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Prawie. Kwiaty to produkty naturalne: w zależności od sezonu odmiana lub odcień koloru mogą się różnić. Nasza partnerska kwiaciarnia dba o to, by zachować styl i kolorystykę.",
   },
 
+  requestOnly: {
+    badge: "Na zapytanie",
+    exact: "Dostajesz dokładnie ten bukiet – związany jak na zdjęciu, bez wyboru rozmiaru.",
+    howTitle: "Jak to działa",
+    step1: "Wysyłasz niezobowiązujące zapytanie z wybranym terminem i adresem.",
+    step2: "Sprawdzamy dostępność i zwykle odzywamy się w ciągu 1–2 godzin.",
+    step3: "Płacisz wygodnie przez link, który ci wyślemy.",
+    step4: "Kwiaty są zamawiane specjalnie – dostawa następuje zwykle 2–3 dni po twoim zapytaniu.",
+    cta: "Wyślij zapytanie",
+    ctaNote: "Bezpłatnie i bez zobowiązań.",
+    instantTitle: "Wolisz jeszcze dziś?",
+    instantText: "Wszystkie bukiety z naszej oferty możesz zamówić od razu – wiele z nich można dostarczyć jeszcze dziś.",
+    instantCta: "Zobacz ofertę",
+    looksExact: "Tak – dokładnie ten bukiet zostanie ułożony dla Twojego zamówienia. Tylko wazon ze zdjęcia nie jest wliczony.",
+  },
+
   pricePending: {
     status: "Cena wkrótce",
     sizes: "Rozmiary",

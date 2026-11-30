@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Adventski vijenac u zlatnoj boji sa zlatnim svijećama i mašnama, sa strane",
         "/images/products/sortiment/adventskraenze-10.jpg": "Adventski vijenac u ružičastoj boji s ružičastim svijećama i bordo mašnama, sa strane"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Suncokreti, strelicije i čkalj",
+      "shortDescription": "Velik, egzotičan buket pun sunca – sa strelicijama, suncokretima i upečatljivim zelenilom.",
+      "description": "Sunshine Safari spaja jarkožute suncokrete s narandžastim strelicijama (rajskim pticama), plavim čkaljem, ukrasnim lukom, hortenzijom i velikim listom koji privlači pogled. Tople boje i zanimljivi oblici čine ga pravim efektnim buketom – za rođendane i za sve koji vole pokloniti nešto posebno.",
+      "flowers": [
+        "Suncokreti",
+        "Strelicije (rajske ptice)",
+        "Čkalj",
+        "Ukrasni luk (allium)",
+        "Hortenzije"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – suncokreti, strelicije i čkalj",
+        "description": "Sunshine Safari: velik, egzotičan buket pun sunca – sa strelicijama, suncokretima i upečatljivim zelenilom. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Velik buket suncokreta, narandžastih strelicija, plavog čkalja i velikog zelenog lista u ružičastom papiru"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Nježnoružičaste i krem spray ruže",
+      "shortDescription": "Raskošan buket od bezbroj sitnih cvjetova ruža u nježnoružičastoj i krem boji.",
+      "description": "Rosé Amour čine nježnoružičaste i krem spray ruže – mnogo sitnih cvjetova i pupoljaka, gusto i okruglo aranžiranih. Umotan u jarkoružičast papir, djeluje romantično i raskošno – za rođendan, godišnjicu ili kao iznenađenje s puno ljubavi.",
+      "flowers": [
+        "Spray ruže"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Rosé Amour – nježnoružičaste i krem spray ruže",
+        "description": "Rosé Amour: raskošan buket od bezbroj sitnih cvjetova ruža u nježnoružičastoj i krem boji. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Okrugao buket nježnoružičastih i krem spray ruža u pink papiru"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Pink ruže i eustoma",
+      "shortDescription": "Snažna pink boja susreće nježne pastelne tonove – elegantan, romantičan buket.",
+      "description": "Velvet Kiss spaja izražajne pink ruže s ružičastom i krembijelom eustomom (lisijantusom) i svijetlozelenim pupoljcima. Aranžiran u otmjen ružičast papir s mašnom – luksuzan buket za rođendane, godišnjice i posebne trenutke.",
+      "flowers": [
+        "Ruže",
+        "Eustoma"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – pink ruže i eustoma",
+        "description": "Velvet Kiss: snažna pink boja susreće nježne pastelne tonove – elegantan, romantičan buket. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Buket pink ruža i ružičasto-bijele eustome u tamnoružičastom papiru s mašnom"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Božuri, hortenzija i gipsofila",
+      "shortDescription": "Pink božuri, nježna hortenzija i bijeli cvjetovi – živih boja i romantično.",
+      "description": "Pink Passion spaja pink božure s nježnoružičastom hortenzijom, bijelim cvjetovima, svijetlozelenim detaljima i ružičastom gipsofilom. Umotan u nježnoružičast papir – veseo poklon za rođendan, godišnjicu ili jednostavno bez povoda.",
+      "flowers": [
+        "Božuri",
+        "Hortenzije",
+        "Gipsofila"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Pink Passion – božuri, hortenzija i gipsofila",
+        "description": "Pink Passion: pink božuri, nježna hortenzija i bijeli cvjetovi – živih boja i romantično. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Buket pink božura, ružičaste hortenzije, bijelih cvjetova i gipsofile u ružičastom papiru"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Hortenzije i ružičaste spray ruže",
+      "shortDescription": "Bujne hortenzije u ružičastoj i pink boji s nježnim spray ružama – velik i romantičan.",
+      "description": "Pink Romance spaja bujne ružičaste i pink hortenzije s nježnoružičastim spray ružama, alstremerijama i sitnim bijelim detaljima. Aranžiran u nježnoružičast papir s mašnom – velik, romantičan buket za rođendan, godišnjicu ili kao ljubavna poruka.",
+      "flowers": [
+        "Hortenzije",
+        "Spray ruže",
+        "Alstremerije"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Pink Romance – hortenzije i ružičaste spray ruže",
+        "description": "Pink Romance: bujne hortenzije u ružičastoj i pink boji s nježnim spray ružama – velik i romantičan. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Velik buket ružičastih i pink hortenzija s ružičastim spray ružama u nježnoružičastom papiru"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Ruže boje kajsije, gerbere i ivančice",
+      "shortDescription": "Lagan buket u boji kajsije, krem i ružičastoj.",
+      "description": "Rosézauber spaja vrtne ruže boje kajsije s krem gerberama, bijelim ivančicama, ružičastim alstremerijama i svježim zelenilom. Nježni pastelni tonovi u ružičastom papiru – elegantan poklon za rođendan ili kao zahvala.",
+      "flowers": [
+        "Ruže",
+        "Gerbere",
+        "Ivančice",
+        "Alstremerije"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Rosézauber – ruže boje kajsije, gerbere i ivančice",
+        "description": "Rosézauber: lagan buket u boji kajsije, krem i ružičastoj. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Okrugao buket ruža boje kajsije, krem gerbera i bijelih ivančica u ružičastom papiru"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 krembijelih ruža iz Ekvadora",
+      "shortDescription": "25 velikih, krembijelih ekvadorskih ruža – jednostavno, otmjeno i bezvremenski.",
+      "description": "Ivory Elegance čini 25 ekvadorskih ruža nježne krembijele boje, s velikim cvjetovima i dugim stabljikama. Vezan mašnom – elegantan buket za rođendan, godišnjicu ili kao otmjeno iznenađenje.",
+      "flowers": [
+        "Ruže"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 krembijelih ruža iz Ekvadora",
+        "description": "Ivory Elegance: 25 velikih, krembijelih ekvadorskih ruža – jednostavno, otmjeno i bezvremenski. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Buket od 25 krembijelih ruža s mašnom"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Ljubičasti šeboj i šeboj boje jorgovana",
+      "shortDescription": "Mirisni šeboj u ljubičastoj i boji jorgovana – romantičan i lagan.",
+      "description": "Violette Eleganz je buket bujnog ljubičastog i nježnog šeboja boje jorgovana s mnogo sitnih cvjetova. Aranžiran u nježnoružičast papir, s ljubičastim i bijelim mašnama – poklon za rođendane i posebne prilike.",
+      "flowers": [
+        "Šeboj"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – ljubičasti šeboj i šeboj boje jorgovana",
+        "description": "Violette Eleganz: mirisni šeboj u ljubičastoj i boji jorgovana – romantičan i lagan. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Buket ljubičastog šeboja i šeboja boje jorgovana u ružičastom papiru s ljubičastim mašnama"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Bijeli cvjetovi kamilice",
+      "shortDescription": "Velik, prozračan buket od bezbroj sitnih cvjetova kamilice.",
+      "description": "Kamillenzauber čine nježni bijeli cvjetovi kamilice sa sunčanožutom sredinom – prirodno, razigrano i ljetno. Aranžiran u bijeli papir s mašnom, idealan je za sve koji vole prirodno cvijeće: za rođendan, kao zahvala ili jednostavno bez povoda.",
+      "flowers": [
+        "Kamilica"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – bijeli cvjetovi kamilice",
+        "description": "Kamillenzauber: velik, prozračan buket od bezbroj sitnih cvjetova kamilice. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Velik buket bijelih cvjetova kamilice u bijelom papiru s mašnom"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Pink ruže i bijela eustoma",
+      "shortDescription": "Pink ekvadorske ruže i bijeli cvjetovi – mali, fini i romantični.",
+      "description": "Rosé Harmonie spaja pink ekvadorske ruže sorte Country Blues s bijelom eustomom (lisijantusom). Aranžiran u bijeli papir s mašnom – poklon kojim izražavate ljubav i zahvalnost.",
+      "flowers": [
+        "Ruže",
+        "Eustoma"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – pink ruže i bijela eustoma",
+        "description": "Rosé Harmonie: pink ekvadorske ruže i bijeli cvjetovi – mali, fini i romantični. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Vitak buket pink ruža i bijele eustome u bijelom papiru"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Spray ruže, karanfili, alstremerije i eukaliptus",
+      "shortDescription": "Romantičan buket u pastelnoružičastoj, bijeloj i srebrnozelenoj boji.",
+      "description": "Blütenpoesie spaja ružičaste spray ruže, bijele karanfile, alstremerije i srebrnozeleni eukaliptus. U ružičastom papiru s finom mašnom – elegantan poklon za rođendan, godišnjicu ili Majčin dan.",
+      "flowers": [
+        "Spray ruže",
+        "Karanfili",
+        "Alstremerije",
+        "Eukaliptus"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – spray ruže, karanfili, alstremerije i eukaliptus",
+        "description": "Blütenpoesie: romantičan buket u pastelnoružičastoj, bijeloj i srebrnozelenoj boji. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Buket ružičastih spray ruža, bijelih karanfila, alstremerija i eukaliptusa u ružičastom papiru s mašnom"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Narandžaste ruže i zlatnica",
+      "shortDescription": "Narandžaste ruže i zlatnožuta zlatnica – toplo, moderno i puno energije.",
+      "description": "Sonnenglanz spaja jarkonarandžaste ruže sa zlatnožutom zlatnicom (solidagom) i svježim zelenim lišćem. Aranžiran u tamnozeleni papir sa smeđom mašnom – poklon za rođendan, kao zahvala ili za dobar početak.",
+      "flowers": [
+        "Ruže",
+        "Zlatnica (solidago)"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – narandžaste ruže i zlatnica",
+        "description": "Sonnenglanz: narandžaste ruže i zlatnožuta zlatnica – toplo, moderno i puno energije. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Buket narandžastih ruža i žute zlatnice u tamnozelenom papiru sa smeđom mašnom"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Ljubičasti cvjetovi, limonijum i eukaliptus",
+      "shortDescription": "Razigran buket u ljubičastoj, boji lavande i bijeloj.",
+      "description": "Lavendeltraum spaja ljubičaste i bijele cvjetove s filigranskim limonijumom i svježim eukaliptusom. Aranžiran u svijetli papir s ružičastom mašnom – poklon za rođendan, Majčin dan ili jednostavno bez povoda.",
+      "flowers": [
+        "Eustoma",
+        "Limonijum",
+        "Eukaliptus"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – ljubičasti cvjetovi, limonijum i eukaliptus",
+        "description": "Lavendeltraum: razigran buket u ljubičastoj, boji lavande i bijeloj. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Buket ljubičastih i bijelih cvjetova, limonijuma i eukaliptusa u svijetlom papiru s ružičastom mašnom"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Nježnoružičaste ruže i bijela eustoma",
+      "shortDescription": "Nježnoružičaste ruže s bijelim lisijantusom – svijetlo, elegantno i romantično.",
+      "description": "Zarte Romantik spaja nježnoružičaste ruže s bijelom eustomom (lisijantusom) u lagan, elegantan buket. Aranžiran u svijetli papir – za rođendan, godišnjicu, vjenčanje ili kao iznenađenje s puno ljubavi.",
+      "flowers": [
+        "Ruže",
+        "Eustoma"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – nježnoružičaste ruže i bijela eustoma",
+        "description": "Zarte Romantik: nježnoružičaste ruže s bijelim lisijantusom – svijetlo, elegantno i romantično. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Okrugao buket nježnoružičastih ruža i bijele eustome u svijetlom papiru"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Tamnocrvene ruže i eukaliptus",
+      "shortDescription": "Tamnocrvene ruže sa srebrnastim eukaliptusom – klasičan dokaz ljubavi.",
+      "description": "Pure Liebe Eukalyptus spaja baršunaste tamnocrvene ruže sa srebrnozelenim eukaliptusom. Aranžiran u bordo papir sa satenskom mašnom – za Valentinovo, godišnjicu ili izjavu ljubavi.",
+      "flowers": [
+        "Ruže",
+        "Eukaliptus"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – tamnocrvene ruže i eukaliptus",
+        "description": "Pure Liebe Eukalyptus: tamnocrvene ruže sa srebrnastim eukaliptusom – klasičan dokaz ljubavi. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Buket tamnocrvenih ruža i eukaliptusa u bordo papiru s mašnom"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Ružičaste gerbere, alstremerije i eukaliptus",
+      "shortDescription": "Vesele ružičaste gerbere s alstremerijama – svježe i nježno.",
+      "description": "Rosa Blütentraum spaja nježne ružičaste gerbere s alstremerijama i dekorativnim eukaliptusom u ružičastom omotu. Veseo poklon za rođendan, kao zahvala, za Majčin dan ili kao malo iznenađenje.",
+      "flowers": [
+        "Gerbere",
+        "Alstremerije",
+        "Eukaliptus"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – ružičaste gerbere, alstremerije i eukaliptus",
+        "description": "Rosa Blütentraum: vesele ružičaste gerbere s alstremerijama – svježe i nježno. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Buket ružičastih gerbera i alstremerija s eukaliptusom u ružičastom papiru"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Ružičaste ruže, bijele hrizanteme i eukaliptus",
+      "shortDescription": "Ružičaste ruže i bijele hrizanteme – nježno, svijetlo i s puno ljubavi.",
+      "description": "Rosa Harmonie spaja ružičaste ruže s bijelim hrizantemama i zelenilom eukaliptusa. Aranžiran u bijeli papir s ružičasto-bijelom mašnom – za rođendan, kao zahvala ili za godišnjicu.",
+      "flowers": [
+        "Ruže",
+        "Hrizanteme",
+        "Eukaliptus"
+      ],
+      "care": [
+        "Svaki dan sipajte svježu vodu u vazu.",
+        "Po potrebi ponovo koso podrežite stabljike.",
+        "Ne stavljajte na jako sunce niti pored grijanja."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – ružičaste ruže, bijele hrizanteme i eukaliptus",
+        "description": "Rosa Harmonie: ružičaste ruže i bijele hrizanteme – nježno, svijetlo i s puno ljubavi. Po narudžbi, dostava u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kao na slici"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Buket ružičastih ruža i bijelih hrizantema s eukaliptusom u bijelom papiru"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Adventski vijenci uz dostavu u Beču",
         "description": "Ručno aranžirani adventski vijenci u više boja i veličina – uz dostavu u Beču."
+      }
+    },
+    "auf-bestellung": {
+      "name": "Po narudžbi",
+      "headline": "Posebni buketi po narudžbi",
+      "intro": "Ove bukete naša partnerska cvjećarnica aranžira posebno za vas – cvijeće se za njih posebno naručuje. Vi pošaljete upit, a mi vam se obično javimo u roku od 1–2 sata s informacijom o dostupnosti i linkom za plaćanje. Dostava je najčešće 2–3 dana kasnije. Sve bukete iz naše ponude možete naručiti odmah.",
+      "seo": {
+        "title": "Posebni buketi po narudžbi – cvijeće u Beču",
+        "description": "Posebni buketi po narudžbi: tačno kao na slici, ručno aranžirani i dostavljeni u Beču. Pošaljite upit i dobijte link za plaćanje."
       }
     }
   },

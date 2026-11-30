@@ -228,6 +228,7 @@ export const productSchema: EntitySchema = {
         { key: "stock", label: "Lagerbestand (leer = unbegrenzt)", type: "number", nullable: true, min: 0, span: "third" },
         { key: "active", label: "Aktiv (im Shop sichtbar)", type: "boolean" },
         { key: "pricePending", label: "Preis folgt (noch nicht bestellbar)", type: "boolean" },
+        { key: "requestOnly", label: "Nur auf Anfrage (kein Warenkorb – Kategorie „Auf Bestellung“)", type: "boolean" },
         { key: "deliverable", label: "Lieferbar", type: "boolean" },
         { key: "sameDayCapable", label: "Same-Day-fähig", type: "boolean" },
         { key: "bestseller", label: "Bestseller", type: "boolean" },

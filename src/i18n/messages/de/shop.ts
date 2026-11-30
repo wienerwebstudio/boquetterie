@@ -91,6 +91,8 @@ const shop = {
     sameDay: "Heute lieferbar",
     /** After today's same-day cutoff, when tomorrow is still possible. */
     nextDay: "Morgen lieferbar",
+    /** Badge of bouquets "auf Bestellung". */
+    requestOnly: "Auf Anfrage",
     addFavorite: "{name} zu Favoriten hinzufügen",
     removeFavorite: "{name} aus Favoriten entfernen",
   },

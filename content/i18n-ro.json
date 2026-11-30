@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Coroniță de Advent în auriu, cu lumânări și funde aurii, din lateral",
         "/images/products/sortiment/adventskraenze-10.jpg": "Coroniță de Advent în roz, cu lumânări roz și funde bordo, din lateral"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Floarea-soarelui, strelitzia și ciulini",
+      "shortDescription": "Un buchet mare și exotic, plin de soare – cu strelitzia, floarea-soarelui și verdeață expresivă.",
+      "description": "Sunshine Safari îmbină floarea-soarelui de un galben strălucitor cu strelitzia portocalie (pasărea-paradisului), ciulini albaștri, allium, hortensie și o frunză mare care atrage privirea. Culorile calde și formele surprinzătoare îl transformă într-un buchet de efect – pentru zile de naștere și pentru toți cei cărora le place să dăruiască ceva deosebit.",
+      "flowers": [
+        "Floarea-soarelui",
+        "Strelitzia (pasărea-paradisului)",
+        "Ciulini",
+        "Allium",
+        "Hortensii"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – Floarea-soarelui, strelitzia și ciulini",
+        "description": "Sunshine Safari: Un buchet mare și exotic, plin de soare – cu strelitzia, floarea-soarelui și verdeață expresivă. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Buchet mare cu floarea-soarelui, strelitzia portocalie, ciulini albaștri și o frunză mare verde, în hârtie roz"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Minitrandafiri roz pal și crem",
+      "shortDescription": "Un buchet bogat din nenumărate flori mici de trandafir, în roz delicat și crem.",
+      "description": "Rosé Amour este alcătuit din minitrandafiri roz pal și crem – multe flori mici și boboci, legați dens, într-o formă rotundă. Ambalat în hârtie de un roz intens, are un aer romantic și bogat, potrivit pentru o zi de naștere, o aniversare sau o surpriză plină de afecțiune.",
+      "flowers": [
+        "Minitrandafiri"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Rosé Amour – Minitrandafiri roz pal și crem",
+        "description": "Rosé Amour: Un buchet bogat din nenumărate flori mici de trandafir, în roz delicat și crem. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Buchet rotund de minitrandafiri roz pal și crem, în hârtie roz aprins"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Trandafiri roz aprins și eustoma",
+      "shortDescription": "Roz aprins intens alături de nuanțe pastelate delicate – un buchet elegant și romantic.",
+      "description": "Velvet Kiss reunește trandafiri expresivi în roz aprins cu eustoma roz și alb-crem (lisianthus) și boboci verde deschis. Legat în hârtie roz elegantă, cu fundă – un buchet luxos pentru zile de naștere, aniversări și momente speciale.",
+      "flowers": [
+        "Trandafiri",
+        "Eustoma"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – Trandafiri roz aprins și eustoma",
+        "description": "Velvet Kiss: Roz aprins intens alături de nuanțe pastelate delicate – un buchet elegant și romantic. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Buchet de trandafiri roz aprins și eustoma roz cu alb, în hârtie roz închis cu fundă"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Bujori, hortensie și gypsophila",
+      "shortDescription": "Bujori roz aprins, hortensie delicată și flori albe – în culori intense și romantic.",
+      "description": "Pink Passion reunește bujori roz aprins cu hortensie roz pal, flori albe, accente verde deschis și gypsophila roz. Ambalat în hârtie roz pal – un cadou vesel de ziua de naștere, de aniversare sau pur și simplu așa.",
+      "flowers": [
+        "Bujori",
+        "Hortensii",
+        "Gypsophila (floarea miresei)"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Pink Passion – Bujori, hortensie și gypsophila",
+        "description": "Pink Passion: Bujori roz aprins, hortensie delicată și flori albe – în culori intense și romantic. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Buchet de bujori roz aprins, hortensie roz, flori albe și gypsophila, în hârtie roz"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Hortensii și minitrandafiri roz",
+      "shortDescription": "Hortensii bogate în roz pal și roz aprins, cu minitrandafiri delicați – mare și romantic.",
+      "description": "Pink Romance reunește hortensii bogate în roz și roz aprins cu minitrandafiri roz pal, alstroemeria și mici accente albe. Legat în hârtie roz pal, cu fundă – un buchet mare și romantic de ziua de naștere, de aniversare sau ca mesaj de dragoste.",
+      "flowers": [
+        "Hortensii",
+        "Minitrandafiri",
+        "Alstroemeria"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Pink Romance – Hortensii și minitrandafiri roz",
+        "description": "Pink Romance: Hortensii bogate în roz pal și roz aprins, cu minitrandafiri delicați – mare și romantic. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Buchet mare de hortensii roz și roz aprins cu minitrandafiri roz, în hârtie roz pal"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Trandafiri caisă, gerbere și margarete",
+      "shortDescription": "Un buchet lejer în caisă, crem și roz.",
+      "description": "Rosézauber îmbină trandafiri de grădină în nuanță de caisă cu gerbere crem, margarete albe, alstroemeria roz și verdeață proaspătă. Nuanțe pastelate blânde, în hârtie roz – un cadou cu stil de ziua de naștere sau ca mulțumire.",
+      "flowers": [
+        "Trandafiri",
+        "Gerbere",
+        "Margarete",
+        "Alstroemeria"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Rosézauber – Trandafiri caisă, gerbere și margarete",
+        "description": "Rosézauber: Un buchet lejer în caisă, crem și roz. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Buchet rotund de trandafiri caisă, gerbere crem și margarete albe, în hârtie roz"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 de trandafiri alb-crem din Ecuador",
+      "shortDescription": "25 de trandafiri mari, alb-crem, din Ecuador – simpli, rafinați și atemporali.",
+      "description": "Ivory Elegance este alcătuit din 25 de trandafiri din Ecuador, într-un alb-crem delicat, cu flori mari și tulpini lungi. Legat cu fundă – un buchet elegant de ziua de naștere, de aniversare sau ca surpriză plină de stil.",
+      "flowers": [
+        "Trandafiri"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 de trandafiri alb-crem din Ecuador",
+        "description": "Ivory Elegance: 25 de trandafiri mari, alb-crem, din Ecuador – simpli, rafinați și atemporali. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Buchet de 25 de trandafiri alb-crem, cu fundă"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Micsandre violet și lila",
+      "shortDescription": "Micsandre parfumate în violet și lila – romantic și lejer.",
+      "description": "Violette Eleganz este un buchet de micsandre bogate, violet și lila delicat, cu multe flori mici. Legat în hârtie roz pal, cu funde violet și albe – un cadou pentru zile de naștere și ocazii speciale.",
+      "flowers": [
+        "Micsandre"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – Micsandre violet și lila",
+        "description": "Violette Eleganz: Micsandre parfumate în violet și lila – romantic și lejer. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Buchet de micsandre violet și lila, în hârtie roz, cu funde violet"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Flori albe de mușețel",
+      "shortDescription": "Un buchet mare și aerisit, din nenumărate flori mici de mușețel.",
+      "description": "Kamillenzauber este alcătuit din flori delicate, albe, de mușețel, cu mijlocul galben ca soarele – natural, jucăuș și estival. Legat în hârtie albă, cu fundă, e ideal pentru toți cei care iubesc florile naturale: de ziua de naștere, ca mulțumire sau pur și simplu așa.",
+      "flowers": [
+        "Mușețel"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – Flori albe de mușețel",
+        "description": "Kamillenzauber: Un buchet mare și aerisit, din nenumărate flori mici de mușețel. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Buchet mare de flori albe de mușețel, în hârtie albă, cu fundă"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Trandafiri roz aprins și eustoma albă",
+      "shortDescription": "Trandafiri roz aprins din Ecuador și flori albe – mic, delicat și romantic.",
+      "description": "Rosé Harmonie îmbină trandafiri roz aprins din Ecuador, din soiul Country Blues, cu eustoma albă (lisianthus). Legat în hârtie albă, cu fundă – un cadou prin care să-ți exprimi dragostea și recunoștința.",
+      "flowers": [
+        "Trandafiri",
+        "Eustoma"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – Trandafiri roz aprins și eustoma albă",
+        "description": "Rosé Harmonie: Trandafiri roz aprins din Ecuador și flori albe – mic, delicat și romantic. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Buchet zvelt de trandafiri roz aprins și eustoma albă, în hârtie albă"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Minitrandafiri, garoafe, alstroemeria și eucalipt",
+      "shortDescription": "Un buchet romantic în roz pastel, alb și verde-argintiu.",
+      "description": "Blütenpoesie reunește minitrandafiri roz, garoafe albe, alstroemeria și eucalipt verde-argintiu. În hârtie roz, cu o fundă fină – un cadou cu stil de ziua de naștere, de aniversare sau de Ziua Mamei.",
+      "flowers": [
+        "Minitrandafiri",
+        "Garoafe",
+        "Alstroemeria",
+        "Eucalipt"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – Minitrandafiri, garoafe, alstroemeria și eucalipt",
+        "description": "Blütenpoesie: Un buchet romantic în roz pastel, alb și verde-argintiu. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Buchet de minitrandafiri roz, garoafe albe, alstroemeria și eucalipt, în hârtie roz cu fundă"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Trandafiri portocalii și solidago",
+      "shortDescription": "Trandafiri portocalii și solidago galben-auriu – cald, modern și plin de energie.",
+      "description": "Sonnenglanz îmbină trandafiri de un portocaliu strălucitor cu solidago galben-auriu și frunziș proaspăt. Legat în hârtie verde închis, cu fundă maro – un cadou de ziua de naștere, ca mulțumire sau pentru un început bun.",
+      "flowers": [
+        "Trandafiri",
+        "Solidago"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – Trandafiri portocalii și solidago",
+        "description": "Sonnenglanz: Trandafiri portocalii și solidago galben-auriu – cald, modern și plin de energie. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Buchet de trandafiri portocalii și solidago galben, în hârtie verde închis cu fundă maro"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Flori mov, limonium și eucalipt",
+      "shortDescription": "Un buchet jucăuș în mov, lavandă și alb.",
+      "description": "Lavendeltraum îmbină flori mov și albe cu limonium delicat și eucalipt proaspăt. Legat în hârtie deschisă la culoare, cu fundă roz – un cadou de ziua de naștere, de Ziua Mamei sau pur și simplu așa.",
+      "flowers": [
+        "Eustoma",
+        "Limonium",
+        "Eucalipt"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – Flori mov, limonium și eucalipt",
+        "description": "Lavendeltraum: Un buchet jucăuș în mov, lavandă și alb. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Buchet de flori mov și albe, limonium și eucalipt, în hârtie deschisă la culoare cu fundă roz"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Trandafiri roz pal și eustoma albă",
+      "shortDescription": "Trandafiri roz pal cu lisianthus alb – luminos, elegant și romantic.",
+      "description": "Zarte Romantik reunește trandafiri roz pal și eustoma albă (lisianthus) într-un buchet lejer și elegant. Legat în hârtie deschisă la culoare – de ziua de naștere, de aniversare, la nuntă sau ca surpriză plină de afecțiune.",
+      "flowers": [
+        "Trandafiri",
+        "Eustoma"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – Trandafiri roz pal și eustoma albă",
+        "description": "Zarte Romantik: Trandafiri roz pal cu lisianthus alb – luminos, elegant și romantic. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Buchet rotund de trandafiri roz pal și eustoma albă, în hârtie deschisă la culoare"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Trandafiri roșu închis și eucalipt",
+      "shortDescription": "Trandafiri roșu închis cu eucalipt argintiu – declarația de dragoste clasică.",
+      "description": "Pure Liebe Eukalyptus îmbină trandafiri catifelați, roșu închis, cu eucalipt verde-argintiu. Legat în hârtie roșu-burgund, cu fundă din satin – de Ziua Îndrăgostiților, de aniversare sau pentru o declarație de dragoste.",
+      "flowers": [
+        "Trandafiri",
+        "Eucalipt"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – Trandafiri roșu închis și eucalipt",
+        "description": "Pure Liebe Eukalyptus: Trandafiri roșu închis cu eucalipt argintiu – declarația de dragoste clasică. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Buchet de trandafiri roșu închis și eucalipt, în hârtie roșu-burgund cu fundă"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Gerbere roz, alstroemeria și eucalipt",
+      "shortDescription": "Gerbere roz vesele cu alstroemeria – proaspăt și tandru.",
+      "description": "Rosa Blütentraum reunește gerbere roz delicate cu alstroemeria și eucalipt decorativ, într-un ambalaj roz. Un cadou vesel de ziua de naștere, ca mulțumire, de Ziua Mamei sau ca mică surpriză.",
+      "flowers": [
+        "Gerbere",
+        "Alstroemeria",
+        "Eucalipt"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – Gerbere roz, alstroemeria și eucalipt",
+        "description": "Rosa Blütentraum: Gerbere roz vesele cu alstroemeria – proaspăt și tandru. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Buchet de gerbere roz și alstroemeria cu eucalipt, în hârtie roz"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Trandafiri roz, crizanteme albe și eucalipt",
+      "shortDescription": "Trandafiri roz și crizanteme albe – delicat, luminos și plin de afecțiune.",
+      "description": "Rosa Harmonie îmbină trandafiri roz cu crizanteme albe și verdeață de eucalipt. Legat în hârtie albă, cu fundă roz cu alb – de ziua de naștere, ca mulțumire sau de aniversare.",
+      "flowers": [
+        "Trandafiri",
+        "Crizanteme",
+        "Eucalipt"
+      ],
+      "care": [
+        "Pune zilnic apă proaspătă în vază.",
+        "Taie tulpinile oblic, la nevoie.",
+        "Nu așeza buchetul în plin soare sau lângă calorifer."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – Trandafiri roz, crizanteme albe și eucalipt",
+        "description": "Rosa Harmonie: Trandafiri roz și crizanteme albe – delicat, luminos și plin de afecțiune. La comandă, livrare în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ca în imagine"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Buchet de trandafiri roz și crizanteme albe cu eucalipt, în hârtie albă"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Coronițe de Advent cu livrare în Viena",
         "description": "Coronițe de Advent legate de mână, în mai multe culori și mărimi – cu livrare în Viena."
+      }
+    },
+    "auf-bestellung": {
+      "name": "La comandă",
+      "headline": "Buchete deosebite la comandă",
+      "intro": "Aceste buchete sunt legate special pentru tine de florăria noastră parteneră – florile sunt comandate anume pentru ele. Ne trimiți o cerere, iar noi revenim de obicei în 1–2 ore cu disponibilitatea și un link de plată. Livrarea are loc de obicei 2–3 zile mai târziu. Toate buchetele din oferta noastră pot fi comandate imediat.",
+      "seo": {
+        "title": "Buchete deosebite la comandă – flori în Viena",
+        "description": "Buchete deosebite la comandă: exact ca în imagine, legate de mână și livrate în Viena. Trimite o cerere și primești un link de plată."
       }
     }
   },

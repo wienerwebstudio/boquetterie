@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Adventní věnec ve zlaté se zlatými svíčkami a stuhami, z boku",
         "/images/products/sortiment/adventskraenze-10.jpg": "Adventní věnec v růžové s růžovými svíčkami a bordó stuhami, z boku"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Slunečnice, strelície a bodláky",
+      "shortDescription": "Velká exotická kytice plná slunce – se strelíciemi, slunečnicemi a výraznou zelení.",
+      "description": "Sunshine Safari spojuje zářivě žluté slunečnice s oranžovými strelíciemi (rajkami), modrými bodláky, okrasným česnekem, hortenzií a velkým listem, který přitahuje pohled. Teplé barvy a zajímavé tvary z ní dělají výraznou kytici – k narozeninám a pro všechny, kdo rádi darují něco výjimečného.",
+      "flowers": [
+        "Slunečnice",
+        "Strelície",
+        "Bodláky",
+        "Okrasný česnek",
+        "Hortenzie"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – slunečnice, strelície a bodláky",
+        "description": "Sunshine Safari: velká exotická kytice plná slunce – se strelíciemi, slunečnicemi a výraznou zelení. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Velká kytice se slunečnicemi, oranžovými strelíciemi, modrými bodláky a velkým zeleným listem v růžovém papíře"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Světle růžové a krémové trsové růže",
+      "shortDescription": "Bohatá kytice z nesčetných drobných růžových kvítků ve světle růžové a krémové.",
+      "description": "Rosé Amour tvoří světle růžové a krémové trsové růže – mnoho drobných květů a poupat, hustě vázaných do kulatého tvaru. V zářivě růžovém papíře působí romanticky a bohatě a hodí se k narozeninám, výročí nebo jako láskyplné překvapení.",
+      "flowers": [
+        "Trsové růže"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Rosé Amour – světle růžové a krémové trsové růže",
+        "description": "Rosé Amour: bohatá kytice z nesčetných drobných růžových kvítků ve světle růžové a krémové. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Kulatá kytice ze světle růžových a krémových trsových růží v sytě růžovém papíře"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Sytě růžové růže a eustoma",
+      "shortDescription": "Sytě růžová se snoubí s jemnými pastelovými tóny – elegantní, romantická kytice.",
+      "description": "Velvet Kiss spojuje výrazné sytě růžové růže s růžovou a krémově bílou eustomou (lisianthus) a světle zelenými poupaty. Vázaná do elegantního růžového papíru se stuhou – luxusní kytice k narozeninám, výročím a výjimečným chvílím.",
+      "flowers": [
+        "Růže",
+        "Eustoma"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – sytě růžové růže a eustoma",
+        "description": "Velvet Kiss: sytě růžová se snoubí s jemnými pastelovými tóny – elegantní, romantická kytice. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Kytice ze sytě růžových růží a růžovobílé eustomy v tmavě růžovém papíře se stuhou"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Pivoňky, hortenzie a gypsofila",
+      "shortDescription": "Sytě růžové pivoňky, jemná hortenzie a bílé květy – barevná a romantická.",
+      "description": "Pink Passion spojuje sytě růžové pivoňky se světle růžovou hortenzií, bílými květy, světle zelenými akcenty a růžovou gypsofilou. Zabalená do světle růžového papíru – radostný dárek k narozeninám, výročí nebo jen tak.",
+      "flowers": [
+        "Pivoňky",
+        "Hortenzie",
+        "Gypsofila"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Pink Passion – pivoňky, hortenzie a gypsofila",
+        "description": "Pink Passion: sytě růžové pivoňky, jemná hortenzie a bílé květy – barevná a romantická. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Kytice ze sytě růžových pivoněk, růžové hortenzie, bílých květů a gypsofily v růžovém papíře"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Hortenzie a růžové trsové růže",
+      "shortDescription": "Bohaté hortenzie v pudrově a sytě růžové s jemnými trsovými růžemi – velká a romantická.",
+      "description": "Pink Romance spojuje bohaté růžové a sytě růžové hortenzie se světle růžovými trsovými růžemi, alstromériemi a drobnými bílými akcenty. Vázaná do světle růžového papíru se stuhou – velká, romantická kytice k narozeninám, výročí nebo jako vyznání lásky.",
+      "flowers": [
+        "Hortenzie",
+        "Trsové růže",
+        "Alstromérie"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Pink Romance – hortenzie a růžové trsové růže",
+        "description": "Pink Romance: bohaté hortenzie v pudrově a sytě růžové s jemnými trsovými růžemi – velká a romantická. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Velká kytice z růžových a sytě růžových hortenzií s růžovými trsovými růžemi ve světle růžovém papíře"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Meruňkové růže, gerbery a kopretiny",
+      "shortDescription": "Lehká kytice v meruňkové, krémové a růžové.",
+      "description": "Rosézauber spojuje meruňkové zahradní růže s krémovými gerberami, bílými kopretinami, růžovými alstromériemi a svěží zelení. Jemné pastelové tóny v růžovém papíře – stylový dárek k narozeninám nebo jako poděkování.",
+      "flowers": [
+        "Růže",
+        "Gerbery",
+        "Kopretiny",
+        "Alstromérie"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Rosézauber – meruňkové růže, gerbery a kopretiny",
+        "description": "Rosézauber: lehká kytice v meruňkové, krémové a růžové. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Kulatá kytice z meruňkových růží, krémových gerber a bílých kopretin v růžovém papíře"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 krémově bílých růží z Ekvádoru",
+      "shortDescription": "25 velkých krémově bílých růží z Ekvádoru – prostá, ušlechtilá a nadčasová.",
+      "description": "Ivory Elegance tvoří 25 ekvádorských růží v jemné krémově bílé barvě s velkými květy a dlouhými stonky. Převázaná stuhou – elegantní kytice k narozeninám, výročí nebo jako stylové překvapení.",
+      "flowers": [
+        "Růže"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 krémově bílých růží z Ekvádoru",
+        "description": "Ivory Elegance: 25 velkých krémově bílých růží z Ekvádoru – prostá, ušlechtilá a nadčasová. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Kytice z 25 krémově bílých růží se stuhou"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Fialové a šeříkové levkoje",
+      "shortDescription": "Vonné levkoje ve fialové a šeříkové – romantická a lehká.",
+      "description": "Violette Eleganz je kytice z bohatých fialových a jemně šeříkových levkojí s mnoha drobnými květy. Vázaná do světle růžového papíru s fialovými a bílými stuhami – dárek k narozeninám a výjimečným příležitostem.",
+      "flowers": [
+        "Levkoje"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – fialové a šeříkové levkoje",
+        "description": "Violette Eleganz: vonné levkoje ve fialové a šeříkové – romantická a lehká. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Kytice z fialových a šeříkových levkojí v růžovém papíře s fialovými stuhami"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Bílé heřmánkové květy",
+      "shortDescription": "Velká vzdušná kytice z nesčetných drobných heřmánkových kvítků.",
+      "description": "Kamillenzauber tvoří jemné bílé heřmánkové květy se sluníčkově žlutým středem – přirozená, hravá a letní. Vázaná do bílého papíru se stuhou, ideální pro všechny, kdo milují přírodní květiny: k narozeninám, jako poděkování nebo jen tak.",
+      "flowers": [
+        "Heřmánek"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – bílé heřmánkové květy",
+        "description": "Kamillenzauber: velká vzdušná kytice z nesčetných drobných heřmánkových kvítků. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Velká kytice z bílých heřmánkových květů v bílém papíře se stuhou"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Sytě růžové růže a bílá eustoma",
+      "shortDescription": "Sytě růžové růže z Ekvádoru a bílé květy – malá, jemná a romantická.",
+      "description": "Rosé Harmonie spojuje sytě růžové ekvádorské růže odrůdy Country Blues s bílou eustomou (lisianthus). Vázaná do bílého papíru se stuhou – dárek, kterým vyjádříte lásku i vděk.",
+      "flowers": [
+        "Růže",
+        "Eustoma"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – sytě růžové růže a bílá eustoma",
+        "description": "Rosé Harmonie: sytě růžové růže z Ekvádoru a bílé květy – malá, jemná a romantická. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Štíhlá kytice ze sytě růžových růží a bílé eustomy v bílém papíře"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Trsové růže, karafiáty, alstromérie a eukalyptus",
+      "shortDescription": "Romantická kytice v pastelově růžové, bílé a stříbřitě zelené.",
+      "description": "Blütenpoesie spojuje růžové trsové růže, bílé karafiáty, alstromérie a stříbřitě zelený eukalyptus. V růžovém papíře s jemnou stuhou – stylový dárek k narozeninám, výročí nebo ke Dni matek.",
+      "flowers": [
+        "Trsové růže",
+        "Karafiáty",
+        "Alstromérie",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – trsové růže, karafiáty, alstromérie a eukalyptus",
+        "description": "Blütenpoesie: romantická kytice v pastelově růžové, bílé a stříbřitě zelené. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Kytice z růžových trsových růží, bílých karafiátů, alstromérií a eukalyptu v růžovém papíře se stuhou"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Oranžové růže a zlatobýl",
+      "shortDescription": "Oranžové růže a zlatožlutý zlatobýl – hřejivá, moderní a plná energie.",
+      "description": "Sonnenglanz spojuje zářivě oranžové růže se zlatožlutým zlatobýlem a svěží zelení listů. Vázaná do tmavě zeleného papíru s hnědou stuhou – dárek k narozeninám, jako poděkování nebo pro dobrý start.",
+      "flowers": [
+        "Růže",
+        "Zlatobýl"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – oranžové růže a zlatobýl",
+        "description": "Sonnenglanz: oranžové růže a zlatožlutý zlatobýl – hřejivá, moderní a plná energie. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Kytice z oranžových růží a žlutého zlatobýlu v tmavě zeleném papíře s hnědou stuhou"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Fialkové květy, limonium a eukalyptus",
+      "shortDescription": "Hravá kytice ve fialkové, levandulové a bílé.",
+      "description": "Lavendeltraum spojuje fialkové a bílé květy s jemným limoniem a svěžím eukalyptem. Vázaná do světlého papíru s růžovou stuhou – dárek k narozeninám, ke Dni matek nebo jen tak.",
+      "flowers": [
+        "Eustoma",
+        "Limonium",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – fialkové květy, limonium a eukalyptus",
+        "description": "Lavendeltraum: hravá kytice ve fialkové, levandulové a bílé. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Kytice z fialkových a bílých květů, limonia a eukalyptu ve světlém papíře s růžovou stuhou"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Světle růžové růže a bílá eustoma",
+      "shortDescription": "Světle růžové růže s bílým lisianthem – světlá, elegantní a romantická.",
+      "description": "Zarte Romantik spojuje světle růžové růže s bílou eustomou (lisianthus) do lehké, elegantní kytice. Vázaná do světlého papíru – k narozeninám, výročí, na svatbu nebo jako láskyplné překvapení.",
+      "flowers": [
+        "Růže",
+        "Eustoma"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – světle růžové růže a bílá eustoma",
+        "description": "Zarte Romantik: světle růžové růže s bílým lisianthem – světlá, elegantní a romantická. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Kulatá kytice ze světle růžových růží a bílé eustomy ve světlém papíře"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Tmavě červené růže a eukalyptus",
+      "shortDescription": "Tmavě červené růže se stříbřitým eukalyptem – klasický důkaz lásky.",
+      "description": "Pure Liebe Eukalyptus spojuje sametové tmavě červené růže se stříbřitě zeleným eukalyptem. Vázaná do vínově červeného papíru se saténovou stuhou – na Valentýna, k výročí nebo jako vyznání lásky.",
+      "flowers": [
+        "Růže",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – tmavě červené růže a eukalyptus",
+        "description": "Pure Liebe Eukalyptus: tmavě červené růže se stříbřitým eukalyptem – klasický důkaz lásky. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Kytice z tmavě červených růží a eukalyptu ve vínově červeném papíře se stuhou"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Růžové gerbery, alstromérie a eukalyptus",
+      "shortDescription": "Veselé růžové gerbery s alstromériemi – svěží a něžná.",
+      "description": "Rosa Blütentraum spojuje jemné růžové gerbery s alstromériemi a dekorativním eukalyptem v růžovém obalu. Radostný dárek k narozeninám, jako poděkování, ke Dni matek nebo jako malé překvapení.",
+      "flowers": [
+        "Gerbery",
+        "Alstromérie",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – růžové gerbery, alstromérie a eukalyptus",
+        "description": "Rosa Blütentraum: veselé růžové gerbery s alstromériemi – svěží a něžná. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Kytice z růžových gerber a alstromérií s eukalyptem v růžovém papíře"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Růžové růže, bílé chryzantémy a eukalyptus",
+      "shortDescription": "Růžové růže a bílé chryzantémy – jemná, světlá a láskyplná.",
+      "description": "Rosa Harmonie spojuje růžové růže s bílými chryzantémami a eukalyptovou zelení. Vázaná do bílého papíru s růžovobílou stuhou – k narozeninám, jako poděkování nebo k výročí.",
+      "flowers": [
+        "Růže",
+        "Chryzantémy",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Denně dolévejte do vázy čerstvou vodu.",
+        "Stonky podle potřeby šikmo zastřihněte.",
+        "Nestavte kytici na ostré slunce ani k topení."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – růžové růže, bílé chryzantémy a eukalyptus",
+        "description": "Rosa Harmonie: růžové růže a bílé chryzantémy – jemná, světlá a láskyplná. Na objednávku, doručení ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jako na obrázku"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Kytice z růžových růží a bílých chryzantém s eukalyptem v bílém papíře"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Adventní věnce s doručením ve Vídni",
         "description": "Ručně vázané adventní věnce v několika barvách a velikostech – s doručením ve Vídni."
+      }
+    },
+    "auf-bestellung": {
+      "name": "Na objednávku",
+      "headline": "Výjimečné kytice na objednávku",
+      "intro": "Tyto kytice pro vás na míru váže naše partnerské květinářství – květiny se pro ně objednávají zvlášť. Pošlete nám poptávku a my se vám obvykle do 1–2 hodin ozveme s informací o dostupnosti a odkazem k platbě. Doručení proběhne většinou o 2–3 dny později. Všechny kytice z našeho sortimentu můžete objednat ihned.",
+      "seo": {
+        "title": "Výjimečné kytice na objednávku – květiny ve Vídni",
+        "description": "Výjimečné kytice na objednávku: přesně jako na obrázku, ručně vázané a doručené ve Vídni. Pošlete poptávku a získejte odkaz k platbě."
       }
     }
   },

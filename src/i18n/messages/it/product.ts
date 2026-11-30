@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Quasi. I fiori sono prodotti naturali: a seconda della stagione una varietà o una sfumatura di colore può essere diversa. Il nostro fiorista partner fa in modo che lo stile e i toni di colore restino gli stessi.",
   },
 
+  requestOnly: {
+    badge: "Su richiesta",
+    exact: "Ricevi esattamente questo bouquet – composto come nella foto, senza scelta della dimensione.",
+    howTitle: "Come funziona",
+    step1: "Invii una richiesta non vincolante con la data desiderata e l'indirizzo.",
+    step2: "Verifichiamo la disponibilità e di solito ti rispondiamo entro 1–2 ore.",
+    step3: "Paghi comodamente tramite il link che ti inviamo.",
+    step4: "I fiori vengono ordinati appositamente – la consegna avviene per lo più 2–3 giorni dopo la tua richiesta.",
+    cta: "Invia richiesta",
+    ctaNote: "Gratuita e non vincolante.",
+    instantTitle: "Meglio oggi?",
+    instantText: "Tutti i bouquet del nostro assortimento puoi ordinarli subito – molti si possono consegnare già oggi.",
+    instantCta: "Vai all'assortimento",
+    looksExact: "Sì – viene composto esattamente questo bouquet per il tuo ordine. Solo il vaso nella foto non è incluso.",
+  },
+
   pricePending: {
     status: "Prezzo in arrivo",
     sizes: "Dimensioni",

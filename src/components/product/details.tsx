@@ -79,9 +79,11 @@ export async function ProductDetails({ product }: { product: Product }) {
             <div className="p-6 sm:p-7">
               <p className="flex items-center gap-2 font-serif text-[22px] text-ink"><Info className="size-4 text-forest" strokeWidth={1.6} aria-hidden /> {isPlant ? t.looksPlant : isBouquet ? t.looksBouquet : t.looksOther}</p>
               <p className="mt-3 text-[14.5px] leading-relaxed text-ink-muted">
-                {isPlant
-                  ? t.naturalPlant
-                  : t.naturalFlowers}
+                {product.requestOnly
+                  ? m.product.requestOnly.looksExact
+                  : isPlant
+                    ? t.naturalPlant
+                    : t.naturalFlowers}
               </p>
             </div>
           </div>

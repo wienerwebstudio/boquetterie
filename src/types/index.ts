@@ -65,6 +65,11 @@ export interface Product {
   bestseller: boolean;
   isNew: boolean;
   sameDayCapable: boolean;
+  /**
+   * "Auf Bestellung": no cart – the product page asks for a request instead, the team sends an offer
+   * with a payment link. Shown only in its own category (see src/lib/request-only.ts).
+   */
+  requestOnly?: boolean;
   active: boolean;
   rating?: { value: number; count: number };
   seo: { title: string; description: string };

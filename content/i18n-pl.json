@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Złoty wieniec adwentowy ze złotymi świecami i kokardami, z boku",
         "/images/products/sortiment/adventskraenze-10.jpg": "Różowy wieniec adwentowy z różowymi świecami i bordowymi kokardami, z boku"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Słoneczniki, strelicje i osty",
+      "shortDescription": "Duży, egzotyczny bukiet pełen słońca – ze strelicjami, słonecznikami i wyrazistą zielenią.",
+      "description": "Sunshine Safari łączy jaskrawożółte słoneczniki z pomarańczowymi strelicjami (rajskimi ptakami), niebieskimi ostami, czosnkiem ozdobnym, hortensją i dużym liściem, który przyciąga wzrok. Ciepłe kolory i ciekawe formy sprawiają, że robi wrażenie – na urodziny i dla wszystkich, którzy lubią podarować coś wyjątkowego.",
+      "flowers": [
+        "Słoneczniki",
+        "Strelicje (rajskie ptaki)",
+        "Osty",
+        "Czosnek ozdobny (allium)",
+        "Hortensje"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – słoneczniki, strelicje i osty",
+        "description": "Sunshine Safari: duży, egzotyczny bukiet pełen słońca – ze strelicjami, słonecznikami i wyrazistą zielenią. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Duży bukiet ze słoneczników, pomarańczowych strelicji, niebieskich ostów i dużego zielonego liścia w różowym papierze"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Jasnoróżowe i kremowe róże gałązkowe",
+      "shortDescription": "Bujny bukiet z niezliczonych drobnych kwiatów róż w delikatnym różu i kremie.",
+      "description": "Rosé Amour tworzą jasnoróżowe i kremowe róże gałązkowe – mnóstwo drobnych kwiatów i pąków, związanych gęsto i okrągło. W intensywnie różowym papierze wygląda romantycznie i bujnie – na urodziny, rocznicę albo jako czuła niespodzianka.",
+      "flowers": [
+        "Róże gałązkowe"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Rosé Amour – jasnoróżowe i kremowe róże gałązkowe",
+        "description": "Rosé Amour: bujny bukiet z niezliczonych drobnych kwiatów róż w delikatnym różu i kremie. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Okrągły bukiet z jasnoróżowych i kremowych róż gałązkowych w różowym papierze"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Różowe róże i eustoma",
+      "shortDescription": "Intensywny róż spotyka delikatne pastele – elegancki, romantyczny bukiet.",
+      "description": "Velvet Kiss łączy wyraziste różowe róże z różową i kremowobiałą eustomą (lisianthusem) oraz jasnozielonymi pąkami. Związany w szlachetny różowy papier z kokardą – luksusowy bukiet na urodziny, rocznice i wyjątkowe chwile.",
+      "flowers": [
+        "Róże",
+        "Eustoma"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – różowe róże i eustoma",
+        "description": "Velvet Kiss: intensywny róż spotyka delikatne pastele – elegancki, romantyczny bukiet. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Bukiet z różowych róż i różowo-białej eustomy w ciemnoróżowym papierze z kokardą"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Piwonie, hortensja i gipsówka",
+      "shortDescription": "Różowe piwonie, delikatna hortensja i białe kwiaty – intensywnie i romantycznie.",
+      "description": "Pink Passion łączy różowe piwonie z jasnoróżową hortensją, białymi kwiatami, jasnozielonymi akcentami i różową gipsówką. W jasnoróżowym papierze – radosny prezent na urodziny, rocznicę albo po prostu bez okazji.",
+      "flowers": [
+        "Piwonie",
+        "Hortensje",
+        "Gipsówka"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Pink Passion – piwonie, hortensja i gipsówka",
+        "description": "Pink Passion: różowe piwonie, delikatna hortensja i białe kwiaty – intensywnie i romantycznie. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Bukiet z różowych piwonii, różowej hortensji, białych kwiatów i gipsówki w różowym papierze"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Hortensje i różowe róże gałązkowe",
+      "shortDescription": "Bujne hortensje w odcieniach różu z delikatnymi różami gałązkowymi – duży i romantyczny.",
+      "description": "Pink Romance łączy bujne różowe i intensywnie różowe hortensje z jasnoróżowymi różami gałązkowymi, alstremeriami i drobnymi białymi akcentami. Związany w jasnoróżowy papier z kokardą – duży, romantyczny bukiet na urodziny, rocznicę albo jako miłosne wyznanie.",
+      "flowers": [
+        "Hortensje",
+        "Róże gałązkowe",
+        "Alstremerie"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Pink Romance – hortensje i różowe róże gałązkowe",
+        "description": "Pink Romance: bujne hortensje w odcieniach różu z delikatnymi różami gałązkowymi – duży i romantyczny. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Duży bukiet z różowych i intensywnie różowych hortensji z różowymi różami gałązkowymi w jasnoróżowym papierze"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Morelowe róże, gerbery i margerytki",
+      "shortDescription": "Lekki bukiet w odcieniach moreli, kremu i różu.",
+      "description": "Rosézauber łączy morelowe róże ogrodowe z kremowymi gerberami, białymi margerytkami, różowymi alstremeriami i świeżą zielenią. Łagodne pastele w różowym papierze – stylowy prezent na urodziny albo jako podziękowanie.",
+      "flowers": [
+        "Róże",
+        "Gerbery",
+        "Margerytki",
+        "Alstremerie"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Rosézauber – morelowe róże, gerbery i margerytki",
+        "description": "Rosézauber: lekki bukiet w odcieniach moreli, kremu i różu. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Okrągły bukiet z morelowych róż, kremowych gerber i białych margerytek w różowym papierze"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 kremowobiałych róż z Ekwadoru",
+      "shortDescription": "25 dużych, kremowobiałych róż z Ekwadoru – prosto, szlachetnie i ponadczasowo.",
+      "description": "Ivory Elegance tworzy 25 ekwadorskich róż w delikatnej kremowej bieli, z dużymi kwiatami i długimi łodygami. Związany kokardą – elegancki bukiet na urodziny, rocznicę albo jako stylowa niespodzianka.",
+      "flowers": [
+        "Róże"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 kremowobiałych róż z Ekwadoru",
+        "description": "Ivory Elegance: 25 dużych, kremowobiałych róż z Ekwadoru – prosto, szlachetnie i ponadczasowo. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Bukiet z 25 kremowobiałych róż z kokardą"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Fioletowe i liliowe lewkonie",
+      "shortDescription": "Pachnące lewkonie w fiolecie i liliowym odcieniu – romantycznie i lekko.",
+      "description": "Violette Eleganz to bukiet z bujnych fioletowych i delikatnie liliowych lewkonii z mnóstwem drobnych kwiatów. Związany w jasnoróżowy papier, z fioletowymi i białymi kokardami – prezent na urodziny i wyjątkowe okazje.",
+      "flowers": [
+        "Lewkonie"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – fioletowe i liliowe lewkonie",
+        "description": "Violette Eleganz: pachnące lewkonie w fiolecie i liliowym odcieniu – romantycznie i lekko. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Bukiet z fioletowych i liliowych lewkonii w różowym papierze z fioletowymi kokardami"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Białe kwiaty rumianku",
+      "shortDescription": "Duży, zwiewny bukiet z niezliczonych drobnych kwiatów rumianku.",
+      "description": "Kamillenzauber tworzą delikatne białe kwiaty rumianku ze słonecznie żółtym środkiem – naturalnie, figlarnie i po letniemu. Związany w biały papier z kokardą, idealny dla wszystkich, którzy kochają naturalne kwiaty: na urodziny, jako podziękowanie albo po prostu bez okazji.",
+      "flowers": [
+        "Rumianek"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – białe kwiaty rumianku",
+        "description": "Kamillenzauber: duży, zwiewny bukiet z niezliczonych drobnych kwiatów rumianku. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Duży bukiet z białych kwiatów rumianku w białym papierze z kokardą"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Różowe róże i biała eustoma",
+      "shortDescription": "Różowe róże z Ekwadoru i białe kwiaty – mały, subtelny i romantyczny.",
+      "description": "Rosé Harmonie łączy różowe ekwadorskie róże odmiany Country Blues z białą eustomą (lisianthusem). Związany w biały papier z kokardą – prezent, którym wyrazisz miłość i wdzięczność.",
+      "flowers": [
+        "Róże",
+        "Eustoma"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – różowe róże i biała eustoma",
+        "description": "Rosé Harmonie: różowe róże z Ekwadoru i białe kwiaty – mały, subtelny i romantyczny. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Smukły bukiet z różowych róż i białej eustomy w białym papierze"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Róże gałązkowe, goździki, alstremerie i eukaliptus",
+      "shortDescription": "Romantyczny bukiet w pastelowym różu, bieli i srebrzystej zieleni.",
+      "description": "Blütenpoesie łączy różowe róże gałązkowe, białe goździki, alstremerie i srebrzystozielony eukaliptus. W różowym papierze z subtelną kokardą – stylowy prezent na urodziny, rocznicę albo Dzień Matki.",
+      "flowers": [
+        "Róże gałązkowe",
+        "Goździki",
+        "Alstremerie",
+        "Eukaliptus"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – róże gałązkowe, goździki, alstremerie i eukaliptus",
+        "description": "Blütenpoesie: romantyczny bukiet w pastelowym różu, bieli i srebrzystej zieleni. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Bukiet z różowych róż gałązkowych, białych goździków, alstremerii i eukaliptusa w różowym papierze z kokardą"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Pomarańczowe róże i nawłoć",
+      "shortDescription": "Pomarańczowe róże i złotożółta nawłoć – ciepło, nowocześnie i pełne energii.",
+      "description": "Sonnenglanz łączy intensywnie pomarańczowe róże ze złotożółtą nawłocią (solidago) i świeżymi liśćmi. Związany w ciemnozielony papier z brązową kokardą – prezent na urodziny, jako podziękowanie albo na dobry początek.",
+      "flowers": [
+        "Róże",
+        "Nawłoć (solidago)"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – pomarańczowe róże i nawłoć",
+        "description": "Sonnenglanz: pomarańczowe róże i złotożółta nawłoć – ciepło, nowocześnie i pełne energii. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Bukiet z pomarańczowych róż i żółtej nawłoci w ciemnozielonym papierze z brązową kokardą"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Liliowe kwiaty, limonium i eukaliptus",
+      "shortDescription": "Figlarny bukiet w odcieniach lila, lawendy i bieli.",
+      "description": "Lavendeltraum łączy liliowe i białe kwiaty z ażurowym limonium i świeżym eukaliptusem. Związany w jasny papier z różową kokardą – prezent na urodziny, Dzień Matki albo po prostu bez okazji.",
+      "flowers": [
+        "Eustoma",
+        "Limonium",
+        "Eukaliptus"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – liliowe kwiaty, limonium i eukaliptus",
+        "description": "Lavendeltraum: figlarny bukiet w odcieniach lila, lawendy i bieli. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Bukiet z liliowych i białych kwiatów, limonium i eukaliptusa w jasnym papierze z różową kokardą"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Jasnoróżowe róże i biała eustoma",
+      "shortDescription": "Jasnoróżowe róże z białym lisianthusem – jasno, elegancko i romantycznie.",
+      "description": "Zarte Romantik łączy jasnoróżowe róże z białą eustomą (lisianthusem) w lekki, elegancki bukiet. Związany w jasny papier – na urodziny, rocznicę, ślub albo jako czuła niespodzianka.",
+      "flowers": [
+        "Róże",
+        "Eustoma"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – jasnoróżowe róże i biała eustoma",
+        "description": "Zarte Romantik: jasnoróżowe róże z białym lisianthusem – jasno, elegancko i romantycznie. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Okrągły bukiet z jasnoróżowych róż i białej eustomy w jasnym papierze"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Ciemnoczerwone róże i eukaliptus",
+      "shortDescription": "Ciemnoczerwone róże ze srebrzystym eukaliptusem – klasyczne wyznanie miłości.",
+      "description": "Pure Liebe Eukalyptus łączy aksamitne ciemnoczerwone róże ze srebrzystozielonym eukaliptusem. Związany w bordowy papier z satynową kokardą – na walentynki, rocznicę albo wyznanie miłości.",
+      "flowers": [
+        "Róże",
+        "Eukaliptus"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – ciemnoczerwone róże i eukaliptus",
+        "description": "Pure Liebe Eukalyptus: ciemnoczerwone róże ze srebrzystym eukaliptusem – klasyczne wyznanie miłości. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Bukiet z ciemnoczerwonych róż i eukaliptusa w bordowym papierze z kokardą"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Różowe gerbery, alstremerie i eukaliptus",
+      "shortDescription": "Radosne różowe gerbery z alstremeriami – świeżo i czule.",
+      "description": "Rosa Blütentraum łączy delikatne różowe gerbery z alstremeriami i dekoracyjnym eukaliptusem w różowym opakowaniu. Radosny prezent na urodziny, jako podziękowanie, na Dzień Matki albo jako mała niespodzianka.",
+      "flowers": [
+        "Gerbery",
+        "Alstremerie",
+        "Eukaliptus"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – różowe gerbery, alstremerie i eukaliptus",
+        "description": "Rosa Blütentraum: radosne różowe gerbery z alstremeriami – świeżo i czule. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Bukiet z różowych gerber i alstremerii z eukaliptusem w różowym papierze"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Różowe róże, białe chryzantemy i eukaliptus",
+      "shortDescription": "Różowe róże i białe chryzantemy – delikatnie, jasno i z miłością.",
+      "description": "Rosa Harmonie łączy różowe róże z białymi chryzantemami i zielenią eukaliptusa. Związany w biały papier z różowo-białą kokardą – na urodziny, jako podziękowanie albo na rocznicę.",
+      "flowers": [
+        "Róże",
+        "Chryzantemy",
+        "Eukaliptus"
+      ],
+      "care": [
+        "Codziennie nalewaj do wazonu świeżej wody.",
+        "W razie potrzeby podcinaj łodygi ukośnie.",
+        "Nie stawiaj w pełnym słońcu ani przy kaloryferze."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – różowe róże, białe chryzantemy i eukaliptus",
+        "description": "Rosa Harmonie: różowe róże i białe chryzantemy – delikatnie, jasno i z miłością. Na zamówienie, dostawa w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Jak na zdjęciu"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Bukiet z różowych róż i białych chryzantem z eukaliptusem w białym papierze"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Wieńce adwentowe z dostawą w Wiedniu",
         "description": "Ręcznie wiązane wieńce adwentowe w kilku kolorach i rozmiarach – z dostawą w Wiedniu."
+      }
+    },
+    "auf-bestellung": {
+      "name": "Na zamówienie",
+      "headline": "Wyjątkowe bukiety na zamówienie",
+      "intro": "Te bukiety nasza partnerska kwiaciarnia wiąże specjalnie dla ciebie – kwiaty są do nich zamawiane. Wysyłasz zapytanie, a my zwykle w ciągu 1–2 godzin odzywamy się z informacją o dostępności i linkiem do płatności. Dostawa następuje zazwyczaj 2–3 dni później. Wszystkie bukiety z naszej oferty możesz zamówić od razu.",
+      "seo": {
+        "title": "Wyjątkowe bukiety na zamówienie – kwiaty w Wiedniu",
+        "description": "Wyjątkowe bukiety na zamówienie: dokładnie jak na zdjęciu, wiązane ręcznie i dostarczane w Wiedniu. Wyślij zapytanie i otrzymaj link do płatności."
       }
     }
   },

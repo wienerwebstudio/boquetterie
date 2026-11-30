@@ -143,6 +143,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalPlant: "Nesten. Planter er naturprodukter: Vekst, størrelse og blomstring kan avvike fra bildet. Også ytterpotten kan se annerledes ut, avhengig av hva som er tilgjengelig.",
     naturalFlowers: "Nesten. Blomster er naturprodukter: Avhengig av sesongen kan en sort eller fargenyanse avvike. Partnerfloristen vår passer på at stilen og fargeuttrykket blir bevart.",
   },
+  requestOnly: {
+    badge: "På forespørsel",
+    exact: "Du får akkurat denne buketten – bundet som på bildet, uten valg av størrelse.",
+    howTitle: "Slik fungerer det",
+    step1: "Du sender en uforpliktende forespørsel med ønsket dato og adresse.",
+    step2: "Vi sjekker tilgjengeligheten og svarer som regel innen 1–2 timer.",
+    step3: "Du betaler enkelt via lenken vi sender deg.",
+    step4: "Blomstene bestilles inn spesielt – levering skjer vanligvis 2–3 dager etter forespørselen din.",
+    cta: "Send forespørsel",
+    ctaNote: "Gratis og uforpliktende.",
+    instantTitle: "Heller i dag?",
+    instantText: "Alle buketter i utvalget vårt kan du bestille med en gang – mange kan leveres allerede i dag.",
+    instantCta: "Til utvalget",
+    looksExact: "Ja – akkurat denne buketten bindes til bestillingen din. Bare vasen på bildet er ikke inkludert.",
+  },
+
   pricePending: {
     status: "Pris kommer",
     sizes: "Størrelser",

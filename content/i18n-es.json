@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Corona de Adviento en dorado con velas y lazos dorados, vista lateral",
         "/images/products/sortiment/adventskraenze-10.jpg": "Corona de Adviento en rosa con velas rosas y lazos burdeos, vista lateral"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Girasoles, strelitzias y cardos",
+      "shortDescription": "Un ramo grande y exótico lleno de sol – con strelitzias, girasoles y un verde con carácter.",
+      "description": "Sunshine Safari combina girasoles de un amarillo luminoso con strelitzias naranjas (aves del paraíso), cardos azules, allium, hortensia y una gran hoja que atrae todas las miradas. Sus colores cálidos y sus formas llamativas lo convierten en un ramo con personalidad – para cumpleaños y para quienes disfrutan regalando algo especial.",
+      "flowers": [
+        "Girasoles",
+        "Strelitzias",
+        "Cardos",
+        "Allium",
+        "Hortensias"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – girasoles, strelitzias y cardos",
+        "description": "Sunshine Safari: un ramo grande y exótico lleno de sol – con strelitzias, girasoles y un verde con carácter. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Ramo grande de girasoles, strelitzias naranjas, cardos azules y una gran hoja verde en papel rosa"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Rosas ramificadas en rosa pálido y crema",
+      "shortDescription": "Un ramo exuberante de innumerables rosas pequeñas en rosa pálido y crema.",
+      "description": "Rosé Amour está compuesto por rosas ramificadas en rosa pálido y crema: muchas flores pequeñas y capullos, atados de forma densa y redonda. Envuelto en papel rosa intenso, resulta romántico y exuberante, ideal para un cumpleaños, un aniversario o una sorpresa cariñosa.",
+      "flowers": [
+        "Rosas ramificadas"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Rosé Amour – rosas ramificadas en rosa pálido y crema",
+        "description": "Rosé Amour: un ramo exuberante de innumerables rosas pequeñas en rosa pálido y crema. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Ramo redondo de rosas ramificadas en rosa pálido y crema en papel fucsia"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Rosas fucsia y eustoma",
+      "shortDescription": "Un fucsia intenso se encuentra con delicados tonos pastel – un ramo elegante y romántico.",
+      "description": "Velvet Kiss une expresivas rosas fucsia con eustoma (lisianthus) rosa y blanco crema y capullos verde claro. Atado en un elegante papel rosa con lazo – un ramo lujoso para cumpleaños, aniversarios y momentos especiales.",
+      "flowers": [
+        "Rosas",
+        "Eustoma"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – rosas fucsia y eustoma",
+        "description": "Velvet Kiss: un fucsia intenso se encuentra con delicados tonos pastel – un ramo elegante y romántico. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Ramo de rosas fucsia y eustoma rosa y blanco en papel rosa oscuro con lazo"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Peonías, hortensia y paniculata",
+      "shortDescription": "Peonías fucsia, hortensia delicada y flores blancas – lleno de color y romántico.",
+      "description": "Pink Passion une peonías fucsia con hortensia rosa pálido, flores blancas, toques verde claro y paniculata rosa. Envuelto en papel rosa pálido – un regalo alegre para un cumpleaños, un aniversario o porque sí.",
+      "flowers": [
+        "Peonías",
+        "Hortensias",
+        "Paniculata"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Pink Passion – peonías, hortensia y paniculata",
+        "description": "Pink Passion: peonías fucsia, hortensia delicada y flores blancas – lleno de color y romántico. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Ramo de peonías fucsia, hortensia rosa, flores blancas y paniculata en papel rosa"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Hortensias y rosas ramificadas rosas",
+      "shortDescription": "Exuberantes hortensias en rosa empolvado y fucsia con delicadas rosas ramificadas – grande y romántico.",
+      "description": "Pink Romance une exuberantes hortensias rosas y fucsia con rosas ramificadas en rosa pálido, alstroemerias y pequeños toques blancos. Atado en papel rosa pálido con lazo – un ramo grande y romántico para un cumpleaños, un aniversario o como mensaje de amor.",
+      "flowers": [
+        "Hortensias",
+        "Rosas ramificadas",
+        "Alstroemerias"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Pink Romance – hortensias y rosas ramificadas rosas",
+        "description": "Pink Romance: exuberantes hortensias en rosa empolvado y fucsia con delicadas rosas ramificadas – grande y romántico. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Ramo grande de hortensias rosas y fucsia con rosas ramificadas rosas en papel rosa pálido"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Rosas albaricoque, gerberas y margaritas",
+      "shortDescription": "Un ramo ligero en albaricoque, crema y rosa.",
+      "description": "Rosézauber combina rosas de jardín color albaricoque con gerberas color crema, margaritas blancas, alstroemerias rosas y verde fresco. Suaves tonos pastel en papel rosa – un regalo con estilo para un cumpleaños o para dar las gracias.",
+      "flowers": [
+        "Rosas",
+        "Gerberas",
+        "Margaritas",
+        "Alstroemerias"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Rosézauber – rosas albaricoque, gerberas y margaritas",
+        "description": "Rosézauber: un ramo ligero en albaricoque, crema y rosa. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Ramo redondo de rosas color albaricoque, gerberas color crema y margaritas blancas en papel rosa"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 rosas blanco crema de Ecuador",
+      "shortDescription": "25 grandes rosas ecuatorianas en blanco crema – sencillas, refinadas y atemporales.",
+      "description": "Ivory Elegance está compuesto por 25 rosas de Ecuador en un delicado blanco crema, con flores grandes y tallos largos. Atado con un lazo – un ramo elegante para un cumpleaños, un aniversario o una sorpresa con estilo.",
+      "flowers": [
+        "Rosas"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 rosas blanco crema de Ecuador",
+        "description": "Ivory Elegance: 25 grandes rosas ecuatorianas en blanco crema – sencillas, refinadas y atemporales. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Ramo de 25 rosas blanco crema con lazo"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Alhelíes violetas y lila",
+      "shortDescription": "Alhelíes perfumados en violeta y lila – románticos y ligeros.",
+      "description": "Violette Eleganz es un ramo de exuberantes alhelíes violetas y lila suave, con muchas flores pequeñas. Atado en papel rosa pálido, con lazos violetas y blancos – un regalo para cumpleaños y ocasiones especiales.",
+      "flowers": [
+        "Alhelíes"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – alhelíes violetas y lila",
+        "description": "Violette Eleganz: alhelíes perfumados en violeta y lila – románticos y ligeros. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Ramo de alhelíes violetas y lila en papel rosa con lazos violetas"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Flores blancas de manzanilla",
+      "shortDescription": "Un ramo grande y vaporoso de innumerables flores pequeñas de manzanilla.",
+      "description": "Kamillenzauber está compuesto por delicadas flores blancas de manzanilla con el centro amarillo sol – natural, alegre y veraniego. Atado en papel blanco con lazo, es ideal para quienes aman las flores naturales: para un cumpleaños, para dar las gracias o porque sí.",
+      "flowers": [
+        "Manzanilla"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – flores blancas de manzanilla",
+        "description": "Kamillenzauber: un ramo grande y vaporoso de innumerables flores pequeñas de manzanilla. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Ramo grande de flores blancas de manzanilla en papel blanco con lazo"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Rosas fucsia y eustoma blanco",
+      "shortDescription": "Rosas ecuatorianas fucsia y flores blancas – pequeño, delicado y romántico.",
+      "description": "Rosé Harmonie combina rosas de Ecuador fucsia de la variedad Country Blues con eustoma (lisianthus) blanco. Atado en papel blanco con lazo – un regalo para expresar amor y gratitud.",
+      "flowers": [
+        "Rosas",
+        "Eustoma"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – rosas fucsia y eustoma blanco",
+        "description": "Rosé Harmonie: rosas ecuatorianas fucsia y flores blancas – pequeño, delicado y romántico. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Ramo esbelto de rosas fucsia y eustoma blanco en papel blanco"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Rosas ramificadas, claveles, alstroemerias y eucalipto",
+      "shortDescription": "Un ramo romántico en rosa pastel, blanco y verde plateado.",
+      "description": "Blütenpoesie une rosas ramificadas rosas, claveles blancos, alstroemerias y eucalipto verde plateado. En papel rosa con un fino lazo – un regalo con estilo para un cumpleaños, un aniversario o el Día de la Madre.",
+      "flowers": [
+        "Rosas ramificadas",
+        "Claveles",
+        "Alstroemerias",
+        "Eucalipto"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – rosas ramificadas, claveles, alstroemerias y eucalipto",
+        "description": "Blütenpoesie: un ramo romántico en rosa pastel, blanco y verde plateado. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Ramo de rosas ramificadas rosas, claveles blancos, alstroemerias y eucalipto en papel rosa con lazo"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Rosas naranjas y solidago",
+      "shortDescription": "Rosas naranjas y solidago amarillo dorado – cálido, moderno y lleno de energía.",
+      "description": "Sonnenglanz combina rosas de un naranja luminoso con solidago amarillo dorado y hojas verdes frescas. Atado en papel verde oscuro con lazo marrón – un regalo para un cumpleaños, para dar las gracias o para un buen comienzo.",
+      "flowers": [
+        "Rosas",
+        "Solidago"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – rosas naranjas y solidago",
+        "description": "Sonnenglanz: rosas naranjas y solidago amarillo dorado – cálido, moderno y lleno de energía. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Ramo de rosas naranjas y solidago amarillo en papel verde oscuro con lazo marrón"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Flores lilas, limonium y eucalipto",
+      "shortDescription": "Un ramo desenfadado en lila, lavanda y blanco.",
+      "description": "Lavendeltraum combina flores lilas y blancas con un delicado limonium y eucalipto fresco. Atado en papel claro con lazo rosa – un regalo para un cumpleaños, el Día de la Madre o porque sí.",
+      "flowers": [
+        "Eustoma",
+        "Limonium",
+        "Eucalipto"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – flores lilas, limonium y eucalipto",
+        "description": "Lavendeltraum: un ramo desenfadado en lila, lavanda y blanco. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Ramo de flores lilas y blancas, limonium y eucalipto en papel claro con lazo rosa"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Rosas rosa pálido y eustoma blanco",
+      "shortDescription": "Rosas rosa pálido con lisianthus blanco – luminoso, elegante y romántico.",
+      "description": "Zarte Romantik une rosas rosa pálido con eustoma (lisianthus) blanco en un ramo ligero y elegante. Atado en papel claro – para un cumpleaños, un aniversario, una boda o como sorpresa cariñosa.",
+      "flowers": [
+        "Rosas",
+        "Eustoma"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – rosas rosa pálido y eustoma blanco",
+        "description": "Zarte Romantik: rosas rosa pálido con lisianthus blanco – luminoso, elegante y romántico. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Ramo redondo de rosas rosa pálido y eustoma blanco en papel claro"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Rosas rojo intenso y eucalipto",
+      "shortDescription": "Rosas rojo intenso con eucalipto plateado – la clásica declaración de amor.",
+      "description": "Pure Liebe Eukalyptus combina aterciopeladas rosas rojo intenso con eucalipto verde plateado. Atado en papel burdeos con lazo de satén – para San Valentín, un aniversario o una declaración de amor.",
+      "flowers": [
+        "Rosas",
+        "Eucalipto"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – rosas rojo intenso y eucalipto",
+        "description": "Pure Liebe Eukalyptus: rosas rojo intenso con eucalipto plateado – la clásica declaración de amor. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Ramo de rosas rojo intenso y eucalipto en papel burdeos con lazo"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Gerberas rosas, alstroemerias y eucalipto",
+      "shortDescription": "Alegres gerberas rosas con alstroemerias – fresco y tierno.",
+      "description": "Rosa Blütentraum une delicadas gerberas rosas con alstroemerias y eucalipto decorativo en un envoltorio rosa. Un regalo alegre para un cumpleaños, para dar las gracias, para el Día de la Madre o como pequeña sorpresa.",
+      "flowers": [
+        "Gerberas",
+        "Alstroemerias",
+        "Eucalipto"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – gerberas rosas, alstroemerias y eucalipto",
+        "description": "Rosa Blütentraum: alegres gerberas rosas con alstroemerias – fresco y tierno. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Ramo de gerberas rosas y alstroemerias con eucalipto en papel rosa"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Rosas rosas, crisantemos blancos y eucalipto",
+      "shortDescription": "Rosas rosas y crisantemos blancos – delicado, luminoso y cariñoso.",
+      "description": "Rosa Harmonie combina rosas rosas con crisantemos blancos y hojas de eucalipto. Atado en papel blanco con lazo rosa y blanco – para un cumpleaños, para dar las gracias o para un aniversario.",
+      "flowers": [
+        "Rosas",
+        "Crisantemos",
+        "Eucalipto"
+      ],
+      "care": [
+        "Pon agua fresca en el jarrón cada día.",
+        "Recorta los tallos en diagonal cuando haga falta.",
+        "No coloques las flores a pleno sol ni junto a la calefacción."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – rosas rosas, crisantemos blancos y eucalipto",
+        "description": "Rosa Harmonie: rosas rosas y crisantemos blancos – delicado, luminoso y cariñoso. Por encargo, entrega en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Como en la foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Ramo de rosas rosas y crisantemos blancos con eucalipto en papel blanco"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Coronas de Adviento con entrega en Viena",
         "description": "Coronas de Adviento hechas a mano en varios colores y tamaños, con entrega en Viena."
+      }
+    },
+    "auf-bestellung": {
+      "name": "Por encargo",
+      "headline": "Ramos especiales por encargo",
+      "intro": "Nuestra floristería asociada ata estos ramos especialmente para ti: las flores se encargan expresamente. Tú envías una solicitud y, por lo general, te respondemos en 1–2 horas con la disponibilidad y un enlace de pago. La entrega suele ser 2–3 días después. Todos los ramos de nuestro surtido se pueden pedir al momento.",
+      "seo": {
+        "title": "Ramos especiales por encargo – flores en Viena",
+        "description": "Ramos especiales por encargo: exactamente como en la foto, atados a mano y entregados en Viena. Envía una solicitud y recibe el enlace de pago."
       }
     }
   },

@@ -5,6 +5,9 @@ import { routes } from "@/lib/urls";
 import { CategoryStrip } from "./category-strip";
 import { ShopListing, type RawSearchParams } from "./shop-listing";
 import { getI18n } from "@/i18n/server";
+import Link from "@/components/ui/link";
+import { ArrowRight } from "lucide-react";
+import { REQUEST_ONLY_CATEGORY } from "@/lib/request-only";
 
 /** Page body for /blumen and /blumen/[category]: compact header, collection strip, listing. */
 export async function ShopPage({ category, categories, settings, searchParams }: {
@@ -22,6 +25,13 @@ export async function ShopPage({ category, categories, settings, searchParams }:
         <p className="eyebrow mb-3">{isAll ? m.shop.listing.allBouquets : m.shop.listing.collection}</p>
         <h1 className="display-2 text-balance text-ink animate-fade-up">{category.headline}</h1>
         <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-ink-muted sm:text-base">{category.intro}</p>
+        {category.slug === REQUEST_ONLY_CATEGORY && (
+          <p className="mt-4 rounded-md border border-line bg-ivory-100 px-4 py-3 text-[14px] text-ink" data-testid="request-only-note">
+            <span className="font-semibold">{m.product.requestOnly.instantTitle}</span>{" "}
+            <span className="text-ink-muted">{m.product.requestOnly.instantText}</span>{" "}
+            <Link href={routes.shop} className="inline-flex items-center gap-1 font-semibold text-forest underline-offset-4 hover:underline">{m.product.requestOnly.instantCta} <ArrowRight className="size-3.5" aria-hidden /></Link>
+          </p>
+        )}
       </header>
       <CategoryStrip categories={categories} active={category.slug} className="mt-7 sm:mt-8" />
       <div className="mt-8 border-t border-line pt-8 sm:mt-10 sm:pt-10">

@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Couronne de l’Avent dorée avec des bougies et des rubans dorés, de côté",
         "/images/products/sortiment/adventskraenze-10.jpg": "Couronne de l’Avent rose avec des bougies roses et des rubans bordeaux, de côté"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Tournesols, strelitzias & chardons",
+      "shortDescription": "Un grand bouquet exotique plein de soleil – avec strelitzias, tournesols et un feuillage graphique.",
+      "description": "Sunshine Safari associe des tournesols d’un jaune éclatant à des strelitzias orange (oiseaux de paradis), des chardons bleus, de l’allium, de l’hortensia et une grande feuille qui attire le regard. Couleurs chaudes et formes étonnantes en font un bouquet de caractère – pour les anniversaires et pour tous ceux qui aiment offrir quelque chose de particulier.",
+      "flowers": [
+        "Tournesols",
+        "Strelitzias",
+        "Chardons",
+        "Allium",
+        "Hortensias"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – tournesols, strelitzias & chardons",
+        "description": "Sunshine Safari : un grand bouquet exotique plein de soleil – avec strelitzias, tournesols et un feuillage graphique. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Grand bouquet de tournesols, de strelitzias orange, de chardons bleus et d’une grande feuille verte dans du papier rose"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Roses branchues rose tendre & crème",
+      "shortDescription": "Un bouquet généreux d’innombrables petites roses rose tendre et crème.",
+      "description": "Rosé Amour se compose de roses branchues rose tendre et crème – de nombreuses petites fleurs et boutons, liés en un bouquet dense et rond. Emballé dans un papier rose vif, il est romantique et généreux, idéal pour un anniversaire de naissance ou de couple, ou pour une tendre surprise.",
+      "flowers": [
+        "Roses branchues"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Rosé Amour – roses branchues rose tendre & crème",
+        "description": "Rosé Amour : un bouquet généreux d’innombrables petites roses rose tendre et crème. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Bouquet rond de roses branchues rose tendre et crème dans du papier rose vif"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Roses fuchsia & eustoma",
+      "shortDescription": "Un fuchsia intense rencontre de doux tons pastel – un bouquet élégant et romantique.",
+      "description": "Velvet Kiss associe des roses fuchsia pleines de caractère à de l’eustoma (lisianthus) rose et blanc crème ainsi qu’à des boutons vert clair. Lié dans un élégant papier rose avec un ruban – un bouquet luxueux pour les anniversaires de naissance ou de couple et les moments particuliers.",
+      "flowers": [
+        "Roses",
+        "Eustoma"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – roses fuchsia & eustoma",
+        "description": "Velvet Kiss : un fuchsia intense rencontre de doux tons pastel – un bouquet élégant et romantique. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Bouquet de roses fuchsia et d’eustoma rose et blanc dans du papier rose foncé avec un ruban"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Pivoines, hortensia & gypsophile",
+      "shortDescription": "Pivoines fuchsia, hortensia délicat et fleurs blanches – haut en couleur et romantique.",
+      "description": "Pink Passion associe des pivoines fuchsia à de l’hortensia rose tendre, des fleurs blanches, des touches vert clair et du gypsophile rose. Emballé dans un papier rose tendre – un cadeau joyeux pour un anniversaire de naissance ou de couple, ou simplement comme ça.",
+      "flowers": [
+        "Pivoines",
+        "Hortensias",
+        "Gypsophile"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Pink Passion – pivoines, hortensia & gypsophile",
+        "description": "Pink Passion : pivoines fuchsia, hortensia délicat et fleurs blanches – haut en couleur et romantique. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Bouquet de pivoines fuchsia, d’hortensia rose, de fleurs blanches et de gypsophile dans du papier rose"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Hortensias & roses branchues roses",
+      "shortDescription": "Des hortensias généreux en rose poudré et fuchsia avec de délicates roses branchues – grand et romantique.",
+      "description": "Pink Romance associe de généreux hortensias roses et fuchsia à des roses branchues rose tendre, des alstroemerias et de petites touches blanches. Lié dans un papier rose tendre avec un ruban – un grand bouquet romantique pour un anniversaire de naissance ou de couple, ou comme message d’amour.",
+      "flowers": [
+        "Hortensias",
+        "Roses branchues",
+        "Alstroemerias"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Pink Romance – hortensias & roses branchues roses",
+        "description": "Pink Romance : des hortensias généreux en rose poudré et fuchsia avec de délicates roses branchues – grand et romantique. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Grand bouquet d’hortensias roses et fuchsia avec des roses branchues roses dans du papier rose tendre"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Roses abricot, gerberas & marguerites",
+      "shortDescription": "Un bouquet léger en abricot, crème et rose.",
+      "description": "Rosézauber associe des roses de jardin abricot à des gerberas crème, des marguerites blanches, des alstroemerias roses et un feuillage frais. De doux tons pastel dans du papier rose – un cadeau élégant pour un anniversaire ou pour dire merci.",
+      "flowers": [
+        "Roses",
+        "Gerberas",
+        "Marguerites",
+        "Alstroemerias"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Rosézauber – roses abricot, gerberas & marguerites",
+        "description": "Rosézauber : un bouquet léger en abricot, crème et rose. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Bouquet rond de roses abricot, de gerberas crème et de marguerites blanches dans du papier rose"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 roses blanc crème d’Équateur",
+      "shortDescription": "25 grandes roses d’Équateur blanc crème – sobres, raffinées et intemporelles.",
+      "description": "Ivory Elegance se compose de 25 roses d’Équateur d’un blanc crème délicat, aux grandes fleurs et aux longues tiges. Lié avec un ruban – un bouquet élégant pour un anniversaire de naissance ou de couple, ou pour une surprise pleine de style.",
+      "flowers": [
+        "Roses"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 roses blanc crème d’Équateur",
+        "description": "Ivory Elegance : 25 grandes roses d’Équateur blanc crème – sobres, raffinées et intemporelles. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Bouquet de 25 roses blanc crème avec un ruban"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Giroflées violettes & lilas",
+      "shortDescription": "Des giroflées parfumées en violet et lilas – romantiques et légères.",
+      "description": "Violette Eleganz est un bouquet de généreuses giroflées violettes et lilas tendre aux nombreuses petites fleurs. Lié dans un papier rose tendre, avec des rubans violets et blancs – un cadeau pour les anniversaires et les occasions particulières.",
+      "flowers": [
+        "Giroflées"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – giroflées violettes & lilas",
+        "description": "Violette Eleganz : des giroflées parfumées en violet et lilas – romantiques et légères. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Bouquet de giroflées violettes et lilas dans du papier rose avec des rubans violets"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Fleurs de camomille blanches",
+      "shortDescription": "Un grand bouquet aérien d’innombrables petites fleurs de camomille.",
+      "description": "Kamillenzauber se compose de délicates fleurs de camomille blanches au cœur jaune soleil – naturel, espiègle et estival. Lié dans du papier blanc avec un ruban, il est idéal pour tous ceux qui aiment les fleurs naturelles : pour un anniversaire, pour dire merci ou simplement comme ça.",
+      "flowers": [
+        "Camomille"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – fleurs de camomille blanches",
+        "description": "Kamillenzauber : un grand bouquet aérien d’innombrables petites fleurs de camomille. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Grand bouquet de fleurs de camomille blanches dans du papier blanc avec un ruban"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Roses fuchsia & eustoma blanc",
+      "shortDescription": "Des roses d’Équateur fuchsia et des fleurs blanches – petit, délicat et romantique.",
+      "description": "Rosé Harmonie associe des roses d’Équateur fuchsia de la variété Country Blues à de l’eustoma (lisianthus) blanc. Lié dans du papier blanc avec un ruban – un cadeau pour exprimer son amour et sa gratitude.",
+      "flowers": [
+        "Roses",
+        "Eustoma"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – roses fuchsia & eustoma blanc",
+        "description": "Rosé Harmonie : des roses d’Équateur fuchsia et des fleurs blanches – petit, délicat et romantique. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Bouquet élancé de roses fuchsia et d’eustoma blanc dans du papier blanc"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Roses branchues, œillets, alstroemerias & eucalyptus",
+      "shortDescription": "Un bouquet romantique en rose pastel, blanc et vert argenté.",
+      "description": "Blütenpoesie associe des roses branchues roses, des œillets blancs, des alstroemerias et de l’eucalyptus vert argenté. Dans du papier rose avec un ruban délicat – un cadeau élégant pour un anniversaire de naissance ou de couple, ou pour la fête des Mères.",
+      "flowers": [
+        "Roses branchues",
+        "Œillets",
+        "Alstroemerias",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – roses branchues, œillets, alstroemerias & eucalyptus",
+        "description": "Blütenpoesie : un bouquet romantique en rose pastel, blanc et vert argenté. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Bouquet de roses branchues roses, d’œillets blancs, d’alstroemerias et d’eucalyptus dans du papier rose avec un ruban"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Roses orange & solidago",
+      "shortDescription": "Des roses orange et du solidago jaune d’or – chaleureux, moderne et plein d’énergie.",
+      "description": "Sonnenglanz associe des roses d’un orange éclatant à du solidago jaune d’or et à un feuillage frais. Lié dans du papier vert foncé avec un ruban marron – un cadeau pour un anniversaire, pour dire merci ou pour un bon départ.",
+      "flowers": [
+        "Roses",
+        "Solidago"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – roses orange & solidago",
+        "description": "Sonnenglanz : des roses orange et du solidago jaune d’or – chaleureux, moderne et plein d’énergie. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Bouquet de roses orange et de solidago jaune dans du papier vert foncé avec un ruban marron"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Fleurs violettes, limonium & eucalyptus",
+      "shortDescription": "Un bouquet espiègle en violet, lavande et blanc.",
+      "description": "Lavendeltraum associe des fleurs violettes et blanches à un limonium tout en finesse et à de l’eucalyptus frais. Lié dans un papier clair avec un ruban rose – un cadeau pour un anniversaire, la fête des Mères ou simplement comme ça.",
+      "flowers": [
+        "Eustoma",
+        "Limonium",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – fleurs violettes, limonium & eucalyptus",
+        "description": "Lavendeltraum : un bouquet espiègle en violet, lavande et blanc. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Bouquet de fleurs violettes et blanches, de limonium et d’eucalyptus dans du papier clair avec un ruban rose"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Roses rose tendre & eustoma blanc",
+      "shortDescription": "Des roses rose tendre avec du lisianthus blanc – lumineux, élégant et romantique.",
+      "description": "Zarte Romantik associe des roses rose tendre à de l’eustoma (lisianthus) blanc en un bouquet léger et élégant. Lié dans un papier clair – pour un anniversaire de naissance ou de couple, un mariage ou une tendre surprise.",
+      "flowers": [
+        "Roses",
+        "Eustoma"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – roses rose tendre & eustoma blanc",
+        "description": "Zarte Romantik : des roses rose tendre avec du lisianthus blanc – lumineux, élégant et romantique. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Bouquet rond de roses rose tendre et d’eustoma blanc dans du papier clair"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Roses rouge profond & eucalyptus",
+      "shortDescription": "Des roses rouge profond avec de l’eucalyptus argenté – la déclaration d’amour classique.",
+      "description": "Pure Liebe Eukalyptus associe des roses veloutées rouge profond à de l’eucalyptus vert argenté. Lié dans du papier bordeaux avec un ruban de satin – pour la Saint-Valentin, un anniversaire de couple ou une déclaration d’amour.",
+      "flowers": [
+        "Roses",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – roses rouge profond & eucalyptus",
+        "description": "Pure Liebe Eukalyptus : des roses rouge profond avec de l’eucalyptus argenté – la déclaration d’amour classique. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Bouquet de roses rouge profond et d’eucalyptus dans du papier bordeaux avec un ruban"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Gerberas roses, alstroemerias & eucalyptus",
+      "shortDescription": "De joyeux gerberas roses avec des alstroemerias – frais et tendre.",
+      "description": "Rosa Blütentraum associe de délicats gerberas roses à des alstroemerias et à de l’eucalyptus décoratif dans un emballage rose. Un cadeau joyeux pour un anniversaire, pour dire merci, pour la fête des Mères ou comme petite surprise.",
+      "flowers": [
+        "Gerberas",
+        "Alstroemerias",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – gerberas roses, alstroemerias & eucalyptus",
+        "description": "Rosa Blütentraum : de joyeux gerberas roses avec des alstroemerias – frais et tendre. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Bouquet de gerberas roses et d’alstroemerias avec de l’eucalyptus dans du papier rose"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Roses roses, chrysanthèmes blancs & eucalyptus",
+      "shortDescription": "Des roses roses et des chrysanthèmes blancs – délicat, lumineux et tendre.",
+      "description": "Rosa Harmonie associe des roses roses à des chrysanthèmes blancs et à du feuillage d’eucalyptus. Lié dans du papier blanc avec un ruban rose et blanc – pour un anniversaire, pour dire merci ou pour un anniversaire de couple.",
+      "flowers": [
+        "Roses",
+        "Chrysanthèmes",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Mettre chaque jour de l’eau fraîche dans le vase.",
+        "Recouper les tiges en biais si nécessaire.",
+        "Ne pas placer en plein soleil ni à côté du chauffage."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – roses roses, chrysanthèmes blancs & eucalyptus",
+        "description": "Rosa Harmonie : des roses roses et des chrysanthèmes blancs – délicat, lumineux et tendre. Sur commande, livraison à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Comme sur la photo"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Bouquet de roses roses et de chrysanthèmes blancs avec de l’eucalyptus dans du papier blanc"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Livraison de couronnes de l’Avent à Vienne",
         "description": "Couronnes de l’Avent faites main, en plusieurs couleurs et tailles – livrées à Vienne (Autriche)."
+      }
+    },
+    "auf-bestellung": {
+      "name": "Sur commande",
+      "headline": "Bouquets d’exception sur commande",
+      "intro": "Ces bouquets sont composés spécialement pour vous par notre fleuriste partenaire – les fleurs sont commandées à cet effet. Vous envoyez une demande, et nous vous répondons en général sous 1–2 heures avec la disponibilité et un lien de paiement. La livraison a lieu le plus souvent 2–3 jours plus tard. Tous les bouquets de notre sélection peuvent être commandés immédiatement.",
+      "seo": {
+        "title": "Bouquets d’exception sur commande – fleurs à Vienne",
+        "description": "Bouquets d’exception sur commande : exactement comme sur la photo, composés à la main et livrés à Vienne. Envoyez une demande, recevez un lien de paiement."
       }
     }
   },

@@ -125,6 +125,15 @@
         "title": "Dostava adventnih vencev na Dunaju",
         "description": "Ročno vezani adventni venci v več barvah in velikostih – z dostavo na Dunaju."
       }
+    },
+    "auf-bestellung": {
+      "name": "Po naročilu",
+      "headline": "Posebni šopki po naročilu",
+      "intro": "Te šopke nalašč za vas poveže naša partnerska cvetličarna – cvetje zanje naročimo posebej. Pošljete nam povpraševanje, mi pa se vam praviloma v 1–2 urah oglasimo z informacijo o razpoložljivosti in povezavo za plačilo. Dostava je običajno 2–3 dni pozneje. Vse šopke iz naše ponudbe lahko naročite takoj.",
+      "seo": {
+        "title": "Posebni šopki po naročilu – rože na Dunaju",
+        "description": "Posebni šopki po naročilu: natanko kot na sliki, ročno vezani in dostavljeni na Dunaju. Pošljite povpraševanje in prejmite povezavo za plačilo."
+      }
     }
   },
   "occasions": {
@@ -2457,6 +2466,473 @@
         "/images/products/sortiment/adventskraenze-8.jpg": "Adventni venec s štirimi temno sivimi svečami, krem pentljami in rdečimi kroglicami",
         "/images/products/sortiment/adventskraenze-9.jpg": "Adventni venec v zlati z zlatimi svečami in pentljami, s strani",
         "/images/products/sortiment/adventskraenze-10.jpg": "Adventni venec v roza z roza svečami in bordo pentljami, s strani"
+      }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Sončnice, strelicije in osati",
+      "shortDescription": "Velik, eksotičen šopek, poln sonca – s strelicijami, sončnicami in izrazitim zelenjem.",
+      "description": "Sunshine Safari združuje živo rumene sončnice z oranžnimi strelicijami (rajskimi pticami), modrimi osati, okrasnim česnom, hortenzijo in velikim listom, ki pritegne pogled. Tople barve in zanimive oblike ga naredijo za pravo izjavo – za rojstne dneve in vse, ki radi podarijo nekaj posebnega.",
+      "flowers": [
+        "Sončnice",
+        "Strelicije",
+        "Osati",
+        "Okrasni česen",
+        "Hortenzije"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – sončnice, strelicije in osati",
+        "description": "Sunshine Safari: velik, eksotičen šopek, poln sonca – s strelicijami, sončnicami in izrazitim zelenjem. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Velik šopek s sončnicami, oranžnimi strelicijami, modrimi osati in velikim zelenim listom v roza papirju"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Nežno roza in kremne grmičaste vrtnice",
+      "shortDescription": "Bujen šopek iz neštetih drobnih cvetov vrtnic v nežno roza in kremni barvi.",
+      "description": "Rosé Amour sestavljajo nežno roza in kremne grmičaste vrtnice – veliko drobnih cvetov in popkov, gosto in okroglo vezanih. Zavit v živo roza papir deluje romantično in bujno ter je primeren za rojstni dan, obletnico ali ljubeče presenečenje.",
+      "flowers": [
+        "Grmičaste vrtnice"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Rosé Amour – nežno roza in kremne grmičaste vrtnice",
+        "description": "Rosé Amour: bujen šopek iz neštetih drobnih cvetov vrtnic v nežno roza in kremni barvi. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Okrogel šopek nežno roza in kremnih grmičastih vrtnic v živo roza papirju"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Živo roza vrtnice in eustoma",
+      "shortDescription": "Močna živo roza se sreča z nežnimi pastelnimi toni – eleganten, romantičen šopek.",
+      "description": "Velvet Kiss združuje izrazite živo roza vrtnice z roza in kremno belo eustomo (lizijantusom) ter svetlo zelenimi popki. Vezan v eleganten roza papir s pentljo – razkošen šopek za rojstne dneve, obletnice in posebne trenutke.",
+      "flowers": [
+        "Vrtnice",
+        "Eustoma"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – živo roza vrtnice in eustoma",
+        "description": "Velvet Kiss: močna živo roza se sreča z nežnimi pastelnimi toni – eleganten, romantičen šopek. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Šopek živo roza vrtnic in roza-bele eustome v temno roza papirju s pentljo"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Potonike, hortenzija in gipsofila",
+      "shortDescription": "Živo roza potonike, nežna hortenzija in beli cvetovi – barvit in romantičen.",
+      "description": "Pink Passion združuje živo roza potonike z nežno roza hortenzijo, belimi cvetovi, svetlo zelenimi poudarki in roza gipsofilo. Zavit v nežno roza papir – vesel dar za rojstni dan, obletnico ali kar tako.",
+      "flowers": [
+        "Potonike",
+        "Hortenzije",
+        "Gipsofila"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Pink Passion – potonike, hortenzija in gipsofila",
+        "description": "Pink Passion: živo roza potonike, nežna hortenzija in beli cvetovi – barvit in romantičen. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Šopek živo roza potonik, roza hortenzije, belih cvetov in gipsofile v roza papirju"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Hortenzije in roza grmičaste vrtnice",
+      "shortDescription": "Bujne hortenzije v rosé in živo roza z nežnimi grmičastimi vrtnicami – velik in romantičen.",
+      "description": "Pink Romance združuje bujne roza in živo roza hortenzije z nežno roza grmičastimi vrtnicami, alstremerijami in drobnimi belimi poudarki. Vezan v nežno roza papir s pentljo – velik, romantičen šopek za rojstni dan, obletnico ali kot ljubezensko sporočilo.",
+      "flowers": [
+        "Hortenzije",
+        "Grmičaste vrtnice",
+        "Alstremerije"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Pink Romance – hortenzije in roza grmičaste vrtnice",
+        "description": "Pink Romance: bujne hortenzije v rosé in živo roza z nežnimi grmičastimi vrtnicami – velik in romantičen. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Velik šopek roza in živo roza hortenzij z roza grmičastimi vrtnicami v nežno roza papirju"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Marelične vrtnice, gerbere in ivanjščice",
+      "shortDescription": "Lahkoten šopek v marelični, kremni in roza barvi.",
+      "description": "Rosézauber združuje marelične vrtne vrtnice s kremnimi gerberami, belimi ivanjščicami, roza alstremerijami in svežim zelenjem. Nežni pastelni toni v roza papirju – eleganten dar za rojstni dan ali kot zahvala.",
+      "flowers": [
+        "Vrtnice",
+        "Gerbere",
+        "Ivanjščice",
+        "Alstremerije"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Rosézauber – marelične vrtnice, gerbere in ivanjščice",
+        "description": "Rosézauber: lahkoten šopek v marelični, kremni in roza barvi. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Okrogel šopek mareličnih vrtnic, kremnih gerber in belih ivanjščic v roza papirju"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 kremno belih vrtnic iz Ekvadorja",
+      "shortDescription": "25 velikih, kremno belih vrtnic iz Ekvadorja – preprost, žlahten in brezčasen.",
+      "description": "Ivory Elegance sestavlja 25 ekvadorskih vrtnic v nežni kremno beli barvi z velikimi cvetovi in dolgimi stebli. Vezan s pentljo – eleganten šopek za rojstni dan, obletnico ali kot prefinjeno presenečenje.",
+      "flowers": [
+        "Vrtnice"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 kremno belih vrtnic iz Ekvadorja",
+        "description": "Ivory Elegance: 25 velikih, kremno belih vrtnic iz Ekvadorja – preprost, žlahten in brezčasen. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Šopek 25 kremno belih vrtnic s pentljo"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Vijolični in lila levkoji",
+      "shortDescription": "Dišeči levkoji v vijolični in lila barvi – romantičen in lahkoten.",
+      "description": "Violette Eleganz je šopek bujnih vijoličnih in nežno lila levkojev z veliko drobnimi cvetovi. Vezan v nežno roza papir z vijoličnimi in belimi pentljami – dar za rojstne dneve in posebne priložnosti.",
+      "flowers": [
+        "Levkoji"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – vijolični in lila levkoji",
+        "description": "Violette Eleganz: dišeči levkoji v vijolični in lila barvi – romantičen in lahkoten. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Šopek vijoličnih in lila levkojev v roza papirju z vijoličnimi pentljami"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Beli cvetovi kamilice",
+      "shortDescription": "Velik, zračen šopek iz neštetih drobnih cvetov kamilice.",
+      "description": "Kamillenzauber sestavljajo nežni beli cvetovi kamilice s sončno rumeno sredico – naraven, igriv in poleten. Vezan v bel papir s pentljo, idealen za vse, ki imajo radi naravno cvetje: za rojstni dan, kot zahvala ali kar tako.",
+      "flowers": [
+        "Kamilica"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – beli cvetovi kamilice",
+        "description": "Kamillenzauber: velik, zračen šopek iz neštetih drobnih cvetov kamilice. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Velik šopek belih cvetov kamilice v belem papirju s pentljo"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Živo roza vrtnice in bela eustoma",
+      "shortDescription": "Živo roza vrtnice iz Ekvadorja in beli cvetovi – majhen, prefinjen in romantičen.",
+      "description": "Rosé Harmonie združuje živo roza ekvadorske vrtnice sorte Country Blues z belo eustomo (lizijantusom). Vezan v bel papir s pentljo – dar, s katerim izrazite ljubezen in hvaležnost.",
+      "flowers": [
+        "Vrtnice",
+        "Eustoma"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – živo roza vrtnice in bela eustoma",
+        "description": "Rosé Harmonie: živo roza vrtnice iz Ekvadorja in beli cvetovi – majhen, prefinjen in romantičen. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Vitek šopek živo roza vrtnic in bele eustome v belem papirju"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Grmičaste vrtnice, nageljni, alstremerije in evkalipt",
+      "shortDescription": "Romantičen šopek v pastelno roza, beli in srebrno zeleni barvi.",
+      "description": "Blütenpoesie združuje roza grmičaste vrtnice, bele nageljne, alstremerije in srebrno zeleni evkalipt. V roza papirju z nežno pentljo – eleganten dar za rojstni dan, obletnico ali materinski dan.",
+      "flowers": [
+        "Grmičaste vrtnice",
+        "Nageljni",
+        "Alstremerije",
+        "Evkalipt"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – grmičaste vrtnice, nageljni, alstremerije in evkalipt",
+        "description": "Blütenpoesie: romantičen šopek v pastelno roza, beli in srebrno zeleni barvi. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Šopek roza grmičastih vrtnic, belih nageljnov, alstremerij in evkalipta v roza papirju s pentljo"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Oranžne vrtnice in zlata rozga",
+      "shortDescription": "Oranžne vrtnice in zlato rumena zlata rozga – topel, sodoben in poln energije.",
+      "description": "Sonnenglanz združuje živo oranžne vrtnice z zlato rumeno zlato rozgo in svežim listnim zelenjem. Vezan v temno zelen papir z rjavo pentljo – dar za rojstni dan, kot zahvala ali za dober začetek.",
+      "flowers": [
+        "Vrtnice",
+        "Zlata rozga"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – oranžne vrtnice in zlata rozga",
+        "description": "Sonnenglanz: oranžne vrtnice in zlato rumena zlata rozga – topel, sodoben in poln energije. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Šopek oranžnih vrtnic in rumene zlate rozge v temno zelenem papirju z rjavo pentljo"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Lila cvetovi, limonij in evkalipt",
+      "shortDescription": "Igriv šopek v lila, sivkini in beli barvi.",
+      "description": "Lavendeltraum združuje lila in bele cvetove s filigranskim limonijem in svežim evkaliptom. Vezan v svetel papir z roza pentljo – dar za rojstni dan, materinski dan ali kar tako.",
+      "flowers": [
+        "Eustoma",
+        "Limonij",
+        "Evkalipt"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – lila cvetovi, limonij in evkalipt",
+        "description": "Lavendeltraum: igriv šopek v lila, sivkini in beli barvi. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Šopek lila in belih cvetov, limonija in evkalipta v svetlem papirju z roza pentljo"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Nežno roza vrtnice in bela eustoma",
+      "shortDescription": "Nežno roza vrtnice z belim lizijantusom – svetel, eleganten in romantičen.",
+      "description": "Zarte Romantik združuje nežno roza vrtnice z belo eustomo (lizijantusom) v lahkoten, eleganten šopek. Vezan v svetel papir – za rojstni dan, obletnico, poroko ali kot ljubeče presenečenje.",
+      "flowers": [
+        "Vrtnice",
+        "Eustoma"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – nežno roza vrtnice in bela eustoma",
+        "description": "Zarte Romantik: nežno roza vrtnice z belim lizijantusom – svetel, eleganten in romantičen. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Okrogel šopek nežno roza vrtnic in bele eustome v svetlem papirju"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Temno rdeče vrtnice in evkalipt",
+      "shortDescription": "Temno rdeče vrtnice s srebrnkastim evkaliptom – klasični dokaz ljubezni.",
+      "description": "Pure Liebe Eukalyptus združuje žametne temno rdeče vrtnice s srebrno zelenim evkaliptom. Vezan v bordo rdeč papir s satenasto pentljo – za valentinovo, obletnico ali ljubezensko izpoved.",
+      "flowers": [
+        "Vrtnice",
+        "Evkalipt"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – temno rdeče vrtnice in evkalipt",
+        "description": "Pure Liebe Eukalyptus: temno rdeče vrtnice s srebrnkastim evkaliptom – klasični dokaz ljubezni. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Šopek temno rdečih vrtnic in evkalipta v bordo rdečem papirju s pentljo"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Roza gerbere, alstremerije in evkalipt",
+      "shortDescription": "Vesele roza gerbere z alstremerijami – svež in nežen.",
+      "description": "Rosa Blütentraum združuje nežne roza gerbere z alstremerijami in dekorativnim evkaliptom v roza ovoju. Vesel dar za rojstni dan, kot zahvala, za materinski dan ali kot majhno presenečenje.",
+      "flowers": [
+        "Gerbere",
+        "Alstremerije",
+        "Evkalipt"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – roza gerbere, alstremerije in evkalipt",
+        "description": "Rosa Blütentraum: vesele roza gerbere z alstremerijami – svež in nežen. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Šopek roza gerber in alstremerij z evkaliptom v roza papirju"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Roza vrtnice, bele krizanteme in evkalipt",
+      "shortDescription": "Roza vrtnice in bele krizanteme – nežen, svetel in ljubeč.",
+      "description": "Rosa Harmonie združuje roza vrtnice z belimi krizantemami in zelenjem evkalipta. Vezan v bel papir z roza-belo pentljo – za rojstni dan, kot zahvala ali za obletnico.",
+      "flowers": [
+        "Vrtnice",
+        "Krizanteme",
+        "Evkalipt"
+      ],
+      "care": [
+        "Vsak dan v vazo nalijte svežo vodo.",
+        "Stebla po potrebi poševno prirežite.",
+        "Ne postavljajte na močno sonce ali ob radiator."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – roza vrtnice, bele krizanteme in evkalipt",
+        "description": "Rosa Harmonie: roza vrtnice in bele krizanteme – nežen, svetel in ljubeč. Po naročilu, dostava na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kot na sliki"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Šopek roza vrtnic in belih krizantem z evkaliptom v belem papirju"
       }
     }
   },

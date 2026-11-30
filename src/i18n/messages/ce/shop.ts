@@ -90,6 +90,7 @@ const shop: NonNullable<PartialMessages["shop"]> = {
     priceFrom: "лаххара мах",
     sameDay: "Тахана дӀакхачадо",
     nextDay: "Кхана дӀакхачадо",
+    requestOnly: "Дехарца",
     addFavorite: "{name} дукхаезаршка тоха",
     removeFavorite: "{name} дукхаезарш юкъара дӀаяккха",
   },

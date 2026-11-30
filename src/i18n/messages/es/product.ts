@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Casi. Las flores son productos naturales: según la temporada, puede variar alguna variedad o matiz de color. Nuestra floristería asociada se asegura de mantener el estilo y la gama de colores.",
   },
 
+  requestOnly: {
+    badge: "Bajo petición",
+    exact: "Recibes exactamente este ramo – atado como en la foto, sin elegir tamaño.",
+    howTitle: "Así funciona",
+    step1: "Envías una solicitud sin compromiso con la fecha que prefieras y la dirección.",
+    step2: "Comprobamos la disponibilidad y, por lo general, te respondemos en 1–2 horas.",
+    step3: "Pagas cómodamente con el enlace que te enviamos.",
+    step4: "Las flores se encargan expresamente – la entrega suele ser 2–3 días después de tu solicitud.",
+    cta: "Enviar solicitud",
+    ctaNote: "Gratis y sin compromiso.",
+    instantTitle: "¿Mejor hoy?",
+    instantText: "Todos los ramos de nuestro surtido los puedes pedir al momento – muchos se pueden entregar hoy mismo.",
+    instantCta: "Ver el surtido",
+    looksExact: "Sí – se prepara exactamente este ramo para tu pedido. Solo el jarrón de la foto no está incluido.",
+  },
+
   pricePending: {
     status: "Precio próximamente",
     sizes: "Tamaños",

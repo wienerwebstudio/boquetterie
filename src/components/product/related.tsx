@@ -6,7 +6,8 @@ import { getI18n } from "@/i18n/server";
 
 /** Same category first, then shared occasions, then bestsellers – never the product itself. */
 export function pickRelated(all: Product[], product: Product, limit = 4) {
-  const others = all.filter((p) => p.active && p.slug !== product.slug);
+  // "Auf Bestellung" never as a suggestion – the PDP of such a bouquet shows what can be ordered right away.
+  const others = all.filter((p) => p.active && !p.requestOnly && p.slug !== product.slug);
   const score = (p: Product) =>
     (p.category === product.category ? 4 : 0) +
     p.occasions.filter((o) => product.occasions.includes(o)).length * 2 +

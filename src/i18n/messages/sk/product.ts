@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Takmer. Kvety sú prírodné produkty: podľa sezóny sa môže niektorý druh alebo farebný odtieň líšiť. Naše partnerské kvetinárstvo dbá na to, aby sa zachoval štýl aj farebný svet.",
   },
 
+  requestOnly: {
+    badge: "Na dopyt",
+    exact: "Dostanete presne túto kyticu – viazanú ako na fotografii, bez výberu veľkosti.",
+    howTitle: "Ako to funguje",
+    step1: "Pošlete nezáväzný dopyt so želaným termínom a adresou.",
+    step2: "Overíme dostupnosť a zvyčajne sa ozveme do 1–2 hodín.",
+    step3: "Pohodlne zaplatíte cez odkaz, ktorý vám pošleme.",
+    step4: "Kvety sa objednávajú špeciálne – doručenie je väčšinou 2–3 dni po vašom dopyte.",
+    cta: "Odoslať dopyt",
+    ctaNote: "Bezplatne a nezáväzne.",
+    instantTitle: "Radšej dnes?",
+    instantText: "Všetky kytice z nášho sortimentu si môžete objednať hneď – mnohé sa dajú doručiť ešte dnes.",
+    instantCta: "K sortimentu",
+    looksExact: "Áno – presne táto kytica sa uviaže pre vašu objednávku. Len váza z fotografie nie je súčasťou.",
+  },
+
   pricePending: {
     status: "Cena bude doplnená",
     sizes: "Veľkosti",

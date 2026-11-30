@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Kultainen adventtikranssi kultaisin kynttilöin ja rusetein sivulta kuvattuna",
         "/images/products/sortiment/adventskraenze-10.jpg": "Vaaleanpunainen adventtikranssi vaaleanpunaisin kynttilöin ja viininpunaisin rusetein sivulta kuvattuna"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Auringonkukkia, paratiisilintukukkia ja ohdakkeita",
+      "shortDescription": "Suuri, eksoottinen kimppu täynnä aurinkoa – paratiisilintukukkia, auringonkukkia ja näyttävää vihreää.",
+      "description": "Sunshine Safari yhdistää hehkuvan keltaiset auringonkukat oransseihin paratiisilintukukkiin (strelitsioihin), sinisiin ohdakkeisiin, koristelaukkaan, hortensiaan ja suureen lehteen, joka vangitsee katseen. Lämpimät värit ja kiinnostavat muodot tekevät siitä todellisen huomion kiinnittäjän – syntymäpäiville ja kaikille, jotka haluavat antaa jotain erityistä.",
+      "flowers": [
+        "Auringonkukat",
+        "Paratiisilintukukat",
+        "Ohdakkeet",
+        "Koristelaukat",
+        "Hortensiat"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – auringonkukkia, paratiisilintukukkia ja ohdakkeita",
+        "description": "Sunshine Safari: suuri, eksoottinen kimppu täynnä aurinkoa – paratiisilintukukkia, auringonkukkia ja näyttävää vihreää. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Suuri kimppu auringonkukista, oransseista paratiisilintukukista, sinisistä ohdakkeista ja suuresta vihreästä lehdestä vaaleanpunaisessa paperissa"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Hennon vaaleanpunaisia ja kermanvärisiä tertturuusuja",
+      "shortDescription": "Runsas kimppu lukemattomista pienistä ruusunkukista hennon vaaleanpunaisen ja kerman sävyissä.",
+      "description": "Rosé Amour koostuu hennon vaaleanpunaisista ja kermanvärisistä tertturuusuista – monta pientä kukkaa ja nuppua tiiviisti ja pyöreäksi sidottuna. Kirkkaan vaaleanpunaiseen paperiin käärittynä se on romanttinen ja runsas, ja se sopii syntymäpäivälle, vuosipäivälle tai rakastavaksi yllätykseksi.",
+      "flowers": [
+        "Tertturuusut"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Rosé Amour – hennon vaaleanpunaisia ja kermanvärisiä tertturuusuja",
+        "description": "Rosé Amour: runsas kimppu lukemattomista pienistä ruusunkukista hennon vaaleanpunaisen ja kerman sävyissä. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Pyöreä kimppu hennon vaaleanpunaisista ja kermanvärisistä tertturuusuista pinkissä paperissa"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Pinkkejä ruusuja ja eustomaa",
+      "shortDescription": "Voimakas pinkki kohtaa hennot pastellisävyt – tyylikäs, romanttinen kimppu.",
+      "description": "Velvet Kiss yhdistää ilmeikkäät pinkit ruusut vaaleanpunaiseen ja kermanvalkoiseen eustomaan (lisianthukseen) ja vaaleanvihreisiin nuppuihin. Hienoon vaaleanpunaiseen paperiin rusetin kanssa sidottu – ylellinen kimppu syntymäpäiville, vuosipäiville ja erityisiin hetkiin.",
+      "flowers": [
+        "Ruusut",
+        "Eustomat"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – pinkkejä ruusuja ja eustomaa",
+        "description": "Velvet Kiss: voimakas pinkki kohtaa hennot pastellisävyt – tyylikäs, romanttinen kimppu. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Kimppu pinkeistä ruusuista ja vaaleanpunavalkoisesta eustomasta tumman vaaleanpunaisessa paperissa rusetilla"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Pioneja, hortensiaa ja harsoa",
+      "shortDescription": "Pinkit pionit, hento hortensia ja valkoiset kukat – värikäs ja romanttinen.",
+      "description": "Pink Passion yhdistää pinkit pionit hennon vaaleanpunaiseen hortensiaan, valkoisiin kukkiin, vaaleanvihreisiin yksityiskohtiin ja vaaleanpunaiseen harsoon. Hennon vaaleanpunaiseen paperiin käärittynä – iloinen lahja syntymäpäiväksi, vuosipäiväksi tai ihan muuten vain.",
+      "flowers": [
+        "Pionit",
+        "Hortensiat",
+        "Harso"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Pink Passion – pioneja, hortensiaa ja harsoa",
+        "description": "Pink Passion: pinkit pionit, hento hortensia ja valkoiset kukat – värikäs ja romanttinen. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Kimppu pinkeistä pioneista, vaaleanpunaisesta hortensiasta, valkoisista kukista ja harsosta vaaleanpunaisessa paperissa"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Hortensioita ja vaaleanpunaisia tertturuusuja",
+      "shortDescription": "Runsaat roosat ja pinkit hortensiat hentojen tertturuusujen kanssa – suuri ja romanttinen.",
+      "description": "Pink Romance yhdistää runsaat vaaleanpunaiset ja pinkit hortensiat hennon vaaleanpunaisiin tertturuusuihin, inkaliljoihin ja pieniin valkoisiin yksityiskohtiin. Hennon vaaleanpunaiseen paperiin rusetin kanssa sidottu – suuri, romanttinen kimppu syntymäpäiväksi, vuosipäiväksi tai rakkaudenosoitukseksi.",
+      "flowers": [
+        "Hortensiat",
+        "Tertturuusut",
+        "Inkaliljat"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Pink Romance – hortensioita ja vaaleanpunaisia tertturuusuja",
+        "description": "Pink Romance: runsaat roosat ja pinkit hortensiat hentojen tertturuusujen kanssa – suuri ja romanttinen. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Suuri kimppu vaaleanpunaisista ja pinkeistä hortensioista ja vaaleanpunaisista tertturuusuista hennon vaaleanpunaisessa paperissa"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Aprikoosiruusuja, gerberoita ja päivänkakkaroita",
+      "shortDescription": "Kevyt kimppu aprikoosin, kerman ja vaaleanpunaisen sävyissä.",
+      "description": "Rosézauber yhdistää aprikoosinsävyiset puutarharuusut kermanvärisiin gerberoihin, valkoisiin päivänkakkaroihin, vaaleanpunaisiin inkaliljoihin ja raikkaaseen vihreään. Pehmeät pastellisävyt vaaleanpunaisessa paperissa – tyylikäs lahja syntymäpäiväksi tai kiitokseksi.",
+      "flowers": [
+        "Ruusut",
+        "Gerberat",
+        "Päivänkakkarat",
+        "Inkaliljat"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Rosézauber – aprikoosiruusuja, gerberoita ja päivänkakkaroita",
+        "description": "Rosézauber: kevyt kimppu aprikoosin, kerman ja vaaleanpunaisen sävyissä. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Pyöreä kimppu aprikoosinsävyisistä ruusuista, kermanvärisistä gerberoista ja valkoisista päivänkakkaroista vaaleanpunaisessa paperissa"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 kermanvalkoista ruusua Ecuadorista",
+      "shortDescription": "25 suurta, kermanvalkoista ruusua Ecuadorista – pelkistetty, ylellinen ja ajaton.",
+      "description": "Ivory Elegance koostuu 25 ecuadorilaisesta ruususta hennon kermanvalkoisina, suurine kukkineen ja pitkine varsineen. Rusetilla sidottu – tyylikäs kimppu syntymäpäiväksi, vuosipäiväksi tai hienostuneeksi yllätykseksi.",
+      "flowers": [
+        "Ruusut"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 kermanvalkoista ruusua Ecuadorista",
+        "description": "Ivory Elegance: 25 suurta, kermanvalkoista ruusua Ecuadorista – pelkistetty, ylellinen ja ajaton. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Kimppu 25 kermanvalkoisesta ruususta rusetilla"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Violetteja ja liilan sävyisiä levkoijia",
+      "shortDescription": "Tuoksuvat levkoijat violetin ja liilan sävyissä – romanttinen ja kevyt.",
+      "description": "Violette Eleganz on kimppu runsaista violeteista ja hennon liiloista levkoijista, joissa on paljon pieniä kukkia. Hennon vaaleanpunaiseen paperiin violettien ja valkoisten rusettien kanssa sidottu – lahja syntymäpäiville ja erityisiin tilaisuuksiin.",
+      "flowers": [
+        "Levkoijat"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – violetteja ja liilan sävyisiä levkoijia",
+        "description": "Violette Eleganz: tuoksuvat levkoijat violetin ja liilan sävyissä – romanttinen ja kevyt. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Kimppu violeteista ja liiloista levkoijista vaaleanpunaisessa paperissa violeteilla rusetteilla"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Valkoisia kamomillankukkia",
+      "shortDescription": "Suuri, ilmava kimppu lukemattomista pienistä kamomillankukista.",
+      "description": "Kamillenzauber koostuu hennoista valkoisista kamomillankukista, joiden keskusta on auringonkeltainen – luonnollinen, leikkisä ja kesäinen. Valkoiseen paperiin rusetin kanssa sidottu, ihanteellinen kaikille, jotka rakastavat luonnollisia kukkia: syntymäpäiväksi, kiitokseksi tai ihan muuten vain.",
+      "flowers": [
+        "Kamomilla"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – valkoisia kamomillankukkia",
+        "description": "Kamillenzauber: suuri, ilmava kimppu lukemattomista pienistä kamomillankukista. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Suuri kimppu valkoisista kamomillankukista valkoisessa paperissa rusetilla"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Pinkkejä ruusuja ja valkoista eustomaa",
+      "shortDescription": "Pinkit ruusut Ecuadorista ja valkoiset kukat – pieni, hieno ja romanttinen.",
+      "description": "Rosé Harmonie yhdistää Country Blues -lajikkeen pinkit ecuadorilaiset ruusut valkoiseen eustomaan (lisianthukseen). Valkoiseen paperiin rusetin kanssa sidottu – lahja, jolla ilmaiset rakkautta ja kiitollisuutta.",
+      "flowers": [
+        "Ruusut",
+        "Eustomat"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – pinkkejä ruusuja ja valkoista eustomaa",
+        "description": "Rosé Harmonie: pinkit ruusut Ecuadorista ja valkoiset kukat – pieni, hieno ja romanttinen. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Kapea kimppu pinkeistä ruusuista ja valkoisesta eustomasta valkoisessa paperissa"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Tertturuusuja, neilikoita, inkaliljoja ja eukalyptusta",
+      "shortDescription": "Romanttinen kimppu pastellinroosan, valkoisen ja hopeanvihreän sävyissä.",
+      "description": "Blütenpoesie yhdistää vaaleanpunaiset tertturuusut, valkoiset neilikat, inkaliljat ja hopeanvihreän eukalyptuksen. Vaaleanpunaisessa paperissa hienon rusetin kanssa – tyylikäs lahja syntymäpäiväksi, vuosipäiväksi tai äitienpäiväksi.",
+      "flowers": [
+        "Tertturuusut",
+        "Neilikat",
+        "Inkaliljat",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – tertturuusuja, neilikoita, inkaliljoja ja eukalyptusta",
+        "description": "Blütenpoesie: romanttinen kimppu pastellinroosan, valkoisen ja hopeanvihreän sävyissä. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Kimppu vaaleanpunaisista tertturuusuista, valkoisista neilikoista, inkaliljoista ja eukalyptuksesta vaaleanpunaisessa paperissa rusetilla"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Oransseja ruusuja ja kultapiiskua",
+      "shortDescription": "Oranssit ruusut ja kullankeltainen kultapiisku – lämmin, moderni ja täynnä energiaa.",
+      "description": "Sonnenglanz yhdistää hehkuvan oranssit ruusut kullankeltaiseen kultapiiskuun ja raikkaaseen lehtivihreään. Tummanvihreään paperiin ruskean rusetin kanssa sidottu – lahja syntymäpäiväksi, kiitokseksi tai hyvän alun kunniaksi.",
+      "flowers": [
+        "Ruusut",
+        "Kultapiisku"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – oransseja ruusuja ja kultapiiskua",
+        "description": "Sonnenglanz: oranssit ruusut ja kullankeltainen kultapiisku – lämmin, moderni ja täynnä energiaa. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Kimppu oransseista ruusuista ja keltaisesta kultapiiskusta tummanvihreässä paperissa ruskealla rusetilla"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Liiloja kukkia, limoniumia ja eukalyptusta",
+      "shortDescription": "Leikkisä kimppu liilan, laventelin ja valkoisen sävyissä.",
+      "description": "Lavendeltraum yhdistää liilat ja valkoiset kukat hienopiirteiseen limoniumiin ja raikkaaseen eukalyptukseen. Vaaleaan paperiin vaaleanpunaisen rusetin kanssa sidottu – lahja syntymäpäiväksi, äitienpäiväksi tai ihan muuten vain.",
+      "flowers": [
+        "Eustomat",
+        "Limonium",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – liiloja kukkia, limoniumia ja eukalyptusta",
+        "description": "Lavendeltraum: leikkisä kimppu liilan, laventelin ja valkoisen sävyissä. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Kimppu liiloista ja valkoisista kukista, limoniumista ja eukalyptuksesta vaaleassa paperissa vaaleanpunaisella rusetilla"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Hennon vaaleanpunaisia ruusuja ja valkoista eustomaa",
+      "shortDescription": "Hennon vaaleanpunaiset ruusut ja valkoinen lisianthus – vaalea, tyylikäs ja romanttinen.",
+      "description": "Zarte Romantik yhdistää hennon vaaleanpunaiset ruusut valkoiseen eustomaan (lisianthukseen) kevyeksi, tyylikkääksi kimpuksi. Vaaleaan paperiin sidottu – syntymäpäiväksi, vuosipäiväksi, häihin tai rakastavaksi yllätykseksi.",
+      "flowers": [
+        "Ruusut",
+        "Eustomat"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – hennon vaaleanpunaisia ruusuja ja valkoista eustomaa",
+        "description": "Zarte Romantik: hennon vaaleanpunaiset ruusut ja valkoinen lisianthus – vaalea, tyylikäs ja romanttinen. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Pyöreä kimppu hennon vaaleanpunaisista ruusuista ja valkoisesta eustomasta vaaleassa paperissa"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Syvänpunaisia ruusuja ja eukalyptusta",
+      "shortDescription": "Syvänpunaiset ruusut ja hopeinen eukalyptus – klassinen rakkaudenosoitus.",
+      "description": "Pure Liebe Eukalyptus yhdistää samettiset, syvänpunaiset ruusut hopeanvihreään eukalyptukseen. Viininpunaiseen paperiin satiinirusetin kanssa sidottu – ystävänpäiväksi, vuosipäiväksi tai rakkaudentunnustukseksi.",
+      "flowers": [
+        "Ruusut",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – syvänpunaisia ruusuja ja eukalyptusta",
+        "description": "Pure Liebe Eukalyptus: syvänpunaiset ruusut ja hopeinen eukalyptus – klassinen rakkaudenosoitus. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Kimppu syvänpunaisista ruusuista ja eukalyptuksesta viininpunaisessa paperissa rusetilla"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Vaaleanpunaisia gerberoita, inkaliljoja ja eukalyptusta",
+      "shortDescription": "Iloiset vaaleanpunaiset gerberat ja inkaliljat – raikas ja hellä.",
+      "description": "Rosa Blütentraum yhdistää hennot vaaleanpunaiset gerberat inkaliljoihin ja koristeelliseen eukalyptukseen vaaleanpunaisessa kääreessä. Iloinen lahja syntymäpäiväksi, kiitokseksi, äitienpäiväksi tai pieneksi yllätykseksi.",
+      "flowers": [
+        "Gerberat",
+        "Inkaliljat",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – vaaleanpunaisia gerberoita, inkaliljoja ja eukalyptusta",
+        "description": "Rosa Blütentraum: iloiset vaaleanpunaiset gerberat ja inkaliljat – raikas ja hellä. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Kimppu vaaleanpunaisista gerberoista ja inkaliljoista eukalyptuksen kera vaaleanpunaisessa paperissa"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Vaaleanpunaisia ruusuja, valkoisia krysanteemeja ja eukalyptusta",
+      "shortDescription": "Vaaleanpunaiset ruusut ja valkoiset krysanteemit – hento, vaalea ja lämmin.",
+      "description": "Rosa Harmonie yhdistää vaaleanpunaiset ruusut valkoisiin krysanteemeihin ja eukalyptuksen vihreään. Valkoiseen paperiin vaaleanpunavalkoisen rusetin kanssa sidottu – syntymäpäiväksi, kiitokseksi tai vuosipäiväksi.",
+      "flowers": [
+        "Ruusut",
+        "Krysanteemit",
+        "Eukalyptus"
+      ],
+      "care": [
+        "Vaihda maljakkoon raikas vesi päivittäin.",
+        "Leikkaa varsia tarvittaessa vinosti lisää.",
+        "Älä sijoita paahtavaan aurinkoon tai lämpöpatterin viereen."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – vaaleanpunaisia ruusuja, valkoisia krysanteemeja ja eukalyptusta",
+        "description": "Rosa Harmonie: vaaleanpunaiset ruusut ja valkoiset krysanteemit – hento, vaalea ja lämmin. Tilauksesta, toimitus Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Kuten kuvassa"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Kimppu vaaleanpunaisista ruusuista ja valkoisista krysanteemeista eukalyptuksen kera valkoisessa paperissa"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Adventtikranssit toimitettuna Wienissä",
         "description": "Käsin sidottuja adventtikransseja useina väreinä ja kokoina – toimitus Wienissä."
+      }
+    },
+    "auf-bestellung": {
+      "name": "Tilauksesta",
+      "headline": "Erityiset kimput tilauksesta",
+      "intro": "Nämä kimput sitoo yhteistyökukkakauppamme juuri sinulle – kukat tilataan niitä varten erikseen. Lähetät tiedustelun, ja otamme yleensä yhteyttä 1–2 tunnin kuluessa: kerromme saatavuuden ja lähetämme maksulinkin. Toimitus tapahtuu useimmiten 2–3 päivää myöhemmin. Kaikki valikoimamme kimput voit tilata heti.",
+      "seo": {
+        "title": "Erityiset kimput tilauksesta – kukat Wienissä",
+        "description": "Erityiset kimput tilauksesta: juuri kuten kuvassa, käsin sidottuina ja toimitettuina Wienissä. Lähetä tiedustelu ja saat maksulinkin."
       }
     }
   },

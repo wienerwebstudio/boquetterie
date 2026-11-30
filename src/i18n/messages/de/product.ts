@@ -154,6 +154,23 @@ const product = {
     naturalFlowers: "Fast. Blumen sind Naturprodukte: Je nach Saison kann eine Sorte oder Farbnuance abweichen. Unsere Partnerfloristik achtet darauf, dass Stil und Farbwelt erhalten bleiben.",
   },
 
+  /** Bouquets "auf Bestellung" (partner bouquets): request instead of cart. */
+  requestOnly: {
+    badge: "Auf Anfrage",
+    exact: "Du bekommst genau diesen Strauß – gebunden wie auf dem Foto, ohne Größenauswahl.",
+    howTitle: "So funktioniert's",
+    step1: "Du sendest eine unverbindliche Anfrage mit Wunschtermin und Adresse.",
+    step2: "Wir prüfen die Verfügbarkeit und melden uns in der Regel innerhalb von 1–2 Stunden.",
+    step3: "Du zahlst bequem über den Link, den wir dir schicken.",
+    step4: "Die Blumen werden eigens bestellt – geliefert wird meist 2–3 Tage nach deiner Anfrage.",
+    cta: "Anfrage senden",
+    ctaNote: "Kostenlos und unverbindlich.",
+    instantTitle: "Lieber heute?",
+    instantText: "Alle Sträuße in unserem Sortiment kannst du sofort bestellen – viele sind noch heute lieferbar.",
+    instantCta: "Zum Sortiment",
+    looksExact: "Ja – genau dieser Strauß wird für dich gebunden. Nur die Vase auf dem Foto ist nicht dabei.",
+  },
+
   pricePending: {
     status: "Preis folgt",
     sizes: "Größen",

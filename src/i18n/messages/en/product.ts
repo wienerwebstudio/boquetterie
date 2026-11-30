@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Almost. Flowers are natural products: depending on the season, a variety or shade of colour may differ. Our partner florist makes sure the style and colour palette stay the same.",
   },
 
+  requestOnly: {
+    badge: "On request",
+    exact: "You get exactly this bouquet – tied just as in the photo, with no choice of size.",
+    howTitle: "How it works",
+    step1: "Send a no-obligation enquiry with your preferred date and address.",
+    step2: "We check availability and usually get back to you within 1–2 hours.",
+    step3: "Pay easily via the link we send you.",
+    step4: "The flowers are ordered in especially – delivery is usually 2–3 days after your enquiry.",
+    cta: "Send an enquiry",
+    ctaNote: "Free and without obligation.",
+    instantTitle: "Rather have it today?",
+    instantText: "You can order every bouquet in our range straight away – many can still be delivered today.",
+    instantCta: "View our range",
+    looksExact: "Yes – exactly this bouquet is arranged for your order. Only the vase in the photo is not included.",
+  },
+
   pricePending: {
     status: "Price to follow",
     sizes: "Sizes",

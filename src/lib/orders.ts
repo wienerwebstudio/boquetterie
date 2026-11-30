@@ -220,6 +220,8 @@ export function resolveLines(items: OrderPayloadItem[], products: Product[], ext
     if (!product) return { ok: false, message: "Ein Artikel in deinem Warenkorb ist nicht mehr verfügbar. Bitte prüfe den Warenkorb." };
     if (!product.deliverable) return { ok: false, message: `„${product.name}" kann derzeit nicht geliefert werden.` };
     if (product.pricePending) return { ok: false, message: `„${product.name}" ist noch nicht bestellbar – der Preis folgt in Kürze.` };
+    // "Auf Bestellung": only via request + offer (the offer creates the order), never from the cart.
+    if (product.requestOnly) return { ok: false, message: `„${product.name}" gibt es nur auf Anfrage. Bitte sende uns eine Anfrage.` };
     const size = product.sizes.find((s) => s.id === it.sizeId);
     if (!size) return { ok: false, message: `Die gewählte Größe von „${product.name}" ist nicht verfügbar.` };
     if ((product.stock !== null && product.stock < it.quantity) || (size.stock !== undefined && size.stock < it.quantity)) {

@@ -10,6 +10,13 @@ const home = {
     eyebrow: "Sortiment",
     allLink: "Alle Blumen",
   },
+  /** Teaser for the bouquets "auf Bestellung" (own category). */
+  requestOnly: {
+    eyebrow: "Auf Bestellung",
+    title: "Besondere Sträuße",
+    text: "Von unserer Partner-Floristik eigens für dich gebunden – auf Anfrage, geliefert meist in 2–3 Tagen. Alles andere bestellst du wie gewohnt sofort.",
+    link: "Alle ansehen",
+  },
   occasions: {
     eyebrow: "Shoppen nach Anlass",
     allLink: "Alle Anlässe",

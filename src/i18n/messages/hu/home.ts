@@ -12,6 +12,12 @@ const home: NonNullable<PartialMessages["home"]> = {
     eyebrow: "Kínálat",
     allLink: "Összes virág",
   },
+  requestOnly: {
+    eyebrow: "Rendelésre",
+    title: "Különleges csokrok",
+    text: "Partner virágkötészetünk kifejezetten neked köti őket – kérésre, többnyire 2–3 napon belül kiszállítva. Minden mást a megszokott módon azonnal megrendelhetsz.",
+    link: "Összes megtekintése",
+  },
   occasions: {
     eyebrow: "Vásárlás alkalom szerint",
     allLink: "Összes alkalom",

@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Adventskrans in goud met gouden kaarsen en strikken, van opzij",
         "/images/products/sortiment/adventskraenze-10.jpg": "Adventskrans in roze met roze kaarsen en bordeauxrode strikken, van opzij"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Zonnebloemen, strelitzia's & distels",
+      "shortDescription": "Een groot, exotisch boeket vol zon – met strelitzia's, zonnebloemen en opvallend groen.",
+      "description": "Sunshine Safari combineert stralend gele zonnebloemen met oranje strelitzia's (paradijsvogelbloemen), blauwe distels, allium, hortensia en een groot blad als blikvanger. Warme kleuren en spannende vormen maken er een statement van – voor verjaardagen en iedereen die graag iets bijzonders geeft.",
+      "flowers": [
+        "Zonnebloemen",
+        "Strelitzia's",
+        "Distels",
+        "Allium",
+        "Hortensia's"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – zonnebloemen, strelitzia's & distels",
+        "description": "Sunshine Safari: een groot, exotisch boeket vol zon – met strelitzia's, zonnebloemen en opvallend groen. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Groot boeket met zonnebloemen, oranje strelitzia's, blauwe distels en een groot groen blad in roze papier"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Zachtroze & crèmekleurige trosrozen",
+      "shortDescription": "Een weelderig boeket van talloze kleine rozenbloemen in zachtroze en crème.",
+      "description": "Rosé Amour bestaat uit zachtroze en crèmekleurige trosrozen – veel kleine bloemen en knoppen, dicht en rond gebonden. Verpakt in stralend roze papier oogt het romantisch en weelderig, passend bij een verjaardag, jubileum of een liefdevolle verrassing.",
+      "flowers": [
+        "Trosrozen"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Rosé Amour – zachtroze & crèmekleurige trosrozen",
+        "description": "Rosé Amour: een weelderig boeket van talloze kleine rozenbloemen in zachtroze en crème. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Rond boeket van zachtroze en crèmekleurige trosrozen in felroze papier"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Felroze rozen & eustoma",
+      "shortDescription": "Krachtig felroze ontmoet zachte pasteltinten – een elegant, romantisch boeket.",
+      "description": "Velvet Kiss combineert expressieve felroze rozen met roze en crèmewitte eustoma (lisianthus) en lichtgroene knoppen. Gebonden in chic roze papier met strik – een luxueus boeket voor verjaardagen, jubilea en bijzondere momenten.",
+      "flowers": [
+        "Rozen",
+        "Eustoma"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – felroze rozen & eustoma",
+        "description": "Velvet Kiss: krachtig felroze ontmoet zachte pasteltinten – een elegant, romantisch boeket. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Boeket van felroze rozen en roze-witte eustoma in donkerroze papier met strik"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Pioenrozen, hortensia & gipskruid",
+      "shortDescription": "Felroze pioenrozen, tere hortensia en witte bloemen – kleurrijk en romantisch.",
+      "description": "Pink Passion combineert felroze pioenrozen met zachtroze hortensia, witte bloemen, lichtgroene accenten en roze gipskruid. Verpakt in zachtroze papier – een vrolijk cadeau voor een verjaardag, jubileum of gewoon zomaar.",
+      "flowers": [
+        "Pioenrozen",
+        "Hortensia's",
+        "Gipskruid"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Pink Passion – pioenrozen, hortensia & gipskruid",
+        "description": "Pink Passion: felroze pioenrozen, tere hortensia en witte bloemen – kleurrijk en romantisch. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Boeket van felroze pioenrozen, roze hortensia, witte bloemen en gipskruid in roze papier"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Hortensia's & roze trosrozen",
+      "shortDescription": "Weelderige hortensia's in rosé en felroze met tere trosrozen – groot en romantisch.",
+      "description": "Pink Romance combineert weelderige roze en felroze hortensia's met zachtroze trosrozen, alstroemeria's en kleine witte accenten. Gebonden in zachtroze papier met strik – een groot, romantisch boeket voor een verjaardag, jubileum of als liefdesboodschap.",
+      "flowers": [
+        "Hortensia's",
+        "Trosrozen",
+        "Alstroemeria's"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Pink Romance – hortensia's & roze trosrozen",
+        "description": "Pink Romance: weelderige hortensia's in rosé en felroze met tere trosrozen – groot en romantisch. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Groot boeket van roze en felroze hortensia's met roze trosrozen in zachtroze papier"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Abrikooskleurige rozen, gerbera's & margrieten",
+      "shortDescription": "Een luchtig boeket in abrikoos, crème en roze.",
+      "description": "Rosézauber combineert abrikooskleurige tuinrozen met crèmekleurige gerbera's, witte margrieten, roze alstroemeria's en fris groen. Zachte pasteltinten in roze papier – een stijlvol cadeau voor een verjaardag of als bedankje.",
+      "flowers": [
+        "Rozen",
+        "Gerbera's",
+        "Margrieten",
+        "Alstroemeria's"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Rosézauber – abrikooskleurige rozen, gerbera's & margrieten",
+        "description": "Rosézauber: een luchtig boeket in abrikoos, crème en roze. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Rond boeket van abrikooskleurige rozen, crèmekleurige gerbera's en witte margrieten in roze papier"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 crèmewitte rozen uit Ecuador",
+      "shortDescription": "25 grote, crèmewitte rozen uit Ecuador – sober, edel en tijdloos.",
+      "description": "Ivory Elegance bestaat uit 25 rozen uit Ecuador in zacht crèmewit, met grote bloemen en lange stelen. Gebonden met een strik – een elegant boeket voor een verjaardag, jubileum of als stijlvolle verrassing.",
+      "flowers": [
+        "Rozen"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 crèmewitte rozen uit Ecuador",
+        "description": "Ivory Elegance: 25 grote, crèmewitte rozen uit Ecuador – sober, edel en tijdloos. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Boeket van 25 crèmewitte rozen met strik"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Paarse & lila violieren",
+      "shortDescription": "Geurende violieren in paars en lila – romantisch en luchtig.",
+      "description": "Violette Eleganz is een boeket van weelderige paarse en zacht lila violieren met veel kleine bloemetjes. Gebonden in zachtroze papier, met paarse en witte strikken – een cadeau voor verjaardagen en bijzondere gelegenheden.",
+      "flowers": [
+        "Violieren"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – paarse & lila violieren",
+        "description": "Violette Eleganz: geurende violieren in paars en lila – romantisch en luchtig. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Boeket van paarse en lila violieren in roze papier met paarse strikken"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Witte kamillebloemen",
+      "shortDescription": "Een groot, luchtig boeket van talloze kleine kamillebloemen.",
+      "description": "Kamillenzauber bestaat uit tere witte kamillebloemen met een zonnig geel hart – natuurlijk, speels en zomers. Gebonden in wit papier met strik, ideaal voor iedereen die van natuurlijke bloemen houdt: voor een verjaardag, als bedankje of gewoon zomaar.",
+      "flowers": [
+        "Kamille"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – witte kamillebloemen",
+        "description": "Kamillenzauber: een groot, luchtig boeket van talloze kleine kamillebloemen. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Groot boeket van witte kamillebloemen in wit papier met strik"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Felroze rozen & witte eustoma",
+      "shortDescription": "Felroze rozen uit Ecuador en witte bloemen – klein, fijn en romantisch.",
+      "description": "Rosé Harmonie combineert felroze rozen uit Ecuador van de soort Country Blues met witte eustoma (lisianthus). Gebonden in wit papier met strik – een cadeau om liefde en dankbaarheid uit te drukken.",
+      "flowers": [
+        "Rozen",
+        "Eustoma"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – felroze rozen & witte eustoma",
+        "description": "Rosé Harmonie: felroze rozen uit Ecuador en witte bloemen – klein, fijn en romantisch. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Slank boeket van felroze rozen en witte eustoma in wit papier"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Trosrozen, anjers, alstroemeria's & eucalyptus",
+      "shortDescription": "Een romantisch boeket in pastelroze, wit en zilvergroen.",
+      "description": "Blütenpoesie combineert roze trosrozen, witte anjers, alstroemeria's en zilvergroene eucalyptus. In roze papier met een fijne strik – een stijlvol cadeau voor een verjaardag, jubileum of Moederdag.",
+      "flowers": [
+        "Trosrozen",
+        "Anjers",
+        "Alstroemeria's",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – trosrozen, anjers, alstroemeria's & eucalyptus",
+        "description": "Blütenpoesie: een romantisch boeket in pastelroze, wit en zilvergroen. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Boeket van roze trosrozen, witte anjers, alstroemeria's en eucalyptus in roze papier met strik"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Oranje rozen & solidago",
+      "shortDescription": "Oranje rozen en goudgele solidago – warm, modern en vol energie.",
+      "description": "Sonnenglanz combineert stralend oranje rozen met goudgele solidago en fris bladgroen. Gebonden in donkergroen papier met bruine strik – een cadeau voor een verjaardag, als bedankje of voor een goede start.",
+      "flowers": [
+        "Rozen",
+        "Solidago"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – oranje rozen & solidago",
+        "description": "Sonnenglanz: oranje rozen en goudgele solidago – warm, modern en vol energie. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Boeket van oranje rozen en gele solidago in donkergroen papier met bruine strik"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Lila bloemen, limonium & eucalyptus",
+      "shortDescription": "Een speels boeket in lila, lavendel en wit.",
+      "description": "Lavendeltraum combineert lila en witte bloemen met fijne limonium en frisse eucalyptus. Gebonden in licht papier met roze strik – een cadeau voor een verjaardag, Moederdag of gewoon zomaar.",
+      "flowers": [
+        "Eustoma",
+        "Limonium",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – lila bloemen, limonium & eucalyptus",
+        "description": "Lavendeltraum: een speels boeket in lila, lavendel en wit. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Boeket van lila en witte bloemen, limonium en eucalyptus in licht papier met roze strik"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Zachtroze rozen & witte eustoma",
+      "shortDescription": "Zachtroze rozen met witte lisianthus – licht, elegant en romantisch.",
+      "description": "Zarte Romantik combineert zachtroze rozen met witte eustoma (lisianthus) tot een licht, elegant boeket. Gebonden in licht papier – voor een verjaardag, jubileum, bruiloft of als liefdevolle verrassing.",
+      "flowers": [
+        "Rozen",
+        "Eustoma"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – zachtroze rozen & witte eustoma",
+        "description": "Zarte Romantik: zachtroze rozen met witte lisianthus – licht, elegant en romantisch. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Rond boeket van zachtroze rozen en witte eustoma in licht papier"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Dieprode rozen & eucalyptus",
+      "shortDescription": "Dieprode rozen met zilverachtige eucalyptus – het klassieke liefdesbewijs.",
+      "description": "Pure Liebe Eukalyptus combineert fluweelzachte, dieprode rozen met zilvergroene eucalyptus. Gebonden in bordeauxrood papier met satijnen strik – voor Valentijnsdag, een jubileum of een liefdesverklaring.",
+      "flowers": [
+        "Rozen",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – dieprode rozen & eucalyptus",
+        "description": "Pure Liebe Eukalyptus: dieprode rozen met zilverachtige eucalyptus – het klassieke liefdesbewijs. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Boeket van dieprode rozen en eucalyptus in bordeauxrood papier met strik"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Roze gerbera's, alstroemeria's & eucalyptus",
+      "shortDescription": "Vrolijke roze gerbera's met alstroemeria's – fris en teder.",
+      "description": "Rosa Blütentraum combineert tere roze gerbera's met alstroemeria's en decoratieve eucalyptus in een roze verpakking. Een vrolijk cadeau voor een verjaardag, als bedankje, voor Moederdag of als kleine verrassing.",
+      "flowers": [
+        "Gerbera's",
+        "Alstroemeria's",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – roze gerbera's, alstroemeria's & eucalyptus",
+        "description": "Rosa Blütentraum: vrolijke roze gerbera's met alstroemeria's – fris en teder. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Boeket van roze gerbera's en alstroemeria's met eucalyptus in roze papier"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Roze rozen, witte chrysanten & eucalyptus",
+      "shortDescription": "Roze rozen en witte chrysanten – teder, licht en liefdevol.",
+      "description": "Rosa Harmonie combineert roze rozen met witte chrysanten en eucalyptusgroen. Gebonden in wit papier met roze-witte strik – voor een verjaardag, als bedankje of voor een jubileum.",
+      "flowers": [
+        "Rozen",
+        "Chrysanten",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Geef dagelijks vers water in de vaas.",
+        "Snijd de stelen indien nodig schuin bij.",
+        "Niet in de volle zon of naast de verwarming zetten."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – roze rozen, witte chrysanten & eucalyptus",
+        "description": "Rosa Harmonie: roze rozen en witte chrysanten – teder, licht en liefdevol. Op bestelling, bezorging in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Zoals afgebeeld"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Boeket van roze rozen en witte chrysanten met eucalyptus in wit papier"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Adventskransen laten bezorgen in Wenen",
         "description": "Met de hand gebonden adventskransen in verschillende kleuren en formaten – laten bezorgen in Wenen."
+      }
+    },
+    "auf-bestellung": {
+      "name": "Op bestelling",
+      "headline": "Bijzondere boeketten op bestelling",
+      "intro": "Deze boeketten bindt onze partnerbloemist speciaal voor jou – de bloemen worden daarvoor apart besteld. Je stuurt een aanvraag en we laten meestal binnen 1–2 uur van ons horen met de beschikbaarheid en een betaallink. De bezorging volgt meestal 2–3 dagen later. Alle boeketten uit ons assortiment kun je direct bestellen.",
+      "seo": {
+        "title": "Bijzondere boeketten op bestelling – bloemen in Wenen",
+        "description": "Bijzondere boeketten op bestelling: precies zoals afgebeeld, met de hand gebonden en bezorgd in Wenen. Stuur een aanvraag, ontvang een betaallink."
       }
     }
   },

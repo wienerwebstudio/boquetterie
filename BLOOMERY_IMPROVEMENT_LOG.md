@@ -427,3 +427,9 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 - Entschieden im Browser aus einem 14-Tage-Plan vom Server (`src/lib/delivery-badge.ts`, Provider in `SiteShell`), weil Listen gecacht/statisch sind – kein veraltetes Versprechen nach 18:30. Neuer Text `shop.card.nextDay` in allen 25 Sprachen.
 - Tests: Unit `delivery-badge.test.ts`, E2E `delivery-badge.spec.ts` (Browser-Uhr 9/13/15 Uhr). 702 Unit, 80 E2E grün.
 
+## 2026-11-30 – Partner L'Art: 17 Sträuße „auf Bestellung“
+- 17 Sträuße aus dem Shop des Partners, Fotos mit Higgsfield (Seedream 5.5) auf den Blumora-Stil gebracht – Strauß unverändert, nur Hintergrund (Wiener Altbau, Glasvase, Holzkommode); 28,5 Credits inkl. Tests. Preise Partnerpreis +20 %, auf ,90 aufgerundet.
+- Neue Produktart `requestOnly`: eigene Kategorie „Auf Bestellung“, Abzeichen „Auf Anfrage“, Produktseite mit „Anfrage senden“ statt Warenkorb, Startseiten-Block, nie in normalen Listen, API lehnt Kauf ab. Texte in allen 25 Sprachen (Übersetzung per Agents, Struktur geprüft). Details: `docs/INQUIRIES.md`.
+- Migration `2026-11-30-request-only-bouquets` mit neuem `fromRepo`-Mechanismus (fehlende Produkte/Kategorie/Übersetzungen aus dem Repo). Partner-Budgets: JSON zum Import im Admin → Floristen-Budget (nicht im Repo).
+- Tests: Unit `request-only.test.ts`, E2E `request-only.spec.ts`. 708 Unit, 82 E2E grün.
+

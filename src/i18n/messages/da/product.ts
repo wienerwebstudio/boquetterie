@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Næsten. Blomster er naturprodukter: Afhængigt af sæsonen kan en sort eller en farvenuance afvige. Vores partnerblomsterbinder sørger for, at stil og farveunivers bevares.",
   },
 
+  requestOnly: {
+    badge: "På forespørgsel",
+    exact: "Du får præcis denne buket – bundet som på billedet, uden valg af størrelse.",
+    howTitle: "Sådan fungerer det",
+    step1: "Du sender en uforpligtende forespørgsel med ønsket dato og adresse.",
+    step2: "Vi tjekker tilgængeligheden og vender som regel tilbage inden for 1–2 timer.",
+    step3: "Du betaler nemt via det link, vi sender dig.",
+    step4: "Blomsterne bestilles hjem specielt – levering sker oftest 2–3 dage efter din forespørgsel.",
+    cta: "Send forespørgsel",
+    ctaNote: "Gratis og uforpligtende.",
+    instantTitle: "Hellere i dag?",
+    instantText: "Alle buketter i vores sortiment kan du bestille med det samme – mange kan leveres allerede i dag.",
+    instantCta: "Til sortimentet",
+    looksExact: "Ja – netop denne buket bindes til din bestilling. Kun vasen på billedet er ikke inkluderet.",
+  },
+
   pricePending: {
     status: "Pris følger",
     sizes: "Størrelser",

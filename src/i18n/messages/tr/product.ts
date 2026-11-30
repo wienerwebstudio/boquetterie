@@ -154,6 +154,22 @@ const product: NonNullable<PartialMessages["product"]> = {
     naturalFlowers: "Neredeyse. Çiçekler doğal ürünlerdir: Mevsime göre bir tür veya renk tonu farklı olabilir. Partner çiçekçimiz tarzın ve renk dünyasının korunmasına özen gösterir.",
   },
 
+  requestOnly: {
+    badge: "Talep üzerine",
+    exact: "Tam olarak bu buketi alırsınız – fotoğraftaki gibi hazırlanır, boyut seçeneği yoktur.",
+    howTitle: "Nasıl işliyor?",
+    step1: "İstediğiniz tarih ve adresle bağlayıcı olmayan bir talep gönderirsiniz.",
+    step2: "Uygunluğu kontrol eder ve genellikle 1–2 saat içinde size döneriz.",
+    step3: "Size gönderdiğimiz bağlantı üzerinden kolayca ödeme yaparsınız.",
+    step4: "Çiçekler özel olarak sipariş edilir – teslimat çoğunlukla talebinizden 2–3 gün sonra yapılır.",
+    cta: "Talep gönder",
+    ctaNote: "Ücretsiz ve bağlayıcı değil.",
+    instantTitle: "Bugün mü istiyorsunuz?",
+    instantText: "Ürünlerimizdeki tüm buketleri hemen sipariş edebilirsiniz – birçoğu bugün teslim edilebilir.",
+    instantCta: "Ürünlerimize göz atın",
+    looksExact: "Evet – siparişiniz için tam olarak bu buket hazırlanır. Yalnızca fotoğraftaki vazo dahil değildir.",
+  },
+
   pricePending: {
     status: "Fiyat yakında",
     sizes: "Boyutlar",

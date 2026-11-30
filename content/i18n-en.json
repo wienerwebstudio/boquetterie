@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Gold Advent wreath with gold candles and ribbons, side view",
         "/images/products/sortiment/adventskraenze-10.jpg": "Pink Advent wreath with pink candles and burgundy ribbons, side view"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Sunflowers, strelitzias & thistles",
+      "shortDescription": "A large, exotic bouquet full of sunshine – with strelitzias, sunflowers and striking greenery.",
+      "description": "Sunshine Safari pairs bright yellow sunflowers with orange strelitzias (bird of paradise flowers), blue thistles, allium, hydrangea and a large leaf as an eye-catcher. Warm colours and striking shapes make it a statement – for birthdays and for anyone who loves to give something special.",
+      "flowers": [
+        "Sunflowers",
+        "Strelitzias (bird of paradise flowers)",
+        "Thistles",
+        "Allium",
+        "Hydrangeas"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – Sunflowers, Strelitzias & Thistles",
+        "description": "Sunshine Safari: A large, exotic bouquet full of sunshine – with strelitzias, sunflowers and striking greenery. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Large bouquet of sunflowers, orange strelitzias, blue thistles and a large green leaf in pink paper"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Soft pink & cream spray roses",
+      "shortDescription": "A lush bouquet of countless small rose blooms in soft pink and cream.",
+      "description": "Rosé Amour is made of soft pink and cream spray roses – lots of small blooms and buds, tied densely into a round shape. Wrapped in bright pink paper, it feels romantic and lush, perfect for a birthday, an anniversary or a loving surprise.",
+      "flowers": [
+        "Spray roses"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Rosé Amour – Soft Pink & Cream Spray Roses",
+        "description": "Rosé Amour: A lush bouquet of countless small rose blooms in soft pink and cream. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Round bouquet of soft pink and cream spray roses in pink paper"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Pink roses & eustoma",
+      "shortDescription": "Bold pink meets soft pastels – an elegant, romantic bouquet.",
+      "description": "Velvet Kiss brings together expressive bright pink roses, pink and creamy white eustoma (lisianthus) and pale green buds. Tied in fine pink paper with a bow – a luxurious bouquet for birthdays, anniversaries and special moments.",
+      "flowers": [
+        "Roses",
+        "Eustoma"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – Pink Roses & Eustoma",
+        "description": "Velvet Kiss: bold pink meets soft pastels – an elegant, romantic bouquet. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Bouquet of bright pink roses and pink and white eustoma in dark pink paper with a bow"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Peonies, hydrangea & baby's breath",
+      "shortDescription": "Bright pink peonies, delicate hydrangea and white blooms – vivid and romantic.",
+      "description": "Pink Passion combines bright pink peonies with soft pink hydrangea, white blooms, pale green accents and pink baby's breath. Wrapped in soft pink paper – a cheerful gift for a birthday, an anniversary or no reason at all.",
+      "flowers": [
+        "Peonies",
+        "Hydrangeas",
+        "Baby's breath"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Pink Passion – Peonies, Hydrangea & Baby's Breath",
+        "description": "Pink Passion: bright pink peonies, delicate hydrangea and white blooms – vivid and romantic. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Bouquet of bright pink peonies, pink hydrangea, white blooms and baby's breath in pink paper"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Hydrangeas & pink spray roses",
+      "shortDescription": "Lush hydrangeas in blush and bright pink with delicate spray roses – large and romantic.",
+      "description": "Pink Romance brings together lush pink and bright pink hydrangeas with soft pink spray roses, alstroemerias and small white accents. Tied in soft pink paper with a bow – a large, romantic bouquet for a birthday, an anniversary or as a message of love.",
+      "flowers": [
+        "Hydrangeas",
+        "Spray roses",
+        "Alstroemerias"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Pink Romance – Hydrangeas & Pink Spray Roses",
+        "description": "Pink Romance: lush hydrangeas in blush and bright pink with delicate spray roses – large and romantic. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Large bouquet of pink and bright pink hydrangeas with pink spray roses in soft pink paper"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Apricot roses, gerberas & marguerites",
+      "shortDescription": "A light bouquet in apricot, cream and pink.",
+      "description": "Rosézauber combines apricot garden roses with cream gerberas, white marguerites, pink alstroemerias and fresh greenery. Soft pastel tones in pink paper – a stylish gift for a birthday or as a thank-you.",
+      "flowers": [
+        "Roses",
+        "Gerberas",
+        "Marguerites",
+        "Alstroemerias"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Rosézauber – Apricot Roses, Gerberas & Marguerites",
+        "description": "Rosézauber: A light bouquet in apricot, cream and pink. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Round bouquet of apricot roses, cream gerberas and white marguerites in pink paper"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 creamy white roses from Ecuador",
+      "shortDescription": "25 large, creamy white Ecuadorian roses – simple, refined and timeless.",
+      "description": "Ivory Elegance is made of 25 Ecuadorian roses in a soft creamy white, with large blooms and long stems. Tied with a bow – an elegant bouquet for a birthday, an anniversary or a stylish surprise.",
+      "flowers": [
+        "Roses"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 Creamy White Roses from Ecuador",
+        "description": "Ivory Elegance: 25 large, creamy white Ecuadorian roses – simple, refined and timeless. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Bouquet of 25 creamy white roses with a bow"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Purple & lilac stocks",
+      "shortDescription": "Fragrant stocks in purple and lilac – romantic and light.",
+      "description": "Violette Eleganz is a bouquet of lush purple and soft lilac stocks with lots of small blooms. Tied in soft pink paper with purple and white ribbons – a gift for birthdays and special occasions.",
+      "flowers": [
+        "Stocks"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – Purple & Lilac Stocks",
+        "description": "Violette Eleganz: fragrant stocks in purple and lilac – romantic and light. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Bouquet of purple and lilac stocks in pink paper with purple ribbons"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "White chamomile flowers",
+      "shortDescription": "A large, airy bouquet of countless small chamomile flowers.",
+      "description": "Kamillenzauber is made of delicate white chamomile flowers with sunny yellow centres – natural, playful and summery. Tied in white paper with a bow, it is ideal for anyone who loves natural flowers: for a birthday, as a thank-you or for no reason at all.",
+      "flowers": [
+        "Chamomile"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – White Chamomile Flowers",
+        "description": "Kamillenzauber: A large, airy bouquet of countless small chamomile flowers. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Large bouquet of white chamomile flowers in white paper with a bow"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Pink roses & white eustoma",
+      "shortDescription": "Pink Ecuadorian roses and white blooms – small, delicate and romantic.",
+      "description": "Rosé Harmonie combines bright pink Ecuadorian roses of the Country Blues variety with white eustoma (lisianthus). Tied in white paper with a bow – a gift to express love and gratitude.",
+      "flowers": [
+        "Roses",
+        "Eustoma"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – Pink Roses & White Eustoma",
+        "description": "Rosé Harmonie: pink Ecuadorian roses and white blooms – small, delicate and romantic. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Slender bouquet of pink roses and white eustoma in white paper"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Spray roses, carnations, alstroemerias & eucalyptus",
+      "shortDescription": "A romantic bouquet in pastel pink, white and silver green.",
+      "description": "Blütenpoesie brings together pink spray roses, white carnations, alstroemerias and silvery green eucalyptus. In pink paper with a fine bow – a stylish gift for a birthday, an anniversary or Mother's Day.",
+      "flowers": [
+        "Spray roses",
+        "Carnations",
+        "Alstroemerias",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – Spray Roses, Carnations, Alstroemerias & Eucalyptus",
+        "description": "Blütenpoesie: A romantic bouquet in pastel pink, white and silver green. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Bouquet of pink spray roses, white carnations, alstroemerias and eucalyptus in pink paper with a bow"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Orange roses & solidago",
+      "shortDescription": "Orange roses and golden yellow solidago – warm, modern and full of energy.",
+      "description": "Sonnenglanz combines bright orange roses with golden yellow solidago and fresh foliage. Tied in dark green paper with a brown bow – a gift for a birthday, as a thank-you or for a good start.",
+      "flowers": [
+        "Roses",
+        "Solidago"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – Orange Roses & Solidago",
+        "description": "Sonnenglanz: orange roses and golden yellow solidago – warm, modern and full of energy. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Bouquet of orange roses and yellow solidago in dark green paper with a brown bow"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Purple blooms, limonium & eucalyptus",
+      "shortDescription": "A playful bouquet in purple, lavender and white.",
+      "description": "Lavendeltraum combines purple and white blooms with delicate limonium and fresh eucalyptus. Tied in light paper with a pink bow – a gift for a birthday, Mother's Day or no reason at all.",
+      "flowers": [
+        "Eustoma",
+        "Limonium",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – Purple Blooms, Limonium & Eucalyptus",
+        "description": "Lavendeltraum: A playful bouquet in purple, lavender and white. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Bouquet of purple and white blooms, limonium and eucalyptus in light paper with a pink bow"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Soft pink roses & white eustoma",
+      "shortDescription": "Soft pink roses with white lisianthus – bright, elegant and romantic.",
+      "description": "Zarte Romantik brings together soft pink roses and white eustoma (lisianthus) in a light, elegant bouquet. Tied in light paper – for a birthday, an anniversary, a wedding or as a loving surprise.",
+      "flowers": [
+        "Roses",
+        "Eustoma"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – Soft Pink Roses & White Eustoma",
+        "description": "Zarte Romantik: soft pink roses with white lisianthus – bright, elegant and romantic. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Round bouquet of soft pink roses and white eustoma in light paper"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Deep red roses & eucalyptus",
+      "shortDescription": "Deep red roses with silvery eucalyptus – the classic declaration of love.",
+      "description": "Pure Liebe Eukalyptus combines velvety deep red roses with silvery green eucalyptus. Tied in burgundy paper with a satin bow – for Valentine's Day, an anniversary or a declaration of love.",
+      "flowers": [
+        "Roses",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – Deep Red Roses & Eucalyptus",
+        "description": "Pure Liebe Eukalyptus: deep red roses with silvery eucalyptus – the classic declaration of love. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Bouquet of deep red roses and eucalyptus in burgundy paper with a bow"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Pink gerberas, alstroemerias & eucalyptus",
+      "shortDescription": "Cheerful pink gerberas with alstroemerias – fresh and tender.",
+      "description": "Rosa Blütentraum brings together delicate pink gerberas, alstroemerias and decorative eucalyptus in pink wrapping. A cheerful gift for a birthday, as a thank-you, for Mother's Day or as a small surprise.",
+      "flowers": [
+        "Gerberas",
+        "Alstroemerias",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – Pink Gerberas, Alstroemerias & Eucalyptus",
+        "description": "Rosa Blütentraum: cheerful pink gerberas with alstroemerias – fresh and tender. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Bouquet of pink gerberas and alstroemerias with eucalyptus in pink paper"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Pink roses, white chrysanthemums & eucalyptus",
+      "shortDescription": "Pink roses and white chrysanthemums – delicate, bright and loving.",
+      "description": "Rosa Harmonie combines pink roses with white chrysanthemums and eucalyptus greenery. Tied in white paper with a pink and white bow – for a birthday, as a thank-you or for an anniversary.",
+      "flowers": [
+        "Roses",
+        "Chrysanthemums",
+        "Eucalyptus"
+      ],
+      "care": [
+        "Add fresh water to the vase every day.",
+        "Trim the stems at an angle as needed.",
+        "Keep out of full sun and away from radiators."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – Pink Roses, White Chrysanthemums & Eucalyptus",
+        "description": "Rosa Harmonie: pink roses and white chrysanthemums – delicate, bright and loving. Made to order, delivered in Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "As pictured"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Bouquet of pink roses and white chrysanthemums with eucalyptus in white paper"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Advent Wreath Delivery in Vienna, Austria",
         "description": "Hand-tied Advent wreaths in several colours and sizes – delivered in Vienna, Austria."
+      }
+    },
+    "auf-bestellung": {
+      "name": "Made to order",
+      "headline": "Special bouquets made to order",
+      "intro": "Our partner florist ties these bouquets especially for you – the flowers are ordered in for them. You send an enquiry, and we usually get back to you within 1–2 hours with availability and a payment link. Delivery is usually 2–3 days later. Every bouquet in our range can be ordered straight away.",
+      "seo": {
+        "title": "Special Bouquets Made to Order – Flowers in Vienna",
+        "description": "Special bouquets made to order: exactly as pictured, hand-tied and delivered in Vienna. Send an enquiry and receive a payment link."
       }
     }
   },

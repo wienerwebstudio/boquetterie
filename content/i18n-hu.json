@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Arany adventi koszorú arany gyertyákkal és szalagokkal, oldalról",
         "/images/products/sortiment/adventskraenze-10.jpg": "Rózsaszín adventi koszorú rózsaszín gyertyákkal és bordó szalagokkal, oldalról"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Napraforgók, strelitziák és bogáncsok",
+      "shortDescription": "Nagy, egzotikus csokor, tele napfénnyel – strelitziákkal, napraforgókkal és karakteres zölddel.",
+      "description": "A Sunshine Safari ragyogó sárga napraforgókat párosít narancssárga strelitziákkal (papagájvirágokkal), kék bogáncsokkal, díszhagymával, hortenziával és egy nagy, szemet gyönyörködtető levéllel. A meleg színek és izgalmas formák igazi látványossággá teszik – születésnapra és mindenkinek, aki szívesen ajándékoz valami különlegeset.",
+      "flowers": [
+        "Napraforgók",
+        "Strelitziák (papagájvirágok)",
+        "Bogáncsok",
+        "Díszhagyma",
+        "Hortenziák"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – Napraforgók, strelitziák és bogáncsok",
+        "description": "Sunshine Safari: Nagy, egzotikus csokor, tele napfénnyel – strelitziákkal, napraforgókkal és karakteres zölddel. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Nagy csokor napraforgókkal, narancssárga strelitziákkal, kék bogáncsokkal és egy nagy zöld levéllel, rózsaszín papírban"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Halvány rózsaszín és krémszínű bokorrózsák",
+      "shortDescription": "Dús csokor számtalan apró rózsavirágból, lágy rózsaszínben és krémszínben.",
+      "description": "A Rosé Amour halvány rózsaszín és krémszínű bokorrózsákból áll – sok apró virág és bimbó, sűrűn és kerekre kötve. Élénk rózsaszín papírba csomagolva romantikus és dús hatású, illik születésnapra, évfordulóra vagy egy szeretetteljes meglepetéshez.",
+      "flowers": [
+        "Bokorrózsák"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Rosé Amour – Halvány rózsaszín és krémszínű bokorrózsák",
+        "description": "Rosé Amour: Dús csokor számtalan apró rózsavirágból, lágy rózsaszínben és krémszínben. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Kerek csokor halvány rózsaszín és krémszínű bokorrózsákból, pink papírban"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Pink rózsák és eustoma",
+      "shortDescription": "Erőteljes pink és lágy pasztellárnyalatok – elegáns, romantikus csokor.",
+      "description": "A Velvet Kiss kifejező pink rózsákat párosít rózsaszín és krémfehér eustomával (liziantusszal) és világoszöld bimbókkal. Elegáns rózsaszín papírba kötve, masnival – luxus csokor születésnapra, évfordulóra és különleges pillanatokra.",
+      "flowers": [
+        "Rózsák",
+        "Eustoma"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – Pink rózsák és eustoma",
+        "description": "Velvet Kiss: Erőteljes pink és lágy pasztellárnyalatok – elegáns, romantikus csokor. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Csokor pink rózsákból és rózsaszín-fehér eustomából, sötét rózsaszín papírban, masnival"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Bazsarózsák, hortenzia és fátyolvirág",
+      "shortDescription": "Pink bazsarózsák, lágy hortenzia és fehér virágok – színgazdag és romantikus.",
+      "description": "A Pink Passion pink bazsarózsákat párosít halvány rózsaszín hortenziával, fehér virágokkal, világoszöld hangsúlyokkal és rózsaszín fátyolvirággal. Halvány rózsaszín papírba csomagolva – vidám ajándék születésnapra, évfordulóra vagy csak úgy.",
+      "flowers": [
+        "Bazsarózsák",
+        "Hortenziák",
+        "Fátyolvirág"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Pink Passion – Bazsarózsák, hortenzia és fátyolvirág",
+        "description": "Pink Passion: Pink bazsarózsák, lágy hortenzia és fehér virágok – színgazdag és romantikus. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Csokor pink bazsarózsákból, rózsaszín hortenziából, fehér virágokból és fátyolvirágból, rózsaszín papírban"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Hortenziák és rózsaszín bokorrózsák",
+      "shortDescription": "Dús hortenziák rózsaszínben és pinkben, finom bokorrózsákkal – nagy és romantikus.",
+      "description": "A Pink Romance dús rózsaszín és pink hortenziákat párosít halvány rózsaszín bokorrózsákkal, alstroemeriákkal és apró fehér hangsúlyokkal. Halvány rózsaszín papírba kötve, masnival – nagy, romantikus csokor születésnapra, évfordulóra vagy szerelmi üzenetként.",
+      "flowers": [
+        "Hortenziák",
+        "Bokorrózsák",
+        "Alstroemeriák"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Pink Romance – Hortenziák és rózsaszín bokorrózsák",
+        "description": "Pink Romance: Dús hortenziák rózsaszínben és pinkben, finom bokorrózsákkal – nagy és romantikus. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Nagy csokor rózsaszín és pink hortenziákból, rózsaszín bokorrózsákkal, halvány rózsaszín papírban"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Barackszínű rózsák, gerberák és margaréták",
+      "shortDescription": "Könnyed csokor barack-, krém- és rózsaszínben.",
+      "description": "A Rosézauber barackszínű kerti rózsákat párosít krémszínű gerberával, fehér margarétákkal, rózsaszín alstroemeriákkal és friss zölddel. Lágy pasztellárnyalatok rózsaszín papírban – stílusos ajándék születésnapra vagy köszönetként.",
+      "flowers": [
+        "Rózsák",
+        "Gerberák",
+        "Margaréták",
+        "Alstroemeriák"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Rosézauber – Barackszínű rózsák, gerberák és margaréták",
+        "description": "Rosézauber: Könnyed csokor barack-, krém- és rózsaszínben. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Kerek csokor barackszínű rózsákból, krémszínű gerberákból és fehér margarétákból, rózsaszín papírban"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 krémfehér rózsa Ecuadorból",
+      "shortDescription": "25 nagy, krémfehér ecuadori rózsa – letisztult, nemes és időtlen.",
+      "description": "Az Ivory Elegance 25 ecuadori rózsából áll, finom krémfehér színben, nagy virágokkal és hosszú szárral. Masnival kötve – elegáns csokor születésnapra, évfordulóra vagy stílusos meglepetésként.",
+      "flowers": [
+        "Rózsák"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 krémfehér rózsa Ecuadorból",
+        "description": "Ivory Elegance: 25 nagy, krémfehér ecuadori rózsa – letisztult, nemes és időtlen. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Csokor 25 krémfehér rózsából, masnival"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Lila és orgonaszínű violák",
+      "shortDescription": "Illatos violák lilában és orgonaszínben – romantikus és könnyed.",
+      "description": "A Violette Eleganz dús lila és lágy orgonaszínű violákból álló csokor, sok apró virággal. Halvány rózsaszín papírba kötve, lila és fehér masnikkal – ajándék születésnapokra és különleges alkalmakra.",
+      "flowers": [
+        "Violák"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – Lila és orgonaszínű violák",
+        "description": "Violette Eleganz: Illatos violák lilában és orgonaszínben – romantikus és könnyed. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Csokor lila és orgonaszínű violákból, rózsaszín papírban, lila masnikkal"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Fehér kamillavirágok",
+      "shortDescription": "Nagy, légies csokor számtalan apró kamillavirágból.",
+      "description": "A Kamillenzauber finom fehér kamillavirágokból áll, napsárga közepükkel – természetes, játékos és nyári. Fehér papírba kötve, masnival, ideális mindenkinek, aki szereti a természetes virágokat: születésnapra, köszönetként vagy csak úgy.",
+      "flowers": [
+        "Kamilla"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – Fehér kamillavirágok",
+        "description": "Kamillenzauber: Nagy, légies csokor számtalan apró kamillavirágból. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Nagy csokor fehér kamillavirágokból, fehér papírban, masnival"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Pink rózsák és fehér eustoma",
+      "shortDescription": "Pink ecuadori rózsák és fehér virágok – kicsi, finom és romantikus.",
+      "description": "A Rosé Harmonie Country Blues fajtájú pink ecuadori rózsákat párosít fehér eustomával (liziantusszal). Fehér papírba kötve, masnival – ajándék, amellyel szeretetet és köszönetet fejezhetsz ki.",
+      "flowers": [
+        "Rózsák",
+        "Eustoma"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – Pink rózsák és fehér eustoma",
+        "description": "Rosé Harmonie: Pink ecuadori rózsák és fehér virágok – kicsi, finom és romantikus. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Karcsú csokor pink rózsákból és fehér eustomából, fehér papírban"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Bokorrózsák, szegfűk, alstroemeriák és eukaliptusz",
+      "shortDescription": "Romantikus csokor pasztell rózsaszínben, fehérben és ezüstzöldben.",
+      "description": "A Blütenpoesie rózsaszín bokorrózsákat, fehér szegfűket, alstroemeriákat és ezüstös zöld eukaliptuszt párosít. Rózsaszín papírban, finom masnival – stílusos ajándék születésnapra, évfordulóra vagy anyák napjára.",
+      "flowers": [
+        "Bokorrózsák",
+        "Szegfűk",
+        "Alstroemeriák",
+        "Eukaliptusz"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – Bokorrózsák, szegfűk, alstroemeriák és eukaliptusz",
+        "description": "Blütenpoesie: Romantikus csokor pasztell rózsaszínben, fehérben és ezüstzöldben. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Csokor rózsaszín bokorrózsákból, fehér szegfűkből, alstroemeriákból és eukaliptuszból, rózsaszín papírban, masnival"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Narancssárga rózsák és aranyvessző",
+      "shortDescription": "Narancssárga rózsák és aranysárga aranyvessző – meleg, modern és energikus.",
+      "description": "A Sonnenglanz ragyogó narancssárga rózsákat párosít aranysárga aranyvesszővel és friss zöld levelekkel. Sötétzöld papírba kötve, barna masnival – ajándék születésnapra, köszönetként vagy egy jó kezdethez.",
+      "flowers": [
+        "Rózsák",
+        "Aranyvessző"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – Narancssárga rózsák és aranyvessző",
+        "description": "Sonnenglanz: Narancssárga rózsák és aranysárga aranyvessző – meleg, modern és energikus. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Csokor narancssárga rózsákból és sárga aranyvesszőből, sötétzöld papírban, barna masnival"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Lila virágok, sóvirág és eukaliptusz",
+      "shortDescription": "Játékos csokor lilában, levendulaszínben és fehérben.",
+      "description": "A Lavendeltraum lila és fehér virágokat párosít filigrán sóvirággal és friss eukaliptusszal. Világos papírba kötve, rózsaszín masnival – ajándék születésnapra, anyák napjára vagy csak úgy.",
+      "flowers": [
+        "Eustoma",
+        "Sóvirág",
+        "Eukaliptusz"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – Lila virágok, sóvirág és eukaliptusz",
+        "description": "Lavendeltraum: Játékos csokor lilában, levendulaszínben és fehérben. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Csokor lila és fehér virágokból, sóvirággal és eukaliptusszal, világos papírban, rózsaszín masnival"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Halvány rózsaszín rózsák és fehér eustoma",
+      "shortDescription": "Halvány rózsaszín rózsák fehér liziantusszal – világos, elegáns és romantikus.",
+      "description": "A Zarte Romantik halvány rózsaszín rózsákat és fehér eustomát (liziantuszt) köt könnyed, elegáns csokorrá. Világos papírba kötve – születésnapra, évfordulóra, esküvőre vagy szeretetteljes meglepetésként.",
+      "flowers": [
+        "Rózsák",
+        "Eustoma"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – Halvány rózsaszín rózsák és fehér eustoma",
+        "description": "Zarte Romantik: Halvány rózsaszín rózsák fehér liziantusszal – világos, elegáns és romantikus. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Kerek csokor halvány rózsaszín rózsákból és fehér eustomából, világos papírban"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Mélyvörös rózsák és eukaliptusz",
+      "shortDescription": "Mélyvörös rózsák ezüstös eukaliptusszal – a klasszikus szerelmi vallomás.",
+      "description": "A Pure Liebe Eukalyptus bársonyos, mélyvörös rózsákat párosít ezüstös zöld eukaliptusszal. Bordó papírba kötve, szatén masnival – Valentin-napra, évfordulóra vagy szerelmi vallomáshoz.",
+      "flowers": [
+        "Rózsák",
+        "Eukaliptusz"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – Mélyvörös rózsák és eukaliptusz",
+        "description": "Pure Liebe Eukalyptus: Mélyvörös rózsák ezüstös eukaliptusszal – a klasszikus szerelmi vallomás. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Csokor mélyvörös rózsákból és eukaliptuszból, bordó papírban, masnival"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Rózsaszín gerberák, alstroemeriák és eukaliptusz",
+      "shortDescription": "Vidám rózsaszín gerberák alstroemeriákkal – friss és gyengéd.",
+      "description": "A Rosa Blütentraum finom rózsaszín gerberákat párosít alstroemeriákkal és dekoratív eukaliptusszal, rózsaszín csomagolásban. Vidám ajándék születésnapra, köszönetként, anyák napjára vagy kis meglepetésként.",
+      "flowers": [
+        "Gerberák",
+        "Alstroemeriák",
+        "Eukaliptusz"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – Rózsaszín gerberák, alstroemeriák és eukaliptusz",
+        "description": "Rosa Blütentraum: Vidám rózsaszín gerberák alstroemeriákkal – friss és gyengéd. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Csokor rózsaszín gerberákból és alstroemeriákból, eukaliptusszal, rózsaszín papírban"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Rózsaszín rózsák, fehér krizantémok és eukaliptusz",
+      "shortDescription": "Rózsaszín rózsák és fehér krizantémok – finom, világos és szeretetteljes.",
+      "description": "A Rosa Harmonie rózsaszín rózsákat párosít fehér krizantémokkal és eukaliptuszzölddel. Fehér papírba kötve, rózsaszín-fehér masnival – születésnapra, köszönetként vagy évfordulóra.",
+      "flowers": [
+        "Rózsák",
+        "Krizantémok",
+        "Eukaliptusz"
+      ],
+      "care": [
+        "Naponta tölts friss vizet a vázába.",
+        "Szükség esetén vágd vissza ferdén a szárakat.",
+        "Ne tedd tűző napra vagy a fűtőtest mellé."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – Rózsaszín rózsák, fehér krizantémok és eukaliptusz",
+        "description": "Rosa Harmonie: Rózsaszín rózsák és fehér krizantémok – finom, világos és szeretetteljes. Rendelésre, kiszállítás Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Ahogy a képen"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Csokor rózsaszín rózsákból és fehér krizantémokból, eukaliptusszal, fehér papírban"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Adventi koszorúk kiszállítással Bécsben",
         "description": "Kézzel kötött adventi koszorúk több színben és méretben – kiszállítással Bécsben."
+      }
+    },
+    "auf-bestellung": {
+      "name": "Rendelésre",
+      "headline": "Különleges csokrok rendelésre",
+      "intro": "Ezeket a csokrokat partner virágkötészetünk kifejezetten neked köti – a virágokat ehhez külön rendeljük meg. Elküldöd a kérésedet, mi pedig általában 1–2 órán belül jelentkezünk az elérhetőséggel és egy fizetési linkkel. A kiszállítás többnyire 2–3 nappal később történik. A kínálatunkban szereplő összes csokor azonnal megrendelhető.",
+      "seo": {
+        "title": "Különleges csokrok rendelésre – virágok Bécsben",
+        "description": "Különleges csokrok rendelésre: pontosan úgy, ahogy a képen, kézzel kötve és Bécsben kiszállítva. Küldj kérést, és fizetési linket kapsz."
       }
     }
   },

@@ -1891,6 +1891,473 @@
         "/images/products/sortiment/adventskraenze-9.jpg": "Kurorë Adventi në ar me qirinj dhe fjongo të arta, nga anash",
         "/images/products/sortiment/adventskraenze-10.jpg": "Kurorë Adventi në rozë me qirinj rozë dhe fjongo ngjyrë bordo, nga anash"
       }
+    },
+    "p-lart-sunshine-safari": {
+      "name": "Sunshine Safari",
+      "tagline": "Luledielli, strelicia & gjemba",
+      "shortDescription": "Buqetë e madhe, ekzotike plot diell – me strelicia, luledielli dhe gjelbërim që bie në sy.",
+      "description": "Sunshine Safari bashkon luledielli të verdhë të ndezur me strelicia portokalli (lulja zog i parajsës), gjemba blu, allium, hortensia dhe një gjethe të madhe që tërheq vëmendjen. Ngjyrat e ngrohta dhe format interesante e bëjnë një buqetë me karakter – për ditëlindje dhe për të gjithë ata që duan të dhurojnë diçka të veçantë.",
+      "flowers": [
+        "Luledielli",
+        "Strelicia",
+        "Gjemba",
+        "Allium",
+        "Hortensia"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Sunshine Safari – luledielli, strelicia & gjemba",
+        "description": "Sunshine Safari: buqetë e madhe, ekzotike plot diell – me strelicia, luledielli dhe gjelbërim që bie në sy. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sunshine-safari-1.jpg": "Buqetë e madhe me luledielli, strelicia portokalli, gjemba blu dhe një gjethe të madhe jeshile në letër rozë"
+      }
+    },
+    "p-lart-rose-amour": {
+      "name": "Rosé Amour",
+      "tagline": "Trëndafila degëzues rozë të butë & krem",
+      "shortDescription": "Buqetë e harlisur me shumë trëndafila të vegjël në rozë të butë dhe krem.",
+      "description": "Rosé Amour përbëhet nga trëndafila degëzues rozë të butë dhe krem – shumë lule e sytha të vegjël, të lidhur dendur në formë të rrumbullakët. E mbështjellë në letër rozë të ndezur, duket romantike dhe e harlisur, e përshtatshme për ditëlindje, përvjetor ose një befasi plot dashuri.",
+      "flowers": [
+        "Trëndafila degëzues"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Rosé Amour – trëndafila degëzues rozë të butë & krem",
+        "description": "Rosé Amour: buqetë e harlisur me shumë trëndafila të vegjël në rozë të butë dhe krem. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-amour-1.jpg": "Buqetë e rrumbullakët me trëndafila degëzues rozë të butë dhe krem në letër pink"
+      }
+    },
+    "p-lart-velvet-kiss": {
+      "name": "Velvet Kiss",
+      "tagline": "Trëndafila pink & eustoma",
+      "shortDescription": "Pink i fortë takon tone të buta pastel – buqetë elegante dhe romantike.",
+      "description": "Velvet Kiss bashkon trëndafila pink plot shprehje me eustoma (lisianthus) rozë dhe të bardhë krem dhe sytha jeshilë të çelët. E lidhur në letër rozë elegante me fjongo – buqetë luksoze për ditëlindje, përvjetorë dhe momente të veçanta.",
+      "flowers": [
+        "Trëndafila",
+        "Eustoma"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Velvet Kiss – trëndafila pink & eustoma",
+        "description": "Velvet Kiss: pink i fortë takon tone të buta pastel – buqetë elegante dhe romantike. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/velvet-kiss-1.jpg": "Buqetë me trëndafila pink dhe eustoma rozë e të bardhë në letër rozë të errët me fjongo"
+      }
+    },
+    "p-lart-pink-passion": {
+      "name": "Pink Passion",
+      "tagline": "Bozhure, hortensia & gjipsofilë",
+      "shortDescription": "Bozhure pink, hortensia e butë dhe lule të bardha – plot ngjyrë dhe romantike.",
+      "description": "Pink Passion bashkon bozhure pink me hortensia rozë të butë, lule të bardha, nuanca jeshile të çelët dhe gjipsofilë rozë. E mbështjellë në letër rozë të butë – dhuratë e gëzueshme për ditëlindje, përvjetor ose pa arsye.",
+      "flowers": [
+        "Bozhure",
+        "Hortensia",
+        "Gjipsofilë"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Pink Passion – bozhure, hortensia & gjipsofilë",
+        "description": "Pink Passion: bozhure pink, hortensia e butë dhe lule të bardha – plot ngjyrë dhe romantike. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-passion-1.jpg": "Buqetë me bozhure pink, hortensia rozë, lule të bardha dhe gjipsofilë në letër rozë"
+      }
+    },
+    "p-lart-pink-romance": {
+      "name": "Pink Romance",
+      "tagline": "Hortensia & trëndafila degëzues rozë",
+      "shortDescription": "Hortensia të harlisura në rozë dhe pink me trëndafila degëzues të brishtë – e madhe dhe romantike.",
+      "description": "Pink Romance bashkon hortensia të harlisura rozë dhe pink me trëndafila degëzues rozë të butë, alstromeria dhe nuanca të vogla të bardha. E lidhur në letër rozë të butë me fjongo – buqetë e madhe, romantike për ditëlindje, përvjetor ose si mesazh dashurie.",
+      "flowers": [
+        "Hortensia",
+        "Trëndafila degëzues",
+        "Alstromeria"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Pink Romance – hortensia & trëndafila degëzues rozë",
+        "description": "Pink Romance: hortensia të harlisura në rozë dhe pink me trëndafila degëzues të brishtë – e madhe dhe romantike. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pink-romance-1.jpg": "Buqetë e madhe me hortensia rozë dhe pink me trëndafila degëzues rozë në letër rozë të butë"
+      }
+    },
+    "p-lart-rosezauber": {
+      "name": "Rosézauber",
+      "tagline": "Trëndafila kajsi, gerbera & margarita",
+      "shortDescription": "Buqetë e lehtë në kajsi, krem dhe rozë.",
+      "description": "Rosézauber bashkon trëndafila kopshti ngjyrë kajsie me gerbera krem, margarita të bardha, alstromeria rozë dhe gjelbërim të freskët. Tone të buta pastel në letër rozë – dhuratë me stil për ditëlindje ose si falënderim.",
+      "flowers": [
+        "Trëndafila",
+        "Gerbera",
+        "Margarita",
+        "Alstromeria"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Rosézauber – trëndafila kajsi, gerbera & margarita",
+        "description": "Rosézauber: buqetë e lehtë në kajsi, krem dhe rozë. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosezauber-1.jpg": "Buqetë e rrumbullakët me trëndafila ngjyrë kajsie, gerbera krem dhe margarita të bardha në letër rozë"
+      }
+    },
+    "p-lart-ivory-elegance": {
+      "name": "Ivory Elegance",
+      "tagline": "25 trëndafila të bardhë krem nga Ekuadori",
+      "shortDescription": "25 trëndafila të mëdhenj, të bardhë krem nga Ekuadori – të thjeshtë, fisnikë dhe të përjetshëm.",
+      "description": "Ivory Elegance përbëhet nga 25 trëndafila nga Ekuadori në një të bardhë krem të butë, me lule të mëdha dhe kërcej të gjatë. E lidhur me fjongo – buqetë elegante për ditëlindje, përvjetor ose si befasi me stil.",
+      "flowers": [
+        "Trëndafila"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Ivory Elegance – 25 trëndafila të bardhë krem nga Ekuadori",
+        "description": "Ivory Elegance: 25 trëndafila të mëdhenj, të bardhë krem nga Ekuadori – të thjeshtë, fisnikë dhe të përjetshëm. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/ivory-elegance-1.jpg": "Buqetë me 25 trëndafila të bardhë krem me fjongo"
+      }
+    },
+    "p-lart-violette-eleganz": {
+      "name": "Violette Eleganz",
+      "tagline": "Shebojë vjollcë & ngjyrë jargavani",
+      "shortDescription": "Shebojë aromatike në vjollcë dhe ngjyrë jargavani – romantike dhe e lehtë.",
+      "description": "Violette Eleganz është një buqetë me shebojë të harlisura vjollcë dhe ngjyrë jargavani të butë, me shumë lule të vogla. E lidhur në letër rozë të butë, me fjongo vjollcë dhe të bardha – dhuratë për ditëlindje dhe raste të veçanta.",
+      "flowers": [
+        "Shebojë"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Violette Eleganz – shebojë vjollcë & ngjyrë jargavani",
+        "description": "Violette Eleganz: shebojë aromatike në vjollcë dhe ngjyrë jargavani – romantike dhe e lehtë. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/violette-eleganz-1.jpg": "Buqetë me shebojë vjollcë dhe ngjyrë jargavani në letër rozë me fjongo vjollcë"
+      }
+    },
+    "p-lart-kamillenzauber": {
+      "name": "Kamillenzauber",
+      "tagline": "Lule të bardha kamomili",
+      "shortDescription": "Buqetë e madhe dhe e ajrosur me shumë lule të vogla kamomili.",
+      "description": "Kamillenzauber përbëhet nga lule të brishta të bardha kamomili me qendër të verdhë si dielli – natyrale, lozonjare dhe verore. E lidhur në letër të bardhë me fjongo, ideale për të gjithë ata që i duan lulet natyrale: për ditëlindje, si falënderim ose pa arsye.",
+      "flowers": [
+        "Kamomil"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Kamillenzauber – lule të bardha kamomili",
+        "description": "Kamillenzauber: buqetë e madhe dhe e ajrosur me shumë lule të vogla kamomili. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/kamillenzauber-1.jpg": "Buqetë e madhe me lule të bardha kamomili në letër të bardhë me fjongo"
+      }
+    },
+    "p-lart-rose-harmonie": {
+      "name": "Rosé Harmonie",
+      "tagline": "Trëndafila pink & eustoma e bardhë",
+      "shortDescription": "Trëndafila pink nga Ekuadori dhe lule të bardha – e vogël, delikate dhe romantike.",
+      "description": "Rosé Harmonie bashkon trëndafila pink nga Ekuadori të varietetit Country Blues me eustoma (lisianthus) të bardhë. E lidhur në letër të bardhë me fjongo – dhuratë për të shprehur dashuri dhe mirënjohje.",
+      "flowers": [
+        "Trëndafila",
+        "Eustoma"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Rosé Harmonie – trëndafila pink & eustoma e bardhë",
+        "description": "Rosé Harmonie: trëndafila pink nga Ekuadori dhe lule të bardha – e vogël, delikate dhe romantike. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rose-harmonie-1.jpg": "Buqetë e hollë me trëndafila pink dhe eustoma të bardhë në letër të bardhë"
+      }
+    },
+    "p-lart-blutenpoesie": {
+      "name": "Blütenpoesie",
+      "tagline": "Trëndafila degëzues, karafila, alstromeria & eukalipt",
+      "shortDescription": "Buqetë romantike në rozë pastel, të bardhë dhe jeshile të argjendtë.",
+      "description": "Blütenpoesie bashkon trëndafila degëzues rozë, karafila të bardhë, alstromeria dhe eukalipt jeshil të argjendtë. Në letër rozë me fjongo të hollë – dhuratë me stil për ditëlindje, përvjetor ose Ditën e Nënës.",
+      "flowers": [
+        "Trëndafila degëzues",
+        "Karafila",
+        "Alstromeria",
+        "Eukalipt"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Blütenpoesie – trëndafila degëzues, karafila, alstromeria & eukalipt",
+        "description": "Blütenpoesie: buqetë romantike në rozë pastel, të bardhë dhe jeshile të argjendtë. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/blutenpoesie-1.jpg": "Buqetë me trëndafila degëzues rozë, karafila të bardhë, alstromeria dhe eukalipt në letër rozë me fjongo"
+      }
+    },
+    "p-lart-sonnenglanz": {
+      "name": "Sonnenglanz",
+      "tagline": "Trëndafila portokalli & solidago",
+      "shortDescription": "Trëndafila portokalli dhe solidago e verdhë e artë – e ngrohtë, moderne dhe plot energji.",
+      "description": "Sonnenglanz bashkon trëndafila portokalli të ndezur me solidago të verdhë të artë dhe gjethe të freskëta. E lidhur në letër jeshile të errët me fjongo kafe – dhuratë për ditëlindje, si falënderim ose për një fillim të mbarë.",
+      "flowers": [
+        "Trëndafila",
+        "Solidago"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Sonnenglanz – trëndafila portokalli & solidago",
+        "description": "Sonnenglanz: trëndafila portokalli dhe solidago e verdhë e artë – e ngrohtë, moderne dhe plot energji. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/sonnenglanz-1.jpg": "Buqetë me trëndafila portokalli dhe solidago të verdhë në letër jeshile të errët me fjongo kafe"
+      }
+    },
+    "p-lart-lavendeltraum": {
+      "name": "Lavendeltraum",
+      "tagline": "Lule lejla, limonium & eukalipt",
+      "shortDescription": "Buqetë lozonjare në lejla, ngjyrë livande dhe të bardhë.",
+      "description": "Lavendeltraum bashkon lule lejla dhe të bardha me limonium të imët dhe eukalipt të freskët. E lidhur në letër të çelët me fjongo rozë – dhuratë për ditëlindje, Ditën e Nënës ose pa arsye.",
+      "flowers": [
+        "Eustoma",
+        "Limonium",
+        "Eukalipt"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Lavendeltraum – lule lejla, limonium & eukalipt",
+        "description": "Lavendeltraum: buqetë lozonjare në lejla, ngjyrë livande dhe të bardhë. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/lavendeltraum-1.jpg": "Buqetë me lule lejla dhe të bardha, limonium dhe eukalipt në letër të çelët me fjongo rozë"
+      }
+    },
+    "p-lart-zarte-romantik": {
+      "name": "Zarte Romantik",
+      "tagline": "Trëndafila rozë të butë & eustoma e bardhë",
+      "shortDescription": "Trëndafila rozë të butë me lisianthus të bardhë – e çelët, elegante dhe romantike.",
+      "description": "Zarte Romantik bashkon trëndafila rozë të butë me eustoma (lisianthus) të bardhë në një buqetë të lehtë dhe elegante. E lidhur në letër të çelët – për ditëlindje, përvjetor, dasmë ose si befasi plot dashuri.",
+      "flowers": [
+        "Trëndafila",
+        "Eustoma"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Zarte Romantik – trëndafila rozë të butë & eustoma e bardhë",
+        "description": "Zarte Romantik: trëndafila rozë të butë me lisianthus të bardhë – e çelët, elegante dhe romantike. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/zarte-romantik-1.jpg": "Buqetë e rrumbullakët me trëndafila rozë të butë dhe eustoma të bardhë në letër të çelët"
+      }
+    },
+    "p-lart-pure-liebe-eukalyptus": {
+      "name": "Pure Liebe Eukalyptus",
+      "tagline": "Trëndafila të kuq të thellë & eukalipt",
+      "shortDescription": "Trëndafila të kuq të thellë me eukalipt të argjendtë – deklarata klasike e dashurisë.",
+      "description": "Pure Liebe Eukalyptus bashkon trëndafila si kadife të kuq të thellë me eukalipt jeshil të argjendtë. E lidhur në letër bordo me fjongo sateni – për Shën Valentin, përvjetor ose një deklaratë dashurie.",
+      "flowers": [
+        "Trëndafila",
+        "Eukalipt"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Pure Liebe Eukalyptus – trëndafila të kuq të thellë & eukalipt",
+        "description": "Pure Liebe Eukalyptus: trëndafila të kuq të thellë me eukalipt të argjendtë – deklarata klasike e dashurisë. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/pure-liebe-eukalyptus-1.jpg": "Buqetë me trëndafila të kuq të thellë dhe eukalipt në letër bordo me fjongo"
+      }
+    },
+    "p-lart-rosa-blutentraum": {
+      "name": "Rosa Blütentraum",
+      "tagline": "Gerbera rozë, alstromeria & eukalipt",
+      "shortDescription": "Gerbera rozë të gëzueshme me alstromeria – e freskët dhe e ëmbël.",
+      "description": "Rosa Blütentraum bashkon gerbera të brishta rozë me alstromeria dhe eukalipt dekorativ në mbështjellëse rozë. Dhuratë e gëzueshme për ditëlindje, si falënderim, për Ditën e Nënës ose si befasi e vogël.",
+      "flowers": [
+        "Gerbera",
+        "Alstromeria",
+        "Eukalipt"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Rosa Blütentraum – gerbera rozë, alstromeria & eukalipt",
+        "description": "Rosa Blütentraum: gerbera rozë të gëzueshme me alstromeria – e freskët dhe e ëmbël. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-blutentraum-1.jpg": "Buqetë me gerbera rozë dhe alstromeria me eukalipt në letër rozë"
+      }
+    },
+    "p-lart-rosa-harmonie": {
+      "name": "Rosa Harmonie",
+      "tagline": "Trëndafila rozë, krizantema të bardha & eukalipt",
+      "shortDescription": "Trëndafila rozë dhe krizantema të bardha – e butë, e çelët dhe plot dashuri.",
+      "description": "Rosa Harmonie bashkon trëndafila rozë me krizantema të bardha dhe gjelbërim eukalipti. E lidhur në letër të bardhë me fjongo rozë e të bardhë – për ditëlindje, si falënderim ose për përvjetor.",
+      "flowers": [
+        "Trëndafila",
+        "Krizantema",
+        "Eukalipt"
+      ],
+      "care": [
+        "Hidhni çdo ditë ujë të freskët në vazo.",
+        "Pritini kërcejtë pjerrtas sipas nevojës.",
+        "Mos e vendosni në diell të fortë ose pranë kaloriferit."
+      ],
+      "seo": {
+        "title": "Rosa Harmonie – trëndafila rozë, krizantema të bardha & eukalipt",
+        "description": "Rosa Harmonie: trëndafila rozë dhe krizantema të bardha – e butë, e çelët dhe plot dashuri. Me porosi, dërgesë në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Si në foto"
+        }
+      },
+      "imageAlts": {
+        "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Buqetë me trëndafila rozë dhe krizantema të bardha me eukalipt në letër të bardhë"
+      }
     }
   },
   "categories": {
@@ -2018,6 +2485,15 @@
       "seo": {
         "title": "Kurora Adventi me dërgesë në Vjenë",
         "description": "Kurora Adventi të lidhura me dorë, në disa ngjyra dhe madhësi – me dërgesë në Vjenë."
+      }
+    },
+    "auf-bestellung": {
+      "name": "Me porosi",
+      "headline": "Buqeta të veçanta me porosi",
+      "intro": "Këto buqeta i lidh luleshitorja jonë partnere posaçërisht për ju – lulet porositen enkas për to. Ju dërgoni një kërkesë dhe zakonisht ju kontaktojmë brenda 1–2 orësh me disponueshmërinë dhe një lidhje pagese. Dërgesa bëhet zakonisht 2–3 ditë më vonë. Të gjitha buqetat e ofertës sonë mund t'i porositni menjëherë.",
+      "seo": {
+        "title": "Buqeta të veçanta me porosi – lule në Vjenë",
+        "description": "Buqeta të veçanta me porosi: saktësisht si në foto, të lidhura me dorë dhe të dërguara në Vjenë. Dërgoni kërkesën, merrni lidhjen e pagesës."
       }
     }
   },
