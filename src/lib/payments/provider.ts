@@ -30,6 +30,8 @@ export interface PaymentEvent {
   intentId?: string;
   reference?: string;
   note?: string;
+  /** Refunds: only part of the amount went back (e.g. goodwill) – the order stays paid. Total refunded so far, EUR. */
+  partialAmount?: number;
 }
 
 export interface WebhookResult {

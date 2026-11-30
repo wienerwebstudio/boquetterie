@@ -146,7 +146,7 @@ export const stripeProvider: PaymentProviderAdapter = {
         const charge = event.data.object;
         const intentId = typeof charge.payment_intent === "string" ? charge.payment_intent : charge.payment_intent?.id;
         const full = charge.amount_refunded >= charge.amount;
-        return { type: event.type, event: { kind: "refunded", orderId: charge.metadata?.orderId, intentId, reference: charge.id, note: full ? "Zahlung per Stripe erstattet" : `Teilerstattung per Stripe (${(charge.amount_refunded / 100).toFixed(2)} €)` } };
+        return { type: event.type, event: { kind: "refunded", orderId: charge.metadata?.orderId, intentId, reference: charge.id, note: full ? "Zahlung per Stripe erstattet" : `Teilerstattung per Stripe (${(charge.amount_refunded / 100).toFixed(2)} €)`, ...(full ? {} : { partialAmount: charge.amount_refunded / 100 }) } };
       }
       case "charge.dispute.created": {
         // A chargeback: the money is held until the dispute is answered in the Dashboard (deadline in `evidence_details.due_by`).

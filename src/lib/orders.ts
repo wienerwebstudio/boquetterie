@@ -832,6 +832,23 @@ export async function markOrderRefunded(id: string, info: { note?: string; refer
   return updated;
 }
 
+/**
+ * Part of the amount went back (e.g. 15 € goodwill): the order stays paid and keeps its status –
+ * only `payment.refundedAmount` (total so far) and a history entry. Repeated events with the same
+ * total change nothing. No analytics `refund` event (that one stands for a full refund).
+ */
+export async function markOrderPartiallyRefunded(id: string, totalRefunded: number, note?: string): Promise<Order | null> {
+  const amount = Math.round(totalRefunded * 100) / 100;
+  return updateOrder(id, (o) => {
+    if (o.payment.status !== "paid" || o.payment.refundedAmount === amount) return o;
+    return {
+      ...o,
+      history: [...o.history, { status: o.status, at: new Date().toISOString(), note: note ?? `Teilerstattung (${amount.toFixed(2)} €)` }],
+      payment: { ...o.payment, refundedAmount: amount },
+    };
+  });
+}
+
 /** Finds the order a provider event belongs to – by our id (metadata) or by the provider-side id. */
 export async function findOrderForPaymentEvent(event: Pick<PaymentEvent, "orderId" | "intentId">): Promise<Order | null> {
   if (event.orderId) {
@@ -856,7 +873,8 @@ export async function applyPaymentEvent(event: PaymentEvent): Promise<{ orderId:
       await markOrderPaymentFailed(order.id, { note: event.note, intentId: event.intentId });
       return { orderId: order.id, applied: true };
     case "refunded":
-      await markOrderRefunded(order.id, { note: event.note, reference: event.reference });
+      if (event.partialAmount !== undefined) await markOrderPartiallyRefunded(order.id, event.partialAmount, event.note);
+      else await markOrderRefunded(order.id, { note: event.note, reference: event.reference });
       return { orderId: order.id, applied: true };
   }
 }

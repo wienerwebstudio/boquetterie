@@ -52,7 +52,7 @@ vi.mock("@/lib/florist-budget", () => ({
   attachFloristBudgets: (l: unknown) => l,
 }));
 
-import { createOrderFromOffer, markOfferPaidManually } from "@/lib/orders";
+import { applyPaymentEvent, createOrderFromOffer, markOfferPaidManually } from "@/lib/orders";
 import { findOfferByToken, newOfferToken, OFFER_TOKEN_PATTERN } from "@/lib/offers";
 import { POST as pay } from "@/app/api/offers/pay/route";
 import { rateLimitInternals } from "@/lib/rate-limit";
@@ -173,6 +173,19 @@ describe("markOfferPaidManually (extern bezahlt)", () => {
     await createOrderFromOffer("AN-TULIP1", "card", { siteUrl: "x" });
     expect(await markOfferPaidManually("AN-TULIP1", { method: "card" })).toMatchObject({ ok: false });
     expect(db.orders).toHaveLength(1);
+  });
+});
+
+describe("partial refunds (goodwill)", () => {
+  it("keep the order paid, record the amount once, a full refund afterwards still counts", async () => {
+    await markOfferPaidManually("AN-TULIP1", { method: "card" });
+    const id = db.orders[0].id;
+    await applyPaymentEvent({ kind: "refunded", orderId: id, partialAmount: 15, note: "Teilerstattung per Stripe (15.00 €)" });
+    await applyPaymentEvent({ kind: "refunded", orderId: id, partialAmount: 15, note: "Teilerstattung per Stripe (15.00 €)" });
+    expect(db.orders[0].payment).toMatchObject({ status: "paid", refundedAmount: 15 });
+    expect(db.orders[0].history.filter((h) => h.note?.startsWith("Teilerstattung"))).toHaveLength(1);
+    await applyPaymentEvent({ kind: "refunded", orderId: id });
+    expect(db.orders[0].payment.status).toBe("refunded");
   });
 });
 

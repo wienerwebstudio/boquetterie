@@ -537,6 +537,8 @@ export interface Order {
     /** Provider-side id (Stripe PaymentIntent, PayPal order id …). */
     intentId?: string;
     paidAt?: string;
+    /** Partial refunds so far (EUR, e.g. goodwill) – the order stays "paid"; a full refund sets status "refunded". */
+    refundedAmount?: number;
   };
   internalNote?: string;
   /** Courier booking (RiderX), set once the order is paid and a rider was booked. */

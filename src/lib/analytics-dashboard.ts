@@ -70,7 +70,8 @@ export function buildDashboard({ orders: all, drafts = [], today, days }: Dashbo
   const refunded = inPeriod.filter((o) => o.payment.status === "refunded");
   const unpaid = inPeriod.filter((o) => o.payment.status === "failed" || o.payment.status === "pending");
 
-  const revenue = round2(paid.reduce((s, o) => s + o.totals.total, 0));
+  // Partial refunds (goodwill) reduce the revenue of an order that stays paid.
+  const revenue = round2(paid.reduce((s, o) => s + o.totals.total - (o.payment.refundedAmount ?? 0), 0));
   const costs = paid.map(orderCost);
   const cost = round2(costs.reduce((s, c) => s + c.cost, 0));
   const withCost = paid.filter((_, i) => costs[i].complete);
@@ -96,7 +97,7 @@ export function buildDashboard({ orders: all, drafts = [], today, days }: Dashbo
     grossProfit,
     grossMargin: pct(grossProfit, revenueWithCost),
     ordersWithoutCost: paid.length - withCost.length,
-    refunds: round2(refunded.reduce((s, o) => s + o.totals.total, 0)),
+    refunds: round2(refunded.reduce((s, o) => s + o.totals.total, 0) + paid.reduce((s, o) => s + (o.payment.refundedAmount ?? 0), 0)),
     refundedOrders: refunded.length,
     attempts: inPeriod.length,
     paymentSuccess: pct(paid.length + refunded.length, inPeriod.length),

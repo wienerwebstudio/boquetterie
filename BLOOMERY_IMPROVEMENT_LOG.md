@@ -435,3 +435,6 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 
 - Danach (Owners): auch in „Alle Blumen“ (hinter den sofort bestellbaren, mit „Auf Anfrage“), nicht in Regel-Kategorien. Texte ohne Partner-Floristik: „Diese Sträuße haben wir nicht täglich im Sortiment …“ (Startseite + Kategorie, alle Sprachen; Migration `2026-11-30-request-only-no-partner`).
 - Danach (Owners): keine Lieferzeit „2–3 Tage“ mehr (Startseite, Kategorie, Schritt 4; Migration `2026-11-30-request-only-no-delivery-time`). Auch in passenden Kollektionen (Rosen, Pastell, Bunt …). Reihenfolge in allen Listen: sofort bestellbare Sträuße → auf Bestellung → Topfpflanzen → Trauerfloristik (`listGroup`).
+
+## 2026-11-30 – Teilerstattungen
+- Eine Teilerstattung in Stripe (z. B. 15 € Kulanz) markierte bisher die ganze Bestellung als „Erstattet“ (+ Analytics-Refund über den vollen Betrag). Jetzt: Bestellung bleibt „Bezahlt“, `payment.refundedAmount` + Verlaufseintrag (einmal pro Betrag), Admin zeigt „Teilerstattung X €“, Analytics-Umsatz zieht den Betrag ab. Volle Erstattung wie bisher. Test in `offer-orders.test.ts`.

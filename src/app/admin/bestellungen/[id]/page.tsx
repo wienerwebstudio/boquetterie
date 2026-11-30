@@ -156,7 +156,7 @@ export default async function OrderDetailPage({ params }: { params: Promise<{ id
                 <Row label="Telefon">{order.customer.phone}</Row>
                 {orderLanguage(order) && <Row label="Sprache">bestellt auf {orderLanguage(order)} – Kundenmails gehen in dieser Sprache raus</Row>}
                 <Row label="Zahlungsart">{PAYMENT_LABELS[order.payment.method] ?? order.payment.method}</Row>
-                <Row label="Zahlungsstatus">{PAYMENT_STATUS_LABELS[order.payment.status] ?? order.payment.status}</Row>
+                <Row label="Zahlungsstatus">{PAYMENT_STATUS_LABELS[order.payment.status] ?? order.payment.status}{order.payment.refundedAmount ? <span className="ml-1.5 font-semibold text-[#9a4a00]">· Teilerstattung {formatPrice(order.payment.refundedAmount)}</span> : null}</Row>
                 {order.payment.reference && <Row label="Referenz"><code className="text-[13px]">{order.payment.reference}</code></Row>}
                 {order.foundVia && <Row label="Gefunden über">{foundViaLabel(order.foundVia)}</Row>}
                 {order.coupon && <Row label="Gutschein">{order.coupon.code} (−{formatPrice(order.coupon.discount)})</Row>}
