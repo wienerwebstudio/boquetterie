@@ -422,3 +422,8 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 - Übersicht: Kacheln Heute liefern · Ohne Partner · Nicht bestätigt.
 - Logik rein in `src/lib/order-views.ts` (Unit-Test), E2E `admin-deliveries.spec.ts`. 697 Unit, 79 E2E grün.
 
+## 2026-11-30 – „Heute lieferbar“ / „Morgen lieferbar“ auf jedem Strauß
+- Bisher nur auf der Startseite und mit Filter „Heute“. Jetzt auf jeder Produktkarte (Shop, Kategorien, Themenseiten, Suche, Empfehlungen, Favoriten, Geschenkfinder): bis zum Same-Day-Bestellschluss „Heute lieferbar“, danach „Morgen lieferbar“ (wenn morgen geliefert wird), sonst nichts. Sperrtage, Sonntags-Bestellschluss und „Same Day aus“ werden berücksichtigt; nicht Same-Day-fähige Sträuße nur „Morgen“.
+- Entschieden im Browser aus einem 14-Tage-Plan vom Server (`src/lib/delivery-badge.ts`, Provider in `SiteShell`), weil Listen gecacht/statisch sind – kein veraltetes Versprechen nach 18:30. Neuer Text `shop.card.nextDay` in allen 25 Sprachen.
+- Tests: Unit `delivery-badge.test.ts`, E2E `delivery-badge.spec.ts` (Browser-Uhr 9/13/15 Uhr). 702 Unit, 80 E2E grün.
+

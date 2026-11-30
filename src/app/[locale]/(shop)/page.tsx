@@ -8,7 +8,6 @@ import {
 } from "@/lib/content";
 import { JsonLd, organizationLd } from "@/lib/seo";
 import { getDeliveryZones } from "@/lib/content";
-import { isSameDayPossibleNow } from "@/lib/delivery";
 
 /** Re-render every 5 minutes so the time-based "Heute lieferbar" badge stays honest. */
 export const revalidate = 300;
@@ -52,7 +51,6 @@ export default async function HomePage() {
     ...(activeZones.length && activeZones.every((z) => z.region === "Wien") ? [m.home.heroFacts.allOfVienna] : []),
     ...(settings.greetingCard.enabled === true && settings.greetingCard.freeCardIncluded ? [m.home.heroFacts.greetingCardIncluded] : []),
   ];
-  const sameDayNow = isSameDayPossibleNow(zones, settings);
   // "rund um die Uhr" only when the owners say the chat is staffed 24/7.
   const wa = whatsappSupport(settings);
   const heroWhatsapp = wa ? { href: wa.href, label: wa.is247 ? m.layout.social.whatsappSupport247 : m.layout.social.whatsappSupport, newTab: m.layout.social.newTab } : undefined;
@@ -73,7 +71,7 @@ export default async function HomePage() {
       <Hero hero={home.hero} facts={heroFacts} whatsapp={heroWhatsapp} />
       <TrustBar items={settings.trust} />
       {/* Products first: what it costs and what it looks like belongs right under the hero. */}
-      <Bestsellers content={home.bestsellers} products={bestsellers.slice(0, 8)} showSameDay={sameDayNow} />
+      <Bestsellers content={home.bestsellers} products={bestsellers.slice(0, 8)} />
       <OccasionGrid content={home.occasions} occasions={homeOccasions} />
       <GiftFinderEntry />
       <Collections content={home.collections} categories={homeCollections} />

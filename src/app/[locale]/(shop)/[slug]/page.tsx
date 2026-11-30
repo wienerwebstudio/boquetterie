@@ -106,7 +106,7 @@ export default async function LandingPage({ params }: { params: Params }) {
               {t.viewAll} <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden />
             </Link>
           </div>
-          <ProductGrid products={list} showSameDay={Boolean(f.sameDayOnly)} />
+          <ProductGrid products={list} />
         </section>
       )}
 

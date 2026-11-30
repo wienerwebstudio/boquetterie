@@ -89,6 +89,8 @@ const shop = {
     /** Small word before the lowest price ("ab 39 €"). */
     priceFrom: "ab",
     sameDay: "Heute lieferbar",
+    /** After today's same-day cutoff, when tomorrow is still possible. */
+    nextDay: "Morgen lieferbar",
     addFavorite: "{name} zu Favoriten hinzufügen",
     removeFavorite: "{name} aus Favoriten entfernen",
   },

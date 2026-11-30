@@ -37,7 +37,6 @@ export async function ProductResults({ params, pathname, fixed = {}, hide = [], 
   const filter = toProductFilter(params, fixed);
   let list = applyFilter(products, filter, categories);
 
-  let showSameDay = params.sameday;
   let info: DeliveryInfo | null = null;
   const datum = params.datum && params.datum >= now.date ? params.datum : null;
   const zone = params.plz ? findZone(params.plz, zones) : null;
@@ -47,7 +46,6 @@ export async function ProductResults({ params, pathname, fixed = {}, hide = [], 
   } else if (zone) {
     const zoneDays = getAvailableDays({ zone, settings, now });
     const sameDayToday = zoneDays.some((d) => d.sameDay);
-    if (sameDayToday) showSameDay = true;
     if (datum) {
       list = list.filter((p) => getAvailableDays({ zone, settings, now, product: p }).some((d) => d.date === datum));
       const dayOk = zoneDays.some((d) => d.date === datum);
@@ -82,7 +80,7 @@ export async function ProductResults({ params, pathname, fixed = {}, hide = [], 
       {list.length > 0 ? (
         <>
           <h2 className="sr-only">{m.shop.results.heading}</h2>
-          <ProductGrid products={list} showSameDay={showSameDay} />
+          <ProductGrid products={list} />
         </>
       ) : (
         <EmptyState pathname={pathname} params={params} activeCount={activeCount} occasions={occasions.filter((o) => o.featured).slice(0, 3)} fallback={sortProducts(products, "bestseller").slice(0, 4)} info={info} />

@@ -89,6 +89,7 @@ const shop: NonNullable<PartialMessages["shop"]> = {
     pricePending: "Цена уточняется",
     priceFrom: "от",
     sameDay: "Доставка сегодня",
+    nextDay: "Доставка завтра",
     addFavorite: "Добавить {name} в избранное",
     removeFavorite: "Удалить {name} из избранного",
   },

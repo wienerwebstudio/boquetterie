@@ -89,6 +89,7 @@ const shop: NonNullable<PartialMessages["shop"]> = {
     pricePending: "Az ár hamarosan",
     priceFrom: "kezdőár",
     sameDay: "Még ma kiszállítható",
+    nextDay: "Holnap kiszállítható",
     addFavorite: "{name} hozzáadása a kedvencekhez",
     removeFavorite: "{name} eltávolítása a kedvencek közül",
   },

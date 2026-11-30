@@ -8,7 +8,7 @@ import { useI18n } from "@/i18n/client";
  * (rendered on the server, and inside client trees like the gift finder), so only
  * these small leaves read the language – no product data is serialised for them.
  */
-type CardText = "select" | "pricePending" | "sameDay";
+type CardText = "select" | "pricePending";
 type BadgeKind = "bestseller" | "new" | "seasonal";
 
 export function CardText({ name }: { name: CardText }) {

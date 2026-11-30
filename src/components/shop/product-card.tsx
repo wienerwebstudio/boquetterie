@@ -7,9 +7,10 @@ import { primaryImage, hoverImage, productBadges, lowestPrice, isPricePending } 
 import { routes } from "@/lib/urls";
 import { FavoriteButton } from "./favorite-button";
 import { CardBadgeText, CardImageLink, CardPrice, CardPriceFrom, CardText } from "./product-card-text";
+import { DeliveryBadge } from "./delivery-badge";
 
-export function ProductCard({ product, priority = false, showSameDay = false, className, sizesAttr = "(min-width: 1280px) 22vw, (min-width: 768px) 45vw, 90vw" }: {
-  product: Product; priority?: boolean; showSameDay?: boolean; className?: string; sizesAttr?: string;
+export function ProductCard({ product, priority = false, className, sizesAttr = "(min-width: 1280px) 22vw, (min-width: 768px) 45vw, 90vw" }: {
+  product: Product; priority?: boolean; className?: string; sizesAttr?: string;
 }) {
   const main = primaryImage(product);
   const hover = hoverImage(product);
@@ -32,7 +33,7 @@ export function ProductCard({ product, priority = false, showSameDay = false, cl
           {badges.slice(0, 1).map((b) => (
             <Badge key={b.kind} tone={b.kind === "bestseller" ? "forest" : b.kind === "new" ? "rose" : "sand"}><CardBadgeText kind={b.kind} /></Badge>
           ))}
-          {showSameDay && product.sameDayCapable && <Badge tone="success"><CardText name="sameDay" /></Badge>}
+          <DeliveryBadge sameDayCapable={product.sameDayCapable} deliverable={product.deliverable} />
         </div>
         <FavoriteButton slug={product.slug} name={product.name} className="absolute right-3 top-3" />
         <div className="absolute inset-x-3 bottom-3 hidden translate-y-2 opacity-0 transition-all duration-300 ease-[var(--ease-soft)] group-hover:translate-y-0 group-hover:opacity-100 md:block">
