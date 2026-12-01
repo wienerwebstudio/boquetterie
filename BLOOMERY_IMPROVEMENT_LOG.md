@@ -446,3 +446,8 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 - Startseite: Band „Adventsaktion – Weihnachtskränze um 35 € statt 49,99 € – nur bis 31. Dezember“ direkt unter dem Header, Werte aus den Produkten, verschwindet nach dem letzten Aktionstag von selbst. Texte in allen 25 Sprachen.
 - Migration `2026-12-01-christmas-wreaths` (Produkte + Übersetzungen per `fromRepo`).
 - Tests: Unit `sale.test.ts`, E2E `sale.spec.ts`.
+- Danach: „Sträuße ab …“ im Hero zählt nur noch Sträuße (keine Kränze, Pflanzen, Trauerstücke, Anfrage-Sträuße) – seit den Kränzen stand dort fälschlich „ab € 35,00“.
+
+## 2026-12-01 – Partner-Abrechnung: Haken „bezahlt“
+- Wunsch Tuni: Kästchen vor jedem geschuldeten Auftrag. Haken = Zahlung genau über den Auftragsbetrag (`PartnerLedgerEntry.orderId`, Betrag aus dem Ledger am Server, Notiz „Bestellung …“), Haken weg = Zahlung gelöscht. Zahlungen ohne Auftrag begleichen wie bisher die ältesten offenen (FIFO); so beglichene Aufträge zeigen einen gesperrten Haken. Partner-Portal, PDF und Excel nutzen dieselbe Logik.
+- Tests: Unit `partner-ledger.test.ts`, E2E `partner-portal.spec.ts`. 717 Unit, 84 E2E grün.
