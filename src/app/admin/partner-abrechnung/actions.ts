@@ -3,11 +3,13 @@
 import { randomBytes } from "node:crypto";
 import { revalidatePath } from "next/cache";
 import {
-  getOrders, getPartnerLedgerEntries, getPartnerPortalSettings, getPartners, savePartnerLedgerEntries, savePartnerPortalSettings, updateOrder,
+  getOrders, getPartnerLedgerEntries, getPartnerPortalSettings, getPartners, getSettings, savePartnerLedgerEntries, savePartnerPortalSettings, updateOrder,
 } from "@/lib/cms";
+import { EMPTY_BUDGETS, getFloristBudgets } from "@/lib/florist-budget";
+import { getLocalNow } from "@/lib/delivery";
 import { requireAdmin } from "@/lib/admin-session";
 import { effectivePartner } from "@/lib/partners";
-import { inBillingPeriod } from "@/lib/partner-ledger";
+import { buildPartnerLedger, inBillingPeriod } from "@/lib/partner-ledger";
 import type { PartnerLedgerEntry } from "@/types/partner-portal";
 
 export type BillingActionState = { ok: boolean; message: string } | null;
@@ -169,5 +171,44 @@ export async function assignOrdersWithoutPartnerAction(_prev: BillingActionState
     return { ok: done.length > 0, message: `${done.length} Bestellung(en) ${partner.name} zugeordnet – ohne Mail.${skipped.length ? ` Übersprungen (schon zugeordnet, nicht bezahlt oder vor „Abrechnung ab“): ${skipped.join(", ")}.` : ""}` };
   } catch (e) {
     return { ok: false, message: e instanceof Error ? e.message : "Zuordnen fehlgeschlagen." };
+  }
+}
+
+/**
+ * "bezahlt"-Haken of one owed order: ticking records a payment of exactly that order's
+ * amount (today, note "Bestellung …", `orderId`); unticking deletes that payment again.
+ * The amount comes from the server-side ledger, never from the form.
+ */
+export async function toggleOrderPaidAction(_prev: BillingActionState, formData: FormData): Promise<BillingActionState> {
+  try {
+    await requireAdmin();
+    const partner = await partnerOf(formData);
+    if (!partner) return { ok: false, message: "Partner nicht gefunden." };
+    const orderId = String(formData.get("orderId") ?? "");
+    const paid = formData.get("paid") === "1";
+    const [orders, budgets, list, portal, settings] = await Promise.all([
+      getOrders(), getFloristBudgets().catch(() => EMPTY_BUDGETS), getPartnerLedgerEntries(), getPartnerPortalSettings(), getSettings(),
+    ]);
+    const ledger = buildPartnerLedger({ orders, partnerId: partner.id, budgets, entries: list, settings: portal[partner.id] });
+    const item = ledger.owed.find((i) => i.order.id === orderId);
+    if (!item) return { ok: false, message: "Auftrag nicht in der Abrechnung." };
+    if (!paid) {
+      if (!item.paidEntryId) return { ok: false, message: item.paid ? "Dieser Auftrag ist über eine andere Zahlung beglichen – bitte dort ändern." : "Auftrag ist schon offen." };
+      await savePartnerLedgerEntries(list.filter((e) => e.id !== item.paidEntryId));
+      revalidate(partner.id);
+      return { ok: true, message: `${orderId} wieder offen.` };
+    }
+    if (item.paid) return { ok: true, message: `${orderId} ist schon bezahlt.` };
+    if (item.missing || item.amount <= 0) return { ok: false, message: `Für ${orderId} fehlt der Betrag – bitte zuerst das Budget hinterlegen.` };
+    const now = new Date().toISOString();
+    list.push({
+      id: `pl_${randomBytes(6).toString("hex")}`, partnerId: partner.id, kind: "payment", amount: item.amount,
+      date: getLocalNow(settings.timezone).date, note: `Bestellung ${orderId}`, orderId, createdAt: now,
+    });
+    await savePartnerLedgerEntries(list);
+    revalidate(partner.id);
+    return { ok: true, message: `${orderId} als bezahlt markiert.` };
+  } catch (e) {
+    return { ok: false, message: e instanceof Error ? e.message : "Speichern fehlgeschlagen." };
   }
 }

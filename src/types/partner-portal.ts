@@ -34,6 +34,8 @@ export interface PartnerLedgerEntry {
   date: string;
   /** Note (payment) or reason (correction). */
   note: string;
+  /** Payment ticked off for exactly this order in the admin ("bezahlt"-Haken). */
+  orderId?: string;
   createdAt: string;
   updatedAt?: string;
 }

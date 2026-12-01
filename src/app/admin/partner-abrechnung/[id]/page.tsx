@@ -11,7 +11,7 @@ import { getLocalNow } from "@/lib/delivery";
 import { formatDateShort, formatDateTime, formatPrice } from "@/lib/format";
 import { recipientName } from "@/components/admin/order-utils";
 import { Card, PageHeader, Stat, Table, Td, Th } from "@/components/admin/controls";
-import { AssignOrdersForm, BillingFromForm, DeleteLedgerEntryButton, LedgerEntryForm, PortalEmailsForm, type UnassignedRow } from "@/components/admin/partner-billing-forms";
+import { AssignOrdersForm, BillingFromForm, DeleteLedgerEntryButton, LedgerEntryForm, OrderPaidCheckbox, PortalEmailsForm, type UnassignedRow } from "@/components/admin/partner-billing-forms";
 
 export const dynamic = "force-dynamic";
 
@@ -60,15 +60,16 @@ export default async function PartnerBillingPage({ params }: { params: Promise<{
 
       <div className="grid grid-cols-1 gap-5 xl:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
         <div className="min-w-0 space-y-5">
-          <Card accent="amber" icon={ListChecks} title="Geschuldete Aufträge" description="Älteste zuerst – Zahlungen begleichen die ältesten offenen Aufträge zuerst (FIFO).">
+          <Card accent="amber" icon={ListChecks} title="Geschuldete Aufträge" description="Haken setzen, sobald ein Auftrag bezahlt ist. Zahlungen ohne Auftrag begleichen die ältesten offenen Aufträge zuerst.">
             {ledger.owed.length === 0 ? (
               <p className="text-[14px] text-ink-muted">Noch keine geschuldeten Aufträge{ps?.billingFrom ? ` nach ${ps.billingFrom.orderId}` : ""}.</p>
             ) : (
               <Table className="lg:max-h-none">
-                <thead><tr><Th>Bestellung</Th><Th>Liefertag</Th><Th>Strauß</Th><Th>Bestätigt</Th><Th className="text-right">Betrag</Th><Th /></tr></thead>
+                <thead><tr><Th><span className="sr-only">Bezahlt</span></Th><Th>Bestellung</Th><Th>Liefertag</Th><Th>Strauß</Th><Th>Bestätigt</Th><Th className="text-right">Betrag</Th><Th /></tr></thead>
                 <tbody>
                   {ledger.owed.map((i) => (
                     <tr key={i.order.id}>
+                      <Td className="w-10"><OrderPaidCheckbox key={`${i.order.id}-${i.paid}`} partnerId={partner.id} orderId={i.order.id} paid={i.paid} viaOrder={Boolean(i.paidEntryId)} missing={i.missing} /></Td>
                       <Td><Link href={`/admin/bestellungen/${encodeURIComponent(i.order.id)}`} className="font-semibold text-[#0a6644] hover:underline">{i.order.id}</Link>{i.order.status === "cancelled" && <span className="ml-1 text-[12px] text-ink-muted">(storniert)</span>}</Td>
                       <Td className="whitespace-nowrap">{formatDateShort(i.order.delivery.date)}</Td>
                       <Td className="text-[13px]">{summary(i.order)}</Td>

@@ -18,8 +18,9 @@ import { euro, toCsv, viennaDateTime } from "@/lib/orders-export";
  *  - Only paid orders count (a confirmed order that was refunded later stays owed – the
  *    partner had already bound it), and only orders created strictly after the partner's
  *    "Abrechnung ab" order.
- *  - open = owed + corrections − payments. "bezahlt" badges: FIFO – the net credit
- *    (payments − corrections) settles the oldest owed orders first.
+ *  - open = owed + corrections − payments. "bezahlt" badges: a payment ticked off for one
+ *    order (`orderId`) settles exactly that order; the remaining net credit (other
+ *    payments − corrections) settles the oldest still open owed orders first (FIFO).
  */
 
 /** Orders delivered before this moment without a confirmation count as confirmed (portal launch). */
@@ -132,8 +133,10 @@ export interface LedgerItem {
   owed: OwedReason | null;
   inPeriod: boolean;
   upcoming: boolean;
-  /** FIFO: settled by the payments so far (only meaningful for owed items). */
+  /** Settled – by its own ticked-off payment or FIFO by the others (only meaningful for owed items). */
   paid: boolean;
+  /** The payment ticked off for exactly this order, if any. */
+  paidEntryId?: string;
 }
 
 export interface PartnerLedger {
@@ -195,9 +198,18 @@ export function buildPartnerLedger(input: {
   const correctionsTotal = r2(corrections.reduce((s, e) => s + e.amount, 0));
   const open = r2(owedTotal + correctionsTotal - paymentsTotal);
 
-  // FIFO: the net credit settles the oldest owed orders first.
+  // Payments ticked off for one order settle that order; the rest settles the oldest open ones (FIFO).
+  const byOrder = new Map(payments.filter((e) => e.orderId).map((e) => [e.orderId!, e]));
   let credit = r2(paymentsTotal - correctionsTotal);
   for (const item of owed) {
+    const own = byOrder.get(item.order.id);
+    if (!own) continue;
+    item.paid = true;
+    item.paidEntryId = own.id;
+    credit = r2(credit - own.amount);
+  }
+  for (const item of owed) {
+    if (item.paid) continue;
     if (credit + 0.005 >= item.amount) {
       item.paid = true;
       credit = r2(credit - item.amount);
@@ -320,7 +332,7 @@ export interface PartnerExportScope { month?: string; open?: boolean }
  * grand total when several partners are exported.
  */
 export function partnerCsv(list: { ledger: PartnerLedger; partnerName: string }[], scope: PartnerExportScope): string {
-  const header = ["Partner", "Bestellnummer", "Bestellt", "Liefertag", "Zeitfenster", "Strauß", "Extras", "Betrag netto", "Betrag fehlt", "Aus aktueller Budgetliste", "Bestätigt", "Status", "Bezahlt (FIFO)"];
+  const header = ["Partner", "Bestellnummer", "Bestellt", "Liefertag", "Zeitfenster", "Strauß", "Extras", "Betrag netto", "Betrag fehlt", "Aus aktueller Budgetliste", "Bestätigt", "Status", "Bezahlt"];
   const rows: string[][] = [header];
   let grandCount = 0;
   let grand = 0;

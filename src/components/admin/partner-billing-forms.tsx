@@ -3,7 +3,7 @@
 import { useActionState, useState } from "react";
 import { Button } from "@/components/ui/button";
 import {
-  assignOrdersWithoutPartnerAction, deleteLedgerEntryAction, saveBillingFromAction, saveLedgerEntryAction, savePortalEmailsAction, type BillingActionState,
+  assignOrdersWithoutPartnerAction, deleteLedgerEntryAction, saveBillingFromAction, saveLedgerEntryAction, savePortalEmailsAction, toggleOrderPaidAction, type BillingActionState,
 } from "@/app/admin/partner-abrechnung/actions";
 import { Banner, Field, inputCls } from "./controls";
 import { cn, formatPrice } from "@/lib/format";
@@ -114,6 +114,37 @@ export function AssignOrdersForm({ partnerId, partnerName, rows }: { partnerId: 
         <span>Gleich als bestätigt zählen<span className="block text-[12.5px] text-ink-muted">Für Aufträge, die {partnerName} schon gebunden hat – sie zählen dann sofort in der Abrechnung.</span></span>
       </label>
       <Button type="submit" size="sm" loading={pending}>Ohne Mail zuordnen</Button>
+    </form>
+  );
+}
+
+/**
+ * Tick box in front of an owed order: ticked = paid. Ticking records a payment of the
+ * order's amount, unticking removes it. Orders settled by a lump payment (FIFO) show a
+ * ticked, locked box – change that payment below instead.
+ */
+export function OrderPaidCheckbox({ partnerId, orderId, paid, viaOrder, missing }: { partnerId: string; orderId: string; paid: boolean; viaOrder: boolean; missing: boolean }) {
+  const [state, action, pending] = useActionState<BillingActionState, FormData>(toggleOrderPaidAction, null);
+  // Shown ticked right away; the page re-renders with the saved state (and a new key) afterwards.
+  const [ticked, setTicked] = useState(paid);
+  const shown = state && !state.ok ? paid : ticked;
+  const locked = paid && !viaOrder;
+  const title = locked ? "Über eine Zahlung unten beglichen" : missing && !paid ? "Betrag fehlt – zuerst das Budget hinterlegen" : paid ? "Bezahlt – Haken entfernen macht den Auftrag wieder offen" : "Als bezahlt markieren";
+  return (
+    <form action={action} className="inline-flex items-center">
+      <input type="hidden" name="partnerId" value={partnerId} />
+      <input type="hidden" name="orderId" value={orderId} />
+      <input type="hidden" name="paid" value={paid ? "0" : "1"} />
+      <input
+        type="checkbox"
+        checked={shown}
+        disabled={pending || locked || (missing && !paid)}
+        onChange={(e) => { setTicked(e.currentTarget.checked); e.currentTarget.form?.requestSubmit(); }}
+        aria-label={`${orderId} ${paid ? "bezahlt" : "als bezahlt markieren"}`}
+        title={title}
+        className="size-5 cursor-pointer accent-forest disabled:cursor-not-allowed disabled:opacity-60"
+      />
+      {state && !state.ok && <span role="alert" className="ml-2 text-[12px] text-[#b42318]">{state.message}</span>}
     </form>
   );
 }

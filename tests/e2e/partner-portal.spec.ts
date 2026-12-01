@@ -115,6 +115,25 @@ test.describe("Partner-Portal", () => {
     await page.screenshot({ path: path.join(SHOTS, "partner-admin-390.png"), fullPage: true });
   });
 
+  test("Admin hakt einen Auftrag als bezahlt ab und wieder zurück", async ({ page }) => {
+    await ensureOrders();
+    const before = await readJson<unknown[]>("partner-ledger", []);
+    await writeJson("partner-ledger", []);
+    try {
+      await adminLogin(page, `/admin/partner-abrechnung/${PARTNER}`);
+      const box = page.getByRole("checkbox", { name: `${IDS.done} als bezahlt markieren` });
+      await expect(box).not.toBeChecked();
+      await box.check();
+      await expect(page.getByRole("checkbox", { name: `${IDS.done} bezahlt` })).toBeChecked();
+      await expect(page.getByText(`Bestellung ${IDS.done}`)).toBeVisible();
+      await page.getByRole("checkbox", { name: `${IDS.done} bezahlt` }).uncheck();
+      await expect(page.getByRole("checkbox", { name: `${IDS.done} als bezahlt markieren` })).not.toBeChecked();
+      await expect(page.getByText(`Bestellung ${IDS.done}`)).toHaveCount(0);
+    } finally {
+      await writeJson("partner-ledger", before);
+    }
+  });
+
   test("Admin exportiert Partner-Abrechnung als PDF (alle Partner, nur offene) und Excel", async ({ page }) => {
     await ensureOrders();
     await adminLogin(page, "/admin/partner-abrechnung");

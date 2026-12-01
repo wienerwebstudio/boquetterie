@@ -117,6 +117,25 @@ describe("ledger", () => {
     expect(badges([payment(70), correction(10)])).toEqual([true, false, false]);
   });
 
+  it("bezahlt-Haken: a payment for one order settles exactly that order, the rest still goes FIFO", () => {
+    const l0 = buildPartnerLedger({ orders, partnerId: "dody", budgets: BUDGETS, entries: [], settings });
+    const [first, second, third] = l0.owed;
+    const tick = (item: typeof first): PartnerLedgerEntry => ({ ...payment(item.amount), id: `t-${item.order.id}`, orderId: item.order.id, note: `Bestellung ${item.order.id}` });
+    // Ticking the newest order pays that one – not the oldest.
+    let l = buildPartnerLedger({ orders, partnerId: "dody", budgets: BUDGETS, entries: [tick(third)], settings });
+    expect(l.owed.map((i) => i.paid)).toEqual([false, false, true]);
+    expect(l.owed[2].paidEntryId).toBe(`t-${third.order.id}`);
+    expect(l.open).toBe(Math.round((l0.owedTotal - third.amount) * 100) / 100);
+    // A lump payment next to it still settles the oldest open ones.
+    l = buildPartnerLedger({ orders, partnerId: "dody", budgets: BUDGETS, entries: [tick(third), payment(first.amount)], settings });
+    expect(l.owed.map((i) => i.paid)).toEqual([true, false, true]);
+    expect(l.owed[0].paidEntryId).toBeUndefined();
+    // All ticked → nothing open.
+    l = buildPartnerLedger({ orders, partnerId: "dody", budgets: BUDGETS, entries: [tick(first), tick(second), tick(third)], settings });
+    expect(l.owed.every((i) => i.paid)).toBe(true);
+    expect(l.open).toBe(0);
+  });
+
   it("access control: partner A never sees or confirms B's orders; unpaid ones are invisible", () => {
     expect(partnerCanAccessOrder(other, "dody")).toBe(false);
     expect(partnerCanAccessOrder(other, "rosen")).toBe(true);
