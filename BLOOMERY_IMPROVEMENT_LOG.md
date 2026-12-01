@@ -451,3 +451,8 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 ## 2026-12-01 – Partner-Abrechnung: Haken „bezahlt“
 - Wunsch Tuni: Kästchen vor jedem geschuldeten Auftrag. Haken = Zahlung genau über den Auftragsbetrag (`PartnerLedgerEntry.orderId`, Betrag aus dem Ledger am Server, Notiz „Bestellung …“), Haken weg = Zahlung gelöscht. Zahlungen ohne Auftrag begleichen wie bisher die ältesten offenen (FIFO); so beglichene Aufträge zeigen einen gesperrten Haken. Partner-Portal, PDF und Excel nutzen dieselbe Logik.
 - Tests: Unit `partner-ledger.test.ts`, E2E `partner-portal.spec.ts`. 717 Unit, 84 E2E grün.
+
+## 2026-12-01 – Lieferkosten pro Bestellung
+- Neues Feld `order.deliveryCost` (Admin → Bestellung → Karte „Lieferkosten“): was die Lieferung uns gekostet hat (z. B. RiderX), von Hand. In der Bestellung „Lieferkosten (uns)“ und „Bleibt = Gesamt − Budget − Lieferkosten (− Erstattung)“.
+- Analytics-Rohertrag zieht jetzt Lieferkosten und Teilerstattungen ab (Teilerstattungen fehlten bisher dort). Hinweis „n ohne Lieferkosten“.
+- Tests: Unit `analytics-dashboard.test.ts`, E2E `offers.spec.ts`. 718 Unit, 83 E2E grün (+ „Mobiles Menü“ nur unter Last rot, allein grün – bekannt).

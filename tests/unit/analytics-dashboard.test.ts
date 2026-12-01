@@ -55,6 +55,19 @@ describe("analytics dashboard", () => {
     expect(d.ceo.series.find((p) => p.date === "2026-11-20")).toMatchObject({ orders: 2, revenue: 150 });
   });
 
+  it("Rohertrag subtracts delivery costs entered by hand and partial refunds", () => {
+    const list = [
+      order({ deliveryCost: 8.5 }), // 50 − 20 − 8,50 = 21,50
+      order({ payment: { method: "card", status: "paid", provider: "stripe", refundedAmount: 10 } }), // 40 − 20 = 20
+      order(), // no delivery cost entered: 50 − 20 = 30
+    ];
+    const r = buildDashboard({ orders: list, today: "2026-11-24", days: 30 }).ceo;
+    expect(r.grossProfit).toBe(71.5);
+    expect(r.deliveryCosts).toBe(8.5);
+    expect(r.ordersWithoutDeliveryCost).toBe(2);
+    expect(r.grossMargin).toBe(51.1);
+  });
+
   it("attributes revenue to channels and languages", () => {
     expect(d.marketing.channels.map((c) => [c.key, c.revenue])).toEqual([["google", 100], ["chatgpt", 50]]);
     expect(d.marketing.referrers[0]).toMatchObject({ key: "chatgpt.com", orders: 1 });

@@ -170,6 +170,13 @@ test.describe("Angebote @slow", () => {
     await expect(page.getByText(/Budget gespeichert/)).toBeVisible();
     await expect(page.getByTestId("order-budget")).toHaveText(/30,00/);
     await expect(page.getByTestId("line-budget")).toHaveText(/Partner-Budget: €\s30,00/);
+    // Delivery cost entered by hand: total (60 + 7,90 delivery fee for 1040) − budget 30 − 8,50 = 29,40 left.
+    await expect(page.getByTestId("order-delivery-cost")).toHaveText("nicht eingetragen");
+    await page.getByLabel("Lieferkosten (€)").fill("8,50");
+    await page.getByRole("button", { name: "Lieferkosten speichern" }).click();
+    await expect(page.getByText("Lieferkosten gespeichert.")).toBeVisible();
+    await expect(page.getByTestId("order-delivery-cost")).toHaveText(/8,50/);
+    await expect(page.getByTestId("order-remains")).toHaveText(/29,40/);
     await page.goto("/admin/bestellungen?ansicht=alle");
     await expect(page.getByRole("columnheader", { name: "Budget" })).toBeVisible();
   });

@@ -10,7 +10,9 @@ import { deliveredAt, deliveryPunctuality, deliveryType, lineCost, lineRevenue, 
  *
  * Conventions: the period filters by the order's creation day (Vienna). Revenue = paid orders
  * (refunded ones count as refunds, not revenue). Test payments (mock) are left out. "Rohertrag" =
- * revenue − florist purchase price (net) – before courier, Stripe fees and VAT.
+ * revenue (minus partial refunds) − florist purchase price (net) − delivery costs entered by hand
+ * (`order.deliveryCost`, e.g. RiderX) – before Stripe fees and VAT. Only orders with a known florist
+ * budget count; orders without entered delivery costs are counted without them.
  */
 
 const TZ = "Europe/Vienna";
@@ -75,9 +77,10 @@ export function buildDashboard({ orders: all, drafts = [], today, days }: Dashbo
   const costs = paid.map(orderCost);
   const cost = round2(costs.reduce((s, c) => s + c.cost, 0));
   const withCost = paid.filter((_, i) => costs[i].complete);
-  const revenueWithCost = withCost.reduce((s, o) => s + o.totals.total, 0);
+  const revenueWithCost = withCost.reduce((s, o) => s + o.totals.total - (o.payment.refundedAmount ?? 0), 0);
   const costWithCost = withCost.reduce((s, o) => s + orderCost(o).cost, 0);
-  const grossProfit = round2(revenueWithCost - costWithCost);
+  const deliveryCosts = round2(withCost.reduce((s, o) => s + (o.deliveryCost ?? 0), 0));
+  const grossProfit = round2(revenueWithCost - costWithCost - deliveryCosts);
 
   /* ---- Daily series ---- */
   const seriesDays = days ?? Math.max(1, Math.min(120, Math.round((Date.parse(today) - Date.parse(inPeriod.reduce((m, o) => (localDate(o.createdAt) < m ? localDate(o.createdAt) : m), today))) / 86_400_000) + 1));
@@ -97,6 +100,8 @@ export function buildDashboard({ orders: all, drafts = [], today, days }: Dashbo
     grossProfit,
     grossMargin: pct(grossProfit, revenueWithCost),
     ordersWithoutCost: paid.length - withCost.length,
+    deliveryCosts,
+    ordersWithoutDeliveryCost: withCost.filter((o) => o.deliveryCost === undefined).length,
     refunds: round2(refunded.reduce((s, o) => s + o.totals.total, 0) + paid.reduce((s, o) => s + (o.payment.refundedAmount ?? 0), 0)),
     refundedOrders: refunded.length,
     attempts: inPeriod.length,

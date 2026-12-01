@@ -3,7 +3,7 @@
 import { useActionState, useState } from "react";
 import { Button } from "@/components/ui/button";
 import type { OrderStatus, OrderStatusDefinition } from "@/types";
-import { assignPartnerAction, bookCourierAction, cancelCourierAction, deleteCheckoutDraftAction, expireStaleOrdersAction, resendOrderMailsAction, saveInternalNote, saveLineBudgetsAction, sendPartnerCancellationAction, sendReviewRequestAction, updateOrderStatus, type OrderActionState } from "@/app/admin/bestellungen/actions";
+import { assignPartnerAction, bookCourierAction, cancelCourierAction, deleteCheckoutDraftAction, expireStaleOrdersAction, resendOrderMailsAction, saveDeliveryCostAction, saveInternalNote, saveLineBudgetsAction, sendPartnerCancellationAction, sendReviewRequestAction, updateOrderStatus, type OrderActionState } from "@/app/admin/bestellungen/actions";
 import { Banner, Field, inputCls } from "./controls";
 import { cn } from "@/lib/format";
 
@@ -43,6 +43,21 @@ export function InternalNoteForm({ orderId, note }: { orderId: string; note?: st
       {state && <Banner tone={state.ok ? "success" : "error"}>{state.message}</Banner>}
       <textarea name="internalNote" defaultValue={note ?? ""} rows={4} className={cn(inputCls, "h-auto resize-y py-2")} placeholder="Nur für das Team sichtbar." aria-label="Interne Notiz" />
       <Button type="submit" size="sm" variant="outline" loading={pending}>Notiz speichern</Button>
+    </form>
+  );
+}
+
+/** What the delivery cost us (e.g. the RiderX ride) – counts in "Bleibt" and in the Rohertrag. */
+export function DeliveryCostForm({ orderId, cost }: { orderId: string; cost?: number }) {
+  const [state, action, pending] = useActionState<OrderActionState, FormData>(saveDeliveryCostAction, null);
+  return (
+    <form action={action} className="space-y-3">
+      <input type="hidden" name="id" value={orderId} />
+      {state && <Banner tone={state.ok ? "success" : "error"}>{state.message}</Banner>}
+      <Field label="Lieferkosten (€)" htmlFor="delivery-cost" hint="Was die Lieferung uns gekostet hat, z. B. die RiderX-Fahrt. Leer = noch nicht eingetragen.">
+        <input id="delivery-cost" name="deliveryCost" inputMode="decimal" defaultValue={cost === undefined ? "" : cost.toFixed(2).replace(".", ",")} placeholder="z. B. 8,50" className={inputCls} />
+      </Field>
+      <Button type="submit" size="sm" variant="outline" loading={pending}>Lieferkosten speichern</Button>
     </form>
   );
 }

@@ -9,7 +9,7 @@ import { withEffectivePartner } from "@/lib/partners";
 import { formatDateLong, formatDateTime, formatPrice } from "@/lib/format";
 import { Banner, Card, PageHeader } from "@/components/admin/controls";
 import { StatusBadge } from "@/components/admin/status-badge";
-import { CourierForm, InternalNoteForm, LineBudgetForm, OrderStatusForm, PartnerForm, ResendMailsForm, ReviewRequestForm } from "@/components/admin/order-forms";
+import { CourierForm, DeliveryCostForm, InternalNoteForm, LineBudgetForm, OrderStatusForm, PartnerForm, ResendMailsForm, ReviewRequestForm } from "@/components/admin/order-forms";
 import { deliveredAt, getReviewRequestStatus, MAX_DAYS_AFTER_DELIVERY, MIN_DAYS_AFTER_DELIVERY } from "@/lib/mail/review-requests";
 import { courierEnabled } from "@/lib/courier";
 import { getFloristBudgets, EMPTY_BUDGETS } from "@/lib/florist-budget";
@@ -132,7 +132,12 @@ export default async function OrderDetailPage({ params }: { params: Promise<{ id
               )}
               <div className="mt-2 flex justify-between rounded-xl bg-[linear-gradient(90deg,#fde8ee,#fff5f0)] px-3 py-2.5 text-[16px] font-bold"><dt>Gesamt</dt><dd className="tabular-nums text-[#a92a52]">{formatPrice(order.totals.total)}</dd></div>
               <div className="mt-2 flex justify-between px-3 py-1"><dt className="font-semibold text-[#8a5300]">Partner-Budget gesamt</dt><dd className="font-semibold tabular-nums text-[#8a5300]" data-testid="order-budget">{budget.complete ? formatPrice(budget.cost) : budget.cost > 0 ? `${formatPrice(budget.cost)} (unvollständig)` : "nicht hinterlegt"}</dd></div>
-              {budget.complete && <div className="flex justify-between px-3 py-1 text-[13px]"><dt className="text-ink-muted">Bleibt (Ware − Budget, vor Kurier/Gebühren)</dt><dd className="tabular-nums">{formatPrice(goods - budget.cost)}</dd></div>}
+              <div className="flex justify-between px-3 py-1"><dt className="font-semibold text-[#8a5300]">Lieferkosten (uns)</dt><dd className="font-semibold tabular-nums text-[#8a5300]" data-testid="order-delivery-cost">{order.deliveryCost === undefined ? "nicht eingetragen" : formatPrice(order.deliveryCost)}</dd></div>
+              {budget.complete && (order.deliveryCost === undefined ? (
+                <div className="flex justify-between px-3 py-1 text-[13px]"><dt className="text-ink-muted">Bleibt (Ware − Budget, vor Kurier/Gebühren)</dt><dd className="tabular-nums">{formatPrice(goods - budget.cost)}</dd></div>
+              ) : (
+                <div className="flex justify-between px-3 py-1 text-[13px]"><dt className="text-ink-muted">Bleibt (Gesamt − Budget − Lieferkosten{order.payment.refundedAmount ? " − Erstattung" : ""}, vor Gebühren)</dt><dd className="tabular-nums" data-testid="order-remains">{formatPrice(order.totals.total - (order.payment.refundedAmount ?? 0) - budget.cost - order.deliveryCost)}</dd></div>
+              ))}
             </dl>
           </Card>
 
@@ -203,6 +208,9 @@ export default async function OrderDetailPage({ params }: { params: Promise<{ id
           </Card>
           <Card accent="amber" icon={Wallet} title="Partner-Budget" description="Was der Partner pro Strauß maximal ausgeben darf (Einkauf netto). Steht im Auftrag an den Partner.">
             <LineBudgetForm orderId={order.id} rows={budgetRows} />
+          </Card>
+          <Card accent="amber" icon={Bike} title="Lieferkosten" description="Was die Lieferung uns gekostet hat – zählt bei „Bleibt“ und beim Rohertrag in Analytics.">
+            <DeliveryCostForm orderId={order.id} cost={order.deliveryCost} />
           </Card>
           <Card title="Status ändern" accent="amber" icon={RefreshCw}>
             <OrderStatusForm orderId={order.id} current={order.status} statuses={settings.orderStatuses} canRequestReview={Boolean(order.customer.email) && !review.sentAt && !review.submittedAt} />

@@ -542,6 +542,8 @@ export interface Order {
     /** Partial refunds so far (EUR, e.g. goodwill) – the order stays "paid"; a full refund sets status "refunded". */
     refundedAmount?: number;
   };
+  /** What the delivery cost the shop (EUR, e.g. the RiderX ride), entered by hand in the admin. */
+  deliveryCost?: number;
   internalNote?: string;
   /** Courier booking (RiderX), set once the order is paid and a rider was booked. */
   courier?: OrderCourier;

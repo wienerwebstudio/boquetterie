@@ -177,7 +177,7 @@ function Ceo({ d, visitors, conversion }: { d: D; visitors: number | null; conve
       <Grid>
         <Stat label="Umsatz" value={formatPrice(c.revenue)} hint={`${c.paidOrders} bezahlte Bestellung(en)`} icon={BadgeEuro} accent="emerald" />
         <Stat label="Ø Bestellwert" value={formatPrice(c.aov)} hint={`Lieferkosten ${formatPrice(c.deliveryFees)} · Rabatte ${formatPrice(c.discounts)}`} icon={ShoppingBag} accent="sky" />
-        <Stat label="Rohertrag" value={formatPrice(c.grossProfit)} hint={`${pctFmt(c.grossMargin)} Marge nach Floristen-Einkauf${c.ordersWithoutCost ? ` · ${c.ordersWithoutCost} ohne Budget` : ""}`} icon={Percent} accent="violet" />
+        <Stat label="Rohertrag" value={formatPrice(c.grossProfit)} hint={`${pctFmt(c.grossMargin)} Marge nach Floristen-Einkauf und Lieferkosten (${formatPrice(c.deliveryCosts)})${c.ordersWithoutCost ? ` · ${c.ordersWithoutCost} ohne Budget` : ""}${c.ordersWithoutDeliveryCost ? ` · ${c.ordersWithoutDeliveryCost} ohne Lieferkosten` : ""}`} icon={Percent} accent="violet" />
         <Stat label="Zahlungserfolg" value={pctFmt(c.paymentSuccess)} hint={`${c.attempts} Bestellversuch(e) · Erstattet ${formatPrice(c.refunds)}`} icon={CreditCard} accent="amber" />
       </Grid>
       {visitors !== null && (

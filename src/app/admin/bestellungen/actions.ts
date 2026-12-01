@@ -153,6 +153,28 @@ export async function saveInternalNote(_prev: OrderActionState, formData: FormDa
   }
 }
 
+/** What the delivery cost the shop (e.g. the RiderX ride) – entered by hand; empty removes it. */
+export async function saveDeliveryCostAction(_prev: OrderActionState, formData: FormData): Promise<OrderActionState> {
+  try {
+    await requireAdmin();
+    const id = String(formData.get("id") ?? "");
+    const cost = parseBudget(formData.get("deliveryCost"));
+    if (Number.isNaN(cost)) return { ok: false, message: "Bitte einen Betrag zwischen 0 und 10.000 € eingeben, z. B. 8,50." };
+    const updated = await updateOrder(id, (o) => {
+      const next = { ...o };
+      if (cost === undefined) delete next.deliveryCost;
+      else next.deliveryCost = cost;
+      return next;
+    });
+    if (!updated) return { ok: false, message: "Bestellung nicht gefunden." };
+    revalidateOrder(id);
+    revalidatePath("/admin/analytics");
+    return { ok: true, message: cost === undefined ? "Lieferkosten entfernt." : "Lieferkosten gespeichert." };
+  } catch (e) {
+    return { ok: false, message: e instanceof Error ? e.message : "Fehler beim Speichern." };
+  }
+}
+
 /** Book (or re-book after a failure/cancellation) a RiderX rider for this order. */
 export async function bookCourierAction(_prev: OrderActionState, formData: FormData): Promise<OrderActionState> {
   try {
