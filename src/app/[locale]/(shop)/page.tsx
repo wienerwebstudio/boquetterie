@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
-import { isPricePending } from "@/lib/catalog";
+import { isPricePending, listGroup } from "@/lib/catalog";
 import { getI18n } from "@/i18n/server";
 import {
   getSettings, getHomepage, getOccasions, getCategories, getProductsBySlugs, getAllProducts,
@@ -48,7 +48,8 @@ export default async function HomePage() {
     getAllProducts(),
   ]);
   // Hero facts are derived from live data, so they can't drift from the catalog or the zones.
-  const priced = allProducts.filter((p) => p.active && !isPricePending(p) && !p.requestOnly);
+  // "Sträuße ab …": bouquets only – no wreaths (Advent/Christmas), potted plants or funeral pieces.
+  const priced = allProducts.filter((p) => p.active && !isPricePending(p) && listGroup(p) === 0 && p.category !== "advent");
   const activeZones = zones.filter((z) => z.active);
   const heroFacts = [
     ...(priced.length ? [fmt(m.home.heroFacts.bouquetsFrom, { price: price(Math.min(...priced.map((p) => p.basePrice))) })] : []),
