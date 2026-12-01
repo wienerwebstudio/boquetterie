@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Csokor rózsaszín rózsákból és fehér krizantémokból, eukaliptusszal, fehér papírban"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Bordó karácsonyi koszorú",
+      "tagline": "Fenyőág bordó szalaggal, fahéjjal és tobozokkal",
+      "shortDescription": "Ünnepi koszorú fenyőágból bordó bársonyszalaggal, fahéjrudakkal és tobozokkal.",
+      "description": "Friss fenyőág, kézzel kötve, nagy, aranyszegélyes bordó szalaggal, lila gömbbel, csillogó csillaggal, facsillagokkal, fahéjrudakkal, tobozokkal és kis piros almákkal díszítve. Karácsonyi koszorú gyertyák nélkül – szép a bejárati ajtón, a falon vagy asztaldíszként.",
+      "care": [
+        "Tartsd hűvös helyen, ne közvetlenül a fűtőtest mellett.",
+        "A fenyőágakat időnként permetezd meg enyhén vízzel.",
+        "Kint az ajtón a fenyőág különösen sokáig friss marad."
+      ],
+      "seo": {
+        "title": "Bordó karácsonyi koszorú – fenyőág, kézzel kötve",
+        "description": "Ünnepi koszorú fenyőágból bordó bársonyszalaggal, fahéjrudakkal és tobozokkal. Karácsonyi koszorú gyertyák nélkül ajtóra vagy asztalra – virágküldés Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Karácsonyi koszorú fenyőágból bordó szalaggal, lila gömbbel, fahéjrudakkal, tobozokkal és facsillagokkal egy faasztalon"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Arany-piros karácsonyi koszorú",
+      "tagline": "Fenyőág arany és piros szalaggal",
+      "shortDescription": "Meleg hangulatú koszorú fenyőágból arany és piros szalaggal, narancssárga gömbökkel és tobozokkal.",
+      "description": "Friss fenyőág, kézzel kötve, arany és piros szalaggal, narancssárga gömbökkel, csillogó tobozokkal, rézszínű levelekkel, piros bogyókkal, kis almákkal és egy kis ajándékcsomaggal díszítve. Karácsonyi koszorú gyertyák nélkül – szép a bejárati ajtón, a falon vagy asztaldíszként.",
+      "care": [
+        "Tartsd hűvös helyen, ne közvetlenül a fűtőtest mellett.",
+        "A fenyőágakat időnként permetezd meg enyhén vízzel.",
+        "Kint az ajtón a fenyőág különösen sokáig friss marad."
+      ],
+      "seo": {
+        "title": "Arany-piros karácsonyi koszorú – fenyőág, kézzel kötve",
+        "description": "Meleg hangulatú koszorú fenyőágból arany és piros szalaggal, narancssárga gömbökkel és tobozokkal. Karácsonyi koszorú gyertyák nélkül ajtóra vagy asztalra – virágküldés Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Karácsonyi koszorú fenyőágból arany és piros szalaggal, narancssárga gömbökkel, tobozokkal és piros bogyókkal egy faasztalon"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Piros karácsonyi koszorú",
+      "tagline": "Fenyőág négy piros szalaggal",
+      "shortDescription": "Klasszikus koszorú fenyőágból piros szalagokkal, fahéjrudakkal és tobozokkal.",
+      "description": "Friss fenyőág, kézzel kötve, négy aranycsíkos piros szalaggal, tobozokkal, fahéjrudakkal, kis piros almákkal, rózsaszín és lila gömbökkel és egy facsillaggal díszítve. Klasszikus karácsonyi koszorú gyertyák nélkül – szép a bejárati ajtón, a falon vagy asztaldíszként.",
+      "care": [
+        "Tartsd hűvös helyen, ne közvetlenül a fűtőtest mellett.",
+        "A fenyőágakat időnként permetezd meg enyhén vízzel.",
+        "Kint az ajtón a fenyőág különösen sokáig friss marad."
+      ],
+      "seo": {
+        "title": "Piros karácsonyi koszorú – fenyőág, kézzel kötve",
+        "description": "Klasszikus koszorú fenyőágból piros szalagokkal, fahéjrudakkal és tobozokkal. Karácsonyi koszorú gyertyák nélkül ajtóra vagy asztalra – virágküldés Bécsben."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Karácsonyi koszorú fenyőágból négy piros szalaggal, tobozokkal, fahéjrudakkal és kis piros almákkal egy faasztalon"
+      }
     }
   },
   "categories": {

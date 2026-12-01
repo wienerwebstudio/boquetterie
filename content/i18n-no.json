@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Bukett av rosa roser og hvite krysantemum med eukalyptus i hvitt papir"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Vinrød julekrans",
+      "tagline": "Granbar med vinrød sløyfe, kanel & kongler",
+      "shortDescription": "En festlig krans av granbar med vinrød fløyelssløyfe, kanelstenger og kongler.",
+      "description": "Friskt granbar, bundet for hånd og pyntet med en stor vinrød sløyfe med gullkant, en fiolett kule, en glitrende stjerne, trestjerner, kanelstenger, kongler og små røde epler. En julekrans uten lys – fin på inngangsdøren, på veggen eller som borddekorasjon.",
+      "care": [
+        "Plasser kjølig, ikke rett ved siden av en varmeovn.",
+        "Spray granbaret lett med vann innimellom.",
+        "Ute på døren holder granbaret seg friskt spesielt lenge."
+      ],
+      "seo": {
+        "title": "Vinrød julekrans – granbar, bundet for hånd",
+        "description": "En festlig krans av granbar med vinrød fløyelssløyfe, kanelstenger og kongler. Julekrans uten lys til dør eller bord – blomsterlevering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Julekrans av granbar med vinrød sløyfe, fiolett kule, kanelstenger, kongler og trestjerner på et trebord"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Julekrans i gull og rødt",
+      "tagline": "Granbar med en gyllen og en rød sløyfe",
+      "shortDescription": "En varm krans av granbar med en gyllen og en rød sløyfe, oransje kuler og kongler.",
+      "description": "Friskt granbar, bundet for hånd og pyntet med en gyllen og en rød sløyfe, oransje kuler, glitrende kongler, kobberfargede blader, røde bær, små epler og en liten gavepakke. En julekrans uten lys – fin på inngangsdøren, på veggen eller som borddekorasjon.",
+      "care": [
+        "Plasser kjølig, ikke rett ved siden av en varmeovn.",
+        "Spray granbaret lett med vann innimellom.",
+        "Ute på døren holder granbaret seg friskt spesielt lenge."
+      ],
+      "seo": {
+        "title": "Julekrans i gull og rødt – granbar, bundet for hånd",
+        "description": "En varm krans av granbar med en gyllen og en rød sløyfe, oransje kuler og kongler. Julekrans uten lys til dør eller bord – blomsterlevering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Julekrans av granbar med gyllen og rød sløyfe, oransje kuler, kongler og røde bær på et trebord"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Rød julekrans",
+      "tagline": "Granbar med fire røde sløyfer",
+      "shortDescription": "En klassisk krans av granbar med røde sløyfer, kanelstenger og kongler.",
+      "description": "Friskt granbar, bundet for hånd og pyntet med fire røde sløyfer med gullstriper, kongler, kanelstenger, små røde epler, kuler i rosa og fiolett og en trestjerne. En klassisk julekrans uten lys – fin på inngangsdøren, på veggen eller som borddekorasjon.",
+      "care": [
+        "Plasser kjølig, ikke rett ved siden av en varmeovn.",
+        "Spray granbaret lett med vann innimellom.",
+        "Ute på døren holder granbaret seg friskt spesielt lenge."
+      ],
+      "seo": {
+        "title": "Rød julekrans – granbar, bundet for hånd",
+        "description": "En klassisk krans av granbar med røde sløyfer, kanelstenger og kongler. Julekrans uten lys til dør eller bord – blomsterlevering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Julekrans av granbar med fire røde sløyfer, kongler, kanelstenger og små røde epler på et trebord"
+      }
     }
   },
   "categories": {

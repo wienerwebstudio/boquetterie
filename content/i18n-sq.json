@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Buqetë me trëndafila rozë dhe krizantema të bardha me eukalipt në letër të bardhë"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Kurorë Krishtlindjesh e kuqe vere",
+      "tagline": "Degë bredhi me fjongo të kuqe vere, kanellë dhe boçe pishe",
+      "shortDescription": "Kurorë festive prej degësh bredhi me fjongo kadifeje ngjyrë të kuqe vere, shkopinj kanelle dhe boçe pishe.",
+      "description": "Degë të freskëta bredhi, të lidhura me dorë dhe të zbukuruara me një fjongo të madhe ngjyrë të kuqe vere me buzë të artë, një top vjollcë, një yll që shkëlqen, yje druri, shkopinj kanelle, boçe pishe dhe mollë të vogla të kuqe. Kurorë Krishtlindjesh pa qirinj – e bukur në derën e hyrjes, në mur ose si dekor tavoline.",
+      "care": [
+        "Vendoseni në vend të freskët, jo drejtpërdrejt pranë kaloriferit.",
+        "Herë pas here spërkatni lehtë degët e bredhit me ujë.",
+        "Jashtë, në derë, degët qëndrojnë të freskëta veçanërisht gjatë."
+      ],
+      "seo": {
+        "title": "Kurorë Krishtlindjesh e kuqe vere – degë bredhi, e lidhur me dorë",
+        "description": "Kurorë festive prej degësh bredhi me fjongo kadifeje ngjyrë të kuqe vere, shkopinj kanelle dhe boçe pishe. Kurorë Krishtlindjesh pa qirinj për derë ose tavolinë – dërgesë lulesh në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standarde"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Kurorë Krishtlindjesh prej degësh bredhi me fjongo ngjyrë të kuqe vere, top vjollcë, shkopinj kanelle, boçe pishe dhe yje druri mbi një tavolinë druri"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Kurorë Krishtlindjesh e artë dhe e kuqe",
+      "tagline": "Degë bredhi me një fjongo të artë dhe një të kuqe",
+      "shortDescription": "Kurorë e ngrohtë prej degësh bredhi me një fjongo të artë dhe një të kuqe, topa portokalli dhe boçe pishe.",
+      "description": "Degë të freskëta bredhi, të lidhura me dorë dhe të zbukuruara me një fjongo të artë dhe një të kuqe, topa portokalli, boçe pishe që shkëlqejnë, gjethe ngjyrë bakri, kokrra të kuqe, mollë të vogla dhe një pako të vogël dhurate. Kurorë Krishtlindjesh pa qirinj – e bukur në derën e hyrjes, në mur ose si dekor tavoline.",
+      "care": [
+        "Vendoseni në vend të freskët, jo drejtpërdrejt pranë kaloriferit.",
+        "Herë pas here spërkatni lehtë degët e bredhit me ujë.",
+        "Jashtë, në derë, degët qëndrojnë të freskëta veçanërisht gjatë."
+      ],
+      "seo": {
+        "title": "Kurorë Krishtlindjesh e artë dhe e kuqe – degë bredhi, e lidhur me dorë",
+        "description": "Kurorë e ngrohtë prej degësh bredhi me një fjongo të artë dhe një të kuqe, topa portokalli dhe boçe pishe. Kurorë Krishtlindjesh pa qirinj për derë ose tavolinë – dërgesë lulesh në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standarde"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Kurorë Krishtlindjesh prej degësh bredhi me fjongo të artë dhe të kuqe, topa portokalli, boçe pishe dhe kokrra të kuqe mbi një tavolinë druri"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Kurorë Krishtlindjesh e kuqe",
+      "tagline": "Degë bredhi me katër fjongo të kuqe",
+      "shortDescription": "Kurorë klasike prej degësh bredhi me fjongo të kuqe, shkopinj kanelle dhe boçe pishe.",
+      "description": "Degë të freskëta bredhi, të lidhura me dorë dhe të zbukuruara me katër fjongo të kuqe me vija të arta, boçe pishe, shkopinj kanelle, mollë të vogla të kuqe, topa rozë dhe vjollcë dhe një yll druri. Kurorë klasike Krishtlindjesh pa qirinj – e bukur në derën e hyrjes, në mur ose si dekor tavoline.",
+      "care": [
+        "Vendoseni në vend të freskët, jo drejtpërdrejt pranë kaloriferit.",
+        "Herë pas here spërkatni lehtë degët e bredhit me ujë.",
+        "Jashtë, në derë, degët qëndrojnë të freskëta veçanërisht gjatë."
+      ],
+      "seo": {
+        "title": "Kurorë Krishtlindjesh e kuqe – degë bredhi, e lidhur me dorë",
+        "description": "Kurorë klasike prej degësh bredhi me fjongo të kuqe, shkopinj kanelle dhe boçe pishe. Kurorë Krishtlindjesh pa qirinj për derë ose tavolinë – dërgesë lulesh në Vjenë."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standarde"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Kurorë Krishtlindjesh prej degësh bredhi me katër fjongo të kuqe, boçe pishe, shkopinj kanelle dhe mollë të vogla të kuqe mbi një tavolinë druri"
+      }
     }
   },
   "categories": {

@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Buchet de trandafiri roz și crizanteme albe cu eucalipt, în hârtie albă"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Coroniță de Crăciun vișinie",
+      "tagline": "Crengi de brad cu fundă vișinie, scorțișoară și conuri",
+      "shortDescription": "O coroniță festivă din crengi de brad, cu fundă vișinie din catifea, bețișoare de scorțișoară și conuri.",
+      "description": "Crengi de brad proaspete, legate de mână și decorate cu o fundă mare vișinie cu margine aurie, un glob violet, o stea strălucitoare, steluțe din lemn, bețișoare de scorțișoară, conuri și merișoare roșii. O coroniță de Crăciun fără lumânări – frumoasă pe ușa de la intrare, pe perete sau ca decor de masă.",
+      "care": [
+        "Păstrează într-un loc răcoros, nu direct lângă calorifer.",
+        "Pulverizează din când în când puțină apă pe crengile de brad.",
+        "Afară, pe ușă, crengile rămân proaspete deosebit de mult timp."
+      ],
+      "seo": {
+        "title": "Coroniță de Crăciun vișinie – crengi de brad, legată de mână",
+        "description": "O coroniță festivă din crengi de brad, cu fundă vișinie din catifea, bețișoare de scorțișoară și conuri. Coroniță de Crăciun fără lumânări pentru ușă sau masă – livrare flori în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Coroniță de Crăciun din crengi de brad cu fundă vișinie, glob violet, bețișoare de scorțișoară, conuri și steluțe din lemn pe o masă de lemn"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Coroniță de Crăciun aurie și roșie",
+      "tagline": "Crengi de brad cu o fundă aurie și una roșie",
+      "shortDescription": "O coroniță caldă din crengi de brad, cu o fundă aurie și una roșie, globuri portocalii și conuri.",
+      "description": "Crengi de brad proaspete, legate de mână și decorate cu o fundă aurie și una roșie, globuri portocalii, conuri strălucitoare, frunze arămii, bobițe roșii, merișoare și un mic pachet-cadou. O coroniță de Crăciun fără lumânări – frumoasă pe ușa de la intrare, pe perete sau ca decor de masă.",
+      "care": [
+        "Păstrează într-un loc răcoros, nu direct lângă calorifer.",
+        "Pulverizează din când în când puțină apă pe crengile de brad.",
+        "Afară, pe ușă, crengile rămân proaspete deosebit de mult timp."
+      ],
+      "seo": {
+        "title": "Coroniță de Crăciun aurie și roșie – crengi de brad, legată de mână",
+        "description": "O coroniță caldă din crengi de brad, cu o fundă aurie și una roșie, globuri portocalii și conuri. Coroniță de Crăciun fără lumânări pentru ușă sau masă – livrare flori în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Coroniță de Crăciun din crengi de brad cu fundă aurie și roșie, globuri portocalii, conuri și bobițe roșii pe o masă de lemn"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Coroniță de Crăciun roșie",
+      "tagline": "Crengi de brad cu patru funde roșii",
+      "shortDescription": "O coroniță clasică din crengi de brad, cu funde roșii, bețișoare de scorțișoară și conuri.",
+      "description": "Crengi de brad proaspete, legate de mână și decorate cu patru funde roșii cu dungi aurii, conuri, bețișoare de scorțișoară, merișoare roșii, globuri roz și violet și o stea din lemn. O coroniță de Crăciun clasică, fără lumânări – frumoasă pe ușa de la intrare, pe perete sau ca decor de masă.",
+      "care": [
+        "Păstrează într-un loc răcoros, nu direct lângă calorifer.",
+        "Pulverizează din când în când puțină apă pe crengile de brad.",
+        "Afară, pe ușă, crengile rămân proaspete deosebit de mult timp."
+      ],
+      "seo": {
+        "title": "Coroniță de Crăciun roșie – crengi de brad, legată de mână",
+        "description": "O coroniță clasică din crengi de brad, cu funde roșii, bețișoare de scorțișoară și conuri. Coroniță de Crăciun fără lumânări pentru ușă sau masă – livrare flori în Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Coroniță de Crăciun din crengi de brad cu patru funde roșii, conuri, bețișoare de scorțișoară și merișoare roșii pe o masă de lemn"
+      }
     }
   },
   "categories": {

@@ -18,6 +18,13 @@ const home: NonNullable<PartialMessages["home"]> = {
     text: "هذه الباقات ليست متوفرة في تشكيلتنا كل يوم – تتوفر عند الطلب. أما كل ما عدا ذلك فتطلبونه فورًا كالمعتاد.",
     link: "عرض الكل",
   },
+  /** Homepage banner while products are on sale (prices and last day come from the products). */
+  sale: {
+    eyebrow: "عرض الأدفنت",
+    text: "أكاليل عيد الميلاد بسعر {price} بدلاً من {was}",
+    until: "حتى {date} فقط",
+    link: "شاهد الأكاليل",
+  },
   occasions: {
     eyebrow: "تسوّقوا حسب المناسبة",
     allLink: "جميع المناسبات",

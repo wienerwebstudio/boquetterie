@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Beyaz kâğıtta okaliptüslü pembe güller ve beyaz kasımpatılardan oluşan buket"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Şarap Kırmızısı Noel Çelengi",
+      "tagline": "Şarap kırmızısı kurdele, tarçın ve kozalaklı çam yeşilliği",
+      "shortDescription": "Şarap kırmızısı kadife kurdele, tarçın çubukları ve kozalaklarla süslenmiş, çam yeşilliğinden şenlikli bir çelenk.",
+      "description": "Taze çam yeşilliği elde bağlanmış; altın kenarlı büyük bir şarap kırmızısı kurdele, mor bir top, parıldayan bir yıldız, ahşap yıldızlar, tarçın çubukları, kozalaklar ve küçük kırmızı elmalarla süslenmiştir. Mumsuz bir Noel çelengi – ön kapıda, duvarda ya da masa süsü olarak çok güzel.",
+      "care": [
+        "Serin bir yere koyun, doğrudan kaloriferin yanına koymayın.",
+        "Çam dallarını ara sıra hafifçe suyla püskürtün.",
+        "Dışarıda, kapıda yeşillik özellikle uzun süre taze kalır."
+      ],
+      "seo": {
+        "title": "Şarap Kırmızısı Noel Çelengi – çam yeşilliği, elde hazırlanmış",
+        "description": "Şarap kırmızısı kadife kurdele, tarçın çubukları ve kozalaklarla süslenmiş, çam yeşilliğinden şenlikli bir çelenk. Kapı veya masa için mumsuz Noel çelengi – Viyana'da çiçek teslimatı."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standart"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Ahşap masa üzerinde şarap kırmızısı kurdele, mor top, tarçın çubukları, kozalaklar ve ahşap yıldızlarla çam yeşilliğinden Noel çelengi"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Altın-Kırmızı Noel Çelengi",
+      "tagline": "Altın rengi ve kırmızı kurdeleli çam yeşilliği",
+      "shortDescription": "Altın rengi ve kırmızı kurdele, turuncu toplar ve kozalaklarla süslenmiş, çam yeşilliğinden sıcak bir çelenk.",
+      "description": "Taze çam yeşilliği elde bağlanmış; bir altın rengi ve bir kırmızı kurdele, turuncu toplar, parıldayan kozalaklar, bakır rengi yapraklar, kırmızı meyveler, küçük elmalar ve küçük bir hediye paketiyle süslenmiştir. Mumsuz bir Noel çelengi – ön kapıda, duvarda ya da masa süsü olarak çok güzel.",
+      "care": [
+        "Serin bir yere koyun, doğrudan kaloriferin yanına koymayın.",
+        "Çam dallarını ara sıra hafifçe suyla püskürtün.",
+        "Dışarıda, kapıda yeşillik özellikle uzun süre taze kalır."
+      ],
+      "seo": {
+        "title": "Altın-Kırmızı Noel Çelengi – çam yeşilliği, elde hazırlanmış",
+        "description": "Altın rengi ve kırmızı kurdele, turuncu toplar ve kozalaklarla süslenmiş, çam yeşilliğinden sıcak bir çelenk. Kapı veya masa için mumsuz Noel çelengi – Viyana'da çiçek teslimatı."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standart"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Ahşap masa üzerinde altın rengi ve kırmızı kurdele, turuncu toplar, kozalaklar ve kırmızı meyvelerle çam yeşilliğinden Noel çelengi"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Kırmızı Noel Çelengi",
+      "tagline": "Dört kırmızı kurdeleli çam yeşilliği",
+      "shortDescription": "Kırmızı kurdeleler, tarçın çubukları ve kozalaklarla süslenmiş, çam yeşilliğinden klasik bir çelenk.",
+      "description": "Taze çam yeşilliği elde bağlanmış; altın şeritli dört kırmızı kurdele, kozalaklar, tarçın çubukları, küçük kırmızı elmalar, pembe ve mor toplar ve ahşap bir yıldızla süslenmiştir. Mumsuz, klasik bir Noel çelengi – ön kapıda, duvarda ya da masa süsü olarak çok güzel.",
+      "care": [
+        "Serin bir yere koyun, doğrudan kaloriferin yanına koymayın.",
+        "Çam dallarını ara sıra hafifçe suyla püskürtün.",
+        "Dışarıda, kapıda yeşillik özellikle uzun süre taze kalır."
+      ],
+      "seo": {
+        "title": "Kırmızı Noel Çelengi – çam yeşilliği, elde hazırlanmış",
+        "description": "Kırmızı kurdeleler, tarçın çubukları ve kozalaklarla süslenmiş, çam yeşilliğinden klasik bir çelenk. Kapı veya masa için mumsuz Noel çelengi – Viyana'da çiçek teslimatı."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standart"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Ahşap masa üzerinde dört kırmızı kurdele, kozalaklar, tarçın çubukları ve küçük kırmızı elmalarla çam yeşilliğinden Noel çelengi"
+      }
     }
   },
   "categories": {

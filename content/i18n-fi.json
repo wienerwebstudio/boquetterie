@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Kimppu vaaleanpunaisista ruusuista ja valkoisista krysanteemeista eukalyptuksen kera valkoisessa paperissa"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Viininpunainen joulukranssi",
+      "tagline": "Havuja, viininpunainen rusetti, kaneli & kävyt",
+      "shortDescription": "Juhlava havukranssi, jossa on viininpunainen samettirusetti, kanelitankoja ja käpyjä.",
+      "description": "Tuoreita havuja, käsin sidottu ja koristeltu suurella kultareunaisella viininpunaisella rusetilla, violetilla pallolla, kimaltavalla tähdellä, puutähdillä, kanelitangoilla, kävyillä ja pienillä punaisilla omenoilla. Joulukranssi ilman kynttilöitä – kaunis ulko-ovessa, seinällä tai pöytäkoristeena.",
+      "care": [
+        "Sijoita viileään paikkaan, ei aivan lämpöpatterin viereen.",
+        "Suihkuta havuja välillä kevyesti vedellä.",
+        "Ulkona ovessa havut pysyvät tuoreina erityisen pitkään."
+      ],
+      "seo": {
+        "title": "Viininpunainen joulukranssi – havuja, käsin sidottu",
+        "description": "Juhlava havukranssi, jossa on viininpunainen samettirusetti, kanelitankoja ja käpyjä. Joulukranssi ilman kynttilöitä oveen tai pöydälle – kukkalähetys Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Vakio"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Joulukranssi havuista, viininpunainen rusetti, violetti pallo, kanelitangot, kävyt ja puutähdet puupöydällä"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Kulta-punainen joulukranssi",
+      "tagline": "Havuja, kultainen ja punainen rusetti",
+      "shortDescription": "Lämmin havukranssi, jossa on kultainen ja punainen rusetti, oransseja palloja ja käpyjä.",
+      "description": "Tuoreita havuja, käsin sidottu ja koristeltu kultaisella ja punaisella rusetilla, oransseilla palloilla, kimaltavilla kävyillä, kuparinvärisillä lehdillä, punaisilla marjoilla, pienillä omenoilla ja pienellä lahjapaketilla. Joulukranssi ilman kynttilöitä – kaunis ulko-ovessa, seinällä tai pöytäkoristeena.",
+      "care": [
+        "Sijoita viileään paikkaan, ei aivan lämpöpatterin viereen.",
+        "Suihkuta havuja välillä kevyesti vedellä.",
+        "Ulkona ovessa havut pysyvät tuoreina erityisen pitkään."
+      ],
+      "seo": {
+        "title": "Kulta-punainen joulukranssi – havuja, käsin sidottu",
+        "description": "Lämmin havukranssi, jossa on kultainen ja punainen rusetti, oransseja palloja ja käpyjä. Joulukranssi ilman kynttilöitä oveen tai pöydälle – kukkalähetys Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Vakio"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Joulukranssi havuista, kultainen ja punainen rusetti, oranssit pallot, kävyt ja punaiset marjat puupöydällä"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Punainen joulukranssi",
+      "tagline": "Havuja ja neljä punaista rusettia",
+      "shortDescription": "Klassinen havukranssi, jossa on punaisia rusetteja, kanelitankoja ja käpyjä.",
+      "description": "Tuoreita havuja, käsin sidottu ja koristeltu neljällä kultaraidallisella punaisella rusetilla, kävyillä, kanelitangoilla, pienillä punaisilla omenoilla, vaaleanpunaisilla ja violeteilla palloilla sekä puutähdellä. Klassinen joulukranssi ilman kynttilöitä – kaunis ulko-ovessa, seinällä tai pöytäkoristeena.",
+      "care": [
+        "Sijoita viileään paikkaan, ei aivan lämpöpatterin viereen.",
+        "Suihkuta havuja välillä kevyesti vedellä.",
+        "Ulkona ovessa havut pysyvät tuoreina erityisen pitkään."
+      ],
+      "seo": {
+        "title": "Punainen joulukranssi – havuja, käsin sidottu",
+        "description": "Klassinen havukranssi, jossa on punaisia rusetteja, kanelitankoja ja käpyjä. Joulukranssi ilman kynttilöitä oveen tai pöydälle – kukkalähetys Wienissä."
+      },
+      "sizes": {
+        "m": {
+          "label": "Vakio"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Joulukranssi havuista, neljä punaista rusettia, kävyt, kanelitangot ja pienet punaiset omenat puupöydällä"
+      }
     }
   },
   "categories": {

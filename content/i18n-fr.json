@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Bouquet de roses roses et de chrysanthèmes blancs avec de l’eucalyptus dans du papier blanc"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Couronne de Noël bordeaux",
+      "tagline": "Branches de sapin, ruban bordeaux, cannelle et pommes de pin",
+      "shortDescription": "Une couronne festive en branches de sapin avec un ruban de velours bordeaux, des bâtons de cannelle et des pommes de pin.",
+      "description": "Des branches de sapin fraîches, composées à la main et décorées d’un grand ruban bordeaux à liseré doré, d’une boule violette, d’une étoile scintillante, d’étoiles en bois, de bâtons de cannelle, de pommes de pin et de petites pommes rouges. Une couronne de Noël sans bougies – belle sur la porte d’entrée, au mur ou en décoration de table.",
+      "care": [
+        "Placer au frais, pas juste à côté du chauffage.",
+        "Vaporiser de temps en temps un peu d’eau sur les branches de sapin.",
+        "Dehors, sur la porte, les branches restent fraîches particulièrement longtemps."
+      ],
+      "seo": {
+        "title": "Couronne de Noël bordeaux – branches de sapin, composée à la main",
+        "description": "Une couronne festive en branches de sapin avec un ruban de velours bordeaux, des bâtons de cannelle et des pommes de pin. Couronne de Noël sans bougies pour la porte ou la table – livraison de fleurs à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Couronne de Noël en branches de sapin avec un ruban bordeaux, une boule violette, des bâtons de cannelle, des pommes de pin et des étoiles en bois sur une table en bois"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Couronne de Noël or et rouge",
+      "tagline": "Branches de sapin, ruban doré et ruban rouge",
+      "shortDescription": "Une couronne chaleureuse en branches de sapin avec un ruban doré et un ruban rouge, des boules orange et des pommes de pin.",
+      "description": "Des branches de sapin fraîches, composées à la main et décorées d’un ruban doré et d’un ruban rouge, de boules orange, de pommes de pin scintillantes, de feuilles cuivrées, de baies rouges, de petites pommes et d’un petit paquet cadeau. Une couronne de Noël sans bougies – belle sur la porte d’entrée, au mur ou en décoration de table.",
+      "care": [
+        "Placer au frais, pas juste à côté du chauffage.",
+        "Vaporiser de temps en temps un peu d’eau sur les branches de sapin.",
+        "Dehors, sur la porte, les branches restent fraîches particulièrement longtemps."
+      ],
+      "seo": {
+        "title": "Couronne de Noël or et rouge – branches de sapin, composée à la main",
+        "description": "Une couronne chaleureuse en branches de sapin avec un ruban doré et un ruban rouge, des boules orange et des pommes de pin. Couronne de Noël sans bougies pour la porte ou la table – livraison de fleurs à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Couronne de Noël en branches de sapin avec un ruban doré et un ruban rouge, des boules orange, des pommes de pin et des baies rouges sur une table en bois"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Couronne de Noël rouge",
+      "tagline": "Branches de sapin et quatre rubans rouges",
+      "shortDescription": "Une couronne classique en branches de sapin avec des rubans rouges, des bâtons de cannelle et des pommes de pin.",
+      "description": "Des branches de sapin fraîches, composées à la main et décorées de quatre rubans rouges à rayures dorées, de pommes de pin, de bâtons de cannelle, de petites pommes rouges, de boules roses et violettes et d’une étoile en bois. Une couronne de Noël classique sans bougies – belle sur la porte d’entrée, au mur ou en décoration de table.",
+      "care": [
+        "Placer au frais, pas juste à côté du chauffage.",
+        "Vaporiser de temps en temps un peu d’eau sur les branches de sapin.",
+        "Dehors, sur la porte, les branches restent fraîches particulièrement longtemps."
+      ],
+      "seo": {
+        "title": "Couronne de Noël rouge – branches de sapin, composée à la main",
+        "description": "Une couronne classique en branches de sapin avec des rubans rouges, des bâtons de cannelle et des pommes de pin. Couronne de Noël sans bougies pour la porte ou la table – livraison de fleurs à Vienne."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Couronne de Noël en branches de sapin avec quatre rubans rouges, des pommes de pin, des bâtons de cannelle et de petites pommes rouges sur une table en bois"
+      }
     }
   },
   "categories": {

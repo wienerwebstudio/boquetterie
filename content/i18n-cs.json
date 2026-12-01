@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Kytice z růžových růží a bílých chryzantém s eukalyptem v bílém papíře"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Vínový vánoční věnec",
+      "tagline": "Jedlová zeleň s vínovou stuhou, skořicí a šiškami",
+      "shortDescription": "Slavnostní věnec z jedlové zeleně s vínovou sametovou stuhou, skořicovými tyčinkami a šiškami.",
+      "description": "Čerstvá jedlová zeleň, ručně vázaná a zdobená velkou vínovou stuhou se zlatým lemem, fialovou koulí, třpytivou hvězdou, dřevěnými hvězdičkami, skořicovými tyčinkami, šiškami a malými červenými jablíčky. Vánoční věnec bez svíček – krásný na vchodových dveřích, na stěně nebo jako ozdoba stolu.",
+      "care": [
+        "Umístěte na chladné místo, ne přímo k topení.",
+        "Jedlovou zeleň občas lehce orošte vodou.",
+        "Venku na dveřích zůstane zeleň svěží obzvlášť dlouho."
+      ],
+      "seo": {
+        "title": "Vínový vánoční věnec – jedlová zeleň, ručně vázaný",
+        "description": "Slavnostní věnec z jedlové zeleně s vínovou sametovou stuhou, skořicovými tyčinkami a šiškami. Vánoční věnec bez svíček na dveře nebo stůl – rozvoz květin ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Vánoční věnec z jedlové zeleně s vínovou stuhou, fialovou koulí, skořicovými tyčinkami, šiškami a dřevěnými hvězdičkami na dřevěném stole"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Zlatočervený vánoční věnec",
+      "tagline": "Jedlová zeleň se zlatou a červenou stuhou",
+      "shortDescription": "Hřejivý věnec z jedlové zeleně se zlatou a červenou stuhou, oranžovými koulemi a šiškami.",
+      "description": "Čerstvá jedlová zeleň, ručně vázaná a zdobená zlatou a červenou stuhou, oranžovými koulemi, třpytivými šiškami, měděnými lístky, červenými bobulemi, jablíčky a malým dárkovým balíčkem. Vánoční věnec bez svíček – krásný na vchodových dveřích, na stěně nebo jako ozdoba stolu.",
+      "care": [
+        "Umístěte na chladné místo, ne přímo k topení.",
+        "Jedlovou zeleň občas lehce orošte vodou.",
+        "Venku na dveřích zůstane zeleň svěží obzvlášť dlouho."
+      ],
+      "seo": {
+        "title": "Zlatočervený vánoční věnec – jedlová zeleň, ručně vázaný",
+        "description": "Hřejivý věnec z jedlové zeleně se zlatou a červenou stuhou, oranžovými koulemi a šiškami. Vánoční věnec bez svíček na dveře nebo stůl – rozvoz květin ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Vánoční věnec z jedlové zeleně se zlatou a červenou stuhou, oranžovými koulemi, šiškami a červenými bobulemi na dřevěném stole"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Červený vánoční věnec",
+      "tagline": "Jedlová zeleň se čtyřmi červenými stuhami",
+      "shortDescription": "Klasický věnec z jedlové zeleně s červenými stuhami, skořicovými tyčinkami a šiškami.",
+      "description": "Čerstvá jedlová zeleň, ručně vázaná a zdobená čtyřmi červenými stuhami se zlatými proužky, šiškami, skořicovými tyčinkami, malými červenými jablíčky, koulemi v růžové a fialové a dřevěnou hvězdou. Klasický vánoční věnec bez svíček – krásný na vchodových dveřích, na stěně nebo jako ozdoba stolu.",
+      "care": [
+        "Umístěte na chladné místo, ne přímo k topení.",
+        "Jedlovou zeleň občas lehce orošte vodou.",
+        "Venku na dveřích zůstane zeleň svěží obzvlášť dlouho."
+      ],
+      "seo": {
+        "title": "Červený vánoční věnec – jedlová zeleň, ručně vázaný",
+        "description": "Klasický věnec z jedlové zeleně s červenými stuhami, skořicovými tyčinkami a šiškami. Vánoční věnec bez svíček na dveře nebo stůl – rozvoz květin ve Vídni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Vánoční věnec z jedlové zeleně se čtyřmi červenými stuhami, šiškami, skořicovými tyčinkami a malými červenými jablíčky na dřevěném stole"
+      }
     }
   },
   "categories": {

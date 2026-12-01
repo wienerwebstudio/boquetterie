@@ -438,3 +438,11 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 
 ## 2026-11-30 – Teilerstattungen
 - Eine Teilerstattung in Stripe (z. B. 15 € Kulanz) markierte bisher die ganze Bestellung als „Erstattet“ (+ Analytics-Refund über den vollen Betrag). Jetzt: Bestellung bleibt „Bezahlt“, `payment.refundedAmount` + Verlaufseintrag (einmal pro Betrag), Admin zeigt „Teilerstattung X €“, Analytics-Umsatz zieht den Betrag ab. Volle Erstattung wie bisher. Test in `offer-orders.test.ts`.
+
+## 2026-12-01 – Weihnachtskränze mit Aktionspreis
+- Drei Kränze des Partners ohne Kerzen (Weinrot, Gold-Rot, Rot) als eigene Produkte in „Adventskränze“. Fotos mit Higgsfield (Seedream 5.5): Hand und Geschäftsboden entfernt, Kranz unverändert auf Holztisch im Wiener Altbau; 4,5 Credits. Partner-Budget als JSON zum Import im Admin → Floristen-Budget (nicht im Repo).
+- Preis 35 € mit Streichpreis 49,99 € auf Wunsch der Owners, nur bis 31.12.2026. Hinweis an die Owners: Ein Streichpreis, der in den letzten 30 Tagen nie verlangt wurde, ist nach Preisauszeichnungsgesetz (§ 9a PrAG) bzw. UWG angreifbar – Entscheidung und Risiko liegen bei ihnen.
+- Neu `ProductSize.saleEndsOn` (Admin-Feld „Aktion bis“): danach zeigt der Shop den Streichpreis nicht mehr (`src/lib/sale.ts`). Karte mit Abzeichen „Aktion“ und durchgestrichenem Preis, Produktseite ebenso. Streichpreis-Feld im Admin jetzt auf Cent genau.
+- Startseite: Band „Adventsaktion – Weihnachtskränze um 35 € statt 49,99 € – nur bis 31. Dezember“ direkt unter dem Header, Werte aus den Produkten, verschwindet nach dem letzten Aktionstag von selbst. Texte in allen 25 Sprachen.
+- Migration `2026-12-01-christmas-wreaths` (Produkte + Übersetzungen per `fromRepo`).
+- Tests: Unit `sale.test.ts`, E2E `sale.spec.ts`.

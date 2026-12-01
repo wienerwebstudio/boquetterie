@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Boeket van roze rozen en witte chrysanten met eucalyptus in wit papier"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Wijnrode kerstkrans",
+      "tagline": "Dennengroen met wijnrode strik, kaneel & dennenappels",
+      "shortDescription": "Een feestelijke krans van dennengroen met een wijnrode fluwelen strik, kaneelstokjes en dennenappels.",
+      "description": "Vers dennengroen, met de hand gebonden en versierd met een grote wijnrode strik met gouden rand, een violette kerstbal, een glinsterende ster, houten sterretjes, kaneelstokjes, dennenappels en kleine rode appeltjes. Een kerstkrans zonder kaarsen – mooi aan de voordeur, aan de muur of als tafeldecoratie.",
+      "care": [
+        "Op een koele plek zetten, niet direct naast de verwarming.",
+        "Besproei het dennengroen af en toe licht met water.",
+        "Buiten aan de deur blijft het groen bijzonder lang vers."
+      ],
+      "seo": {
+        "title": "Wijnrode kerstkrans – dennengroen, handgebonden",
+        "description": "Een feestelijke krans van dennengroen met een wijnrode fluwelen strik, kaneelstokjes en dennenappels. Kerstkrans zonder kaarsen voor deur of tafel – bloemen bezorgen in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standaard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Kerstkrans van dennengroen met wijnrode strik, violette kerstbal, kaneelstokjes, dennenappels en houten sterretjes op een houten tafel"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Goud-rode kerstkrans",
+      "tagline": "Dennengroen met een gouden en een rode strik",
+      "shortDescription": "Een warme krans van dennengroen met een gouden en een rode strik, oranje kerstballen en dennenappels.",
+      "description": "Vers dennengroen, met de hand gebonden en versierd met een gouden en een rode strik, oranje kerstballen, glinsterende dennenappels, koperkleurige blaadjes, rode bessen, appeltjes en een klein cadeaupakje. Een kerstkrans zonder kaarsen – mooi aan de voordeur, aan de muur of als tafeldecoratie.",
+      "care": [
+        "Op een koele plek zetten, niet direct naast de verwarming.",
+        "Besproei het dennengroen af en toe licht met water.",
+        "Buiten aan de deur blijft het groen bijzonder lang vers."
+      ],
+      "seo": {
+        "title": "Goud-rode kerstkrans – dennengroen, handgebonden",
+        "description": "Een warme krans van dennengroen met een gouden en een rode strik, oranje kerstballen en dennenappels. Kerstkrans zonder kaarsen voor deur of tafel – bloemen bezorgen in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standaard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Kerstkrans van dennengroen met gouden en rode strik, oranje kerstballen, dennenappels en rode bessen op een houten tafel"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Rode kerstkrans",
+      "tagline": "Dennengroen met vier rode strikken",
+      "shortDescription": "Een klassieke krans van dennengroen met rode strikken, kaneelstokjes en dennenappels.",
+      "description": "Vers dennengroen, met de hand gebonden en versierd met vier rode strikken met gouden strepen, dennenappels, kaneelstokjes, kleine rode appeltjes, kerstballen in roze en violet en een houten ster. Een klassieke kerstkrans zonder kaarsen – mooi aan de voordeur, aan de muur of als tafeldecoratie.",
+      "care": [
+        "Op een koele plek zetten, niet direct naast de verwarming.",
+        "Besproei het dennengroen af en toe licht met water.",
+        "Buiten aan de deur blijft het groen bijzonder lang vers."
+      ],
+      "seo": {
+        "title": "Rode kerstkrans – dennengroen, handgebonden",
+        "description": "Een klassieke krans van dennengroen met rode strikken, kaneelstokjes en dennenappels. Kerstkrans zonder kaarsen voor deur of tafel – bloemen bezorgen in Wenen."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standaard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Kerstkrans van dennengroen met vier rode strikken, dennenappels, kaneelstokjes en kleine rode appeltjes op een houten tafel"
+      }
     }
   },
   "categories": {

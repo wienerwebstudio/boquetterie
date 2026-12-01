@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Bukiet z różowych róż i białych chryzantem z eukaliptusem w białym papierze"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Wieniec bożonarodzeniowy w kolorze winnej czerwieni",
+      "tagline": "Gałązki jodły z kokardą w kolorze winnej czerwieni, cynamonem i szyszkami",
+      "shortDescription": "Świąteczny wieniec z gałązek jodły z aksamitną kokardą w kolorze winnej czerwieni, laskami cynamonu i szyszkami.",
+      "description": "Świeże gałązki jodły, ręcznie wiązane i ozdobione dużą kokardą w kolorze winnej czerwieni ze złotym brzegiem, fioletową bombką, błyszczącą gwiazdą, drewnianymi gwiazdkami, laskami cynamonu, szyszkami i małymi czerwonymi jabłuszkami. Wieniec bożonarodzeniowy bez świec – pięknie wygląda na drzwiach wejściowych, na ścianie lub jako dekoracja stołu.",
+      "care": [
+        "Postaw w chłodnym miejscu, nie tuż przy kaloryferze.",
+        "Od czasu do czasu lekko zraszaj gałązki jodły wodą.",
+        "Na zewnątrz, na drzwiach, gałązki szczególnie długo pozostają świeże."
+      ],
+      "seo": {
+        "title": "Wieniec bożonarodzeniowy w kolorze winnej czerwieni – gałązki jodły, ręcznie wiązany",
+        "description": "Świąteczny wieniec z gałązek jodły z aksamitną kokardą w kolorze winnej czerwieni, laskami cynamonu i szyszkami. Wieniec bożonarodzeniowy bez świec na drzwi lub stół – dostawa kwiatów w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standardowy"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Wieniec bożonarodzeniowy z gałązek jodły z kokardą w kolorze winnej czerwieni, fioletową bombką, laskami cynamonu, szyszkami i drewnianymi gwiazdkami na drewnianym stole"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Złoto-czerwony wieniec bożonarodzeniowy",
+      "tagline": "Gałązki jodły ze złotą i czerwoną kokardą",
+      "shortDescription": "Ciepły wieniec z gałązek jodły ze złotą i czerwoną kokardą, pomarańczowymi bombkami i szyszkami.",
+      "description": "Świeże gałązki jodły, ręcznie wiązane i ozdobione złotą i czerwoną kokardą, pomarańczowymi bombkami, błyszczącymi szyszkami, liśćmi w kolorze miedzi, czerwonymi jagodami, jabłuszkami i małą paczuszką prezentową. Wieniec bożonarodzeniowy bez świec – pięknie wygląda na drzwiach wejściowych, na ścianie lub jako dekoracja stołu.",
+      "care": [
+        "Postaw w chłodnym miejscu, nie tuż przy kaloryferze.",
+        "Od czasu do czasu lekko zraszaj gałązki jodły wodą.",
+        "Na zewnątrz, na drzwiach, gałązki szczególnie długo pozostają świeże."
+      ],
+      "seo": {
+        "title": "Złoto-czerwony wieniec bożonarodzeniowy – gałązki jodły, ręcznie wiązany",
+        "description": "Ciepły wieniec z gałązek jodły ze złotą i czerwoną kokardą, pomarańczowymi bombkami i szyszkami. Wieniec bożonarodzeniowy bez świec na drzwi lub stół – dostawa kwiatów w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standardowy"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Wieniec bożonarodzeniowy z gałązek jodły ze złotą i czerwoną kokardą, pomarańczowymi bombkami, szyszkami i czerwonymi jagodami na drewnianym stole"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Czerwony wieniec bożonarodzeniowy",
+      "tagline": "Gałązki jodły z czterema czerwonymi kokardami",
+      "shortDescription": "Klasyczny wieniec z gałązek jodły z czerwonymi kokardami, laskami cynamonu i szyszkami.",
+      "description": "Świeże gałązki jodły, ręcznie wiązane i ozdobione czterema czerwonymi kokardami w złote paski, szyszkami, laskami cynamonu, małymi czerwonymi jabłuszkami, różowymi i fioletowymi bombkami oraz drewnianą gwiazdką. Klasyczny wieniec bożonarodzeniowy bez świec – pięknie wygląda na drzwiach wejściowych, na ścianie lub jako dekoracja stołu.",
+      "care": [
+        "Postaw w chłodnym miejscu, nie tuż przy kaloryferze.",
+        "Od czasu do czasu lekko zraszaj gałązki jodły wodą.",
+        "Na zewnątrz, na drzwiach, gałązki szczególnie długo pozostają świeże."
+      ],
+      "seo": {
+        "title": "Czerwony wieniec bożonarodzeniowy – gałązki jodły, ręcznie wiązany",
+        "description": "Klasyczny wieniec z gałązek jodły z czerwonymi kokardami, laskami cynamonu i szyszkami. Wieniec bożonarodzeniowy bez świec na drzwi lub stół – dostawa kwiatów w Wiedniu."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standardowy"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Wieniec bożonarodzeniowy z gałązek jodły z czterema czerwonymi kokardami, szyszkami, laskami cynamonu i małymi czerwonymi jabłuszkami na drewnianym stole"
+      }
     }
   },
   "categories": {

@@ -18,6 +18,13 @@ const home: NonNullable<PartialMessages["home"]> = {
     text: "این دسته‌گل‌ها هر روز در میان محصولات ما موجود نیستند – می‌توانید آن‌ها را بنا به درخواست سفارش دهید. بقیهٔ محصولات را مثل همیشه فوراً سفارش می‌دهید.",
     link: "دیدن همه",
   },
+  /** Homepage banner while products are on sale (prices and last day come from the products). */
+  sale: {
+    eyebrow: "پیشنهاد ویژهٔ کریسمس",
+    text: "تاج‌گل‌های کریسمس {price} به جای {was}",
+    until: "فقط تا {date}",
+    link: "دیدن تاج‌گل‌ها",
+  },
   occasions: {
     eyebrow: "خرید بر اساس مناسبت",
     allLink: "همهٔ مناسبت‌ها",

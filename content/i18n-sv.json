@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Bukett med rosa rosor och vita krysantemum med eukalyptus i vitt papper"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Vinröd julkrans",
+      "tagline": "Granris med vinrött band, kanel & kottar",
+      "shortDescription": "En festlig krans av granris med vinrött sammetsband, kanelstänger och kottar.",
+      "description": "Färskt granris, bundet för hand och dekorerat med ett stort vinrött band med guldkant, en violett kula, en glittrande stjärna, trästjärnor, kanelstänger, kottar och små röda äpplen. En julkrans utan ljus – vacker på ytterdörren, på väggen eller som borddekoration.",
+      "care": [
+        "Placera svalt, inte direkt bredvid ett element.",
+        "Spraya granriset lätt med vatten då och då.",
+        "Utomhus på dörren håller sig granriset fräscht särskilt länge."
+      ],
+      "seo": {
+        "title": "Vinröd julkrans – granris, handbunden",
+        "description": "En festlig krans av granris med vinrött sammetsband, kanelstänger och kottar. Julkrans utan ljus för dörr eller bord – blomsterleverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Julkrans av granris med vinrött band, violett kula, kanelstänger, kottar och trästjärnor på ett träbord"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Julkrans i guld och rött",
+      "tagline": "Granris med ett guldfärgat och ett rött band",
+      "shortDescription": "En varm krans av granris med ett guldfärgat och ett rött band, orange kulor och kottar.",
+      "description": "Färskt granris, bundet för hand och dekorerat med ett guldfärgat och ett rött band, orange kulor, glittrande kottar, kopparfärgade blad, röda bär, små äpplen och ett litet presentpaket. En julkrans utan ljus – vacker på ytterdörren, på väggen eller som borddekoration.",
+      "care": [
+        "Placera svalt, inte direkt bredvid ett element.",
+        "Spraya granriset lätt med vatten då och då.",
+        "Utomhus på dörren håller sig granriset fräscht särskilt länge."
+      ],
+      "seo": {
+        "title": "Julkrans i guld och rött – granris, handbunden",
+        "description": "En varm krans av granris med ett guldfärgat och ett rött band, orange kulor och kottar. Julkrans utan ljus för dörr eller bord – blomsterleverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Julkrans av granris med guldfärgat och rött band, orange kulor, kottar och röda bär på ett träbord"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Röd julkrans",
+      "tagline": "Granris med fyra röda band",
+      "shortDescription": "En klassisk krans av granris med röda band, kanelstänger och kottar.",
+      "description": "Färskt granris, bundet för hand och dekorerat med fyra röda band med guldränder, kottar, kanelstänger, små röda äpplen, kulor i rosa och violett och en trästjärna. En klassisk julkrans utan ljus – vacker på ytterdörren, på väggen eller som borddekoration.",
+      "care": [
+        "Placera svalt, inte direkt bredvid ett element.",
+        "Spraya granriset lätt med vatten då och då.",
+        "Utomhus på dörren håller sig granriset fräscht särskilt länge."
+      ],
+      "seo": {
+        "title": "Röd julkrans – granris, handbunden",
+        "description": "En klassisk krans av granris med röda band, kanelstänger och kottar. Julkrans utan ljus för dörr eller bord – blomsterleverans i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Julkrans av granris med fyra röda band, kottar, kanelstänger och små röda äpplen på ett träbord"
+      }
     }
   },
   "categories": {

@@ -18,6 +18,13 @@ const home: NonNullable<PartialMessages["home"]> = {
     text: "Bu buketler her gün ürünlerimiz arasında bulunmaz – talep üzerine sipariş edebilirsiniz. Diğer tüm buketleri her zamanki gibi hemen sipariş edebilirsiniz.",
     link: "Tümünü gör",
   },
+  /** Homepage banner while products are on sale (prices and last day come from the products). */
+  sale: {
+    eyebrow: "Advent kampanyası",
+    text: "Noel çelenkleri {was} yerine {price}",
+    until: "Sadece {date} tarihine kadar",
+    link: "Çelenklere göz at",
+  },
   occasions: {
     eyebrow: "Özel güne göre alışveriş",
     allLink: "Tüm özel günler",

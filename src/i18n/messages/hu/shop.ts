@@ -91,6 +91,9 @@ const shop: NonNullable<PartialMessages["shop"]> = {
     sameDay: "Még ma kiszállítható",
     nextDay: "Holnap kiszállítható",
     requestOnly: "Kérésre",
+    /** Badge and screen-reader word for sale prices ("35 € statt 49,99 €"). */
+    sale: "Akció",
+    wasPrice: "helyett",
     addFavorite: "{name} hozzáadása a kedvencekhez",
     removeFavorite: "{name} eltávolítása a kedvencek közül",
   },

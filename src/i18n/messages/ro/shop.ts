@@ -91,6 +91,9 @@ const shop: NonNullable<PartialMessages["shop"]> = {
     sameDay: "Livrare azi",
     nextDay: "Livrare mâine",
     requestOnly: "La cerere",
+    /** Badge and screen-reader word for sale prices ("35 € statt 49,99 €"). */
+    sale: "Ofertă",
+    wasPrice: "în loc de",
     addFavorite: "Adaugă {name} la favorite",
     removeFavorite: "Elimină {name} din favorite",
   },

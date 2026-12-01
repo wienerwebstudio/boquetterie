@@ -15,6 +15,8 @@ export interface ProductSize {
   label: string; // "Klein" | "Mittel" | "Groß" | "XL" | "60 cm" …
   price: number; // EUR, gross
   compareAtPrice?: number;
+  /** Last day (YYYY-MM-DD, shop time zone) the compare-at price is shown. Missing = shown as long as it is set. */
+  saleEndsOn?: ISODate;
   stems?: number;
   description?: string; // "ca. 15 Stiele"
   popular?: boolean;

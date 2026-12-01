@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Bouquet di rose rosa e crisantemi bianchi con eucalipto in carta bianca"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Corona natalizia rosso vino",
+      "tagline": "Rami di abete con nastro rosso vino, cannella e pigne",
+      "shortDescription": "Una corona festosa di rami di abete con nastro di velluto rosso vino, stecche di cannella e pigne.",
+      "description": "Rami di abete freschi, composti a mano e decorati con un grande nastro rosso vino bordato d'oro, una pallina viola, una stella scintillante, stelline di legno, stecche di cannella, pigne e piccole mele rosse. Una corona natalizia senza candele – bella sulla porta di casa, alla parete o come decorazione da tavola.",
+      "care": [
+        "Tienila in un luogo fresco, non direttamente accanto al termosifone.",
+        "Di tanto in tanto nebulizza leggermente i rami di abete con acqua.",
+        "All'esterno, sulla porta, i rami restano freschi particolarmente a lungo."
+      ],
+      "seo": {
+        "title": "Corona natalizia rosso vino – rami di abete, composta a mano",
+        "description": "Una corona festosa di rami di abete con nastro di velluto rosso vino, stecche di cannella e pigne. Corona natalizia senza candele per porta o tavola – consegna fiori a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Corona natalizia di rami di abete con nastro rosso vino, pallina viola, stecche di cannella, pigne e stelline di legno su un tavolo di legno"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Corona natalizia oro e rossa",
+      "tagline": "Rami di abete con un nastro dorato e uno rosso",
+      "shortDescription": "Una corona calda di rami di abete con un nastro dorato e uno rosso, palline arancioni e pigne.",
+      "description": "Rami di abete freschi, composti a mano e decorati con un nastro dorato e uno rosso, palline arancioni, pigne scintillanti, foglie color rame, bacche rosse, piccole mele e un pacchettino regalo. Una corona natalizia senza candele – bella sulla porta di casa, alla parete o come decorazione da tavola.",
+      "care": [
+        "Tienila in un luogo fresco, non direttamente accanto al termosifone.",
+        "Di tanto in tanto nebulizza leggermente i rami di abete con acqua.",
+        "All'esterno, sulla porta, i rami restano freschi particolarmente a lungo."
+      ],
+      "seo": {
+        "title": "Corona natalizia oro e rossa – rami di abete, composta a mano",
+        "description": "Una corona calda di rami di abete con un nastro dorato e uno rosso, palline arancioni e pigne. Corona natalizia senza candele per porta o tavola – consegna fiori a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Corona natalizia di rami di abete con nastro dorato e rosso, palline arancioni, pigne e bacche rosse su un tavolo di legno"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Corona natalizia rossa",
+      "tagline": "Rami di abete con quattro nastri rossi",
+      "shortDescription": "Una corona classica di rami di abete con nastri rossi, stecche di cannella e pigne.",
+      "description": "Rami di abete freschi, composti a mano e decorati con quattro nastri rossi a righe dorate, pigne, stecche di cannella, piccole mele rosse, palline rosa e viola e una stella di legno. Una classica corona natalizia senza candele – bella sulla porta di casa, alla parete o come decorazione da tavola.",
+      "care": [
+        "Tienila in un luogo fresco, non direttamente accanto al termosifone.",
+        "Di tanto in tanto nebulizza leggermente i rami di abete con acqua.",
+        "All'esterno, sulla porta, i rami restano freschi particolarmente a lungo."
+      ],
+      "seo": {
+        "title": "Corona natalizia rossa – rami di abete, composta a mano",
+        "description": "Una corona classica di rami di abete con nastri rossi, stecche di cannella e pigne. Corona natalizia senza candele per porta o tavola – consegna fiori a Vienna."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Corona natalizia di rami di abete con quattro nastri rossi, pigne, stecche di cannella e piccole mele rosse su un tavolo di legno"
+      }
     }
   },
   "categories": {

@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Ramo de rosas rosas y crisantemos blancos con eucalipto en papel blanco"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Corona de Navidad granate",
+      "tagline": "Ramas de abeto con lazo granate, canela y piñas",
+      "shortDescription": "Una corona festiva de ramas de abeto con lazo de terciopelo granate, ramas de canela y piñas.",
+      "description": "Ramas de abeto frescas, atadas a mano y decoradas con un gran lazo granate con borde dorado, una bola violeta, una estrella brillante, estrellas de madera, ramas de canela, piñas y manzanitas rojas. Una corona de Navidad sin velas – preciosa en la puerta de casa, en la pared o como decoración de mesa.",
+      "care": [
+        "Elige un lugar fresco, no justo al lado de la calefacción.",
+        "Pulveriza de vez en cuando un poco de agua sobre las ramas de abeto.",
+        "Fuera, en la puerta, las ramas se mantienen frescas durante muchísimo tiempo."
+      ],
+      "seo": {
+        "title": "Corona de Navidad granate – ramas de abeto, hecha a mano",
+        "description": "Una corona festiva de ramas de abeto con lazo de terciopelo granate, ramas de canela y piñas. Corona de Navidad sin velas para puerta o mesa – envío de flores en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Estándar"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Corona de Navidad de ramas de abeto con lazo granate, bola violeta, ramas de canela, piñas y estrellas de madera sobre una mesa de madera"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Corona de Navidad dorada y roja",
+      "tagline": "Ramas de abeto con un lazo dorado y otro rojo",
+      "shortDescription": "Una cálida corona de ramas de abeto con un lazo dorado y otro rojo, bolas naranjas y piñas.",
+      "description": "Ramas de abeto frescas, atadas a mano y decoradas con un lazo dorado y otro rojo, bolas naranjas, piñas brillantes, hojas color cobre, bayas rojas, manzanitas y un pequeño paquete de regalo. Una corona de Navidad sin velas – preciosa en la puerta de casa, en la pared o como decoración de mesa.",
+      "care": [
+        "Elige un lugar fresco, no justo al lado de la calefacción.",
+        "Pulveriza de vez en cuando un poco de agua sobre las ramas de abeto.",
+        "Fuera, en la puerta, las ramas se mantienen frescas durante muchísimo tiempo."
+      ],
+      "seo": {
+        "title": "Corona de Navidad dorada y roja – ramas de abeto, hecha a mano",
+        "description": "Una cálida corona de ramas de abeto con un lazo dorado y otro rojo, bolas naranjas y piñas. Corona de Navidad sin velas para puerta o mesa – envío de flores en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Estándar"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Corona de Navidad de ramas de abeto con lazo dorado y rojo, bolas naranjas, piñas y bayas rojas sobre una mesa de madera"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Corona de Navidad roja",
+      "tagline": "Ramas de abeto con cuatro lazos rojos",
+      "shortDescription": "Una corona clásica de ramas de abeto con lazos rojos, ramas de canela y piñas.",
+      "description": "Ramas de abeto frescas, atadas a mano y decoradas con cuatro lazos rojos con rayas doradas, piñas, ramas de canela, manzanitas rojas, bolas en rosa y violeta y una estrella de madera. Una corona de Navidad clásica sin velas – preciosa en la puerta de casa, en la pared o como decoración de mesa.",
+      "care": [
+        "Elige un lugar fresco, no justo al lado de la calefacción.",
+        "Pulveriza de vez en cuando un poco de agua sobre las ramas de abeto.",
+        "Fuera, en la puerta, las ramas se mantienen frescas durante muchísimo tiempo."
+      ],
+      "seo": {
+        "title": "Corona de Navidad roja – ramas de abeto, hecha a mano",
+        "description": "Una corona clásica de ramas de abeto con lazos rojos, ramas de canela y piñas. Corona de Navidad sin velas para puerta o mesa – envío de flores en Viena."
+      },
+      "sizes": {
+        "m": {
+          "label": "Estándar"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Corona de Navidad de ramas de abeto con cuatro lazos rojos, piñas, ramas de canela y manzanitas rojas sobre una mesa de madera"
+      }
     }
   },
   "categories": {

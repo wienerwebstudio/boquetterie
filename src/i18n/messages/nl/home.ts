@@ -18,6 +18,13 @@ const home: NonNullable<PartialMessages["home"]> = {
     text: "Deze boeketten hebben we niet elke dag in ons assortiment – je bestelt ze op aanvraag. Al het andere bestel je zoals gewoonlijk direct.",
     link: "Alles bekijken",
   },
+  /** Homepage banner while products are on sale (prices and last day come from the products). */
+  sale: {
+    eyebrow: "Adventsactie",
+    text: "Kerstkransen voor {price} in plaats van {was}",
+    until: "Alleen tot {date}",
+    link: "Naar de kransen",
+  },
   occasions: {
     eyebrow: "Shoppen per gelegenheid",
     allLink: "Alle gelegenheden",

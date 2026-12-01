@@ -93,6 +93,9 @@ const shop = {
     nextDay: "Morgen lieferbar",
     /** Badge of bouquets "auf Bestellung". */
     requestOnly: "Auf Anfrage",
+    /** Badge and screen-reader word for sale prices ("35 € statt 49,99 €"). */
+    sale: "Aktion",
+    wasPrice: "statt",
     addFavorite: "{name} zu Favoriten hinzufügen",
     removeFavorite: "{name} aus Favoriten entfernen",
   },

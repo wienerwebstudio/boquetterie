@@ -18,6 +18,13 @@ const home: NonNullable<PartialMessages["home"]> = {
     text: "ХӀара букеташ тхан ассортиментехь хӀора дийнахь ца хуьлу – дехарца заказ ян мега. Кхин дерриг а гуттар санна хӀинцца заказ ян мега.",
     link: "Массо а гайта",
   },
+  /** Homepage banner while products are on sale (prices and last day come from the products). */
+  sale: {
+    eyebrow: "Адвентан акци",
+    text: "Ӏиса пайхӀамаран денна кочарш {price}, {was} метта",
+    until: "{date} кхаччалц бен",
+    link: "Кочаршка",
+  },
   occasions: {
     eyebrow: "Бахьане хьаьжжина харжа",
     allLink: "Дерриге бахьанаш",

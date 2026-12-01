@@ -431,6 +431,14 @@ export const CONTENT_MIGRATIONS: ContentMigration[] = [
     id: "2026-11-30-request-only-no-delivery-time",
     replace: Object.fromEntries(Object.entries(REQUEST_ONLY_INTRO_NO_DAYS).map(([l, pair]) => [l === "de" ? "categories" : `i18n-${l}`, [pair]])),
   },
+  {
+    // Three Christmas wreaths (no candles) on sale 35 € instead of 49,99 € until 31.12.2026, in all languages (owners, 01.12.2026).
+    id: "2026-12-01-christmas-wreaths",
+    fromRepo: {
+      products: (stored, repo) => appendMissingFromRepo(stored, repo, "id", (p) => String(p.id).startsWith("p-weihnachtskranz-")),
+      ...Object.fromEntries(LIVE_LOCALES.filter((l) => l !== "de").map((l) => [`i18n-${l}`, (stored: unknown, repo: unknown) => addMissingTranslations(stored, repo, (id) => id.startsWith("p-weihnachtskranz-"), [])])),
+    },
+  },
 ];
 
 /** Items of the repository list (matched by `key`) that `pick` selects and the stored list lacks are appended. */

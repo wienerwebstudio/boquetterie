@@ -91,6 +91,9 @@ const shop: NonNullable<PartialMessages["shop"]> = {
     sameDay: "Тахана дӀакхачадо",
     nextDay: "Кхана дӀакхачадо",
     requestOnly: "Дехарца",
+    /** Badge and screen-reader word for sale prices ("35 € statt 49,99 €"). */
+    sale: "Акци",
+    wasPrice: "метта",
     addFavorite: "{name} дукхаезаршка тоха",
     removeFavorite: "{name} дукхаезарш юкъара дӀаяккха",
   },

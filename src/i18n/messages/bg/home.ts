@@ -18,6 +18,13 @@ const home: NonNullable<PartialMessages["home"]> = {
     text: "Тези букети не са всеки ден в нашия асортимент – поръчват се при запитване. Всичко останало поръчвате веднага, както обикновено.",
     link: "Вижте всички",
   },
+  /** Homepage banner while products are on sale (prices and last day come from the products). */
+  sale: {
+    eyebrow: "Коледна промоция",
+    text: "Коледни венци за {price} вместо {was}",
+    until: "Само до {date}",
+    link: "Към венците",
+  },
   occasions: {
     eyebrow: "Пазаруване по повод",
     allLink: "Всички поводи",

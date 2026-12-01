@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Buket af lyserøde roser og hvide krysantemum med eukalyptus i hvidt papir"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Vinrød julekrans",
+      "tagline": "Grangrønt med vinrød sløjfe, kanel & kogler",
+      "shortDescription": "En festlig krans af grangrønt med vinrød fløjlssløjfe, kanelstænger og kogler.",
+      "description": "Frisk grangrønt, bundet i hånden og pyntet med en stor vinrød sløjfe med guldkant, en lilla kugle, en glitrende stjerne, træstjerner, kanelstænger, kogler og små røde æbler. En julekrans uden lys – smuk på hoveddøren, på væggen eller som bordpynt.",
+      "care": [
+        "Stil den køligt, ikke lige ved radiatoren.",
+        "Spray af og til grangrønt let med vand.",
+        "Udenfor på døren holder det grønne sig særligt længe frisk."
+      ],
+      "seo": {
+        "title": "Vinrød julekrans – grangrønt, bundet i hånden",
+        "description": "En festlig krans af grangrønt med vinrød fløjlssløjfe, kanelstænger og kogler. Julekrans uden lys til dør eller bord – blomsterlevering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Julekrans af grangrønt med vinrød sløjfe, lilla kugle, kanelstænger, kogler og træstjerner på et træbord"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Julekrans i guld og rød",
+      "tagline": "Grangrønt med en guldfarvet og en rød sløjfe",
+      "shortDescription": "En varm krans af grangrønt med en guldfarvet og en rød sløjfe, orange kugler og kogler.",
+      "description": "Frisk grangrønt, bundet i hånden og pyntet med en guldfarvet og en rød sløjfe, orange kugler, glitrende kogler, kobberfarvede blade, røde bær, små æbler og en lille gavepakke. En julekrans uden lys – smuk på hoveddøren, på væggen eller som bordpynt.",
+      "care": [
+        "Stil den køligt, ikke lige ved radiatoren.",
+        "Spray af og til grangrønt let med vand.",
+        "Udenfor på døren holder det grønne sig særligt længe frisk."
+      ],
+      "seo": {
+        "title": "Julekrans i guld og rød – grangrønt, bundet i hånden",
+        "description": "En varm krans af grangrønt med en guldfarvet og en rød sløjfe, orange kugler og kogler. Julekrans uden lys til dør eller bord – blomsterlevering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Julekrans af grangrønt med guldfarvet og rød sløjfe, orange kugler, kogler og røde bær på et træbord"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Rød julekrans",
+      "tagline": "Grangrønt med fire røde sløjfer",
+      "shortDescription": "En klassisk krans af grangrønt med røde sløjfer, kanelstænger og kogler.",
+      "description": "Frisk grangrønt, bundet i hånden og pyntet med fire røde sløjfer med guldstriber, kogler, kanelstænger, små røde æbler, kugler i lyserød og lilla og en træstjerne. En klassisk julekrans uden lys – smuk på hoveddøren, på væggen eller som bordpynt.",
+      "care": [
+        "Stil den køligt, ikke lige ved radiatoren.",
+        "Spray af og til grangrønt let med vand.",
+        "Udenfor på døren holder det grønne sig særligt længe frisk."
+      ],
+      "seo": {
+        "title": "Rød julekrans – grangrønt, bundet i hånden",
+        "description": "En klassisk krans af grangrønt med røde sløjfer, kanelstænger og kogler. Julekrans uden lys til dør eller bord – blomsterlevering i Wien."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Julekrans af grangrønt med fire røde sløjfer, kogler, kanelstænger og små røde æbler på et træbord"
+      }
     }
   },
   "categories": {

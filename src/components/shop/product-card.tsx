@@ -8,6 +8,8 @@ import { routes } from "@/lib/urls";
 import { FavoriteButton } from "./favorite-button";
 import { CardBadgeText, CardImageLink, CardPrice, CardPriceFrom, CardText } from "./product-card-text";
 import { DeliveryBadge } from "./delivery-badge";
+import { cardSale } from "@/lib/sale";
+import { getLocalNow } from "@/lib/delivery";
 
 export function ProductCard({ product, priority = false, className, sizesAttr = "(min-width: 1280px) 22vw, (min-width: 768px) 45vw, 90vw" }: {
   product: Product; priority?: boolean; className?: string; sizesAttr?: string;
@@ -16,6 +18,7 @@ export function ProductCard({ product, priority = false, className, sizesAttr = 
   const hover = hoverImage(product);
   const badges = productBadges(product);
   const href = routes.product(product.slug);
+  const sale = cardSale(product, getLocalNow().date);
 
   return (
     <article className={cn("group relative flex flex-col", className)}>
@@ -30,7 +33,7 @@ export function ProductCard({ product, priority = false, className, sizesAttr = 
           )}
         </CardImageLink>
         <div className="pointer-events-none absolute left-3 top-3 flex flex-col gap-1.5">
-          {badges.slice(0, 1).map((b) => (
+          {sale ? <Badge tone="rose"><CardText name="sale" /></Badge> : badges.slice(0, 1).map((b) => (
             <Badge key={b.kind} tone={b.kind === "bestseller" ? "forest" : b.kind === "new" ? "rose" : "sand"}><CardBadgeText kind={b.kind} /></Badge>
           ))}
           {product.requestOnly ? <Badge tone="sand"><CardText name="requestOnly" /></Badge> : <DeliveryBadge sameDayCapable={product.sameDayCapable} deliverable={product.deliverable} />}
@@ -47,7 +50,7 @@ export function ProductCard({ product, priority = false, className, sizesAttr = 
           {isPricePending(product) ? (
             <p className="shrink-0 text-[13px] text-ink-muted"><CardText name="pricePending" /></p>
           ) : (
-            <p className="shrink-0 text-[14px] tabular-nums text-ink">{product.sizes.length > 1 && <span className="text-[12px] text-ink-muted"><CardPriceFrom /></span>}<span className="font-semibold"><CardPrice value={lowestPrice(product)} /></span></p>
+            <p className="shrink-0 text-[14px] tabular-nums text-ink">{product.sizes.length > 1 && <span className="text-[12px] text-ink-muted"><CardPriceFrom /></span>}<span className={cn("font-semibold", sale && "text-burgundy")}><CardPrice value={lowestPrice(product)} /></span>{sale && <><span className="sr-only"> <CardText name="wasPrice" /></span> <s className="text-[12px] text-ink-muted"><CardPrice value={sale.compareAtPrice!} /></s></>}</p>
           )}
         </div>
         <p className="line-clamp-1 text-[13.5px] text-ink-muted">{product.tagline}</p>

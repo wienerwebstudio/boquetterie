@@ -74,6 +74,11 @@ export function formatDateLongIn(locale: Locale, iso: string) {
   return dateFormatIn(locale, { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(isoDate(iso));
 }
 
+/** "31. Dezember" – day and month only. */
+export function formatDayMonthIn(locale: Locale, iso: string) {
+  return dateFormatIn(locale, { day: "numeric", month: "long", timeZone: "UTC" }).format(isoDate(iso));
+}
+
 export function formatDateTimeIn(locale: Locale, iso: string) {
   return dateFormatIn(locale, { dateStyle: "medium", timeStyle: "short", timeZone: "Europe/Vienna" }).format(new Date(iso));
 }

@@ -2934,6 +2934,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Šopek roza vrtnic in belih krizantem z evkaliptom v belem papirju"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Vinsko rdeč božični venec",
+      "tagline": "Jelkove veje z vinsko rdečo pentljo, cimetom in storži",
+      "shortDescription": "Praznični venec iz jelkovih vej z vinsko rdečo žametno pentljo, cimetovimi palčkami in storži.",
+      "description": "Sveže jelkove veje, ročno vezane in okrašene z veliko vinsko rdečo pentljo z zlato obrobo, vijolično kroglico, bleščečo zvezdo, lesenimi zvezdicami, cimetovimi palčkami, storži in majhnimi rdečimi jabolki. Božični venec brez sveč – lep na vhodnih vratih, na steni ali kot okras za mizo.",
+      "care": [
+        "Postavite na hladno mesto, ne neposredno ob radiator.",
+        "Jelkove veje občasno rahlo poškropite z vodo.",
+        "Zunaj na vratih ostane zelenje sveže posebej dolgo."
+      ],
+      "seo": {
+        "title": "Vinsko rdeč božični venec – jelkove veje, ročno vezan",
+        "description": "Praznični venec iz jelkovih vej z vinsko rdečo žametno pentljo, cimetovimi palčkami in storži. Božični venec brez sveč za vrata ali mizo – dostava rož na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Božični venec iz jelkovih vej z vinsko rdečo pentljo, vijolično kroglico, cimetovimi palčkami, storži in lesenimi zvezdicami na leseni mizi"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Zlato-rdeč božični venec",
+      "tagline": "Jelkove veje z zlato in rdečo pentljo",
+      "shortDescription": "Topel venec iz jelkovih vej z zlato in rdečo pentljo, oranžnimi kroglicami in storži.",
+      "description": "Sveže jelkove veje, ročno vezane in okrašene z zlato in rdečo pentljo, oranžnimi kroglicami, bleščečimi storži, bakrenimi listi, rdečimi jagodami, majhnimi jabolki in majhnim darilnim paketkom. Božični venec brez sveč – lep na vhodnih vratih, na steni ali kot okras za mizo.",
+      "care": [
+        "Postavite na hladno mesto, ne neposredno ob radiator.",
+        "Jelkove veje občasno rahlo poškropite z vodo.",
+        "Zunaj na vratih ostane zelenje sveže posebej dolgo."
+      ],
+      "seo": {
+        "title": "Zlato-rdeč božični venec – jelkove veje, ročno vezan",
+        "description": "Topel venec iz jelkovih vej z zlato in rdečo pentljo, oranžnimi kroglicami in storži. Božični venec brez sveč za vrata ali mizo – dostava rož na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Božični venec iz jelkovih vej z zlato in rdečo pentljo, oranžnimi kroglicami, storži in rdečimi jagodami na leseni mizi"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Rdeč božični venec",
+      "tagline": "Jelkove veje s štirimi rdečimi pentljami",
+      "shortDescription": "Klasičen venec iz jelkovih vej z rdečimi pentljami, cimetovimi palčkami in storži.",
+      "description": "Sveže jelkove veje, ročno vezane in okrašene s štirimi rdečimi pentljami z zlatimi črtami, storži, cimetovimi palčkami, majhnimi rdečimi jabolki, roza in vijoličnimi kroglicami ter leseno zvezdo. Klasičen božični venec brez sveč – lep na vhodnih vratih, na steni ali kot okras za mizo.",
+      "care": [
+        "Postavite na hladno mesto, ne neposredno ob radiator.",
+        "Jelkove veje občasno rahlo poškropite z vodo.",
+        "Zunaj na vratih ostane zelenje sveže posebej dolgo."
+      ],
+      "seo": {
+        "title": "Rdeč božični venec – jelkove veje, ročno vezan",
+        "description": "Klasičen venec iz jelkovih vej z rdečimi pentljami, cimetovimi palčkami in storži. Božični venec brez sveč za vrata ali mizo – dostava rož na Dunaju."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Božični venec iz jelkovih vej s štirimi rdečimi pentljami, storži, cimetovimi palčkami in majhnimi rdečimi jabolki na leseni mizi"
+      }
     }
   },
   "zones": {

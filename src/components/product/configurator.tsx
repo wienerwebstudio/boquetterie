@@ -13,7 +13,8 @@ import { useDeliveryCheck, type DeliveryCheckResult } from "@/hooks/use-delivery
 import { useDeliveryContext } from "@/store/delivery";
 import { useCart } from "@/store/cart";
 import { useUi } from "@/store/ui";
-import { addDays, isValidAustrianPostalCode, normalizePostalCode, sameDayCutoffOn } from "@/lib/delivery";
+import { addDays, getLocalNow, isValidAustrianPostalCode, normalizePostalCode, sameDayCutoffOn } from "@/lib/delivery";
+import { cardSale, onSale } from "@/lib/sale";
 import { lowestPrice } from "@/lib/catalog";
 import { ordersPaused } from "@/lib/orders-paused";
 import { cartItemFromConfig, defaultSize, findSize, FLORIST_NOTE_MAX, isSoldOut } from "@/lib/cart-helpers";
@@ -36,6 +37,9 @@ export function ProductConfigurator({ product, extras, greetingCard, onSizeChang
   const uid = useId();
   const { m: messages, fmt, price, dateShort } = useI18n();
   const t = messages.product;
+  // Sale prices end on their last day; the configurator renders on the client, so "today" is the visitor's clock in shop time.
+  const saleDay = getLocalNow().date;
+  const headerSale = cardSale(product, saleDay);
   const addItem = useCart((s) => s.addItem);
   const paused = ordersPaused();
   const openCart = useUi((s) => s.openCart);
@@ -188,8 +192,9 @@ export function ProductConfigurator({ product, extras, greetingCard, onSizeChang
         <h1 className="display-2 text-ink">{product.name}</h1>
         <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
           <p className="text-[15px] tabular-nums text-ink">
-            <span className="text-[12px] text-ink-muted">{`${t.priceFrom} `}</span>
-            <span className="font-semibold">{price(lowestPrice(product))}</span>
+            {product.sizes.length > 1 && <span className="text-[12px] text-ink-muted">{`${t.priceFrom} `}</span>}
+            <span className={cn("font-semibold", headerSale && "text-burgundy")}>{price(lowestPrice(product))}</span>
+            {headerSale && <><span className="sr-only"> {messages.shop.card.wasPrice}</span> <s className="text-[13px] text-ink-muted">{price(headerSale.compareAtPrice!)}</s> <Badge tone="rose" className="ml-1 align-middle">{messages.shop.card.sale}</Badge></>}
             <span className="ml-1.5 text-[12px] text-ink-muted">{messages.cart.vat[SMALL_BUSINESS ? "smallBusiness" : "standard"].short}</span>
           </p>
           {hasRating && product.rating && <StarRating value={product.rating.value} count={product.rating.count} showValue />}
@@ -231,7 +236,7 @@ export function ProductConfigurator({ product, extras, greetingCard, onSizeChang
                   </span>
                   <span>
                     <span className="block text-[15px] font-semibold tabular-nums text-ink">{price(s.price)}</span>
-                    {s.compareAtPrice && s.compareAtPrice > s.price && <s className="text-[12px] text-ink-muted">{price(s.compareAtPrice)}</s>}
+                    {onSale(s, saleDay) && <s className="text-[12px] text-ink-muted">{price(s.compareAtPrice!)}</s>}
                     {s.description && <span className="block text-[12px] text-ink-muted">{s.description}</span>}
                     {out && <span className="block text-[11px] text-danger">{t.size.soldOut}</span>}
                   </span>

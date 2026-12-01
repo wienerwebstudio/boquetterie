@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Kytica ružových ruží a bielych chryzantém s eukalyptom v bielom papieri"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Vínovočervený vianočný veniec",
+      "tagline": "Jedľová čečina s vínovočervenou mašľou, škoricou a šiškami",
+      "shortDescription": "Slávnostný veniec z jedľovej čečiny s vínovočervenou zamatovou mašľou, škoricovými tyčinkami a šiškami.",
+      "description": "Čerstvá jedľová čečina, ručne viazaná a ozdobená veľkou vínovočervenou mašľou so zlatým lemom, fialovou guľou, trblietavou hviezdou, drevenými hviezdičkami, škoricovými tyčinkami, šiškami a malými červenými jabĺčkami. Vianočný veniec bez sviečok – krásny na vchodových dverách, na stene alebo ako ozdoba stola.",
+      "care": [
+        "Umiestnite na chladné miesto, nie priamo vedľa radiátora.",
+        "Jedľovú čečinu občas jemne porosite vodou.",
+        "Vonku na dverách zostáva čečina čerstvá obzvlášť dlho."
+      ],
+      "seo": {
+        "title": "Vínovočervený vianočný veniec – jedľová čečina, ručne viazaný",
+        "description": "Slávnostný veniec z jedľovej čečiny s vínovočervenou zamatovou mašľou, škoricovými tyčinkami a šiškami. Vianočný veniec bez sviečok na dvere alebo stôl – doručenie kvetov vo Viedni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Štandard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Vianočný veniec z jedľovej čečiny s vínovočervenou mašľou, fialovou guľou, škoricovými tyčinkami, šiškami a drevenými hviezdičkami na drevenom stole"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Zlato-červený vianočný veniec",
+      "tagline": "Jedľová čečina so zlatou a červenou mašľou",
+      "shortDescription": "Hrejivý veniec z jedľovej čečiny so zlatou a červenou mašľou, oranžovými guľami a šiškami.",
+      "description": "Čerstvá jedľová čečina, ručne viazaná a ozdobená zlatou a červenou mašľou, oranžovými guľami, trblietavými šiškami, medenými lístkami, červenými bobuľami, jabĺčkami a malým darčekovým balíčkom. Vianočný veniec bez sviečok – krásny na vchodových dverách, na stene alebo ako ozdoba stola.",
+      "care": [
+        "Umiestnite na chladné miesto, nie priamo vedľa radiátora.",
+        "Jedľovú čečinu občas jemne porosite vodou.",
+        "Vonku na dverách zostáva čečina čerstvá obzvlášť dlho."
+      ],
+      "seo": {
+        "title": "Zlato-červený vianočný veniec – jedľová čečina, ručne viazaný",
+        "description": "Hrejivý veniec z jedľovej čečiny so zlatou a červenou mašľou, oranžovými guľami a šiškami. Vianočný veniec bez sviečok na dvere alebo stôl – doručenie kvetov vo Viedni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Štandard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Vianočný veniec z jedľovej čečiny so zlatou a červenou mašľou, oranžovými guľami, šiškami a červenými bobuľami na drevenom stole"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Červený vianočný veniec",
+      "tagline": "Jedľová čečina so štyrmi červenými mašľami",
+      "shortDescription": "Klasický veniec z jedľovej čečiny s červenými mašľami, škoricovými tyčinkami a šiškami.",
+      "description": "Čerstvá jedľová čečina, ručne viazaná a ozdobená štyrmi červenými mašľami so zlatými pásikmi, šiškami, škoricovými tyčinkami, malými červenými jabĺčkami, guľami v ružovej a fialovej a drevenou hviezdou. Klasický vianočný veniec bez sviečok – krásny na vchodových dverách, na stene alebo ako ozdoba stola.",
+      "care": [
+        "Umiestnite na chladné miesto, nie priamo vedľa radiátora.",
+        "Jedľovú čečinu občas jemne porosite vodou.",
+        "Vonku na dverách zostáva čečina čerstvá obzvlášť dlho."
+      ],
+      "seo": {
+        "title": "Červený vianočný veniec – jedľová čečina, ručne viazaný",
+        "description": "Klasický veniec z jedľovej čečiny s červenými mašľami, škoricovými tyčinkami a šiškami. Vianočný veniec bez sviečok na dvere alebo stôl – doručenie kvetov vo Viedni."
+      },
+      "sizes": {
+        "m": {
+          "label": "Štandard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Vianočný veniec z jedľovej čečiny so štyrmi červenými mašľami, šiškami, škoricovými tyčinkami a malými červenými jabĺčkami na drevenom stole"
+      }
     }
   },
   "categories": {

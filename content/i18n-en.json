@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Bouquet of pink roses and white chrysanthemums with eucalyptus in white paper"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Wine Red Christmas Wreath",
+      "tagline": "Fir greenery with a wine-red ribbon, cinnamon & pine cones",
+      "shortDescription": "A festive wreath of fir greenery with a wine-red velvet ribbon, cinnamon sticks and pine cones.",
+      "description": "Fresh fir greenery, tied by hand and decorated with a large wine-red ribbon with a gold edge, a purple bauble, a glittering star, wooden stars, cinnamon sticks, pine cones and little red apples. A Christmas wreath without candles – lovely on the front door, on the wall or as a table decoration.",
+      "care": [
+        "Keep in a cool spot, not directly next to a radiator.",
+        "Lightly mist the fir greenery with water now and then.",
+        "Outside on the door, the greenery stays fresh for a particularly long time."
+      ],
+      "seo": {
+        "title": "Wine Red Christmas Wreath – Fir Greenery, Hand-Tied",
+        "description": "A festive wreath of fir greenery with a wine-red velvet ribbon, cinnamon sticks and pine cones. Christmas wreath without candles for door or table – flower delivery in Vienna, Austria."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Christmas wreath of fir greenery with a wine-red ribbon, purple bauble, cinnamon sticks, pine cones and wooden stars on a wooden table"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Gold & Red Christmas Wreath",
+      "tagline": "Fir greenery with a gold and a red ribbon",
+      "shortDescription": "A warm wreath of fir greenery with a gold and a red ribbon, orange baubles and pine cones.",
+      "description": "Fresh fir greenery, tied by hand and decorated with a gold and a red ribbon, orange baubles, glittering pine cones, copper-coloured leaves, red berries, little apples and a small gift parcel. A Christmas wreath without candles – lovely on the front door, on the wall or as a table decoration.",
+      "care": [
+        "Keep in a cool spot, not directly next to a radiator.",
+        "Lightly mist the fir greenery with water now and then.",
+        "Outside on the door, the greenery stays fresh for a particularly long time."
+      ],
+      "seo": {
+        "title": "Gold & Red Christmas Wreath – Fir Greenery, Hand-Tied",
+        "description": "A warm wreath of fir greenery with a gold and a red ribbon, orange baubles and pine cones. Christmas wreath without candles for door or table – flower delivery in Vienna, Austria."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Christmas wreath of fir greenery with a gold and a red ribbon, orange baubles, pine cones and red berries on a wooden table"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Red Christmas Wreath",
+      "tagline": "Fir greenery with four red ribbons",
+      "shortDescription": "A classic wreath of fir greenery with red ribbons, cinnamon sticks and pine cones.",
+      "description": "Fresh fir greenery, tied by hand and decorated with four red ribbons with gold stripes, pine cones, cinnamon sticks, little red apples, pink and purple baubles and a wooden star. A classic Christmas wreath without candles – lovely on the front door, on the wall or as a table decoration.",
+      "care": [
+        "Keep in a cool spot, not directly next to a radiator.",
+        "Lightly mist the fir greenery with water now and then.",
+        "Outside on the door, the greenery stays fresh for a particularly long time."
+      ],
+      "seo": {
+        "title": "Red Christmas Wreath – Fir Greenery, Hand-Tied",
+        "description": "A classic wreath of fir greenery with red ribbons, cinnamon sticks and pine cones. Christmas wreath without candles for door or table – flower delivery in Vienna, Austria."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Christmas wreath of fir greenery with four red ribbons, pine cones, cinnamon sticks and little red apples on a wooden table"
+      }
     }
   },
   "categories": {

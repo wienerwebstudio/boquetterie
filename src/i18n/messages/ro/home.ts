@@ -18,6 +18,13 @@ const home: NonNullable<PartialMessages["home"]> = {
     text: "Aceste buchete nu le avem zilnic în oferta noastră – le poți comanda la cerere. Tot restul îl comanzi imediat, ca de obicei.",
     link: "Vezi toate",
   },
+  /** Homepage banner while products are on sale (prices and last day come from the products). */
+  sale: {
+    eyebrow: "Ofertă de Advent",
+    text: "Coronițe de Crăciun la {price} în loc de {was}",
+    until: "Doar până pe {date}",
+    link: "Vezi coronițele",
+  },
   occasions: {
     eyebrow: "Cumpără după ocazie",
     allLink: "Toate ocaziile",

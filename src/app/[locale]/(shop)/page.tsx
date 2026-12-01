@@ -20,6 +20,9 @@ import { Collections } from "@/components/home/collections";
 import { HowItWorks } from "@/components/home/how-it-works";
 import { Seasonal } from "@/components/home/seasonal";
 import { RequestOnlyTeaser } from "@/components/home/request-only-teaser";
+import { SaleBanner } from "@/components/home/sale-banner";
+import { saleSummary } from "@/lib/sale";
+import { getLocalNow } from "@/lib/delivery";
 import { Editorial } from "@/components/home/editorial";
 import { SubscriptionTeaser } from "@/components/home/subscription-teaser";
 import { Reviews } from "@/components/home/reviews";
@@ -69,6 +72,7 @@ export default async function HomePage() {
   return (
     <>
       <JsonLd data={organizationLd(settings)} />
+      <SaleBanner sale={saleSummary(allProducts, getLocalNow(settings.timezone).date)} />
       <Hero hero={home.hero} facts={heroFacts} whatsapp={heroWhatsapp} />
       <TrustBar items={settings.trust} />
       {/* Products first: what it costs and what it looks like belongs right under the hero. */}

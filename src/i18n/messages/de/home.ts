@@ -17,6 +17,13 @@ const home = {
     text: "Diese Sträuße haben wir nicht täglich im Sortiment – du kannst sie auf Anfrage bestellen. Alles andere bestellst du wie gewohnt sofort.",
     link: "Alle ansehen",
   },
+  /** Homepage banner while products are on sale (prices and last day come from the products). */
+  sale: {
+    eyebrow: "Adventsaktion",
+    text: "Weihnachtskränze um {price} statt {was}",
+    until: "Nur bis {date}",
+    link: "Zu den Kränzen",
+  },
   occasions: {
     eyebrow: "Shoppen nach Anlass",
     allLink: "Alle Anlässe",

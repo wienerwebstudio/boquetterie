@@ -18,6 +18,13 @@ const home: NonNullable<PartialMessages["home"]> = {
     text: "Tyto kytice nemáme v sortimentu každý den – objednáte je na poptávku. Vše ostatní objednáte jako obvykle ihned.",
     link: "Zobrazit vše",
   },
+  /** Homepage banner while products are on sale (prices and last day come from the products). */
+  sale: {
+    eyebrow: "Adventní akce",
+    text: "Vánoční věnce za {price} místo {was}",
+    until: "Jen do {date}",
+    link: "K věncům",
+  },
   occasions: {
     eyebrow: "Nákup podle příležitosti",
     allLink: "Všechny příležitosti",

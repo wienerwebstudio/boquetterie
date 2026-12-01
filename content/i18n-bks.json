@@ -2358,6 +2358,75 @@
       "imageAlts": {
         "/images/products/auf-bestellung/rosa-harmonie-1.jpg": "Buket ružičastih ruža i bijelih hrizantema s eukaliptusom u bijelom papiru"
       }
+    },
+    "p-weihnachtskranz-weinrot": {
+      "name": "Božićni vijenac, boja vina",
+      "tagline": "Jelove grane s mašnom boje vina, cimetom i šiškama",
+      "shortDescription": "Svečani vijenac od jelovih grana s baršunastom mašnom boje vina, štapićima cimeta i šiškama.",
+      "description": "Svježe jelove grane, ručno aranžirane i ukrašene velikom mašnom boje vina sa zlatnim rubom, ljubičastom kuglicom, svjetlucavom zvijezdom, drvenim zvjezdicama, štapićima cimeta, šiškama i malim crvenim jabukama. Božićni vijenac bez svijeća – lijep na ulaznim vratima, na zidu ili kao ukras za stol.",
+      "care": [
+        "Držite na hladnom mjestu, ne direktno pored grijanja.",
+        "Jelove grane povremeno lagano poprskajte vodom.",
+        "Napolju na vratima zelenilo ostaje svježe posebno dugo."
+      ],
+      "seo": {
+        "title": "Božićni vijenac, boja vina – jelove grane, ručno aranžiran",
+        "description": "Svečani vijenac od jelovih grana s baršunastom mašnom boje vina, štapićima cimeta i šiškama. Božićni vijenac bez svijeća za vrata ili stol – dostava cvijeća u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-weinrot-1.jpg": "Božićni vijenac od jelovih grana s mašnom boje vina, ljubičastom kuglicom, štapićima cimeta, šiškama i drvenim zvjezdicama na drvenom stolu"
+      }
+    },
+    "p-weihnachtskranz-gold-rot": {
+      "name": "Božićni vijenac, zlatno-crveni",
+      "tagline": "Jelove grane sa zlatnom i crvenom mašnom",
+      "shortDescription": "Topli vijenac od jelovih grana sa zlatnom i crvenom mašnom, narandžastim kuglicama i šiškama.",
+      "description": "Svježe jelove grane, ručno aranžirane i ukrašene zlatnom i crvenom mašnom, narandžastim kuglicama, svjetlucavim šiškama, listovima boje bakra, crvenim bobicama, malim jabukama i malim poklon-paketićem. Božićni vijenac bez svijeća – lijep na ulaznim vratima, na zidu ili kao ukras za stol.",
+      "care": [
+        "Držite na hladnom mjestu, ne direktno pored grijanja.",
+        "Jelove grane povremeno lagano poprskajte vodom.",
+        "Napolju na vratima zelenilo ostaje svježe posebno dugo."
+      ],
+      "seo": {
+        "title": "Božićni vijenac, zlatno-crveni – jelove grane, ručno aranžiran",
+        "description": "Topli vijenac od jelovih grana sa zlatnom i crvenom mašnom, narandžastim kuglicama i šiškama. Božićni vijenac bez svijeća za vrata ili stol – dostava cvijeća u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-gold-rot-1.jpg": "Božićni vijenac od jelovih grana sa zlatnom i crvenom mašnom, narandžastim kuglicama, šiškama i crvenim bobicama na drvenom stolu"
+      }
+    },
+    "p-weihnachtskranz-rot": {
+      "name": "Božićni vijenac, crveni",
+      "tagline": "Jelove grane s četiri crvene mašne",
+      "shortDescription": "Klasičan vijenac od jelovih grana s crvenim mašnama, štapićima cimeta i šiškama.",
+      "description": "Svježe jelove grane, ručno aranžirane i ukrašene s četiri crvene mašne sa zlatnim prugama, šiškama, štapićima cimeta, malim crvenim jabukama, ružičastim i ljubičastim kuglicama i drvenom zvijezdom. Klasičan božićni vijenac bez svijeća – lijep na ulaznim vratima, na zidu ili kao ukras za stol.",
+      "care": [
+        "Držite na hladnom mjestu, ne direktno pored grijanja.",
+        "Jelove grane povremeno lagano poprskajte vodom.",
+        "Napolju na vratima zelenilo ostaje svježe posebno dugo."
+      ],
+      "seo": {
+        "title": "Božićni vijenac, crveni – jelove grane, ručno aranžiran",
+        "description": "Klasičan vijenac od jelovih grana s crvenim mašnama, štapićima cimeta i šiškama. Božićni vijenac bez svijeća za vrata ili stol – dostava cvijeća u Beču."
+      },
+      "sizes": {
+        "m": {
+          "label": "Standard"
+        }
+      },
+      "imageAlts": {
+        "/images/products/sortiment/weihnachtskranz-rot-1.jpg": "Božićni vijenac od jelovih grana s četiri crvene mašne, šiškama, štapićima cimeta i malim crvenim jabukama na drvenom stolu"
+      }
     }
   },
   "categories": {

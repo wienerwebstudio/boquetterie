@@ -18,6 +18,13 @@ const home: NonNullable<PartialMessages["home"]> = {
     text: "Ezek a csokrok nem minden nap szerepelnek a kínálatunkban – kérésre rendelheted meg őket. Minden mást a megszokott módon azonnal megrendelhetsz.",
     link: "Összes megtekintése",
   },
+  /** Homepage banner while products are on sale (prices and last day come from the products). */
+  sale: {
+    eyebrow: "Adventi akció",
+    text: "Karácsonyi koszorúk {price} áron {was} helyett",
+    until: "Csak {date}-ig",
+    link: "A koszorúkhoz",
+  },
   occasions: {
     eyebrow: "Vásárlás alkalom szerint",
     allLink: "Összes alkalom",
