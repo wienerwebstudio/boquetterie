@@ -460,3 +460,4 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 ## 2026-12-02 – Partner-Rabatt auf das Budget (nur Anzeige)
 - Neues Partner-Feld „Rabatt auf Partner-Budget (%)“ (Admin → Partner). In der Bestellung unter „Partner-Budget gesamt“ die Zeile „Nach Rabatt x %“, und „Bleibt“ rechnet mit dem rabattierten Betrag. Auftrag an den Partner, Mails, Partner-Portal und Abrechnung bleiben unverändert. Wert steht nur in der Datenbank, nicht im Repo (Test-Fixture nutzt 10 %).
 - Tests: Unit `analytics-dashboard.test.ts` (`discountedBudget`), E2E `partner-portal.spec.ts`. 719 Unit, 85 E2E grün.
+- Danach: Vorschau direkt unter dem Partner-Dropdown („Partner-Budget“, „Nach Rabatt x %“, „Bleibt“), sobald ein Partner mit Rabatt ausgewählt ist – schon vor „Zuordnen & Auftrag senden“.

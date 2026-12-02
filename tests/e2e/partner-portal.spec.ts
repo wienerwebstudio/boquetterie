@@ -138,8 +138,12 @@ test.describe("Partner-Portal", () => {
     await ensureOrders();
     await adminLogin(page, `/admin/bestellungen/${IDS.done}`);
     await expect(page.getByTestId("order-budget")).toHaveText(/40,00/);
-    await expect(page.getByText("Nach Rabatt 10 %")).toBeVisible();
+    await expect(page.getByText("Nach Rabatt 10 %").first()).toBeVisible();
     await expect(page.getByTestId("order-budget-discounted")).toHaveText(/36,00/);
+    // Same preview right under the partner select (the assigned partner is preselected) – before "Auftrag senden".
+    await expect(page.getByLabel("Partner", { exact: true })).toHaveValue("blumen-dody");
+    await expect(page.getByTestId("partner-preview")).toContainText("Nach Rabatt 10 %");
+    await expect(page.getByTestId("partner-preview")).toContainText(/36,00/);
   });
 
   test("Admin exportiert Partner-Abrechnung als PDF (alle Partner, nur offene) und Excel", async ({ page }) => {

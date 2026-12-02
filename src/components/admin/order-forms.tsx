@@ -5,7 +5,8 @@ import { Button } from "@/components/ui/button";
 import type { OrderStatus, OrderStatusDefinition } from "@/types";
 import { assignPartnerAction, bookCourierAction, cancelCourierAction, deleteCheckoutDraftAction, expireStaleOrdersAction, resendOrderMailsAction, saveDeliveryCostAction, saveInternalNote, saveLineBudgetsAction, sendPartnerCancellationAction, sendReviewRequestAction, updateOrderStatus, type OrderActionState } from "@/app/admin/bestellungen/actions";
 import { Banner, Field, inputCls } from "./controls";
-import { cn } from "@/lib/format";
+import { cn, formatPrice } from "@/lib/format";
+import { discountedBudget } from "@/lib/order-metrics";
 
 export function OrderStatusForm({ orderId, current, statuses, canRequestReview = false }: { orderId: string; current: OrderStatus; statuses: OrderStatusDefinition[]; canRequestReview?: boolean }) {
   const [state, action, pending] = useActionState<OrderActionState, FormData>(updateOrderStatus, null);
@@ -140,9 +141,11 @@ export function ReviewRequestForm({ orderId, customerEmail, delivered, lastSentL
  * Assign the order to a partner florist and send the order slip; re-send it; move it to
  * another partner (the old one gets a cancellation); or send the cancellation by hand.
  */
-export function PartnerForm({ orderId, partners, current, canAssign, note }: {
+export function PartnerForm({ orderId, partners, current, canAssign, note, money }: {
   orderId: string;
-  partners: { id: string; name: string; reachable: boolean }[];
+  partners: { id: string; name: string; reachable: boolean; discountPercent?: number }[];
+  /** For the preview under the select: budget, and what "Bleibt" is computed from (display only). */
+  money?: { budget: number; base: number; label: string };
   current: { id: string; name: string; sent: boolean; cancelled: boolean } | null;
   /** Team note to the florist from the last slip – prefilled. */
   note?: string;
@@ -153,6 +156,7 @@ export function PartnerForm({ orderId, partners, current, canAssign, note }: {
   const active = current && current.sent && !current.cancelled ? current : null;
   const [selected, setSelected] = useState<string>(current?.id ?? "");
   const chosen = partners.find((p) => p.id === selected);
+  const discounted = chosen && money ? discountedBudget(money.budget, chosen.discountPercent) : null;
   const label = !chosen ? "Partner auswählen" : active?.id === chosen.id ? "Auftrag erneut senden" : active ? `Zu ${chosen.name} wechseln` : "Zuordnen & Auftrag senden";
   const state = cancelState ?? assignState;
   return (
@@ -181,6 +185,13 @@ export function PartnerForm({ orderId, partners, current, canAssign, note }: {
               ))}
             </select>
           </Field>
+          {chosen && money && discounted !== null && (
+            <dl className="rounded-lg bg-[#fdf6e7] px-3 py-2 text-[13.5px]" data-testid="partner-preview">
+              <div className="flex justify-between py-0.5"><dt className="text-ink-muted">Partner-Budget</dt><dd className="tabular-nums">{formatPrice(money.budget)}</dd></div>
+              <div className="flex justify-between py-0.5"><dt className="font-semibold text-[#8a5300]">Nach Rabatt {String(chosen.discountPercent).replace(".", ",")} %</dt><dd className="font-semibold tabular-nums text-[#8a5300]">{formatPrice(discounted)}</dd></div>
+              <div className="flex justify-between py-0.5"><dt className="text-ink-muted">Bleibt ({money.label})</dt><dd className="font-semibold tabular-nums">{formatPrice(money.base - discounted)}</dd></div>
+            </dl>
+          )}
           <Field label="Hinweis an die Floristik (optional)" htmlFor="floristNote" hint="Steht fett und farbig ganz oben in der Auftrags-Mail, der Betreff beginnt mit „WICHTIGER HINWEIS“. Zum Ändern einfach Text anpassen und Auftrag erneut senden.">
             <textarea id="floristNote" name="floristNote" rows={3} maxLength={1000} defaultValue={note ?? ""} placeholder="z. B. Bitte ungerade Stückzahl (11 Rosen), Schleife mit Text „In Liebe, Anna“" className={cn(inputCls, "min-h-[88px] py-2.5")} />
           </Field>

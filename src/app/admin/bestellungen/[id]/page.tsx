@@ -204,7 +204,10 @@ export default async function OrderDetailPage({ params }: { params: Promise<{ id
             </dl>
             <PartnerForm
               orderId={order.id}
-              partners={partners.map((p) => ({ id: p.id, name: p.name, reachable: partnerMailAddresses(p).length > 0 }))}
+              partners={partners.map((p) => ({ id: p.id, name: p.name, reachable: partnerMailAddresses(p).length > 0, discountPercent: p.budgetDiscountPercent }))}
+              money={budget.complete ? (order.deliveryCost === undefined
+                ? { budget: budget.cost, base: goods, label: "Ware − Budget nach Rabatt" }
+                : { budget: budget.cost, base: order.totals.total - (order.payment.refundedAmount ?? 0) - order.deliveryCost, label: "nach Rabatt und Lieferkosten" }) : undefined}
               current={order.partner ? { id: order.partner.id, name: order.partner.name, sent: Boolean(order.partner.sentAt), cancelled: Boolean(order.partner.cancelSentAt) } : null}
               canAssign={order.payment.status === "paid" && order.status !== "cancelled"}
               note={order.partner ? order.partner.note : order.floristNote}
