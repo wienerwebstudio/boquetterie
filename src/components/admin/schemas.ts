@@ -687,6 +687,7 @@ export const partnerSchema: EntitySchema = {
         { key: "openFrom", label: "Geöffnet von", type: "time", span: "third", hint: "Erinnerungen zählen nur offene Minuten." },
         { key: "openTo", label: "Geöffnet bis", type: "time", span: "third" },
         { key: "openDays", label: "Offen an", type: "multiselect", options: WEEKDAY_OPTIONS, valueType: "number", span: "full", hint: "Leer = jeden Tag." },
+        { key: "budgetDiscountPercent", label: "Rabatt auf Partner-Budget (%)", type: "number", min: 0, max: 100, step: 0.1, span: "third", hint: "Nur Anzeige in der Bestellung („Nach Rabatt“, „Bleibt“). Mails und Auftrag bleiben gleich." },
         { key: "note", label: "Interne Notiz", type: "textarea", rows: 2, span: "full" },
         { key: "active", label: "Aktiv (in Bestellungen auswählbar)", type: "boolean", span: "third" },
         { key: "sortOrder", label: "Reihenfolge", type: "number", min: 0, span: "third" },

@@ -737,6 +737,8 @@ export interface Partner {
   openTo?: string;
   /** Open weekdays (0 = Sunday). Empty/missing = every day. */
   openDays?: number[];
+  /** Discount the partner gives us on the budget (%, e.g. 20) – admin display only ("Bleibt"); mails and slips are unchanged. */
+  budgetDiscountPercent?: number;
   active: boolean;
   sortOrder: number;
 }

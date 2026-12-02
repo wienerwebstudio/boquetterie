@@ -456,3 +456,7 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 - Neues Feld `order.deliveryCost` (Admin → Bestellung → Karte „Lieferkosten“): was die Lieferung uns gekostet hat (z. B. RiderX), von Hand. In der Bestellung „Lieferkosten (uns)“ und „Bleibt = Gesamt − Budget − Lieferkosten (− Erstattung)“.
 - Analytics-Rohertrag zieht jetzt Lieferkosten und Teilerstattungen ab (Teilerstattungen fehlten bisher dort). Hinweis „n ohne Lieferkosten“.
 - Tests: Unit `analytics-dashboard.test.ts`, E2E `offers.spec.ts`. 718 Unit, 83 E2E grün (+ „Mobiles Menü“ nur unter Last rot, allein grün – bekannt).
+
+## 2026-12-02 – Partner-Rabatt auf das Budget (nur Anzeige)
+- Neues Partner-Feld „Rabatt auf Partner-Budget (%)“ (Admin → Partner). In der Bestellung unter „Partner-Budget gesamt“ die Zeile „Nach Rabatt x %“, und „Bleibt“ rechnet mit dem rabattierten Betrag. Auftrag an den Partner, Mails, Partner-Portal und Abrechnung bleiben unverändert. Wert steht nur in der Datenbank, nicht im Repo (Test-Fixture nutzt 10 %).
+- Tests: Unit `analytics-dashboard.test.ts` (`discountedBudget`), E2E `partner-portal.spec.ts`. 719 Unit, 85 E2E grün.

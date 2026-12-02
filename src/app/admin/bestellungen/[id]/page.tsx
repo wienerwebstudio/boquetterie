@@ -13,7 +13,7 @@ import { CourierForm, DeliveryCostForm, InternalNoteForm, LineBudgetForm, OrderS
 import { deliveredAt, getReviewRequestStatus, MAX_DAYS_AFTER_DELIVERY, MIN_DAYS_AFTER_DELIVERY } from "@/lib/mail/review-requests";
 import { courierEnabled } from "@/lib/courier";
 import { getFloristBudgets, EMPTY_BUDGETS } from "@/lib/florist-budget";
-import { lineCost, orderCost } from "@/lib/order-metrics";
+import { discountedBudget, lineCost, orderCost } from "@/lib/order-metrics";
 import { isSelfDeliveryDay } from "@/lib/delivery";
 import { RIDERX_STATUS_LABELS } from "@/lib/courier/riderx-core";
 import { PAYMENT_LABELS, PAYMENT_STATUS_LABELS, customerName, orderLanguage, recipientName, statusLabel, isUnpaidOrder } from "@/components/admin/order-utils";
@@ -31,7 +31,7 @@ function Row({ label, children }: { label: string; children: React.ReactNode }) 
 
 export default async function OrderDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const [found, settings, partners, budgets] = await Promise.all([getOrderById(decodeURIComponent(id)), getSettings(), getPartners(true), getFloristBudgets().catch(() => EMPTY_BUDGETS)]);
+  const [found, settings, partners, budgets, allPartners] = await Promise.all([getOrderById(decodeURIComponent(id)), getSettings(), getPartners(true), getFloristBudgets().catch(() => EMPTY_BUDGETS), getPartners()]);
   if (!found) notFound();
   const order = withEffectivePartner(found);
   const needsPartner = order.payment.status === "paid" && order.status !== "cancelled" && !((order.partner?.sentAt || order.partner?.manual) && !order.partner.cancelSentAt);
@@ -45,6 +45,10 @@ export default async function OrderDetailPage({ params }: { params: Promise<{ id
   // Partner budget (purchase price, net) – what the florist may spend.
   const budget = orderCost(order);
   const goods = order.totals.total - order.totals.delivery;
+  // Discount the assigned partner gives us on the budget – display only, the slip and mails keep the full budget.
+  const discountPct = allPartners.find((p) => p.id === order.partner?.id)?.budgetDiscountPercent ?? 0;
+  const discounted = discountedBudget(budget.cost, discountPct);
+  const ourCost = discounted ?? budget.cost;
   const budgetRows = order.lines.map((l) => ({
     name: l.custom ? l.productName : `${l.productName} (${l.sizeLabel})`,
     quantity: l.quantity,
@@ -132,11 +136,12 @@ export default async function OrderDetailPage({ params }: { params: Promise<{ id
               )}
               <div className="mt-2 flex justify-between rounded-xl bg-[linear-gradient(90deg,#fde8ee,#fff5f0)] px-3 py-2.5 text-[16px] font-bold"><dt>Gesamt</dt><dd className="tabular-nums text-[#a92a52]">{formatPrice(order.totals.total)}</dd></div>
               <div className="mt-2 flex justify-between px-3 py-1"><dt className="font-semibold text-[#8a5300]">Partner-Budget gesamt</dt><dd className="font-semibold tabular-nums text-[#8a5300]" data-testid="order-budget">{budget.complete ? formatPrice(budget.cost) : budget.cost > 0 ? `${formatPrice(budget.cost)} (unvollständig)` : "nicht hinterlegt"}</dd></div>
+              {budget.complete && discounted !== null && <div className="flex justify-between px-3 py-1"><dt className="font-semibold text-[#8a5300]">Nach Rabatt {String(discountPct).replace(".", ",")} %</dt><dd className="font-semibold tabular-nums text-[#8a5300]" data-testid="order-budget-discounted">{formatPrice(discounted)}</dd></div>}
               <div className="flex justify-between px-3 py-1"><dt className="font-semibold text-[#8a5300]">Lieferkosten (uns)</dt><dd className="font-semibold tabular-nums text-[#8a5300]" data-testid="order-delivery-cost">{order.deliveryCost === undefined ? "nicht eingetragen" : formatPrice(order.deliveryCost)}</dd></div>
               {budget.complete && (order.deliveryCost === undefined ? (
-                <div className="flex justify-between px-3 py-1 text-[13px]"><dt className="text-ink-muted">Bleibt (Ware − Budget, vor Kurier/Gebühren)</dt><dd className="tabular-nums">{formatPrice(goods - budget.cost)}</dd></div>
+                <div className="flex justify-between px-3 py-1 text-[13px]"><dt className="text-ink-muted">Bleibt (Ware − Budget{discounted !== null ? " nach Rabatt" : ""}, vor Kurier/Gebühren)</dt><dd className="tabular-nums" data-testid="order-remains">{formatPrice(goods - ourCost)}</dd></div>
               ) : (
-                <div className="flex justify-between px-3 py-1 text-[13px]"><dt className="text-ink-muted">Bleibt (Gesamt − Budget − Lieferkosten{order.payment.refundedAmount ? " − Erstattung" : ""}, vor Gebühren)</dt><dd className="tabular-nums" data-testid="order-remains">{formatPrice(order.totals.total - (order.payment.refundedAmount ?? 0) - budget.cost - order.deliveryCost)}</dd></div>
+                <div className="flex justify-between px-3 py-1 text-[13px]"><dt className="text-ink-muted">Bleibt (Gesamt − Budget{discounted !== null ? " nach Rabatt" : ""} − Lieferkosten{order.payment.refundedAmount ? " − Erstattung" : ""}, vor Gebühren)</dt><dd className="tabular-nums" data-testid="order-remains">{formatPrice(order.totals.total - (order.payment.refundedAmount ?? 0) - ourCost - order.deliveryCost)}</dd></div>
               ))}
             </dl>
           </Card>

@@ -134,6 +134,14 @@ test.describe("Partner-Portal", () => {
     }
   });
 
+  test("Bestellung zeigt das Partner-Budget nach Rabatt (Testpartner 10 %) und rechnet „Bleibt“ damit", async ({ page }) => {
+    await ensureOrders();
+    await adminLogin(page, `/admin/bestellungen/${IDS.done}`);
+    await expect(page.getByTestId("order-budget")).toHaveText(/40,00/);
+    await expect(page.getByText("Nach Rabatt 10 %")).toBeVisible();
+    await expect(page.getByTestId("order-budget-discounted")).toHaveText(/36,00/);
+  });
+
   test("Admin exportiert Partner-Abrechnung als PDF (alle Partner, nur offene) und Excel", async ({ page }) => {
     await ensureOrders();
     await adminLogin(page, "/admin/partner-abrechnung");

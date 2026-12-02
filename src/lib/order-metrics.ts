@@ -69,3 +69,9 @@ export function paymentFailureCode(order: Pick<Order, "history" | "payment">): s
   if (notes.some((n) => /abgebrochen/i.test(n))) return "abandoned";
   return order.payment.status === "pending" ? "pending" : "unknown";
 }
+
+/** Partner budget after the discount the partner gives us (%, display only). null = no discount. */
+export function discountedBudget(cost: number, percent: number | undefined): number | null {
+  if (!percent || percent <= 0 || percent >= 100) return null;
+  return Math.round(cost * (1 - percent / 100) * 100) / 100;
+}

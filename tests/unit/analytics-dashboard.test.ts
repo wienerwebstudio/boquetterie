@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Order } from "@/types";
 import { buildDashboard } from "@/lib/analytics-dashboard";
-import { deliveredAt, orderCost, paymentFailureCode } from "@/lib/order-metrics";
+import { deliveredAt, discountedBudget, orderCost, paymentFailureCode } from "@/lib/order-metrics";
 
 type Line = Order["lines"][number];
 const line = (over: Partial<Line> = {}): Line => ({
@@ -28,6 +28,16 @@ describe("order metrics", () => {
     const failed = order({ payment: { method: "google_pay", status: "failed" }, history: [{ status: "received", at: "x", note: "card_error · card_declined · insufficient_funds" }] });
     expect(paymentFailureCode(failed)).toBe("insufficient_funds");
     expect(paymentFailureCode(order())).toBeNull();
+  });
+});
+
+describe("partner budget discount (display only)", () => {
+  it("120 € budget with 20 % → 96 €; no or invalid discount → null", () => {
+    expect(discountedBudget(120, 20)).toBe(96);
+    expect(discountedBudget(33.33, 20)).toBe(26.66);
+    expect(discountedBudget(120, 0)).toBeNull();
+    expect(discountedBudget(120, undefined)).toBeNull();
+    expect(discountedBudget(120, 100)).toBeNull();
   });
 });
 
