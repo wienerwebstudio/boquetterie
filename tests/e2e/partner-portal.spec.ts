@@ -146,6 +146,18 @@ test.describe("Partner-Portal", () => {
     await expect(page.getByTestId("partner-preview")).toContainText(/36,00/);
   });
 
+  test("Admin sieht das Portal des Partners als Vorschau (ohne Bestätigen)", async ({ page }) => {
+    await ensureOrders();
+    await adminLogin(page, `/admin/partner-abrechnung/${PARTNER}`);
+    await page.getByRole("link", { name: "Portal ansehen" }).click();
+    await expect(page).toHaveURL(new RegExp(`/admin/partner-abrechnung/${PARTNER}/portal$`));
+    await expect(page.getByTestId("portal-preview")).toBeVisible();
+    await expect(page.getByTestId("partner-open")).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Anstehend" })).toBeVisible();
+    await expect(page.getByText(IDS.pending)).toBeVisible();
+    await expect(page.getByRole("button", { name: /Bestätigen/ })).toHaveCount(0);
+  });
+
   test("Admin exportiert Partner-Abrechnung als PDF (alle Partner, nur offene) und Excel", async ({ page }) => {
     await ensureOrders();
     await adminLogin(page, "/admin/partner-abrechnung");

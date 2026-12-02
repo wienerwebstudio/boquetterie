@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { AlertTriangle, Download, KeyRound, ListChecks, Receipt, Store, Wallet } from "lucide-react";
+import { AlertTriangle, Download, Eye, KeyRound, ListChecks, Receipt, Store, Wallet } from "lucide-react";
 import { getOrders, getPartnerLedgerEntries, getPartnerPortalSettings, getPartners, getSettings } from "@/lib/cms";
 import { EMPTY_BUDGETS, getFloristBudgets } from "@/lib/florist-budget";
 import { buildPartnerLedger, inBillingPeriod, ledgerMonths, monthLabel } from "@/lib/partner-ledger";
@@ -49,7 +49,7 @@ export default async function PartnerBillingPage({ params }: { params: Promise<{
         back={{ href: "/admin/partner-abrechnung", label: "Partner-Abrechnung" }}
         title={`${partner.name} – Abrechnung`}
         description="Geschuldet ist ein Auftrag, sobald der Partner ihn bestätigt hat (bleibt auch bei späterem Storno). Vor dem Portal-Start gelieferte Aufträge ohne Bestätigung zählen als bestätigt. Nur bezahlte Bestellungen nach „Abrechnung ab“."
-        actions={<Link href={`/admin/partner/${encodeURIComponent(partner.id)}`} className="inline-flex h-9 items-center gap-1.5 rounded-md border border-line bg-white px-3 text-[13px] font-semibold text-ink hover:border-forest/50"><Store className="size-4" aria-hidden />Partner bearbeiten</Link>}
+        actions={<div className="flex flex-wrap gap-2"><Link href={`/admin/partner-abrechnung/${encodeURIComponent(partner.id)}/portal`} className="inline-flex h-9 items-center gap-1.5 rounded-md border border-[#0f9466] bg-[#e2f6ec] px-3 text-[13px] font-semibold text-[#0a6644] hover:border-forest"><Eye className="size-4" aria-hidden />Portal ansehen</Link><Link href={`/admin/partner/${encodeURIComponent(partner.id)}`} className="inline-flex h-9 items-center gap-1.5 rounded-md border border-line bg-white px-3 text-[13px] font-semibold text-ink hover:border-forest/50"><Store className="size-4" aria-hidden />Partner bearbeiten</Link></div>}
       />
 
       <div className="mb-6 grid gap-4 sm:grid-cols-3">

@@ -461,3 +461,7 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 - Neues Partner-Feld „Rabatt auf Partner-Budget (%)“ (Admin → Partner). In der Bestellung unter „Partner-Budget gesamt“ die Zeile „Nach Rabatt x %“, und „Bleibt“ rechnet mit dem rabattierten Betrag. Auftrag an den Partner, Mails, Partner-Portal und Abrechnung bleiben unverändert. Wert steht nur in der Datenbank, nicht im Repo (Test-Fixture nutzt 10 %).
 - Tests: Unit `analytics-dashboard.test.ts` (`discountedBudget`), E2E `partner-portal.spec.ts`. 719 Unit, 85 E2E grün.
 - Danach: Vorschau direkt unter dem Partner-Dropdown („Partner-Budget“, „Nach Rabatt x %“, „Bleibt“), sobald ein Partner mit Rabatt ausgewählt ist – schon vor „Zuordnen & Auftrag senden“.
+
+## 2026-12-02 – Partner-Portal als Admin ansehen
+- Knopf „Portal ansehen“ in Admin → Partner-Abrechnung → Partner: `/admin/partner-abrechnung/[id]/portal` zeigt das Portal genau wie beim Partner (Offen, Anstehend, Erledigt), nur lesen – statt „Bestätigen“ steht „Noch nicht bestätigt“. Portal-Ansicht dafür nach `src/app/partner/dashboard.tsx` ausgelagert.
+- Tests: E2E `partner-portal.spec.ts`. 719 Unit, 86 E2E grün.
