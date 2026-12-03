@@ -235,3 +235,15 @@ describe("imprint company data (2026-11-24)", () => {
     expect(withImprintCompanyData(edited)).toBe(edited);
   });
 });
+
+describe("imprint: web-design credit at the top", () => {
+  it("moves „Webdesign & Umsetzung“ to the first section, leaves the rest in order", async () => {
+    const { imprintCreditFirst } = await import("@/lib/content-migrations");
+    const page = { slug: "impressum", sections: [{ heading: "Webseitenbetreiber und Medieninhaber" }, { heading: "Kontakt" }, { heading: "Webdesign & Umsetzung" }, { heading: "Urheberrecht" }] };
+    const out = imprintCreditFirst(page) as { sections: { heading: string }[] };
+    expect(out.sections.map((s) => s.heading)).toEqual(["Webdesign & Umsetzung", "Webseitenbetreiber und Medieninhaber", "Kontakt", "Urheberrecht"]);
+    expect(imprintCreditFirst(out)).toBe(out);
+    const other = { slug: "agb", sections: [{ heading: "A" }, { heading: "Webdesign & Umsetzung" }] };
+    expect(imprintCreditFirst(other)).toBe(other);
+  });
+});

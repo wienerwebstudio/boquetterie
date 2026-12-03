@@ -439,6 +439,11 @@ export const CONTENT_MIGRATIONS: ContentMigration[] = [
       ...Object.fromEntries(LIVE_LOCALES.filter((l) => l !== "de").map((l) => [`i18n-${l}`, (stored: unknown, repo: unknown) => addMissingTranslations(stored, repo, (id) => id.startsWith("p-weihnachtskranz-"), [])])),
     },
   },
+  {
+    // Imprint: "Webdesign & Umsetzung" at the very top (owners, 03.12.2026).
+    id: "2026-12-03-imprint-credit-top",
+    transform: { pages: (doc) => mapList(doc, imprintCreditFirst) },
+  },
 ];
 
 /** Items of the repository list (matched by `key`) that `pick` selects and the stored list lacks are appended. */
@@ -647,6 +652,17 @@ export function withImprintCredit(page: Obj): Obj {
   const at = sections.findIndex((s) => s.heading === "Kontakt");
   const next = [...sections];
   next.splice(at >= 0 ? at + 1 : next.length, 0, structuredClone(IMPRINT_CREDIT));
+  return { ...page, sections: next };
+}
+
+/** Moves the web-design credit to the very top of the imprint (owners, 03.12.2026); same object when it is already first or missing. */
+export function imprintCreditFirst(page: Obj): Obj {
+  if (page.slug !== "impressum" || !Array.isArray(page.sections)) return page;
+  const sections = page.sections as Obj[];
+  const i = sections.findIndex((s) => s.heading === IMPRINT_CREDIT.heading);
+  if (i <= 0) return page;
+  const next = [...sections];
+  next.unshift(...next.splice(i, 1));
   return { ...page, sections: next };
 }
 

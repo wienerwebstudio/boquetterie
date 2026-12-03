@@ -465,3 +465,6 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 ## 2026-12-02 – Partner-Portal als Admin ansehen
 - Knopf „Portal ansehen“ in Admin → Partner-Abrechnung → Partner: `/admin/partner-abrechnung/[id]/portal` zeigt das Portal genau wie beim Partner (Offen, Anstehend, Erledigt), nur lesen – statt „Bestätigen“ steht „Noch nicht bestätigt“. Portal-Ansicht dafür nach `src/app/partner/dashboard.tsx` ausgelagert.
 - Tests: E2E `partner-portal.spec.ts`. 719 Unit, 86 E2E grün.
+
+## 2026-12-03 – Impressum: Webdesign-Hinweis ganz oben
+- „Webdesign & Umsetzung – Webshop umgesetzt von Tetik Drwal Media GesbR“ ist jetzt der erste Abschnitt im Impressum (Repo + Migration `2026-12-03-imprint-credit-top`). 720 Unit, 85 E2E grün (Video-Upload-Test nur unter Last rot, allein grün).

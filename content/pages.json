@@ -33,10 +33,10 @@
     "title": "Impressum",
     "intro": "Informationen und Offenlegung gemäß § 5 (1) ECG, § 25 MedienG, § 63 GewO und § 14 UGB.",
     "sections": [
+      {"heading": "Webdesign & Umsetzung", "paragraphs": ["Webshop umgesetzt von [Tetik Drwal Media GesbR](https://tdm-agency.at/)"]},
       {"heading": "Webseitenbetreiber und Medieninhaber", "paragraphs": ["Tunahan Ceylan – Blumora", "Einzelunternehmen", "Bachgasse 22/11, 1160 Wien, Österreich"]},
       {"heading": "Unternehmensdaten", "paragraphs": ["Unternehmensgegenstand: Online-Handel mit Blumen und Pflanzen", "UID-Nummer: ATU78696902", "GISA-Zahl: 35336518", "Gewerbewortlaut: Handelsgewerbe mit Ausnahme der reglementierten Handelsgewerbe (freies Gewerbe)", "Gewerbebehörde: Magistrat der Stadt Wien", "Kammer: Wirtschaftskammer Wien", "Blattlinie: Information über das Sortiment und die Leistungen des Onlineshops Blumora."]},
       {"heading": "Kontakt", "paragraphs": ["Telefon: +43 670 2023515", "E-Mail: office@blumora.at"]},
-      {"heading": "Webdesign & Umsetzung", "paragraphs": ["Webshop umgesetzt von [Tetik Drwal Media GesbR](https://tdm-agency.at/)"]},
       {"heading": "Anwendbare Rechtsvorschriften", "paragraphs": ["www.ris.bka.gv.at"]},
       {"heading": "Online-Streitbeilegung", "paragraphs": ["Verbraucher, welche in Österreich oder in einem sonstigen Vertragsstaat der ODR-VO niedergelassen sind, haben die Möglichkeit, Probleme bezüglich des entgeltlichen Kaufs von Waren oder Dienstleistungen im Rahmen einer Online-Streitbeilegung (nach OS, AStG) zu lösen. Die Europäische Kommission stellt eine Plattform hierfür bereit: https://ec.europa.eu/consumers/odr"]},
       {"heading": "Urheberrecht", "paragraphs": ["Die Inhalte dieser Webseite unterliegen, soweit dies rechtlich möglich ist, diversen Schutzrechten (z. B. dem Urheberrecht). Jegliche Verwendung/Verbreitung von bereitgestelltem Material, welche urheberrechtlich untersagt ist, bedarf schriftlicher Zustimmung des Webseitenbetreibers."]},
