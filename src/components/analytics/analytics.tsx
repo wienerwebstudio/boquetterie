@@ -3,6 +3,7 @@ import { currentVisit, forgetVisit } from "@/components/analytics/visit";
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { hasAnalyticsConsent, useConsent } from "@/components/consent/store";
+import { disableGoogleAds, loadGoogleAds } from "@/components/analytics/google-ads";
 
 /**
  * Consent-gated analytics loader. Nothing is requested from third parties until
@@ -85,6 +86,12 @@ export function Analytics() {
     loaded.current = { ...nothingLoaded, umami: loaded.current.umami, clarity: loaded.current.clarity };
     sentPath.current = null;
   }, [analytics, marketing]);
+
+  // Google Ads (conversion tracking) – its own consent category: "Marketing".
+  useEffect(() => {
+    if (marketing) loadGoogleAds();
+    else if (useConsent.getState().hydrated) disableGoogleAds(removeCookies);
+  }, [marketing]);
 
   // GA4 page views on client-side navigation (Plausible hooks history.pushState itself).
   useEffect(() => {

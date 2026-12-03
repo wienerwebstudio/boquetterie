@@ -14,6 +14,7 @@ import { Button } from "@/components/ui/button";
 import { OrderTimeline } from "@/components/checkout/order-timeline";
 import { GreetingCardPreview } from "@/components/checkout/greeting-card-preview";
 import { OrderPlacedCleanup } from "@/components/checkout/order-placed-cleanup";
+import { AdsPurchase } from "@/components/checkout/ads-purchase";
 import { SMALL_BUSINESS } from "@/lib/vat";
 import { whatsappSupport } from "@/lib/social";
 
@@ -99,6 +100,8 @@ export default async function OrderStatusPage({ params, searchParams }: Props) {
           <>
             {/* An offer or an express purchase from the product page (`warenkorb=behalten`) was paid without the cart – leave the visitor's cart alone. */}
             {!order.offerId && sp.warenkorb !== "behalten" && <OrderPlacedCleanup />}
+            {/* Google Ads "Kauf": only real, paid orders (never test payments), once per order. */}
+            {order.payment.status === "paid" && !testMode && <AdsPurchase id={order.id} value={order.totals.total} currency="EUR" />}
             <span className="mx-auto mb-5 flex size-14 items-center justify-center rounded-full bg-forest text-ivory animate-fade-in"><CircleCheck className="size-7" strokeWidth={1.5} aria-hidden /></span>
             <p className="eyebrow mb-3">{fmt(t.eyebrow, { id: order.id })}</p>
             <h1 className="display-2 text-balance text-ink animate-fade-up">

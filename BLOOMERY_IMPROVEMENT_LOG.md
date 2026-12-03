@@ -468,3 +468,8 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 
 ## 2026-12-03 – Impressum: Webdesign-Hinweis ganz oben
 - „Webdesign & Umsetzung – Webshop umgesetzt von Tetik Drwal Media GesbR“ ist jetzt der erste Abschnitt im Impressum (Repo + Migration `2026-12-03-imprint-credit-top`). 720 Unit, 85 E2E grün (Video-Upload-Test nur unter Last rot, allein grün).
+
+## 2026-12-03 – Google Ads: Kauf-Conversion
+- Google-Ads-Tag (AW-18612114547) lädt nur nach Einwilligung „Marketing“ (Basis-Consent-Mode), ohne Remarketing (`ad_personalization` denied). Kauf wird auf der Bestellseite nach dem Bezahlen gemeldet: nur bezahlt, nie Testzahlung, einmal pro Bestellung mit Wert und Bestellnummer (`src/components/analytics/google-ads.ts`, `AdsPurchase`). Env `NEXT_PUBLIC_GOOGLE_ADS_ID`, `NEXT_PUBLIC_GOOGLE_ADS_PURCHASE_LABEL` bei Netlify gesetzt.
+- Datenschutzerklärung Abschnitt 15 um Google Ads ergänzt (Migration `2026-12-03-privacy-google-ads`), `CONSENT_VERSION` 3 – bisherige Besucher werden neu gefragt.
+- Tests: Unit `google-ads.test.ts`, lokal im Browser geprüft (vor Zustimmung keine Anfrage an Google). 722 Unit, 86 E2E grün.

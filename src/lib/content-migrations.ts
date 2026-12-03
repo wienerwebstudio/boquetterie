@@ -444,6 +444,11 @@ export const CONTENT_MIGRATIONS: ContentMigration[] = [
     id: "2026-12-03-imprint-credit-top",
     transform: { pages: (doc) => mapList(doc, imprintCreditFirst) },
   },
+  {
+    // Privacy policy: Google Ads conversion tracking under "Marketing" consent (03.12.2026).
+    id: "2026-12-03-privacy-google-ads",
+    transform: { pages: (doc) => mapList(doc, withPrivacyGoogleAds) },
+  },
 ];
 
 /** Items of the repository list (matched by `key`) that `pick` selects and the stored list lacks are appended. */
@@ -897,6 +902,21 @@ function withPrivacyReviewPhotos(page: Obj): Obj {
     if (sec.heading !== "13. Bewertungen" || JSON.stringify(sec.paragraphs) !== JSON.stringify(PRIVACY_REVIEWS_OLD)) return sec;
     changed = true;
     return { ...sec, ...structuredClone(PRIVACY_REVIEWS_NEW) };
+  });
+  return changed ? { ...page, sections } : page;
+}
+
+const PRIVACY_GOOGLE_ADS = ["Eingesetzte Dienste (nur nach Ihrer Einwilligung in die Kategorie „Marketing“):", "Google Ads Conversion-Tracking: Wenn Sie über eine Google-Anzeige zu uns kommen und eine Bestellung abschließen, übermitteln wir Google die Information, dass ein Kauf stattgefunden hat, samt Bestellwert und Bestellnummer. Google setzt dafür Cookies (z. B. „_gcl_au“) und verarbeitet technische Kennungen, IP-Adresse und Informationen zum Anzeigenklick, um den Erfolg unserer Anzeigen zu messen. Wir erhalten nur zusammengefasste Auswertungen, keine Daten, mit denen wir Sie persönlich erkennen können. Anbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland; eine Übermittlung an Google LLC in den USA ist möglich, Google ist nach dem EU-US Data Privacy Framework zertifiziert. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 165 Abs. 3 TKG 2021), die Sie jederzeit über die Cookie-Einstellungen widerrufen können. Weitere Informationen: https://policies.google.com/privacy"];
+
+/** Privacy policy section 15: lists Google Ads conversion tracking (marketing consent) – once. */
+export function withPrivacyGoogleAds(page: Obj): Obj {
+  if (page.slug !== "datenschutz" || !Array.isArray(page.sections)) return page;
+  let changed = false;
+  const sections = (page.sections as Obj[]).map((sec) => {
+    if (typeof sec.heading !== "string" || !sec.heading.startsWith("15.") || !Array.isArray(sec.paragraphs)) return sec;
+    if ((sec.paragraphs as string[]).some((p) => p.includes("Google Ads"))) return sec;
+    changed = true;
+    return { ...sec, paragraphs: [...(sec.paragraphs as string[]), ...PRIVACY_GOOGLE_ADS] };
   });
   return changed ? { ...page, sections } : page;
 }

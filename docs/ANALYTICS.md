@@ -193,6 +193,15 @@ Admin → **Analytics**: sechs Reiter (`?tab=ceo|marketing|checkout|i18n|produkt
 
 **Optional Umami** (`UMAMI_API_KEY`, server-only, `src/lib/umami-api.ts`): zusätzlich Besucher und Conversion-Rate (CEO), Besuche pro Kanal (Marketing, Referrer → Kanal), der Event-Trichter `view_item → … → purchase` (Checkout) und Besuche nach Browser-Sprache (Internationalisierung). Ohne Schlüssel oder wenn Umami nicht antwortet, zeigt die Seite nur die eigenen Zahlen. `UMAMI_API_URL` nur für Self-Hosting (Standard `https://api.umami.is/v1`).
 
+## Google Ads (Conversion-Tracking)
+
+`NEXT_PUBLIC_GOOGLE_ADS_ID` (AW-…) und `NEXT_PUBLIC_GOOGLE_ADS_PURCHASE_LABEL` (Label der Conversion „Kauf“). Code: `src/components/analytics/google-ads.ts`.
+
+- Lädt `gtag.js` erst nach Einwilligung in **Marketing** (Basis-Consent-Mode: vorher keine Anfrage an Google). Widerruf setzt `ad_storage`/`ad_user_data`/`ad_personalization` auf `denied` und löscht `_gcl_*`.
+- Kauf: auf der Bestellseite direkt nach dem Bezahlen (`/bestellung/…?neu=1`), nur bei `payment.status = paid` und nie bei Testzahlungen. Einmal pro Bestellung (`transaction_id` = Bestellnummer, dazu ein `localStorage`-Flag), Wert = Bestellsumme in EUR.
+- Nur Conversion-Messung: `ad_personalization` bleibt `denied`, `allow_ad_personalization_signals: false` – kein Remarketing. Erweiterte Conversions (gehashte E-Mail) sind bewusst nicht aktiv – dafür müsste die Datenschutzerklärung ergänzt werden.
+- Datenschutzerklärung Abschnitt 15 nennt Google Ads (Migration `2026-12-03-privacy-google-ads`); `CONSENT_VERSION` = 3.
+
 ## Page Views
 
 - Plausible: automatisch, inkl. Client-Navigation (das Script hängt sich an `history.pushState`).

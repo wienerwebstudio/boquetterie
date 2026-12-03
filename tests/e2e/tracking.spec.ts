@@ -10,7 +10,7 @@ type Ev = [string, Record<string, unknown> | undefined];
 
 async function withConsentAndUmamiStub(page: Page) {
   await page.addInitScript(() => {
-    localStorage.setItem("bl-consent", JSON.stringify({ necessary: true, analytics: true, marketing: false, version: 2, updatedAt: new Date().toISOString() }));
+    localStorage.setItem("bl-consent", JSON.stringify({ necessary: true, analytics: true, marketing: false, version: 3, updatedAt: new Date().toISOString() }));
     const w = window as unknown as { __ev: unknown[]; umami: { track: (n: string, d?: unknown) => void } };
     w.__ev = [];
     w.umami = { track: (n, d) => { w.__ev.push([n, d]); } };
@@ -88,7 +88,7 @@ test("Tracking: Produkt → Warenkorb → Kasse, Bestellung trägt Kanal und Bes
 
 test("Tracking: ohne Zustimmung keine Events und keine Besucher-ID", async ({ page }) => {
   await page.addInitScript(() => {
-    localStorage.setItem("bl-consent", JSON.stringify({ necessary: true, analytics: false, marketing: false, version: 2, updatedAt: new Date().toISOString() }));
+    localStorage.setItem("bl-consent", JSON.stringify({ necessary: true, analytics: false, marketing: false, version: 3, updatedAt: new Date().toISOString() }));
     const w = window as unknown as { __ev: unknown[]; umami: { track: (n: string, d?: unknown) => void } };
     w.__ev = [];
     w.umami = { track: (n, d) => { w.__ev.push([n, d]); } };
