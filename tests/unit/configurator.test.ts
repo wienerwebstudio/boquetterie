@@ -91,6 +91,26 @@ describe("content/configurator.json", () => {
   });
 });
 
+describe("migration: papers become colours", () => {
+  it("a stored first-version document gets the repository's papers and keeps an entered price", async () => {
+    const { configuratorPapersFromRepo, CONTENT_MIGRATIONS } = await import("@/lib/content-migrations");
+    expect(CONTENT_MIGRATIONS.some((m) => m.id === "2026-12-04-configurator-paper-colours")).toBe(true);
+    const old = { ...repo, enabled: true, bindingFee: 5, papers: [{ id: "kraft", name: "Kraft", swatch: "#c59a6b", imageBack: "/x.webp", imageFront: "/y.webp", price: 2.5, active: true }] };
+    const out = configuratorPapersFromRepo(old, repo) as ConfiguratorConfig;
+    expect(out.papers.map((p) => p.id)).toEqual(repo.papers.map((p) => p.id));
+    expect(out.papers.every((p) => p.price === 2.5 && /^#[0-9a-f]{6}$/.test(p.color))).toBe(true);
+    expect(out.enabled).toBe(true);
+    expect(out.bindingFee).toBe(5);
+    expect(out.flowers).toBe(old.flowers);
+    // Already colours (also the repository's own document): untouched.
+    expect(configuratorPapersFromRepo(out, repo)).toBe(out);
+    expect(configuratorPapersFromRepo(repo, repo)).toBe(repo);
+    // No price entered yet: stays open.
+    const blank = configuratorPapersFromRepo({ ...old, papers: [{ id: "kraft", name: "Kraft", price: null, active: true }] }, repo) as ConfiguratorConfig;
+    expect(blank.papers.every((p) => p.price === null)).toBe(true);
+  });
+});
+
 describe("price and rules", () => {
   it("stems × tier price + paper + binding", () => {
     const r = checkBouquet(priced, sel);

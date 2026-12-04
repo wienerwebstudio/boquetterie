@@ -449,7 +449,27 @@ export const CONTENT_MIGRATIONS: ContentMigration[] = [
     id: "2026-12-03-privacy-google-ads",
     transform: { pages: (doc) => mapList(doc, withPrivacyGoogleAds) },
   },
+  {
+    // Bouquet configurator: papers are colours now (one photographed wrapping, tinted) – the first
+    // version stored one "Kraft" paper with two image paths (04.12.2026).
+    id: "2026-12-04-configurator-paper-colours",
+    fromRepo: { configurator: configuratorPapersFromRepo },
+  },
 ];
+
+/**
+ * A stored configurator document whose papers have no `color` yet gets the papers of the
+ * repository; a paper price already entered is kept for all of them. Everything else (switch,
+ * prices per stem, flowers) stays as stored.
+ */
+export function configuratorPapersFromRepo(stored: unknown, repo: unknown): unknown {
+  const isObj = (v: unknown): v is Obj => Boolean(v) && typeof v === "object" && !Array.isArray(v);
+  if (!isObj(stored) || !isObj(repo) || !Array.isArray(repo.papers)) return stored;
+  const papers: unknown[] = Array.isArray(stored.papers) ? stored.papers : [];
+  if (papers.length && papers.every((p) => isObj(p) && typeof p.color === "string")) return stored;
+  const entered = papers.map((p) => (isObj(p) ? p.price : null)).find((price) => typeof price === "number") ?? null;
+  return { ...stored, papers: repo.papers.map((p) => (isObj(p) ? { ...p, price: p.price ?? entered } : p)) };
+}
 
 /** Items of the repository list (matched by `key`) that `pick` selects and the stored list lacks are appended. */
 export function appendMissingFromRepo<T>(stored: T, repo: unknown, key: "id" | "slug", pick: (item: Obj) => boolean): T {
