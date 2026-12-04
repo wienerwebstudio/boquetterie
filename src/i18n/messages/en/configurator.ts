@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "Put your bouquet together yourself: choose the paper, pick your flowers one by one – we tie it fresh by hand and deliver in Vienna.",
   eyebrow: "Your bouquet",
   title: "Build your own bouquet",
-  intro: "Choose the paper and put your flowers together. We tie the bouquet fresh by hand.",
+  intro: "Tap flowers to place them in your bouquet. We tie it fresh by hand.",
   previewBanner: "Preview – only visible to you. Customers won't see this page until the configurator is switched on in the admin.",
   pricesMissing: "The prices haven't been fully entered yet. Ordering will only be possible once they are.",
 
@@ -92,7 +92,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "Decoration",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Tap a flower below – it moves into your bouquet.",
+    bloom: "{name}, position {n}",
+    extra: "{name} in the bouquet",
+    picked: "{name} selected",
+    swapHint: "Tap another bloom to swap",
+    removeOne: "Remove",
+    deselect: "Deselect",
+    undo: "Undo",
+    shuffle: "Reshuffle",
+    ready: "Ready to tie",
+    paper: "Paper: {name}",
+    shelf: "Flower counter",
+    done: "Done",
+    keepBinding: "Keep building",
+    stage: "Your bouquet – tap a bloom to swap or remove it",
+  },
+
   papers: {
+    weiss: "White",
+    rosa: "Soft pink",
+    pink: "Hot pink",
+    lila: "Purple",
+    weinrot: "Burgundy",
+    schwarz: "Black",
+    gruen: "Dark green",
+    blau: "Blue",
     kraft: "Kraft",
   },
 

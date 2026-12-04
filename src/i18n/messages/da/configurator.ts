@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "Sammensæt selv din buket: Vælg papir, og vælg blomsterne enkeltvis – vi binder den frisk i hånden og leverer i Wien.",
   eyebrow: "Din buket",
   title: "Sammensæt din egen buket",
-  intro: "Vælg papir, og sammensæt dine blomster. Vi binder buketten frisk i hånden.",
+  intro: "Tryk på blomsterne, og sæt dem i din buket. Vi binder den frisk i hånden.",
   previewBanner: "Forhåndsvisning – kun synlig for jer. Kunderne ser først denne side, når konfiguratoren er slået til i admin.",
   pricesMissing: "Priserne er endnu ikke lagt helt ind. Bestilling er først mulig derefter.",
 
@@ -92,7 +92,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "Pynt",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Tryk på en blomst nedenfor – så lander den i din buket.",
+    bloom: "{name}, plads {n}",
+    extra: "{name} i buketten",
+    picked: "{name} valgt",
+    swapHint: "Tryk på en anden blomst for at bytte",
+    removeOne: "Fjern",
+    deselect: "Fravælg",
+    undo: "Fortryd",
+    shuffle: "Bland igen",
+    ready: "Klar til binding",
+    paper: "Papir: {name}",
+    shelf: "Blomsterdisken",
+    done: "Færdig",
+    keepBinding: "Bind videre",
+    stage: "Din buket – tryk på en blomst for at bytte den eller fjerne den",
+  },
+
   papers: {
+    weiss: "Hvid",
+    rosa: "Rosa",
+    pink: "Pink",
+    lila: "Lilla",
+    weinrot: "Vinrød",
+    schwarz: "Sort",
+    gruen: "Mørkegrøn",
+    blau: "Blå",
     kraft: "Kraftpapir",
   },
 

@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "Skomponuj bukiet samodzielnie: wybierz papier, dobierz kwiaty pojedynczo – zwiążemy go ręcznie, na świeżo, i dostarczymy w Wiedniu.",
   eyebrow: "Twój bukiet",
   title: "Skomponuj własny bukiet",
-  intro: "Wybierz papier i dobierz kwiaty. Bukiet wiążemy ręcznie, na świeżo.",
+  intro: "Dotykaj kwiatów i wkładaj je do swojego bukietu. Wiążemy go ręcznie, na świeżo.",
   previewBanner: "Podgląd – widoczny tylko dla was. Klienci zobaczą tę stronę dopiero po włączeniu konfiguratora w panelu admina.",
   pricesMissing: "Ceny nie są jeszcze w pełni uzupełnione. Zamawianie będzie możliwe dopiero potem.",
 
@@ -102,7 +102,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "Dekoracje",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Dotknij kwiatu poniżej – trafi do twojego bukietu.",
+    bloom: "{name}, miejsce {n}",
+    extra: "{name} w bukiecie",
+    picked: "Wybrano: {name}",
+    swapHint: "Dotknij innego kwiatu, aby je zamienić",
+    removeOne: "Usuń",
+    deselect: "Odznacz",
+    undo: "Cofnij",
+    shuffle: "Wymieszaj ponownie",
+    ready: "Gotowy do wiązania",
+    paper: "Papier: {name}",
+    shelf: "Lada z kwiatami",
+    done: "Gotowe",
+    keepBinding: "Komponuj dalej",
+    stage: "Twój bukiet – dotknij kwiatu, aby go zamienić lub usunąć",
+  },
+
   papers: {
+    weiss: "Biały",
+    rosa: "Różowy",
+    pink: "Fuksja",
+    lila: "Fioletowy",
+    weinrot: "Bordowy",
+    schwarz: "Czarny",
+    gruen: "Ciemnozielony",
+    blau: "Niebieski",
     kraft: "Kraft",
   },
 

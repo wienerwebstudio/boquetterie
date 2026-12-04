@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "Kokoa kimppusi itse: valitse paperi ja poimi kukat yksitellen – sidomme kimpun tuoreena käsin ja toimitamme Wienissä.",
   eyebrow: "Kimppusi",
   title: "Kokoa oma kimppusi",
-  intro: "Valitse paperi ja kokoa kukkasi. Sidomme kimpun tuoreena käsin.",
+  intro: "Napauta kukkia ja lisää ne kimppuusi. Sidomme sen tuoreena käsin.",
   previewBanner: "Esikatselu – näkyy vain teille. Asiakkaat näkevät tämän sivun vasta, kun konfiguraattori on kytketty päälle hallinnassa.",
   pricesMissing: "Hintoja ei ole vielä tallennettu kokonaan. Tilaaminen on mahdollista vasta sen jälkeen.",
 
@@ -92,7 +92,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "Koristeet",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Napauta kukkaa alla – se siirtyy kimppuusi.",
+    bloom: "{name}, paikka {n}",
+    extra: "{name} kimpussa",
+    picked: "{name} valittu",
+    swapHint: "Vaihda napauttamalla toista kukkaa",
+    removeOne: "Poista",
+    deselect: "Poista valinta",
+    undo: "Kumoa",
+    shuffle: "Sekoita uudelleen",
+    ready: "Valmis sidottavaksi",
+    paper: "Paperi: {name}",
+    shelf: "Kukkatiski",
+    done: "Valmis",
+    keepBinding: "Jatka sitomista",
+    stage: "Kimppusi – napauta kukkaa vaihtaaksesi tai poistaaksesi sen",
+  },
+
   papers: {
+    weiss: "Valkoinen",
+    rosa: "Roosa",
+    pink: "Pinkki",
+    lila: "Liila",
+    weinrot: "Viininpunainen",
+    schwarz: "Musta",
+    gruen: "Tummanvihreä",
+    blau: "Sininen",
     kraft: "Voimapaperi",
   },
 

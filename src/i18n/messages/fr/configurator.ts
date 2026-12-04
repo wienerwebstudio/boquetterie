@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "Créez vous-même votre bouquet : choisissez le papier, puis les fleurs une à une – nous le confectionnons à la main, tout frais, et le livrons à Vienne.",
   eyebrow: "Votre bouquet",
   title: "Créez votre bouquet",
-  intro: "Choisissez le papier et vos fleurs. Nous confectionnons ensuite le bouquet à la main, tout frais.",
+  intro: "Touchez les fleurs et placez-les dans votre bouquet. Nous le confectionnons à la main, tout frais.",
   previewBanner: "Aperçu – visible uniquement par vous. Les clients ne verront cette page qu’une fois le configurateur activé dans l’admin.",
   pricesMissing: "Les prix ne sont pas encore tous renseignés. La commande ne sera possible qu’ensuite.",
 
@@ -92,7 +92,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "Déco",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Touchez une fleur ci-dessous – elle rejoint votre bouquet.",
+    bloom: "{name}, place {n}",
+    extra: "{name} dans le bouquet",
+    picked: "Sélection : {name}",
+    swapHint: "Touchez une autre fleur pour les échanger",
+    removeOne: "Retirer",
+    deselect: "Annuler la sélection",
+    undo: "Annuler",
+    shuffle: "Mélanger",
+    ready: "Prêt pour le montage",
+    paper: "Papier : {name}",
+    shelf: "Étal de fleurs",
+    done: "Terminé",
+    keepBinding: "Continuer à composer",
+    stage: "Votre bouquet – touchez une fleur pour l’échanger ou la retirer",
+  },
+
   papers: {
+    weiss: "Blanc",
+    rosa: "Rose",
+    pink: "Rose vif",
+    lila: "Lilas",
+    weinrot: "Bordeaux",
+    schwarz: "Noir",
+    gruen: "Vert foncé",
+    blau: "Bleu",
     kraft: "Kraft",
   },
 

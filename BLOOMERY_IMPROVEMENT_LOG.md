@@ -483,3 +483,10 @@ Nicht ausgeführt: Tests mit echten Zahlungen, RiderX-Livebuchung, Mailversand �
 - Offen (Inhaber): Preise pro Stufe, Papier, Bindegebühr; Mindest-/Höchstzahl bestätigen (Vorschlag 7–40, Grün zählt mit); Same Day ja/nein (derzeit aus); Text zum Ersatz nicht verfügbarer Blumen bestätigen; weitere Papierfarben (je 2 Bilder).
 - Umami: `configurator_started`, `configurator_flower_added`, `configurator_completed`. Doku: `docs/CONFIGURATOR.md`.
 - Tests: Unit `configurator.test.ts` (21), E2E `configurator.spec.ts` (4) + axe-Prüfung der Seite (Papier- und Blumen-Schritt, Desktop + Handy). 743 Unit, 94 E2E/a11y grün. Lokal geprüft: ohne Admin-Login 404, kein Link, kein Sitemap-Eintrag; mit Login Vorschau, „In den Warenkorb“ ohne Preise gesperrt.
+
+## 2026-12-04 – Konfigurator neu: Spiel statt Warenkorb, echtes Einschlagpapier
+- Rückmeldung Inhaber zum ersten Entwurf: „sieht aus wie Warenkorb füllen“, Blumen ragen übers Papier, Papier wirkt unecht. Neu gebaut:
+  - **Bild wie die Shop-Sträuße:** runde Blütenkuppel (ausgeschnittene Blütenköpfe statt ganzer Stiele) in einem fotografierten Einschlagpapier mit Seidenschleife. Das Papier ist ein Higgsfield-Bild (3 Varianten, 4,5 Credits), das in jede Farbe eingefärbt wird – Falten und Schatten bleiben. Neun Farben wie im Shop: Rosa, Weiß, Pink, Lila, Weinrot, Schwarz, Dunkelgrün, Blau, Kraft; weitere im Admin als Hex-Farbe ohne neues Bild.
+  - **Spiel:** Bühne oben, Theke unten (immer im Blick). Blume antippen → fliegt in den Strauß; Blüte im Strauß antippen → aufnehmen, mit einer anderen tauschen oder entfernen; Rückgängig, Neu mischen, Leeren. Die Anordnung wird mitbestellt und steht im Bild (`bouquet.order`).
+- Technik: `bouquet-layout.ts` neu (Kuppel, Papier-Geometrie), `bouquet-paper.ts` (Einfärben), Route `/api/configurator/paper/<hex>/<back|front>`, Store mit Anordnung und Verlauf.
+- Tests: Unit `configurator.test.ts` (28), E2E `configurator.spec.ts` (4) neu geschrieben, axe für die Spielseite (leer und mit aufgenommener Blüte). 750 Unit, 94 E2E/a11y grün.

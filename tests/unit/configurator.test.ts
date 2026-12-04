@@ -5,10 +5,10 @@ import fs from "node:fs";
 import path from "node:path";
 import type { ConfiguratorConfig } from "@/types";
 import {
-  bouquetCode, bouquetPreviewUrl, canAdd, checkBouquet, configuratorIssues, configuratorLive, configuratorReady, CONFIGURATOR_PRODUCT_ID,
-  describeBouquet, isBouquetPreview, MAX_DECO, parseBouquetCode, parseBouquetSelection, runningPrice, stemTotals,
+  bouquetCode, bouquetOrder, bouquetPreviewUrl, canAdd, checkBouquet, configuratorIssues, configuratorLive, configuratorReady, CONFIGURATOR_PRODUCT_ID,
+  defaultOrder, describeBouquet, isBouquetPreview, MAX_DECO, parseBouquetCode, parseBouquetSelection, runningPrice, stemTotals,
 } from "@/lib/configurator";
-import { layoutBouquet, STAGE_ASPECT } from "@/lib/bouquet-layout";
+import { domeSlots, layoutBouquet, PAPER_BASE, paperColor, paperImageUrl, STAGE_ASPECT, STATIC_PAPER_COLORS } from "@/lib/bouquet-layout";
 import { parseOrderItems, resolveLines } from "@/lib/orders";
 import { describeLines } from "@/lib/checkout-drafts";
 import { mailImageUrl, orderConfirmation } from "@/lib/mail/templates";
@@ -44,8 +44,33 @@ describe("content/configurator.json", () => {
       expect(repo.groups.some((g) => g.id === f.group), f.id).toBe(true);
       expect(repo.tiers.some((t) => t.id === f.tier), f.id).toBe(true);
     }
-    for (const p of repo.papers) { expect(exists(p.imageBack)).toBe(true); expect(exists(p.imageFront)).toBe(true); }
     expect(repo.flowers.some((f) => /bogenhanf|sansevieria|kaenguru/.test(f.id))).toBe(false);
+    // No picture without a flower behind it.
+    const files = fs.readdirSync(path.join(process.cwd(), "public/images/konfigurator")).filter((f) => f.endsWith(".webp")).sort();
+    expect(files).toEqual(repo.flowers.map((f) => `${f.id}.webp`).sort());
+  });
+
+  it("every paper colour of the repository has its pre-rendered wrapping (back and front)", () => {
+    const dir = path.join(process.cwd(), "public");
+    for (const layer of ["back", "front"] as const) expect(fs.existsSync(path.join(dir, PAPER_BASE[layer]))).toBe(true);
+    expect([...STATIC_PAPER_COLORS].sort()).toEqual(repo.papers.map((p) => p.color.slice(1)).sort());
+    for (const p of repo.papers) {
+      for (const layer of ["back", "front"] as const) {
+        const url = paperImageUrl(p.color, layer);
+        expect(url).toBe(`/images/konfigurator/papier/${p.color.slice(1)}-${layer === "back" ? "hinten" : "vorne"}.webp`);
+        expect(fs.existsSync(path.join(dir, url)), url).toBe(true);
+      }
+    }
+    // A colour added in the admin is rendered on demand; nonsense falls back to kraft.
+    expect(paperImageUrl("#D4AF37", "front")).toBe("/api/configurator/paper/d4af37/front");
+    expect(paperColor(`"/><script>`)).toBe("#c59a6b");
+    expect(paperImageUrl("gold", "back")).toBe("/images/konfigurator/papier/c59a6b-hinten.webp");
+  });
+
+  it("offers the paper colours of the shop, each a valid hex colour", () => {
+    expect(repo.papers.map((p) => p.id)).toEqual(["rosa", "weiss", "pink", "lila", "weinrot", "schwarz", "gruen", "blau", "kraft"]);
+    for (const p of repo.papers) { expect(p.color, p.id).toMatch(/^#[0-9a-f]{6}$/); expect(p.active).toBe(true); }
+    expect(new Set(repo.papers.map((p) => p.color)).size).toBe(repo.papers.length);
   });
 
   it("the five AI-only variants stay switched off until the owners release them", () => {
@@ -117,6 +142,28 @@ describe("code and preview", () => {
     expect(isBouquetPreview("/images/products/x.jpg")).toBe(false);
   });
 
+  it("an arrangement travels in the code: one character per place", () => {
+    const arranged = { paperId: "rosa", stems: { "rose-pink": 2, "rose-dunkelrot": 1, eukalyptus: 1 }, order: ["rose-pink", "rose-dunkelrot", "rose-pink"] };
+    // sorted stems: eukalyptus(0), rose-dunkelrot(1), rose-pink(2)
+    expect(bouquetCode(arranged)).toBe("rosa_eukalyptus.1_rose-dunkelrot.1_rose-pink.2~212");
+    expect(parseBouquetCode("rosa_eukalyptus.1_rose-dunkelrot.1_rose-pink.2~212")).toEqual(arranged);
+    for (const bad of ["rosa_rose-pink.2~", "rosa_rose-pink.2~05", "rosa_rose-pink.2~0~0", "rosa_rose-pink.2~!!"]) expect(parseBouquetCode(bad), bad).toBeNull();
+  });
+
+  it("the customer's arrangement counts only when it lists exactly the focal stems", () => {
+    const stems = { "rose-pink": 2, "rose-dunkelrot": 1, eukalyptus: 2 };
+    expect(defaultOrder(priced, stems)).toEqual(["rose-dunkelrot", "rose-pink", "rose-pink"]);
+    const mine = ["rose-pink", "rose-pink", "rose-dunkelrot"];
+    expect(bouquetOrder(priced, { paperId: "rosa", stems, order: mine })).toEqual(mine);
+    // too short, a flower too often, greenery in it → the default arrangement
+    for (const order of [["rose-pink"], ["rose-pink", "rose-pink", "rose-pink"], ["rose-pink", "rose-dunkelrot", "eukalyptus"]]) {
+      expect(bouquetOrder(priced, { paperId: "rosa", stems, order })).toEqual(defaultOrder(priced, stems));
+    }
+    expect(parseBouquetSelection({ paperId: "rosa", stems, order: mine })).toEqual({ paperId: "rosa", stems, order: mine });
+    expect(parseBouquetSelection({ paperId: "rosa", stems, order: ["tulpe"] })).toBeNull();
+    expect(parseBouquetSelection({ paperId: "rosa", stems, order: "rose-pink" })).toBeNull();
+  });
+
   it("refuses malformed codes", () => {
     for (const bad of ["", "kraft_rose.0", "kraft_rose.41", "kraft_rose", "kraft_../x.1", "KRAFT_rose.1", "kraft_rose.1_rose.2", "kraft_rose.1.5", `kraft_${"a.40_".repeat(3)}b.1`]) {
       expect(parseBouquetCode(bad), bad).toBeNull();
@@ -133,44 +180,94 @@ describe("code and preview", () => {
   });
 });
 
-describe("picture layout", () => {
-  it("is deterministic: same selection, same layers – whatever the order of the keys", () => {
+describe("picture", () => {
+  /** Blooms lie fully on the stage; greenery and sprigs may reach a little beyond its edge (the stage clips them). */
+  const expectOnStage = (i: ReturnType<typeof layoutBouquet>["items"][number]) => {
+    const slack = i.role === "focal" ? 0 : 0.12;
+    expect(i.x - i.size / 2, i.key).toBeGreaterThanOrEqual(-slack);
+    expect(i.x + i.size / 2, i.key).toBeLessThanOrEqual(1 + slack);
+    expect(i.y - i.size / 2, i.key).toBeGreaterThanOrEqual(-slack);
+    expect(i.y + i.size / 2, i.key).toBeLessThanOrEqual(STAGE_ASPECT);
+  };
+  const keys = (sel: Parameters<typeof layoutBouquet>[1]) => layoutBouquet(priced, sel).items.map((i) => i.key);
+
+  it("is deterministic: same selection, same picture – whatever the order of the keys", () => {
     const a = layoutBouquet(priced, sel);
     const b = layoutBouquet(priced, { paperId: "kraft", stems: Object.fromEntries(Object.entries(sel.stems).reverse()) });
     expect(b).toEqual(a);
     expect(layoutBouquet(priced, sel)).toEqual(a);
   });
 
-  it("paper behind, one layer per stem, paper in front; greenery at the back and outside, deco in front", () => {
-    const layers = layoutBouquet(priced, { paperId: "kraft", stems: { "rose-dunkelrot": 5, eukalyptus: 2, "herzstecker-rot": 1 } });
-    expect(layers[0].kind).toBe("paper-back");
-    expect(layers.at(-1)!.kind).toBe("paper-front");
-    const stems = layers.filter((l) => l.kind === "stem");
-    expect(stems).toHaveLength(8);
-    expect(new Set(stems.map((l) => l.key)).size).toBe(8);
-    expect(stems.slice(0, 2).every((l) => l.key.startsWith("eukalyptus#"))).toBe(true);
-    expect(stems.at(-1)!.key).toBe("herzstecker-rot#0");
-    const roses = stems.filter((l) => l.key.startsWith("rose-"));
-    const maxRose = Math.max(...roses.map((l) => Math.abs(l.angle)));
-    expect(stems.filter((l) => l.key.startsWith("eukalyptus#")).every((l) => Math.abs(l.angle) > maxRose)).toBe(true);
-    // Every stem ends at the tip of the paper cone.
-    for (const l of stems) {
-      expect(l.x + l.w / 2).toBeCloseTo(0.5, 3);
-      expect(l.y + l.h).toBeCloseTo(STAGE_ASPECT * 0.985, 3);
-      expect(Math.abs(l.angle)).toBeLessThanOrEqual(45);
+  it("a dome of blooms: every focal stem has a place, greenery behind, fillers and deco in front", () => {
+    const { items } = layoutBouquet(priced, { paperId: "kraft", stems: { "rose-dunkelrot": 5, eukalyptus: 2, "schleierkraut-weiss": 1, "herzstecker-rot": 1 } });
+    expect(items).toHaveLength(9);
+    expect(new Set(items.map((i) => i.key)).size).toBe(9);
+    expect(items.slice(0, 2).every((i) => i.role === "green")).toBe(true);
+    expect(items.at(-1)!.role).toBe("deco");
+    expect(items.at(-2)!.role).toBe("filler");
+    const blooms = items.filter((i) => i.role === "focal");
+    expect(blooms.map((i) => i.slot).sort()).toEqual([0, 1, 2, 3, 4]);
+    // Painted from the top down, so each bloom covers the stem end of the one above it.
+    expect(blooms.map((i) => i.y)).toEqual([...blooms.map((i) => i.y)].sort((x, y) => x - y));
+    for (const i of items) expectOnStage(i);
+  });
+
+  it("the largest bouquet still fits the stage and the blooms shrink as it grows", () => {
+    const small = layoutBouquet(priced, { paperId: "kraft", stems: { "rose-dunkelrot": 7 } }).items;
+    const big = layoutBouquet(priced, { paperId: "kraft", stems: { "rose-dunkelrot": 40, eukalyptus: 6, "schleierkraut-weiss": 6, "herzstecker-rot": 5 } }).items;
+    expect(big[10].size).toBeLessThan(small[0].size);
+    for (const i of big) expectOnStage(i);
+    // The wrapping grows a little with the bouquet and always stands on the stage.
+    const paperOf = (n: number) => layoutBouquet(priced, { paperId: "kraft", stems: n ? { "rose-dunkelrot": n } : {} }).paper;
+    expect(paperOf(40).w).toBeGreaterThan(paperOf(3).w);
+    for (const n of [0, 7, 40]) {
+      const p = paperOf(n);
+      expect(p.x).toBeGreaterThanOrEqual(0);
+      expect(p.x + p.w).toBeLessThanOrEqual(1);
+      expect(p.y).toBeGreaterThanOrEqual(0);
+      expect(p.y + p.h).toBeLessThanOrEqual(STAGE_ASPECT);
     }
   });
 
-  it("adding a stem keeps the keys of the others (they move, they are not redrawn)", () => {
-    const before = layoutBouquet(priced, { paperId: "kraft", stems: { "rose-dunkelrot": 3 } }).map((l) => l.key);
-    const after = layoutBouquet(priced, { paperId: "kraft", stems: { "rose-dunkelrot": 4 } }).map((l) => l.key);
-    expect(after).toEqual(expect.arrayContaining(before));
-    expect(after).toHaveLength(before.length + 1);
+  it("places are symmetric for small bouquets and centred for every count", () => {
+    expect(domeSlots(0)).toEqual([]);
+    expect(domeSlots(1)).toEqual([{ x: 0, y: 0 }]);
+    expect(domeSlots(7)[0]).toEqual({ x: 0, y: 0 });
+    for (const n of [2, 3, 5, 7, 8, 13, 19, 40]) {
+      const pts = domeSlots(n);
+      expect(pts).toHaveLength(n);
+      expect(Math.abs(pts.reduce((sum, p) => sum + p.x, 0) / n), `${n} x`).toBeLessThan(1e-6);
+      expect(Math.abs(pts.reduce((sum, p) => sum + p.y, 0) / n), `${n} y`).toBeLessThan(1e-6);
+    }
   });
 
-  it("an empty selection shows just the paper; unknown ids are ignored", () => {
-    expect(layoutBouquet(priced, { paperId: "kraft", stems: {} }).map((l) => l.kind)).toEqual(["paper-back", "paper-front"]);
-    expect(layoutBouquet(priced, { paperId: "kraft", stems: { tulpe: 3 } })).toHaveLength(2);
+  it("the customer's arrangement decides which bloom sits where", () => {
+    const stems = { "rose-pink": 2, "rose-dunkelrot": 1 };
+    const at = (order: string[]) => Object.fromEntries(layoutBouquet(priced, { paperId: "rosa", stems, order }).items.map((i) => [i.slot, i.flowerId]));
+    expect(at(["rose-dunkelrot", "rose-pink", "rose-pink"])).toEqual({ 0: "rose-dunkelrot", 1: "rose-pink", 2: "rose-pink" });
+    expect(at(["rose-pink", "rose-pink", "rose-dunkelrot"])).toEqual({ 0: "rose-pink", 1: "rose-pink", 2: "rose-dunkelrot" });
+  });
+
+  it("adding a stem keeps the keys of the others (they move, they are not redrawn)", () => {
+    const before = keys({ paperId: "kraft", stems: { "rose-dunkelrot": 3 } });
+    const after = keys({ paperId: "kraft", stems: { "rose-dunkelrot": 4 } });
+    expect(after).toEqual(expect.arrayContaining(before));
+    expect(after).toHaveLength(before.length + 1);
+    expect(after).toContain("rose-dunkelrot#3");
+  });
+
+  it("the wrapping takes the paper's colour; an empty selection shows just the paper", () => {
+    const empty = layoutBouquet(priced, { paperId: "schwarz", stems: {} });
+    expect(empty.items).toEqual([]);
+    expect(empty.foliage).toBeNull();
+    expect(empty.paper.color).toBe("#1f1f22");
+    expect(layoutBouquet(priced, { paperId: "kraft", stems: { tulpe: 3 } }).items).toEqual([]);
+    expect(layoutBouquet(priced, { paperId: "rosa", stems: {} }).paper.color).toBe("#f2b8c6");
+    // Leaves behind the blooms, inside the opening of the paper.
+    const full = layoutBouquet(priced, { paperId: "rosa", stems: { "rose-dunkelrot": 12 } });
+    expect(full.foliage).not.toBeNull();
+    expect(full.foliage!.x).toBeGreaterThan(full.paper.x);
+    expect(full.foliage!.y).toBeGreaterThan(full.paper.y - full.foliage!.r);
   });
 });
 
@@ -193,7 +290,8 @@ describe("order", () => {
     const { line, cartItem, product } = r.lines[0];
     expect(line).toMatchObject({
       productId: "configurator", productName: "Strauß selbst gebunden", custom: true, quantity: 2, unitPrice: 36, stems: 9, sizeLabel: "9 Stiele",
-      image: "/api/configurator/preview/kraft_eukalyptus.2_nelke-rot.2_rose-cremeweiss.2_rose-dunkelrot.3", floristNote: "rund gebunden",
+      // default arrangement (the flowers take turns): nelke, rose-creme, rose-rot, nelke, rose-creme, rose-rot, rose-rot
+      image: "/api/configurator/preview/kraft_eukalyptus.2_nelke-rot.2_rose-cremeweiss.2_rose-dunkelrot.3~1231233", floristNote: "rund gebunden",
     });
     expect(line.description).toContain("3 × Rose Dunkelrot");
     expect(line.description).toContain("Papier: Kraft");
@@ -201,6 +299,11 @@ describe("order", () => {
     expect(line.floristBudget).toBeUndefined();
     expect(cartItem.snapshot.unitPrice).toBe(36);
     expect(product).toEqual({ sameDayCapable: false, deliverable: true });
+    // The customer's own arrangement ends up in the picture of the line.
+    const mine = ["rose-dunkelrot", "rose-dunkelrot", "rose-dunkelrot", "rose-cremeweiss", "rose-cremeweiss", "nelke-rot", "nelke-rot"];
+    const arranged = resolveLines([{ ...item, bouquet: { ...sel, order: mine } }], [], [], { config: priced });
+    expect(arranged.ok && arranged.lines[0].line.image.endsWith("~3332211")).toBe(true);
+    expect(arranged.ok && arranged.lines[0].line.unitPrice).toBe(36);
   });
 
   it("not orderable while switched off or without prices – except for the admin preview with complete prices", () => {

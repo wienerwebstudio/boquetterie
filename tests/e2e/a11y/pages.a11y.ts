@@ -18,12 +18,13 @@ const PAGES: { path: string; name: string; withCart?: boolean; prepare?: (page: 
   { path: "/widerruf", name: "Widerrufsbelehrung" },
   { path: "/vertrag-widerrufen", name: "Vertrag widerrufen" },
   { path: "/anlaesse/geburtstag", name: "Anlass Geburtstag" },
-  { path: "/strauss-binden", name: "Strauß selbst binden (Papier)" },
+  { path: "/strauss-binden", name: "Strauß selbst binden (leer)" },
   {
-    path: "/strauss-binden", name: "Strauß selbst binden (Blumen)",
+    path: "/strauss-binden", name: "Strauß selbst binden (mit Blumen, Blüte aufgenommen)",
     prepare: async (page) => {
-      await page.getByTestId("bouquet-next").click();
-      await page.getByTestId("flower-rose-dunkelrot").getByRole("button", { name: /hinzufügen/ }).click();
+      const rose = page.getByTestId("flower-rose-dunkelrot").getByRole("button", { name: /hinzufügen/ });
+      for (let i = 0; i < 3; i++) await rose.click();
+      await page.getByTestId("bouquet-preview").locator('button[data-slot="0"]').click();
     },
   },
   { path: "/anfrage", name: "Anfrage" },

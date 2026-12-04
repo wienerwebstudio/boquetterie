@@ -3,43 +3,104 @@ import { create } from "zustand";
 import { persist, createJSONStorage } from "zustand/middleware";
 
 /**
- * Selection in "Strauß selbst binden". Kept for the browser session, so a reload on the phone
- * does not throw the bouquet away. Rehydrated by the page after mount (`skipHydration`), so
+ * The bouquet being bound in "Strauß selbst binden". Kept for the browser session, so a reload
+ * on the phone does not throw it away. Rehydrated by the page after mount (`skipHydration`), so
  * the first render matches the server's empty one.
+ *
+ * `order` = the blooms in the dome from the middle outwards (focal flowers, one entry per stem);
+ * `stems` = how many of each flower, greenery and decoration included.
  */
-export interface BouquetState {
+interface Snapshot { stems: Record<string, number>; order: string[] }
+
+export interface BouquetState extends Snapshot {
   paperId: string;
-  stems: Record<string, number>;
+  /** Earlier states for "Rückgängig" (not persisted). */
+  history: Snapshot[];
   setPaper: (paperId: string) => void;
-  setCount: (flowerId: string, count: number) => void;
-  clearStems: () => void;
+  /** One more stem; `focal` blooms also take the next place in the dome. */
+  add: (flowerId: string, focal: boolean) => void;
+  /** Removes one stem: the bloom at `slot`, or (without a slot) the last one of that flower. */
+  remove: (flowerId: string, slot?: number) => void;
+  swap: (a: number, b: number) => void;
+  shuffle: () => void;
+  clear: () => void;
+  undo: () => void;
   /** Drops what the current config no longer offers (after rehydration). */
-  prune: (paperIds: string[], flowerIds: string[]) => void;
+  prune: (paperIds: string[], flowers: { id: string; focal: boolean }[]) => void;
 }
+
+const MAX_HISTORY = 40;
 
 export const useBouquet = create<BouquetState>()(
   persist(
-    (set, get) => ({
-      paperId: "",
-      stems: {},
-      setPaper: (paperId) => set({ paperId }),
-      setCount: (flowerId, count) => {
-        const stems = { ...get().stems };
-        if (count <= 0) delete stems[flowerId]; else stems[flowerId] = count;
-        set({ stems });
-      },
-      clearStems: () => set({ stems: {} }),
-      prune: (paperIds, flowerIds) => {
-        const { paperId, stems } = get();
-        const kept = Object.fromEntries(Object.entries(stems).filter(([id, q]) => flowerIds.includes(id) && Number.isInteger(q) && q > 0 && q <= 40));
-        const paper = paperIds.includes(paperId) ? paperId : paperIds.length === 1 ? paperIds[0] : "";
-        if (paper !== paperId || Object.keys(kept).length !== Object.keys(stems).length) set({ paperId: paper, stems: kept });
-      },
-    }),
+    (set, get) => {
+      const change = (next: Snapshot) => {
+        const { stems, order, history } = get();
+        set({ ...next, history: [...history.slice(-MAX_HISTORY + 1), { stems, order }] });
+      };
+      return {
+        paperId: "",
+        stems: {},
+        order: [],
+        history: [],
+        setPaper: (paperId) => set({ paperId }),
+        add: (flowerId, focal) => {
+          const { stems, order } = get();
+          change({ stems: { ...stems, [flowerId]: (stems[flowerId] ?? 0) + 1 }, order: focal ? [...order, flowerId] : order });
+        },
+        remove: (flowerId, slot) => {
+          const { stems, order } = get();
+          if (!stems[flowerId]) return;
+          const left = { ...stems };
+          if (left[flowerId] <= 1) delete left[flowerId]; else left[flowerId]--;
+          const at = slot !== undefined && order[slot] === flowerId ? slot : order.lastIndexOf(flowerId);
+          change({ stems: left, order: at >= 0 ? order.filter((_, i) => i !== at) : order });
+        },
+        swap: (a, b) => {
+          const { stems, order } = get();
+          if (a === b || !order[a] || !order[b]) return;
+          const next = [...order];
+          [next[a], next[b]] = [next[b], next[a]];
+          change({ stems, order: next });
+        },
+        shuffle: () => {
+          const { stems, order } = get();
+          if (order.length < 2) return;
+          const next = [...order];
+          for (let i = next.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [next[i], next[j]] = [next[j], next[i]];
+          }
+          change({ stems, order: next });
+        },
+        clear: () => { if (Object.keys(get().stems).length) change({ stems: {}, order: [] }); },
+        undo: () => {
+          const { history } = get();
+          const last = history.at(-1);
+          if (last) set({ ...last, history: history.slice(0, -1) });
+        },
+        prune: (paperIds, flowers) => {
+          const { paperId, stems, order } = get();
+          const known = new Map(flowers.map((f) => [f.id, f.focal]));
+          const kept = Object.fromEntries(Object.entries(stems).filter(([id, q]) => known.has(id) && Number.isInteger(q) && q > 0 && q <= 40));
+          // The arrangement must list exactly the focal stems; otherwise it is rebuilt flower by flower.
+          const want: Record<string, number> = {};
+          for (const [id, q] of Object.entries(kept)) if (known.get(id)) want[id] = q;
+          const left = { ...want };
+          let valid = Array.isArray(order);
+          if (valid) for (const id of order) { if (!left[id]) { valid = false; break; } left[id]--; }
+          if (valid) valid = Object.values(left).every((q) => q === 0);
+          const nextOrder = valid ? order : Object.entries(want).flatMap(([id, q]) => Array<string>(q).fill(id));
+          const paper = paperIds.includes(paperId) ? paperId : "";
+          if (paper !== paperId || !valid || Object.keys(kept).length !== Object.keys(stems).length) set({ paperId: paper, stems: kept, order: nextOrder, history: [] });
+        },
+      };
+    },
     {
       name: "blumora-bouquet",
+      version: 2,
       storage: createJSONStorage(() => sessionStorage),
-      partialize: (s) => ({ paperId: s.paperId, stems: s.stems }),
+      partialize: (s) => ({ paperId: s.paperId, stems: s.stems, order: s.order }),
       skipHydration: true,
     },
   ),

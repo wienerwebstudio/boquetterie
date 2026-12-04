@@ -1,7 +1,12 @@
 # Strauß selbst binden (Konfigurator)
 
-Seite `/strauss-binden` (in allen Sprachen unter demselben Pfad, z. B. `/en/strauss-binden`): Papier wählen → Blumen einzeln
-zusammenstellen → Zusammenfassung → Warenkorb. Die Vorschau wird live aus freigestellten Einzelbildern zusammengesetzt.
+Seite `/strauss-binden` (in allen Sprachen unter demselben Pfad, z. B. `/en/strauss-binden`). Der Strauß ist ein kleines
+Spiel: oben die Bühne mit dem Strauß im Einschlagpapier, unten die Theke mit Papierfarben und Blumen.
+
+- Blume an der Theke antippen → sie fliegt in den Strauß (nächster Platz in der Kuppel).
+- Blüte im Strauß antippen → aufgenommen; eine zweite antippen tauscht die beiden, „Entfernen“ nimmt sie heraus.
+- „Rückgängig“, „Neu mischen“, „Auswahl leeren“ an der Bühne; Papierfarbe wechselt sofort.
+- „Fertig“ → Zusammenfassung mit Wunsch an die Floristik, PLZ/Liefertag → Warenkorb.
 
 ## Live schalten
 
@@ -26,7 +31,7 @@ Das Repo liefert `content/configurator.json` **ausgeschaltet und ohne Preise**. 
 | `greenCounts` | Zählt Grün zur Stielzahl? Deko zählt nie (max. 5 Deko-Stecker) |
 | `bindingFee` | Bindegebühr in €, `null` = noch nicht gesetzt |
 | `tiers[]` | Preisstufen: `price` pro Stiel, `null` = noch nicht gesetzt |
-| `papers[]` | Papier: Name, Farbpunkt, Bild hinten/vorne, Preis, wählbar |
+| `papers[]` | Papierfarbe: Name, Farbe (Hex), Preis, wählbar – im Admin frei erweiterbar |
 | `groups[]` | Reiter im Konfigurator |
 | `flowers[]` | Blume: Name, Gruppe, Bild, Preisstufe, Platz im Strauß (`role`), wählbar |
 
@@ -45,19 +50,35 @@ Bild im Repo (siehe unten).
 - Partner-Budget: für selbst gebundene Sträuße gibt es keines aus der Budget-Liste – es wird pro Bestellung eingetragen.
 - Kein Lagerbestand; ausverkaufte Sorten im Admin auf „nicht wählbar“ stellen.
 
-## Vorschaubild
+## Bild
 
-- `layoutBouquet` (`src/lib/bouquet-layout.ts`) legt deterministisch fest, wo jeder Stiel sitzt: Grün hinten/außen,
-  Blüten auf einer Sonnenblumen-Spirale (Mitte → außen), Deko vorne. Gleiche Auswahl = gleiches Bild.
-- Die Seite zeichnet die Ebenen mit CSS (`BouquetPreview`), der Server dieselben mit sharp:
+- `layoutBouquet` (`src/lib/bouquet-layout.ts`) legt deterministisch fest, wo jede Blüte sitzt: eine runde Kuppel
+  (wenige Blüten: symmetrischer Ring, sonst Sonnenblumen-Spirale von der Mitte nach außen), Grün außen dahinter,
+  Beiwerk und Deko obenauf. Gleiche Auswahl + gleiche Anordnung = gleiches Bild.
+- Die **Anordnung** gehört zur Auswahl: `bouquet.order` = Blumen-IDs von der Mitte nach außen (nur Blüten mit
+  `role: "focal"`). Passt sie nicht exakt zu den Stielen, gilt die Standard-Anordnung (`bouquetOrder`).
+- Ebenen: Einschlagpapier, dunkles Laub, Blüten, Vorderseite des Papiers (die Blumen sitzen IM Papier).
+  Die Seite zeichnet sie als HTML-Ebenen (`BouquetPreview`), der Server dieselben mit sharp:
   `GET /api/configurator/preview/<code>` liefert ein JPEG (Warenkorb, Bestellung, Mails).
-  `<code>` = `papier_blume.anzahl_blume.anzahl` (`bouquetCode`), z. B. `kraft_eukalyptus.2_rose-dunkelrot.3`.
+  `<code>` = `papier_blume.anzahl_…[~anordnung]` (`bouquetCode`), z. B. `rosa_eukalyptus.2_rose-dunkelrot.3~111`.
 
-## Bilder
+## Einschlagpapier
 
-`public/images/konfigurator/<id>.webp`, 400 × 600 px, transparent, **Stielende unten in der Mitte** (darum drehen sich
-die Stiele). Neue Blume: Bild so ablegen, Eintrag in `flowers[]` ergänzen (Repo + Migration bzw. Datenbank),
-Übersetzungen in `src/i18n/messages/*/configurator.ts` (`names`).
+Ein fotografiertes weißes Einschlagpapier mit Schleife (KI-Bild, Higgsfield) ist die Vorlage:
+`public/images/konfigurator/papier/basis-hinten.webp` (ganzes Papier) und `basis-vorne.webp` (alles unterhalb des
+vorderen Rands der Öffnung – wird über die Blumen gelegt). Jede Farbe entsteht daraus durch Einfärben, wobei Licht,
+Schatten und Falten des Fotos erhalten bleiben (`src/lib/bouquet-paper.ts`).
+
+- Farben des Repos liegen fertig gerechnet daneben (`<hex>-hinten.webp`, `<hex>-vorne.webp`; Liste
+  `STATIC_PAPER_COLORS`). Neu erzeugen: lokal `curl localhost:3000/api/configurator/paper/<hex>/back|front`.
+- Eine im Admin hinzugefügte Farbe braucht keine Datei: `/api/configurator/paper/<hex>/<back|front>` färbt bei Bedarf ein.
+- Die Geometrie der Öffnung (Ellipse) steht als `PAPER` in `bouquet-layout.ts`; bei einem neuen Basisbild neu vermessen.
+
+## Blumenbilder
+
+`public/images/konfigurator/<id>.webp`: quadratisch (300 px), transparent, **der Blütenkopf in der Mitte** (aus dem
+Stielfoto ausgeschnitten). Neue Blume: Bild so ablegen, Eintrag in `flowers[]` ergänzen (Repo + Migration bzw.
+Datenbank), Übersetzungen in `src/i18n/messages/*/configurator.ts` (`names`).
 
 ## Analytics
 

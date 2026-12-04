@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "Stel je boeket zelf samen: kies het papier en zoek je bloemen per stuk uit – wij binden het vers met de hand en bezorgen in Wenen.",
   eyebrow: "Jouw boeket",
   title: "Stel je eigen boeket samen",
-  intro: "Kies het papier en stel je bloemen samen. Wij binden het boeket vers met de hand.",
+  intro: "Tik op bloemen en zet ze in je boeket. Wij binden het vers met de hand.",
   previewBanner: "Voorbeeld – alleen zichtbaar voor jullie. Klanten zien deze pagina pas als de configurator in de admin is ingeschakeld.",
   pricesMissing: "De prijzen zijn nog niet volledig ingevuld. Bestellen kan pas daarna.",
 
@@ -92,7 +92,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "Decoratie",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Tik hieronder op een bloem – die gaat naar je boeket.",
+    bloom: "{name}, plek {n}",
+    extra: "{name} in het boeket",
+    picked: "{name} geselecteerd",
+    swapHint: "Tik op een andere bloem om te wisselen",
+    removeOne: "Verwijderen",
+    deselect: "Selectie opheffen",
+    undo: "Ongedaan maken",
+    shuffle: "Opnieuw schikken",
+    ready: "Klaar om te binden",
+    paper: "Papier: {name}",
+    shelf: "Bloementoonbank",
+    done: "Klaar",
+    keepBinding: "Verder binden",
+    stage: "Jouw boeket – tik op een bloem om die te wisselen of te verwijderen",
+  },
+
   papers: {
+    weiss: "Wit",
+    rosa: "Roze",
+    pink: "Felroze",
+    lila: "Lila",
+    weinrot: "Wijnrood",
+    schwarz: "Zwart",
+    gruen: "Donkergroen",
+    blau: "Blauw",
     kraft: "Kraftpapier",
   },
 

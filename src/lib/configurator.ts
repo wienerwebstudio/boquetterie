@@ -135,6 +135,36 @@ export function runningPrice(config: ConfiguratorConfig, sel: BouquetSelection):
   return round2(sum);
 }
 
+/* ---------------- arrangement ---------------- */
+
+type Flowers = Pick<ConfiguratorConfig, "flowers">;
+
+/** Ids of the focal flowers in a selection (the blooms that get a place in the dome), sorted. */
+function focalIds(config: Flowers, stems: Stems): string[] {
+  return Object.keys(stems).filter((id) => stems[id] > 0 && config.flowers.find((f) => f.id === id)?.role === "focal").sort();
+}
+
+/** Default arrangement: the flowers take turns, so equal ones do not clump. */
+export function defaultOrder(config: Flowers, stems: Stems): string[] {
+  const ids = focalIds(config, stems);
+  const out: string[] = [];
+  for (let round = 0, added = true; added; round++) {
+    added = false;
+    for (const id of ids) if (stems[id] > round) { out.push(id); added = true; }
+  }
+  return out;
+}
+
+/** The arrangement to draw: the customer's `order` when it matches the stems exactly, else the default. */
+export function bouquetOrder(config: Flowers, sel: BouquetSelection): string[] {
+  const fallback = defaultOrder(config, sel.stems);
+  if (!sel.order || sel.order.length !== fallback.length) return fallback;
+  const left: Record<string, number> = {};
+  for (const id of fallback) left[id] = (left[id] ?? 0) + 1;
+  for (const id of sel.order) { if (!left[id]) return fallback; left[id]--; }
+  return sel.order;
+}
+
 /* ---------------- text & code ---------------- */
 
 /** "3 × Rose Dunkelrot" per line, then the paper – what the florist binds. `names` translates flower ids (customer mails). */
@@ -146,15 +176,26 @@ export function describeBouquet(bouquet: OrderBouquet, opts: { paperLabel?: stri
 }
 
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const ORDER_CHARS = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
-/** URL-safe, canonical code of a composition: `kraft_eukalyptus.2_rose-dunkelrot.3` (stems sorted by id). */
+/**
+ * URL-safe, canonical code of a composition: `kraft_eukalyptus.2_rose-dunkelrot.3` (stems sorted by id).
+ * An arrangement follows after `~`: one character per place, the index of the flower in the sorted
+ * stem list (`kraft_rose-pink.2_rose-rot.1~010`).
+ */
 export function bouquetCode(sel: BouquetSelection): string {
   const stems = Object.entries(sel.stems).filter(([, q]) => q > 0).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0));
-  return [sel.paperId, ...stems.map(([id, q]) => `${id}.${q}`)].join("_");
+  const code = [sel.paperId, ...stems.map(([id, q]) => `${id}.${q}`)].join("_");
+  if (!sel.order?.length || stems.length > ORDER_CHARS.length) return code;
+  const index = new Map(stems.map(([id], i) => [id, i]));
+  if (sel.order.some((id) => !index.has(id))) return code;
+  return `${code}~${sel.order.map((id) => ORDER_CHARS[index.get(id)!]).join("")}`;
 }
 
-export function parseBouquetCode(code: string): BouquetSelection | null {
-  if (!code || code.length > 2400) return null;
+export function parseBouquetCode(input: string): BouquetSelection | null {
+  if (!input || input.length > 2600) return null;
+  const [code, orderPart, ...rest] = input.split("~");
+  if (rest.length) return null;
   const [paperId, ...parts] = code.split("_");
   if (!ID.test(paperId) || parts.length > 80) return null;
   const stems: Stems = {};
@@ -168,7 +209,16 @@ export function parseBouquetCode(code: string): BouquetSelection | null {
     total += q;
   }
   if (total > MAX_TOTAL_STEMS) return null;
-  return { paperId, stems };
+  if (orderPart === undefined) return { paperId, stems };
+  const ids = Object.keys(stems).sort();
+  if (!orderPart || orderPart.length > MAX_TOTAL_STEMS) return null;
+  const order: string[] = [];
+  for (const ch of orderPart) {
+    const id = ids[ORDER_CHARS.indexOf(ch)];
+    if (!id) return null;
+    order.push(id);
+  }
+  return { paperId, stems, order };
 }
 
 export const bouquetPreviewUrl = (sel: BouquetSelection) => `${BOUQUET_PREVIEW_PREFIX}${bouquetCode(sel)}`;
@@ -186,5 +236,8 @@ export function parseBouquetSelection(input: unknown): BouquetSelection | null {
     if (!ID.test(id) || id.length > 60 || typeof q !== "number" || !Number.isInteger(q) || q < 1 || q > MAX_PER_FLOWER) return null;
     out[id] = q;
   }
-  return { paperId, stems: out };
+  const order = (input as Record<string, unknown>).order;
+  if (order === undefined) return { paperId, stems: out };
+  if (!Array.isArray(order) || order.length > MAX_TOTAL_STEMS || order.some((id) => typeof id !== "string" || !(id in out))) return null;
+  return { paperId, stems: out, order: order as string[] };
 }

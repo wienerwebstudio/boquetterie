@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "Složite buket sami: odaberite papir, birajte cvijeće pojedinačno – mi ga svježe ručno aranžiramo i dostavljamo u Beču.",
   eyebrow: "Vaš buket",
   title: "Složite svoj buket",
-  intro: "Odaberite papir i složite svoje cvijeće. Buket svježe aranžiramo ručno.",
+  intro: "Dodirnite cvijeće i stavite ga u svoj buket. Svježe ga aranžiramo ručno.",
   previewBanner: "Pregled – vidljiv samo vama. Kupci će ovu stranicu vidjeti tek kada se konfigurator uključi u adminu.",
   pricesMissing: "Cijene još nisu u potpunosti unesene. Naručivanje je moguće tek nakon toga.",
 
@@ -102,7 +102,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "Dekoracija",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Dodirnite cvijet ispod – prelazi u Vaš buket.",
+    bloom: "{name}, mjesto {n}",
+    extra: "{name} u buketu",
+    picked: "Odabrano: {name}",
+    swapHint: "Dodirnite drugi cvijet za zamjenu",
+    removeOne: "Ukloni",
+    deselect: "Odznači",
+    undo: "Poništi",
+    shuffle: "Promiješaj ponovo",
+    ready: "Spreman za aranžiranje",
+    paper: "Papir: {name}",
+    shelf: "Cvjetni pult",
+    done: "Gotovo",
+    keepBinding: "Nastavi slaganje",
+    stage: "Vaš buket – dodirnite cvijet da ga zamijenite ili uklonite",
+  },
+
   papers: {
+    weiss: "Bijeli",
+    rosa: "Ružičasti",
+    pink: "Pink",
+    lila: "Ljubičasti",
+    weinrot: "Bordo",
+    schwarz: "Crni",
+    gruen: "Tamnozeleni",
+    blau: "Plavi",
     kraft: "Natron",
   },
 

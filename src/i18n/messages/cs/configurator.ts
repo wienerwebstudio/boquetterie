@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "Sestavte si kytici sami: vyberte papír a květiny po jedné – čerstvě ji ručně uvážeme a doručíme ve Vídni.",
   eyebrow: "Vaše kytice",
   title: "Sestavte si vlastní kytici",
-  intro: "Vyberte papír a sestavte si květiny. Kytici čerstvě ručně uvážeme.",
+  intro: "Klepněte na květiny a vložte je do své kytice. Čerstvě vám ji ručně uvážeme.",
   previewBanner: "Náhled – viditelný jen pro vás. Zákazníci tuto stránku uvidí, až bude konfigurátor zapnutý v administraci.",
   pricesMissing: "Ceny ještě nejsou kompletně zadané. Objednat bude možné až poté.",
 
@@ -102,7 +102,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "Dekorace",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Klepněte dole na květinu – přesune se do vaší kytice.",
+    bloom: "{name}, místo {n}",
+    extra: "{name} v kytici",
+    picked: "Vybráno: {name}",
+    swapHint: "Klepnutím na jiný květ je prohodíte",
+    removeOne: "Odebrat",
+    deselect: "Zrušit výběr",
+    undo: "Vrátit zpět",
+    shuffle: "Promíchat",
+    ready: "Připraveno k vázání",
+    paper: "Papír: {name}",
+    shelf: "Květinový pult",
+    done: "Hotovo",
+    keepBinding: "Pokračovat ve vázání",
+    stage: "Vaše kytice – klepnutím na květ ho vyměníte nebo odeberete",
+  },
+
   papers: {
+    weiss: "Bílý",
+    rosa: "Růžový",
+    pink: "Sytě růžový",
+    lila: "Lila",
+    weinrot: "Vínový",
+    schwarz: "Černý",
+    gruen: "Tmavě zelený",
+    blau: "Modrý",
     kraft: "Kraftový papír",
   },
 

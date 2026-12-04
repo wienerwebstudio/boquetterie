@@ -1078,16 +1078,15 @@ export const configuratorSchema: SingletonSchema = {
     },
     {
       title: "Papier",
+      description: "Jede Farbe wird im Konfigurator gezeichnet – ein Foto ist nicht nötig. Neue Farbe: Zeile hinzufügen, ID klein und ohne Leerzeichen (z. B. gold).",
       fields: [
         {
-          key: "papers", label: "Papiere", type: "list", itemLabel: "Papier", fixedLength: true, span: "full",
+          key: "papers", label: "Papierfarben", type: "list", itemLabel: "Papier", span: "full",
           fields: [
-            { key: "id", label: "ID", type: "text", readonly: true, span: "third" },
+            { key: "id", label: "ID", type: "text", required: true, span: "third", placeholder: "gold" },
             { key: "name", label: "Name", type: "text", required: true, span: "third" },
+            { key: "color", label: "Farbe (Hex)", type: "text", required: true, span: "third", placeholder: "#c59a6b" },
             { key: "price", label: "Preis (€, 0 = inklusive)", type: "number", nullable: true, min: 0, step: 0.1, span: "third" },
-            { key: "swatch", label: "Farbpunkt (Hex)", type: "text", required: true, span: "third", placeholder: "#c59a6b" },
-            { key: "imageBack", label: "Bild hinten", type: "text", readonly: true, span: "third" },
-            { key: "imageFront", label: "Bild vorne", type: "text", readonly: true, span: "third" },
             { key: "active", label: "Wählbar", type: "boolean", span: "third" },
           ],
         },

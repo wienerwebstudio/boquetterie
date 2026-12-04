@@ -2,7 +2,8 @@ import { expect, test, type Page } from "@playwright/test";
 import { ADMIN_PASSWORD, PLZ_SERVED, gotoPage } from "./helpers";
 
 /**
- * "Strauß selbst binden": paper → flowers → summary → cart → mock payment → order.
+ * "Strauß selbst binden" – the bouquet as a small game: tap flowers into the bouquet, change
+ * the paper, pick blooms up, swap and remove them → summary → cart → mock payment → order.
  * The fixture (tests/fixtures/content/configurator.json) switches the configurator on with
  * test prices: rose 4, standard 2.5, green 1.5, paper 2, binding 6 – min. 7 stems.
  */
@@ -10,6 +11,16 @@ import { ADMIN_PASSWORD, PLZ_SERVED, gotoPage } from "./helpers";
 const add = async (page: Page, id: string, times: number) => {
   const plus = page.getByTestId(`flower-${id}`).getByRole("button", { name: /hinzufügen/ });
   for (let i = 0; i < times; i++) await plus.click();
+};
+
+/** 3 dark red roses, 2 cream roses, 2 carnations, 2 eucalyptus = 9 stems, € 36,00 with paper and binding. */
+const bindBouquet = async (page: Page) => {
+  await add(page, "rose-dunkelrot", 3);
+  await add(page, "rose-cremeweiss", 2);
+  await page.getByTestId("group-nelken").click();
+  await add(page, "nelke-rot", 2);
+  await page.getByTestId("group-gruen").click();
+  await add(page, "eukalyptus", 2);
 };
 
 async function adminLogin(page: Page, next: string) {
@@ -34,69 +45,105 @@ test.describe("Strauß selbst binden", () => {
     await expect(page.getByTestId("configurator-teaser").getByRole("link", { name: "Jetzt zusammenstellen" })).toHaveAttribute("href", "/strauss-binden");
   });
 
-  test("Zusammenstellen, Preis, Regeln und Vorschau", async ({ page }) => {
+  test("Das Spiel: Papier wechseln, Blumen einsetzen, tauschen, entfernen", async ({ page }) => {
     await gotoPage(page, "/strauss-binden");
     const next = page.getByTestId("bouquet-next");
     const price = page.getByTestId("bouquet-price");
+    const preview = page.getByTestId("bouquet-preview");
+    const flowerAt = (slot: number) => preview.locator(`[data-flower]:has(> button[data-slot="${slot}"])`);
 
-    /* ---- Schritt 1: Papier (ein Papier = vorgewählt) ---- */
-    await expect(page.getByTestId("paper-kraft")).toHaveAttribute("aria-pressed", "true");
+    /* ---- Papier: das erste ist gewählt, ein Tipp färbt das Einschlagpapier um ---- */
     await expect(price).toContainText("8,00"); // paper 2 + binding 6
-    await next.click();
+    await expect(page.getByTestId("stage-hint")).toBeVisible();
+    await page.getByTestId("group-paper").click();
+    await expect(page.getByTestId("paper-rosa")).toHaveAttribute("aria-pressed", "true");
+    await expect(preview.locator("img[data-layer='paper-back']")).toHaveAttribute("src", /f2b8c6-hinten\.webp$/);
+    await page.getByTestId("paper-schwarz").click();
+    await expect(preview.locator("img[data-layer='paper-back']")).toHaveAttribute("src", /1f1f22-hinten\.webp$/);
+    await expect(preview.locator("img[data-layer='paper-front']")).toHaveAttribute("src", /1f1f22-vorne\.webp$/);
 
-    /* ---- Schritt 2: Blumen ---- */
-    await expect(page.getByRole("heading", { name: "Stell deine Blumen zusammen" })).toBeVisible();
+    /* ---- Blumen einsetzen ---- */
+    await page.getByTestId("group-rosen").click();
     // Switched-off flowers (AI-only pictures) are not offered.
     await expect(page.getByTestId("flower-sprayrose-dunkelrot")).toHaveCount(0);
     await expect(next).toBeDisabled();
     await add(page, "rose-dunkelrot", 3);
     await add(page, "rose-cremeweiss", 2);
+    await expect(page.getByTestId("stage-hint")).toHaveCount(0);
     await expect(page.getByTestId("stem-count")).toContainText("5 Stiele");
     await expect(page.getByTestId("stem-count")).toContainText("mind. 7, max. 40");
+    await expect(page.getByTestId("bouquet-status")).toContainText("Noch 2 Stiele bis zum Minimum");
     await expect(next).toBeDisabled(); // below the minimum
     await page.getByTestId("group-nelken").click();
     await add(page, "nelke-rot", 2);
     await page.getByTestId("group-gruen").click();
     await add(page, "eukalyptus", 2);
     await expect(page.getByTestId("stem-count")).toContainText("9 Stiele");
+    await expect(page.getByTestId("bouquet-status")).toContainText("Bereit zum Binden");
+    await expect(next).toBeEnabled();
     await expect(price).toContainText("36,00");
-    // One layer per stem between the two paper layers.
-    const preview = page.getByTestId("bouquet-preview");
-    await expect(preview.locator("img[data-layer='stem']")).toHaveCount(9);
-    await expect(preview.locator("img[data-layer='paper-back']")).toHaveCount(1);
-    await expect(preview.locator("img[data-layer='paper-front']")).toHaveCount(1);
-    await expect(preview).toHaveAttribute("aria-label", /3 × Rose Dunkelrot/);
-    // Minus removes a stem again.
-    await page.getByTestId("flower-eukalyptus").getByRole("button", { name: /entfernen/ }).click();
+    // One bloom per stem between the two paper layers; every bloom has its place.
+    await expect(preview.locator("[data-layer='focal']")).toHaveCount(7);
+    await expect(preview.locator("[data-layer='green']")).toHaveCount(2);
+    await expect(preview.locator("[data-layer='foliage']")).toHaveCount(1);
+    await expect(preview.getByRole("button", { name: "Rose Dunkelrot, Platz 1" })).toBeAttached();
+
+    /* ---- Blüte aufnehmen und mit einer anderen tauschen ---- */
+    await expect(flowerAt(0)).toHaveAttribute("data-flower", "rose-dunkelrot");
+    await expect(flowerAt(3)).toHaveAttribute("data-flower", "rose-cremeweiss");
+    await preview.locator('button[data-slot="0"]').click();
+    await expect(page.getByTestId("picked-bar")).toContainText("Rose Dunkelrot");
+    await preview.locator('button[data-slot="3"]').click();
+    await expect(page.getByTestId("picked-bar")).toHaveCount(0);
+    await expect(flowerAt(0)).toHaveAttribute("data-flower", "rose-cremeweiss");
+    await expect(flowerAt(3)).toHaveAttribute("data-flower", "rose-dunkelrot");
+    await expect(price).toContainText("36,00"); // swapping costs nothing
+
+    /* ---- Entfernen im Strauß, Rückgängig, Minus an der Theke ---- */
+    await preview.locator('button[data-slot="6"]').click();
+    await expect(page.getByTestId("picked-bar")).toContainText("Nelke Rot");
+    await page.getByTestId("picked-bar").getByRole("button", { name: "Entfernen" }).click();
+    await expect(preview.locator("[data-layer='focal']")).toHaveCount(6);
+    await expect(price).toContainText("33,50"); // one carnation less
+    await page.getByRole("button", { name: "Rückgängig" }).click();
+    await expect(preview.locator("[data-layer='focal']")).toHaveCount(7);
+    await expect(price).toContainText("36,00");
+    await page.getByTestId("remove-eukalyptus").click();
     await expect(price).toContainText("34,50");
     await add(page, "eukalyptus", 1);
     await expect(price).toContainText("36,00");
+    // "Neu mischen" rearranges the blooms; number and price stay.
+    await page.getByRole("button", { name: "Neu mischen" }).click();
+    await expect(preview.locator("[data-layer='focal']")).toHaveCount(7);
+    await expect(price).toContainText("36,00");
 
-    // The selection survives a reload (session storage).
+    /* ---- Der Strauß übersteht ein Neuladen (Sitzung), samt Papier und Anordnung ---- */
+    const placed = await flowerAt(0).getAttribute("data-flower");
     await page.reload();
     await expect(page.getByTestId("bouquet-price")).toContainText("36,00");
-    await page.getByTestId("bouquet-next").click();
-    await page.getByTestId("bouquet-next").click();
+    await expect(preview.locator("img[data-layer='paper-back']")).toHaveAttribute("src", /1f1f22-hinten\.webp$/);
+    await expect(flowerAt(0)).toHaveAttribute("data-flower", placed!);
 
-    /* ---- Schritt 3: Zusammenfassung ---- */
+    /* ---- Fertig: Zusammenfassung ---- */
+    await page.getByTestId("bouquet-next").click();
     const summary = page.getByTestId("bouquet-summary");
     await expect(summary).toContainText("Rose Dunkelrot");
-    await expect(summary).toContainText("Papier Kraft");
+    await expect(summary).toContainText("Papier Schwarz");
     await expect(summary).toContainText("Binden von Hand");
     await expect(page.getByTestId("bouquet-total")).toContainText("36,00");
     await expect(page.getByText(/Die Vorschau ist eine Illustration/)).toBeVisible();
+    await expect(page.getByTestId("bouquet-preview")).toHaveAttribute("aria-label", /Papier Schwarz mit 3 × Rose Dunkelrot/);
+    await page.getByRole("button", { name: "Weiter binden" }).click();
+    await expect(page.getByTestId("shelf")).toBeVisible();
   });
 
   test("Bestellung mit Mock-Zahlung: Zusammensetzung in Warenkorb, Bestellung und Admin @slow", async ({ page, request }) => {
     test.slow();
     await gotoPage(page, "/strauss-binden");
-    await page.getByTestId("bouquet-next").click();
-    await add(page, "rose-dunkelrot", 3);
-    await add(page, "rose-cremeweiss", 2);
-    await page.getByTestId("group-nelken").click();
-    await add(page, "nelke-rot", 2);
-    await page.getByTestId("group-gruen").click();
-    await add(page, "eukalyptus", 2);
+    await page.getByTestId("group-paper").click();
+    await page.getByTestId("paper-weinrot").click();
+    await page.getByTestId("group-rosen").click();
+    await bindBouquet(page);
     await page.getByTestId("bouquet-next").click();
     await expect(page.getByTestId("bouquet-total")).toContainText("36,00");
 
@@ -111,16 +158,22 @@ test.describe("Strauß selbst binden", () => {
     const line = drawer.getByRole("article", { name: /Strauß selbst gebunden, 9 Stiele/ });
     await expect(line).toBeVisible();
     await expect(line).toContainText("36,00");
-    await expect(line).toContainText("Papier Kraft");
-    // The picture of the line is the rendered composition.
+    await expect(line).toContainText("Papier Weinrot");
+    // The picture of the line is the rendered composition, arrangement included (after "~").
     const src = await line.locator("img").first().getAttribute("src");
-    expect(src).toContain("/api/configurator/preview/kraft_eukalyptus.2_nelke-rot.2_rose-cremeweiss.2_rose-dunkelrot.3");
+    expect(src).toContain("/api/configurator/preview/weinrot_eukalyptus.2_nelke-rot.2_rose-cremeweiss.2_rose-dunkelrot.3~3332211");
     const picture = await request.get(src!);
     expect(picture.status()).toBe(200);
     expect(picture.headers()["content-type"]).toBe("image/jpeg");
     expect((await picture.body()).length).toBeGreaterThan(5_000);
     expect((await request.get("/api/configurator/preview/kraft_tulpe.3")).status()).toBe(404);
     expect((await request.get("/api/configurator/preview/kraft_rose-dunkelrot.999")).status()).toBe(404);
+    // A paper colour without a pre-rendered file is tinted on demand.
+    const gold = await request.get("/api/configurator/paper/d4af37/front");
+    expect(gold.status()).toBe(200);
+    expect(gold.headers()["content-type"]).toBe("image/webp");
+    expect((await request.get("/api/configurator/paper/nothex/front")).status()).toBe(404);
+    expect((await request.get("/api/configurator/paper/d4af37/side")).status()).toBe(404);
 
     await drawer.getByRole("link", { name: /Sicher zur Kasse/ }).click();
     await expect(page).toHaveURL(/\/checkout/);
@@ -171,7 +224,7 @@ test.describe("Strauß selbst binden", () => {
     const items = page.locator("section").filter({ hasText: "Strauß selbst gebunden" }).first();
     await expect(items).toContainText("3 × Rose Dunkelrot");
     await expect(items).toContainText("2 × Eukalyptus");
-    await expect(items).toContainText("Papier: Kraft");
+    await expect(items).toContainText("Papier: Weinrot");
     await expect(items).toContainText("36,00");
     const orderId = /BQ-[A-Z0-9]+/.exec(page.url())![0];
 
@@ -180,17 +233,19 @@ test.describe("Strauß selbst binden", () => {
     const body = page.locator("main");
     await expect(body).toContainText("Strauß selbst gebunden");
     await expect(body).toContainText("3 × Rose Dunkelrot");
-    await expect(body).toContainText("Papier: Kraft");
+    await expect(body).toContainText("Papier: Weinrot");
     await expect(body).toContainText("Bitte rund gebunden");
     await expect(page.getByTestId("line-budget").first()).toContainText("nicht hinterlegt");
   });
 
-  test("Admin: Einstellungen mit Status und Vorschau-Link", async ({ page }) => {
+  test("Admin: Einstellungen mit Status, Papierfarben und Vorschau-Link", async ({ page }) => {
     await adminLogin(page, "/admin/konfigurator");
     await expect(page.getByRole("heading", { level: 1, name: "Strauß selbst binden" })).toBeVisible();
     await expect(page.getByTestId("configurator-status")).toContainText("live");
     await expect(page.getByTestId("configurator-preview-link")).toHaveAttribute("href", "/strauss-binden");
     await expect(page.getByLabel("Konfigurator für Kund:innen einschalten")).toBeChecked();
     await expect(page.getByLabel("Bindegebühr (€, 0 = keine)")).toHaveValue("6");
+    await expect(page.locator("main")).toContainText("Papierfarben");
+    await expect(page.locator('input[value="#1f1f22"]')).toHaveCount(1);
   });
 });

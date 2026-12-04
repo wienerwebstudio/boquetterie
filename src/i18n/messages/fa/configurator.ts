@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "دسته‌گل‌تان را خودتان بچینید: کاغذ را انتخاب کنید، گل‌ها را شاخه‌به‌شاخه برگزینید – ما آن را تازه و با دست می‌بندیم و در وین تحویل می‌دهیم.",
   eyebrow: "دسته‌گل شما",
   title: "دسته‌گل خودتان را بسازید",
-  intro: "کاغذ را انتخاب کنید و گل‌هایتان را کنار هم بچینید. ما دسته‌گل را تازه و با دست می‌بندیم.",
+  intro: "روی گل‌ها بزنید و آن‌ها را در دسته‌گل‌تان بگذارید. ما آن را تازه و با دست می‌بندیم.",
   previewBanner: "پیش‌نمایش – فقط برای شما قابل مشاهده است. مشتریان این صفحه را تنها زمانی می‌بینند که پیکربندی دسته‌گل در بخش مدیریت فعال شده باشد.",
   pricesMissing: "قیمت‌ها هنوز کامل ثبت نشده‌اند. سفارش پس از آن ممکن می‌شود.",
 
@@ -92,7 +92,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "تزئینات",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "روی یکی از گل‌های پایین بزنید – به دسته‌گل‌تان می‌رود.",
+    bloom: "{name}، جایگاه {n}",
+    extra: "{name} در دسته‌گل",
+    picked: "{name} انتخاب شد",
+    swapHint: "برای جابه‌جایی روی گل دیگری بزنید",
+    removeOne: "حذف",
+    deselect: "لغو انتخاب",
+    undo: "واگرد",
+    shuffle: "چینش دوباره",
+    ready: "آمادهٔ بستن",
+    paper: "کاغذ: {name}",
+    shelf: "پیشخوان گل",
+    done: "تمام شد",
+    keepBinding: "ادامهٔ چیدن",
+    stage: "دسته‌گل شما – برای جابه‌جایی یا حذف، روی یک گل بزنید",
+  },
+
   papers: {
+    weiss: "سفید",
+    rosa: "صورتی",
+    pink: "سرخابی",
+    lila: "بنفش",
+    weinrot: "زرشکی",
+    schwarz: "مشکی",
+    gruen: "سبز تیره",
+    blau: "آبی",
     kraft: "کرافت",
   },
 

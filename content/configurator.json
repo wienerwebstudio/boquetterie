@@ -34,11 +34,65 @@
   ],
   "papers": [
     {
+      "id": "rosa",
+      "name": "Rosa",
+      "color": "#f2b8c6",
+      "price": null,
+      "active": true
+    },
+    {
+      "id": "weiss",
+      "name": "Weiß",
+      "color": "#f7f4ee",
+      "price": null,
+      "active": true
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "color": "#dd4f8b",
+      "price": null,
+      "active": true
+    },
+    {
+      "id": "lila",
+      "name": "Lila",
+      "color": "#8a68b5",
+      "price": null,
+      "active": true
+    },
+    {
+      "id": "weinrot",
+      "name": "Weinrot",
+      "color": "#6d2f3b",
+      "price": null,
+      "active": true
+    },
+    {
+      "id": "schwarz",
+      "name": "Schwarz",
+      "color": "#1f1f22",
+      "price": null,
+      "active": true
+    },
+    {
+      "id": "gruen",
+      "name": "Dunkelgrün",
+      "color": "#2f4a34",
+      "price": null,
+      "active": true
+    },
+    {
+      "id": "blau",
+      "name": "Blau",
+      "color": "#3d6eb5",
+      "price": null,
+      "active": true
+    },
+    {
       "id": "kraft",
       "name": "Kraft",
-      "swatch": "#c59a6b",
-      "imageBack": "/images/konfigurator/papier-kraft-hinten.webp",
-      "imageFront": "/images/konfigurator/papier-kraft-vorne.webp",
+      "color": "#c59a6b",
       "price": null,
       "active": true
     }

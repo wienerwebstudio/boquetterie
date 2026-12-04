@@ -11,7 +11,7 @@ const MAX_CACHED = 40;
 const rendered = new Map<string, Promise<Buffer>>();
 
 /**
- * GET /api/configurator/preview/kraft_eukalyptus.2_rose-dunkelrot.3
+ * GET /api/configurator/preview/kraft_eukalyptus.2_rose-dunkelrot.3[~0101…]
  * The picture of a self-bound bouquet as JPEG – the image of its cart line, order line and mails.
  * Deterministic: the same code always gives the same picture. Inactive flowers still render
  * (an order keeps its picture when a flower is switched off later); unknown ids are a 404.
@@ -27,12 +27,12 @@ export async function GET(req: Request, ctx: { params: Promise<{ code: string }>
     return NextResponse.json({ ok: false }, { status: 404 });
   }
   try {
-    const layers = layoutBouquet(config, sel);
+    const picture = layoutBouquet(config, sel);
     // The same picture is asked for by drawer, cart, checkout and mails: render it once per server instance.
-    const key = JSON.stringify(layers);
+    const key = JSON.stringify(picture);
     let rendering = rendered.get(key);
     if (!rendering) {
-      rendering = renderBouquet(layers, { origin: new URL(req.url).origin });
+      rendering = renderBouquet(picture, { origin: new URL(req.url).origin });
       rendered.set(key, rendering);
       rendering.catch(() => rendered.delete(key));
       if (rendered.size > MAX_CACHED) rendered.delete(rendered.keys().next().value as string);

@@ -8,7 +8,7 @@ const configurator = {
   metaDescription: "Stell deinen Strauß selbst zusammen: Papier wählen, Blumen einzeln aussuchen – wir binden ihn frisch von Hand und liefern in Wien.",
   eyebrow: "Dein Strauß",
   title: "Strauß selbst binden",
-  intro: "Wähle das Papier und stell deine Blumen zusammen. Wir binden den Strauß frisch von Hand.",
+  intro: "Tippe Blumen an und setz sie in deinen Strauß. Wir binden ihn frisch von Hand.",
   previewBanner: "Vorschau – nur für euch sichtbar. Kund:innen sehen diese Seite erst, wenn der Konfigurator im Admin eingeschaltet ist.",
   pricesMissing: "Die Preise sind noch nicht vollständig hinterlegt. Bestellen ist erst danach möglich.",
 
@@ -94,7 +94,34 @@ const configurator = {
     deko: "Deko",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Tippe unten auf eine Blume – sie wandert in deinen Strauß.",
+    bloom: "{name}, Platz {n}",
+    extra: "{name} im Strauß",
+    picked: "{name} ausgewählt",
+    swapHint: "Andere Blüte antippen zum Tauschen",
+    removeOne: "Entfernen",
+    deselect: "Auswahl aufheben",
+    undo: "Rückgängig",
+    shuffle: "Neu mischen",
+    ready: "Bereit zum Binden",
+    paper: "Papier: {name}",
+    shelf: "Blumen-Theke",
+    done: "Fertig",
+    keepBinding: "Weiter binden",
+    stage: "Dein Strauß – tippe eine Blüte an, um sie zu tauschen oder zu entfernen",
+  },
+
   papers: {
+    weiss: "Weiß",
+    rosa: "Rosa",
+    pink: "Pink",
+    lila: "Lila",
+    weinrot: "Weinrot",
+    schwarz: "Schwarz",
+    gruen: "Dunkelgrün",
+    blau: "Blau",
     kraft: "Kraft",
   },
 

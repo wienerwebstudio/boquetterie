@@ -37,13 +37,13 @@ export default async function ConfiguratorPage() {
 
   return (
     <article>
-      {/* Compact head: on the phone the first screen belongs to the builder, not to a headline. */}
-      <header className="container-x pt-6 sm:pt-8">
-        <Breadcrumbs items={[{ label: t.title }]} />
-        <h1 className="display-3 mt-4 text-ink sm:mt-6">{t.title}</h1>
-        <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-ink-muted">{t.intro}</p>
+      {/* On the phone the screen belongs to the game: no breadcrumb and intro, only a small headline. */}
+      <header className="container-x pt-3 sm:pt-8">
+        <div className="hidden sm:block"><Breadcrumbs items={[{ label: t.title }]} /></div>
+        <h1 className="font-serif text-[1.45rem] leading-tight text-ink sm:mt-6 sm:text-[2.4rem]">{t.title}</h1>
+        <p className="mt-2 hidden max-w-2xl text-[15px] leading-relaxed text-ink-muted sm:block">{t.intro}</p>
       </header>
-      <div className="container-x py-6 sm:py-10">
+      <div className="container-x py-3 sm:py-10">
         <ClientMessages ns={["configurator"]}>
           <BouquetBuilder config={config} preview={!live} />
         </ClientMessages>

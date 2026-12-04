@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "Buketinizi kendiniz oluşturun: kâğıdı seçin, çiçekleri tek tek belirleyin – biz taze olarak elde hazırlayıp Viyana'da teslim edelim.",
   eyebrow: "Buketiniz",
   title: "Kendi buketinizi oluşturun",
-  intro: "Kâğıdı seçin ve çiçeklerinizi bir araya getirin. Buketi taze olarak elde hazırlıyoruz.",
+  intro: "Çiçeklere dokunun ve buketinize yerleştirin. Buketi taze olarak elde hazırlıyoruz.",
   previewBanner: "Önizleme – yalnızca siz görebilirsiniz. Müşteriler bu sayfayı ancak yapılandırıcı yönetim panelinde açıldığında görür.",
   pricesMissing: "Fiyatlar henüz eksiksiz girilmedi. Sipariş ancak bundan sonra verilebilir.",
 
@@ -92,7 +92,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "Süsler",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Aşağıdaki çiçeklerden birine dokunun – buketinize eklenir.",
+    bloom: "{name}, {n}. yer",
+    extra: "Bukette: {name}",
+    picked: "{name} seçildi",
+    swapHint: "Yer değiştirmek için başka bir çiçeğe dokunun",
+    removeOne: "Çıkar",
+    deselect: "Seçimi kaldır",
+    undo: "Geri al",
+    shuffle: "Yeniden karıştır",
+    ready: "Bağlanmaya hazır",
+    paper: "Kâğıt: {name}",
+    shelf: "Çiçek tezgâhı",
+    done: "Tamam",
+    keepBinding: "Oluşturmaya devam et",
+    stage: "Buketiniz – yerini değiştirmek veya çıkarmak için bir çiçeğe dokunun",
+  },
+
   papers: {
+    weiss: "Beyaz",
+    rosa: "Pembe",
+    pink: "Fuşya",
+    lila: "Mor",
+    weinrot: "Bordo",
+    schwarz: "Siyah",
+    gruen: "Koyu yeşil",
+    blau: "Mavi",
     kraft: "Kraft",
   },
 

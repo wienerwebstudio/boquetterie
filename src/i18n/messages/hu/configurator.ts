@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "Állítsd össze a saját csokrodat: válassz papírt, válogasd össze a virágokat szálanként – mi frissen, kézzel megkötjük, és Bécsben kiszállítjuk.",
   eyebrow: "A te csokrod",
   title: "Állítsd össze a saját csokrod",
-  intro: "Válaszd ki a papírt, és állítsd össze a virágaidat. A csokrot frissen, kézzel kötjük meg.",
+  intro: "Koppints a virágokra, és tedd őket a csokrodba. Frissen, kézzel kötjük meg.",
   previewBanner: "Előnézet – csak ti látjátok. A vásárlók csak akkor látják ezt az oldalt, ha a konfigurátor be van kapcsolva az adminban.",
   pricesMissing: "Az árak még nincsenek teljesen megadva. Rendelni csak utána lehet.",
 
@@ -92,7 +92,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "Dekoráció",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Koppints lent egy virágra – máris a csokrodba kerül.",
+    bloom: "{name}, {n}. hely",
+    extra: "{name} a csokorban",
+    picked: "{name} kiválasztva",
+    swapHint: "Cseréhez koppints egy másik virágra",
+    removeOne: "Eltávolítás",
+    deselect: "Kijelölés megszüntetése",
+    undo: "Visszavonás",
+    shuffle: "Újrakeverés",
+    ready: "Kötésre kész",
+    paper: "Papír: {name}",
+    shelf: "Virágpult",
+    done: "Kész",
+    keepBinding: "Összeállítás folytatása",
+    stage: "A te csokrod – koppints egy virágra a cseréhez vagy az eltávolításhoz",
+  },
+
   papers: {
+    weiss: "Fehér",
+    rosa: "Rózsaszín",
+    pink: "Pink",
+    lila: "Lila",
+    weinrot: "Bordó",
+    schwarz: "Fekete",
+    gruen: "Sötétzöld",
+    blau: "Kék",
     kraft: "Kraft",
   },
 

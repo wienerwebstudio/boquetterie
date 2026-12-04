@@ -407,11 +407,8 @@ export interface ConfiguratorTier {
 export interface ConfiguratorPaper {
   id: string;
   name: string;
-  /** Colour dot in the picker. */
-  swatch: string;
-  /** Layer behind / in front of the flowers. */
-  imageBack: string;
-  imageFront: string;
+  /** Paper colour (hex) – the wrapping is drawn in it, there is no photo per colour. */
+  color: string;
   price: number | null;
   active: boolean;
 }
@@ -422,7 +419,7 @@ export interface ConfiguratorFlower {
   id: string;
   name: string;
   group: string;
-  /** Cut-out stem, 2:3, stem end at the bottom centre. */
+  /** Cut-out head, square, transparent, the bloom in the middle. */
   image: string;
   tier: string;
   role: BouquetRole;
@@ -451,6 +448,12 @@ export interface ConfiguratorConfig {
 export interface BouquetSelection {
   paperId: string;
   stems: Record<string, number>;
+  /**
+   * Where the customer put each bloom: flower ids from the middle of the bouquet outwards
+   * (focal flowers only, one entry per stem). Missing or not matching `stems`: a default
+   * arrangement is used.
+   */
+  order?: string[];
 }
 
 /** Composition stored on the order line. */

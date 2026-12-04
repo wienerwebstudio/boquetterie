@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "Krijoni vetë buqetën tuaj: zgjidhni letrën dhe lulet një nga një – ne e lidhim të freskët me dorë dhe e dërgojmë në Vjenë.",
   eyebrow: "Buqeta juaj",
   title: "Krijoni vetë buqetën",
-  intro: "Zgjidhni letrën dhe lulet tuaja. Ne e lidhim buqetën të freskët me dorë.",
+  intro: "Prekni lulet dhe vendosini në buqetën tuaj. Ne e lidhim të freskët me dorë.",
   previewBanner: "Parapamje – e dukshme vetëm për ju. Klientët e shohin këtë faqe vetëm pasi konfiguruesi të jetë aktivizuar në admin.",
   pricesMissing: "Çmimet ende nuk janë vendosur të gjitha. Porositja është e mundur vetëm pas kësaj.",
 
@@ -92,7 +92,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "Dekor",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Prekni një lule më poshtë – ajo kalon në buqetën tuaj.",
+    bloom: "{name}, vendi {n}",
+    extra: "{name} në buqetë",
+    picked: "U zgjodh: {name}",
+    swapHint: "Prekni një lule tjetër për ndërrim",
+    removeOne: "Hiq",
+    deselect: "Anulo zgjedhjen",
+    undo: "Zhbëj",
+    shuffle: "Përziej sërish",
+    ready: "Gati për lidhje",
+    paper: "Letra: {name}",
+    shelf: "Banaku i luleve",
+    done: "Gati",
+    keepBinding: "Vazhdo lidhjen",
+    stage: "Buqeta juaj – prekni një lule për ta ndërruar ose hequr",
+  },
+
   papers: {
+    weiss: "E bardhë",
+    rosa: "Rozë",
+    pink: "Rozë e ndezur",
+    lila: "Lejla",
+    weinrot: "Bordo",
+    schwarz: "E zezë",
+    gruen: "Jeshile e errët",
+    blau: "Blu",
     kraft: "Kraft",
   },
 

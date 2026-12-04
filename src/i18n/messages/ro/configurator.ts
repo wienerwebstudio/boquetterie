@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "Compune-ți propriul buchet: alegi hârtia, alegi florile fir cu fir – noi îl legăm proaspăt, de mână, și livrăm în Viena.",
   eyebrow: "Buchetul tău",
   title: "Creează-ți propriul buchet",
-  intro: "Alege hârtia și alege-ți florile. Noi legăm buchetul proaspăt, de mână.",
+  intro: "Atinge florile și pune-le în buchetul tău. Noi îl legăm proaspăt, de mână.",
   previewBanner: "Previzualizare – vizibilă doar pentru voi. Clienții văd această pagină abia după ce configuratorul este activat în Admin.",
   pricesMissing: "Prețurile nu sunt încă trecute complet. Comanda este posibilă abia după aceea.",
 
@@ -96,7 +96,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "Decor",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Atinge o floare de mai jos – ajunge în buchetul tău.",
+    bloom: "{name}, locul {n}",
+    extra: "{name} în buchet",
+    picked: "Selectat: {name}",
+    swapHint: "Atinge altă floare ca să le schimbi între ele",
+    removeOne: "Elimină",
+    deselect: "Deselectează",
+    undo: "Anulează",
+    shuffle: "Amestecă din nou",
+    ready: "Gata de legat",
+    paper: "Hârtie: {name}",
+    shelf: "Tejgheaua cu flori",
+    done: "Gata",
+    keepBinding: "Compune mai departe",
+    stage: "Buchetul tău – atinge o floare ca să-i schimbi locul sau să o elimini",
+  },
+
   papers: {
+    weiss: "Albă",
+    rosa: "Roz",
+    pink: "Fucsia",
+    lila: "Mov",
+    weinrot: "Bordo",
+    schwarz: "Neagră",
+    gruen: "Verde închis",
+    blau: "Albastră",
     kraft: "Kraft",
   },
 

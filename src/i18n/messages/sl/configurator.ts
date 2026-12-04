@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "Sestavite svoj šopek sami: izberite papir in vsak cvet posebej – sveže ga ročno povežemo in dostavimo na Dunaju.",
   eyebrow: "Vaš šopek",
   title: "Sestavite svoj šopek",
-  intro: "Izberite papir in sestavite svoje cvetje. Šopek sveže povežemo ročno.",
+  intro: "Tapnite cvetove in jih dodajte v svoj šopek. Sveže ga povežemo ročno.",
   previewBanner: "Predogled – viden samo vam. Stranke bodo to stran videle šele, ko bo konfigurator vklopljen v administraciji.",
   pricesMissing: "Cene še niso v celoti vnesene. Naročilo bo mogoče šele potem.",
 
@@ -102,7 +102,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "Dekoracija",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Spodaj tapnite cvet – preselil se bo v vaš šopek.",
+    bloom: "{name}, mesto {n}",
+    extra: "{name} v šopku",
+    picked: "Izbrano: {name}",
+    swapHint: "Za zamenjavo tapnite drug cvet",
+    removeOne: "Odstrani",
+    deselect: "Prekliči izbiro",
+    undo: "Razveljavi",
+    shuffle: "Premešaj",
+    ready: "Pripravljeno za vezavo",
+    paper: "Papir: {name}",
+    shelf: "Cvetlični pult",
+    done: "Končano",
+    keepBinding: "Nadaljuj z vezavo",
+    stage: "Vaš šopek – tapnite cvet, da ga zamenjate ali odstranite",
+  },
+
   papers: {
+    weiss: "Bel",
+    rosa: "Rožnat",
+    pink: "Živo rožnat",
+    lila: "Lila",
+    weinrot: "Vinsko rdeč",
+    schwarz: "Črn",
+    gruen: "Temno zelen",
+    blau: "Moder",
     kraft: "Kraft papir",
   },
 

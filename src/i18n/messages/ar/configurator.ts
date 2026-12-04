@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "كوّنوا باقتكم بأنفسكم: اختاروا الورق وانتقوا الزهور واحدة واحدة – ننسّقها يدويًا وهي طازجة ونوصلها داخل فيينا.",
   eyebrow: "باقتكم",
   title: "نسّقوا باقتكم بأنفسكم",
-  intro: "اختاروا الورق وانتقوا زهوركم. ننسّق الباقة يدويًا وهي طازجة.",
+  intro: "انقروا على الزهور وضعوها في باقتكم. ننسّقها يدويًا وهي طازجة.",
   previewBanner: "معاينة – ظاهرة لكم فقط. لا يرى العملاء هذه الصفحة إلا بعد تفعيل أداة تنسيق الباقات في لوحة الإدارة.",
   pricesMissing: "لم تُدخَل الأسعار كاملةً بعد. يصبح الطلب ممكنًا بعد ذلك.",
 
@@ -106,7 +106,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "زينة",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "انقروا على زهرة في الأسفل – فتنتقل إلى باقتكم.",
+    bloom: "{name}، الموضع {n}",
+    extra: "{name} في الباقة",
+    picked: "تم اختيار {name}",
+    swapHint: "انقروا على زهرة أخرى للتبديل",
+    removeOne: "إزالة",
+    deselect: "إلغاء التحديد",
+    undo: "تراجع",
+    shuffle: "ترتيب عشوائي",
+    ready: "جاهزة للتنسيق",
+    paper: "الورق: {name}",
+    shelf: "ركن الزهور",
+    done: "تم",
+    keepBinding: "متابعة التنسيق",
+    stage: "باقتكم – انقروا على زهرة لتبديلها أو إزالتها",
+  },
+
   papers: {
+    weiss: "أبيض",
+    rosa: "وردي",
+    pink: "فوشيا",
+    lila: "بنفسجي",
+    weinrot: "عنّابي",
+    schwarz: "أسود",
+    gruen: "أخضر داكن",
+    blau: "أزرق",
     kraft: "كرافت",
   },
 

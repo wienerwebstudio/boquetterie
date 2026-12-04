@@ -15,7 +15,7 @@ import { isOfferPayable, offerOrderLines, offerOrderParts, offerTotals } from "@
 import { markOfferPaidForOrder, offerLocale, withOfferLock } from "@/lib/offers";
 import { sendOrderConfirmation } from "@/lib/mail";
 import { attachFloristBudgets, EMPTY_BUDGETS, getFloristBudgets } from "@/lib/florist-budget";
-import { bouquetPreviewUrl, checkBouquet, configuratorLive, configuratorReady, CONFIGURATOR_PATH, CONFIGURATOR_PRODUCT_ID, describeBouquet, parseBouquetSelection } from "@/lib/configurator";
+import { bouquetOrder, bouquetPreviewUrl, checkBouquet, configuratorLive, configuratorReady, CONFIGURATOR_PATH, CONFIGURATOR_PRODUCT_ID, describeBouquet, parseBouquetSelection } from "@/lib/configurator";
 import { isAdminAuthenticated } from "@/lib/admin-session";
 import {
   cleanString, isIsoDate, LIMITS, validateCustomerFields, validateDeliveryFields, validateGreetingFields, validateRecipientFields,
@@ -254,7 +254,8 @@ export function resolveLines(items: OrderPayloadItem[], products: Product[], ext
       if (!checked.ok) return { ok: false, message: BOUQUET_ERRORS[checked.code] };
       const lineExtras = resolveExtras(it);
       if (!lineExtras) return { ok: false, message: "Ein Extra in deinem Warenkorb ist nicht mehr verfügbar." };
-      const image = bouquetPreviewUrl(it.bouquet);
+      // The picture shows the customer's own arrangement (ignored when it does not match the stems).
+      const image = bouquetPreviewUrl({ ...it.bouquet, order: bouquetOrder(config, it.bouquet) });
       const sizeLabel = `${checked.stemCount} Stiele`;
       lines.push({
         product: { sameDayCapable: config.sameDay, deliverable: true },

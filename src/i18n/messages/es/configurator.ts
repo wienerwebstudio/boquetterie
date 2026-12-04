@@ -6,7 +6,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
   metaDescription: "Crea tu propio ramo: elige el papel y las flores una a una; lo atamos a mano, recién hecho, y lo entregamos en Viena.",
   eyebrow: "Tu ramo",
   title: "Crea tu propio ramo",
-  intro: "Elige el papel y combina tus flores. Atamos el ramo a mano, recién hecho.",
+  intro: "Toca las flores y colócalas en tu ramo. Lo atamos a mano, recién hecho.",
   previewBanner: "Vista previa: solo visible para vosotros. Los clientes no verán esta página hasta que el configurador esté activado en el admin.",
   pricesMissing: "Los precios aún no están completos. Solo después se podrá pedir.",
 
@@ -92,7 +92,34 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     deko: "Decoración",
   },
 
+  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  game: {
+    tapHint: "Toca una flor aquí abajo y pasará a tu ramo.",
+    bloom: "{name}, posición {n}",
+    extra: "{name} en el ramo",
+    picked: "Has elegido {name}",
+    swapHint: "Toca otra flor para intercambiarlas",
+    removeOne: "Quitar",
+    deselect: "Deseleccionar",
+    undo: "Deshacer",
+    shuffle: "Mezclar",
+    ready: "Listo para atar",
+    paper: "Papel: {name}",
+    shelf: "Mostrador de flores",
+    done: "Listo",
+    keepBinding: "Seguir creando",
+    stage: "Tu ramo: toca una flor para intercambiarla o quitarla",
+  },
+
   papers: {
+    weiss: "Blanco",
+    rosa: "Rosa",
+    pink: "Rosa intenso",
+    lila: "Lila",
+    weinrot: "Burdeos",
+    schwarz: "Negro",
+    gruen: "Verde oscuro",
+    blau: "Azul",
     kraft: "Kraft",
   },
 
