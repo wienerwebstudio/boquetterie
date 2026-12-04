@@ -13,6 +13,7 @@ Next.js 16 (App Router, `src/`), TypeScript, Tailwind v4, Zustand. Language of t
 - `src/lib/uploads.ts` – admin image uploads (local or S3), processed with sharp.
 - `src/lib/delivery.ts` – delivery engine (zones by PLZ, available days, same-day, fees). Pure; no hard-coded districts.
 - `src/lib/catalog.ts` – filtering, sorting, search (with synonyms, e.g. "Mama").
+- `src/lib/configurator.ts` + `src/lib/bouquet-layout.ts` – "Strauß selbst binden" (`/strauss-binden`, `content/configurator.json`): rules, server-side price, deterministic preview. Public only when switched on in the admin AND all prices are set; see `docs/CONFIGURATOR.md`.
 - `src/store/*` – Zustand stores: `cart` (persisted), `ui` (drawer/search/toasts), `favorites`, `delivery` (PLZ context).
 - `src/components/ui/*` – design system primitives. `src/components/layout/*` – header/footer/shell.
 - `src/app/api/delivery/check` – PLZ check endpoint used by hero, PDP and checkout.

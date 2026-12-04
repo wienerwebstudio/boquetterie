@@ -5,6 +5,7 @@ import { hasQueryParams, pageMetadata } from "@/lib/metadata";
 import { ShopPage } from "@/components/shop/shop-page";
 import type { RawSearchParams } from "@/components/shop/shop-listing";
 import { getI18n } from "@/i18n/server";
+import { ConfiguratorTeaser } from "@/components/configurator/configurator-teaser";
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<RawSearchParams> }): Promise<Metadata> {
   const [category, sp, { m }] = await Promise.all([getCategoryBySlug("alle"), searchParams, getI18n()]);
@@ -22,5 +23,11 @@ export default async function ShopIndexPage({ searchParams }: { searchParams: Pr
   const category = categories.find((c) => c.slug === "alle") ?? {
     slug: "alle", name: m.shop.listing.fallbackName, headline: m.shop.listing.fallbackTitle, intro: "", seo: { title: "", description: "" }, showInNav: true, sortOrder: 0,
   };
-  return <ShopPage category={category} categories={categories} settings={settings} searchParams={sp} />;
+  return (
+    <>
+      <ShopPage category={category} categories={categories} settings={settings} searchParams={sp} />
+      {/* Below the listing: nothing for the customer who found a bouquet, an offer for the one who did not. */}
+      <ConfiguratorTeaser compact />
+    </>
+  );
 }

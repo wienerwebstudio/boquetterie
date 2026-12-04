@@ -180,8 +180,9 @@ export function buildDashboard({ orders: all, drafts = [], today, days }: Dashbo
   for (const o of paid) {
     if (o.lines.some((l) => l.extras.length)) ordersWithExtras += 1;
     for (const l of o.lines) {
-      const key = l.custom ? "custom" : l.productId;
-      const p = prod.get(key) ?? { name: l.custom ? "Individuelle Angebote" : l.productName, qty: 0, revenue: 0, cost: 0, costKnown: true };
+      // Self-bound bouquets are custom lines too, but they are a product of their own in the statistics.
+      const key = l.bouquet ? "configurator" : l.custom ? "custom" : l.productId;
+      const p = prod.get(key) ?? { name: l.bouquet ? "Strauß selbst gebunden" : l.custom ? "Individuelle Angebote" : l.productName, qty: 0, revenue: 0, cost: 0, costKnown: true };
       p.qty += l.quantity;
       p.revenue += lineRevenue(l);
       const c = lineCost(l);

@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
-import { getDeliveryZones, getSettings, getProductBySlug } from "@/lib/cms";
+import { getConfigurator, getDeliveryZones, getSettings, getProductBySlug } from "@/lib/cms";
 import { findZone, getAvailableDays, normalizePostalCode, isValidAustrianPostalCode, getLocalNow, describeZone } from "@/lib/delivery";
 import { enforceRateLimit } from "@/lib/rate-limit";
+import { CONFIGURATOR_PATH } from "@/lib/configurator";
 import { DEFAULT_LOCALE, isLocale } from "@/i18n/config";
 import { loadMessages } from "@/i18n/messages";
 
@@ -33,7 +34,10 @@ export async function GET(req: Request) {
       message: t.deliveryCheck.notDelivered,
     });
   }
-  const product = productSlug ? await getProductBySlug(productSlug) : null;
+  // Self-bound bouquets have no catalog product: the configurator document says whether same-day is possible.
+  const product = productSlug === CONFIGURATOR_PATH.slice(1)
+    ? { sameDayCapable: (await getConfigurator()).sameDay, deliverable: true }
+    : productSlug ? await getProductBySlug(productSlug) : null;
   const now = getLocalNow(settings.timezone);
   const days = getAvailableDays({ zone, settings, product, now });
   return NextResponse.json({

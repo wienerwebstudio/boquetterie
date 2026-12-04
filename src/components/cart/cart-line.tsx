@@ -8,6 +8,7 @@ import { cn } from "@/lib/format";
 import { useI18n } from "@/i18n/client";
 import { routes } from "@/lib/urls";
 import { truncateMessage } from "@/lib/cart-helpers";
+import { isBouquetPreview } from "@/lib/configurator";
 import { useCartDelivery } from "./cart-delivery";
 import { CartLineDelivery } from "./cart-line-delivery";
 import { events, track } from "@/components/analytics/track";
@@ -34,7 +35,8 @@ export function CartLine({ item, compact = true, className }: { item: CartItem; 
   const { m, fmt, price, dateShort } = useI18n();
   const t = m.cart.line;
   const { snapshot } = item;
-  const href = routes.product(snapshot.slug);
+  // A self-bound bouquet has no product page: its line leads back to the configurator.
+  const href = item.bouquet ? routes.configurator : routes.product(snapshot.slug);
   const delivery = useCartDelivery();
   const anchor = delivery?.anchorId === item.id ? delivery : null;
   const expired = anchor?.visibleIssue === "expired";
@@ -46,7 +48,7 @@ export function CartLine({ item, compact = true, className }: { item: CartItem; 
   return (
     <article className={cn("flex gap-4", className)} aria-label={`${snapshot.name}, ${snapshot.sizeLabel}`}>
       <Link href={href} tabIndex={-1} aria-hidden="true" className={cn("relative shrink-0 overflow-hidden rounded-md bg-ivory-200", compact ? "size-[88px]" : "size-24 sm:size-32")}>
-        <Image src={snapshot.image} alt="" fill sizes="128px" className="object-cover" />
+        <Image src={snapshot.image} alt="" fill sizes="128px" className="object-cover" unoptimized={isBouquetPreview(snapshot.image)} />
       </Link>
 
       <div className="min-w-0 flex-1">

@@ -42,6 +42,9 @@ const nextConfig: NextConfig = {
       : [],
   },
   serverExternalPackages: ["postgres", "sharp"],
+  // The bouquet preview route composes the cut-out flower images with sharp: ship them with its function
+  // (serverless hosts do not put `public/` on the function's disk; the route falls back to fetching them).
+  outputFileTracingIncludes: { "/api/configurator/preview/[code]": ["./public/images/konfigurator/**"] },
   experimental: {
     // app/global-not-found.tsx: 404 for URLs outside the language root layouts.
     globalNotFound: true,

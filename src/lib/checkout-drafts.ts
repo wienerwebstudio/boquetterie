@@ -115,6 +115,11 @@ export function parseDraftInput(body: unknown): DraftParseResult {
 export function describeLines(items: OrderPayloadItem[], products: Product[], extras: Extra[]): { lines: CheckoutDraft["lines"]; goods: number } {
   let goods = 0;
   const lines = items.map((it) => {
+    // Self-bound bouquet: no catalog product; its price is only known to the configurator (not needed for the draft list).
+    if (it.bouquet) {
+      const stems = Object.values(it.bouquet.stems).reduce((n, q) => n + q, 0);
+      return { productId: it.productId, name: "Strauß selbst gebunden", quantity: it.quantity, sizeLabel: `${stems} Stiele` };
+    }
     const product = products.find((p) => p.id === it.productId);
     const size = product?.sizes.find((x) => x.id === it.sizeId);
     const color = product?.colorOptions?.find((c) => c.id === it.colorId)?.label;

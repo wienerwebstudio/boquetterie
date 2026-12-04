@@ -15,8 +15,9 @@ import mail from "./mail";
 import offer from "./offer";
 import pay from "./pay";
 import inquiry from "./inquiry";
+import configurator from "./configurator";
 
 /** UI texts – it. One file per namespace; missing keys fall back to German. */
-const messages: PartialMessages = { common, layout, ui, home, content, forms, shop, product, cart, checkout, account, reminders, mail, offer, pay, inquiry };
+const messages: PartialMessages = { common, layout, ui, home, content, forms, shop, product, cart, checkout, account, reminders, mail, offer, pay, inquiry, configurator };
 
 export default messages;

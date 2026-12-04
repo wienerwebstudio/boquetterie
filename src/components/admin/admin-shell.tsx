@@ -34,6 +34,7 @@ const NAV: { href: string; label: string; icon: typeof LayoutDashboard; group?: 
   { href: "/admin/bewertungen", label: "Bewertungen", icon: Star },
   { href: "/admin/bewertungen/eingereicht", label: "Eingereichte Bewertungen", icon: MessageSquareText },
   { href: "/admin/blumen-abo", label: "Blumen-Abo", icon: Repeat },
+  { href: "/admin/konfigurator", label: "Strauß selbst binden", icon: Flower2 },
   { href: "/admin/startseite", label: "Startseite", icon: PanelsTopLeft },
   { href: "/admin/seiten", label: "Seiten", icon: FileText },
   { href: "/admin/landingpages", label: "Landingpages", icon: Globe },

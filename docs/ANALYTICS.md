@@ -146,6 +146,9 @@ Die Checkout-Props sind der Stand von `src/components/checkout/checkout.tsx` –
 | `contact_submitted` | Kontaktanfrage gesendet | Client · `src/components/content/contact-form.tsx` und `/anfrage` (`custom-request-form.tsx`) nach `ok` | `topic` (Betreff-Id, z. B. `Bestellung`; bei `/anfrage` `custom_request`), `locale` |
 | `gift_finder_started` | Geschenkfinder begonnen | Client · `src/components/giftfinder/gift-finder.tsx` (erste Antwort) | `locale` |
 | `gift_finder_completed` | Geschenkfinder mit Ergebnis | Client · `gift-finder.tsx` nach Antwort der API | `occasion`, `budget_range`, `recipient`, `result_count` |
+| `configurator_started` | Erste Blume im Konfigurator „Strauß selbst binden“ gewählt | Client · `bouquet-builder.tsx` | `paper` |
+| `configurator_flower_added` | Ein Stiel hinzugefügt | Client · `bouquet-builder.tsx` | `flower_id`, `group` |
+| `configurator_completed` | Zusammenfassung geöffnet (Schritt 3) | Client · `bouquet-builder.tsx` | `stems`, `flowers`, `value` |
 | `business_lead` | Firmenanfrage gesendet | Client · `src/app/[locale]/(shop)/firmenkunden/business-inquiry-form.tsx` nach `ok` | `service_type` |
 | `reminder_created` | Erinnerung angelegt | Client · `src/components/reminders/reminder-form.tsx` nach `ok` | `occasion_type` (Anlass-Slug bzw. `eigener`, nie der Freitext) |
 | `newsletter_signup` | Newsletter angemeldet | Client · `src/components/home/newsletter-form.tsx` nach `ok` | `locale` |

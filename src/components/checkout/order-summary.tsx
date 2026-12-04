@@ -7,6 +7,7 @@ import type { CartTotals } from "@/lib/pricing";
 import { cn } from "@/lib/format";
 import { SMALL_BUSINESS } from "@/lib/vat";
 import { useI18n } from "@/i18n/client";
+import { isBouquetPreview } from "@/lib/configurator";
 
 export interface SummaryProps {
   items: CartItem[];
@@ -35,7 +36,7 @@ function SummaryBody({ items, totals, zone, deliveryDate, windowLabel, greeting,
         {items.map((item) => (
           <li key={item.id} className="flex gap-3.5 py-4 first:pt-0">
             <div className="relative size-16 shrink-0 overflow-hidden rounded-sm bg-ivory-200">
-              {item.snapshot.image && <Image src={item.snapshot.image} alt="" fill sizes="64px" className="object-cover" />}
+              {item.snapshot.image && <Image src={item.snapshot.image} alt="" fill sizes="64px" className="object-cover" unoptimized={isBouquetPreview(item.snapshot.image)} />}
               {item.quantity > 1 && (
                 <span className="absolute -right-1 -top-1 flex size-5 items-center justify-center rounded-full bg-forest text-[10px] font-bold text-ivory">{item.quantity}</span>
               )}
