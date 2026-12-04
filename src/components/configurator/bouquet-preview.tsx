@@ -50,6 +50,19 @@ export function BouquetPreview({ picture, alt, className, scene = "fit", onItem,
       className={cn("pointer-events-none absolute max-w-none", glide)} style={paperBox} />
   );
   const circle = (c: { x: number; y: number; r: number }): React.CSSProperties => ({ left: pct(c.x - c.r), top: pct(c.y - c.r, true), width: pct(c.r * 2), height: pct(c.r * 2, true) });
+  /** Foliage and shade end at the outline of the wrapping (its photo as mask) – above it they would darken the wall behind the bouquet. */
+  const inPaper = (c: { x: number; y: number; r: number }): React.CSSProperties => {
+    const size = c.r * 2;
+    const at = (paperStart: number, paperSize: number, start: number) => (Math.abs(size - paperSize) < 1e-6 ? 0 : ((paperStart - start) / (size - paperSize)) * 100);
+    const mask = {
+      image: `url("${paperImageUrl(paper.color, "back")}")`, size: `${(paper.w / size) * 100}% ${(paper.h / size) * 100}%`,
+      position: `${at(paper.x, paper.w, c.x - c.r)}% ${at(paper.y, paper.h, c.y - c.r)}%`,
+    };
+    return {
+      maskImage: mask.image, maskSize: mask.size, maskPosition: mask.position, maskRepeat: "no-repeat",
+      WebkitMaskImage: mask.image, WebkitMaskSize: mask.size, WebkitMaskPosition: mask.position, WebkitMaskRepeat: "no-repeat",
+    };
+  };
   const box = (it: BouquetItem): React.CSSProperties => ({
     left: `${(it.x - it.size / 2) * 100}%`, top: `${((it.y - it.size / 2) / STAGE_ASPECT) * 100}%`,
     width: `${it.size * 100}%`, height: `${(it.size / STAGE_ASPECT) * 100}%`,
@@ -145,7 +158,7 @@ export function BouquetPreview({ picture, alt, className, scene = "fit", onItem,
       {paperLayer("back")}
       {foliage && (
         <span aria-hidden="true" data-layer="foliage" className="pointer-events-none absolute rounded-full bg-[radial-gradient(circle_closest-side,#22382a_60%,rgba(27,46,34,0.92)_86%,rgba(23,39,29,0)_100%)] transition-[left,top,width,height] duration-500 motion-reduce:transition-none"
-          style={circle(foliage)} />
+          style={{ ...circle(foliage), ...inPaper(foliage) }} />
       )}
       {picture.items.map((it) => {
         const on = selected === it.key;
@@ -168,7 +181,7 @@ export function BouquetPreview({ picture, alt, className, scene = "fit", onItem,
           </span>
         );
       })}
-      {shade && <span aria-hidden="true" data-layer="shade" className="pointer-events-none absolute rounded-full transition-[left,top,width,height] duration-500 motion-reduce:transition-none" style={{ ...circle(shade), backgroundImage: SHADE }} />}
+      {shade && <span aria-hidden="true" data-layer="shade" className="pointer-events-none absolute rounded-full transition-[left,top,width,height] duration-500 motion-reduce:transition-none" style={{ ...circle(shade), ...inPaper(shade), backgroundImage: SHADE }} />}
       {paperLayer("front")}
     </div>
   );

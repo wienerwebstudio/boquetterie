@@ -62,6 +62,13 @@ export async function renderBouquet(picture: BouquetPicture, opts: { origin: str
   const dome = shade
     ? [{ input: svg(`<defs><radialGradient id="d">${stops(SHADE_STOPS)}</radialGradient></defs><circle cx="${px(shade.x)}" cy="${px(shade.y)}" r="${px(shade.r)}" fill="url(#d)"/>`), left: 0, top: 0 }]
     : [];
+  // Foliage and shade end at the outline of the wrapping – above it they would darken the wall behind the bouquet.
+  const outline = leaves.length || dome.length
+    ? await sharp({ create: { width: W, height: H, channels: 4, background: { r: 0, g: 0, b: 0, alpha: 0 } } }).composite([{ input: back, ...paperPos }]).png({ compressionLevel: 1 }).toBuffer()
+    : null;
+  const inPaper = async <T extends { input: Buffer }>(layers: T[]): Promise<T[]> =>
+    Promise.all(layers.map(async (layer) => ({ ...layer, input: await sharp(layer.input).resize(W, H).composite([{ input: outline!, blend: "dest-in" }]).png({ compressionLevel: 1 }).toBuffer() })));
+  const [maskedLeaves, maskedDome] = [await inPaper(leaves), await inPaper(dome)];
   // Cut-outs may reach a little beyond the stage (greenery at the top): draw on a padded canvas and cut the stage out.
   const pad = Math.round(W * 0.2);
   const at = <T extends { left: number; top: number }>(layer: T): T => ({ ...layer, left: layer.left + pad, top: layer.top + pad });
@@ -70,9 +77,9 @@ export async function renderBouquet(picture: BouquetPicture, opts: { origin: str
       ...(scene ? [at({ input: scene, left: 0, top: 0 })] : []),
       ...ground.map(at),
       at({ input: back, ...paperPos }),
-      ...leaves.map(at),
+      ...maskedLeaves.map(at),
       ...flowers.map(({ input, left, top }) => at({ input, left, top })),
-      ...dome.map(at),
+      ...maskedDome.map(at),
       at({ input: front, ...paperPos }),
     ])
     .png({ compressionLevel: 1 })
