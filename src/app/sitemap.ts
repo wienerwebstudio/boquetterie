@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
-import { getAllProducts, getCategories, getLandingPages, getOccasions, getPageBySlug, getSettings } from "@/lib/cms";
+import { getAllProducts, getCategories, getConfigurator, getLandingPages, getOccasions, getPageBySlug, getSettings } from "@/lib/cms";
+import { configuratorLive } from "@/lib/configurator";
 import { matchesCategory } from "@/lib/catalog";
 import { isPlaceholderPage } from "@/components/content/cms-page";
 import { routes } from "@/lib/urls";
@@ -36,8 +37,8 @@ const CMS_PAGES: { slug: string; path: string }[] = [
  * teaches crawlers to ignore the field.
  */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [settings, products, categories, occasions, landingPages, cmsPages] = await Promise.all([
-    getSettings(), getAllProducts(), getCategories(), getOccasions(), getLandingPages(),
+  const [settings, products, categories, occasions, landingPages, configurator, cmsPages] = await Promise.all([
+    getSettings(), getAllProducts(), getCategories(), getOccasions(), getLandingPages(), getConfigurator(),
     Promise.all(CMS_PAGES.map(async (p) => ({ ...p, page: await getPageBySlug(p.slug) }))),
   ]);
   const base = settings.seo.siteUrl.replace(/\/$/, "");
@@ -73,6 +74,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       images: p.images.slice(0, 3).map((i) => abs(i.src)),
     })),
     ...STATIC_PAGES.filter((s) => s.path !== routes.legal.withdrawalForm).map((s) => ({ url: abs(s.path), changeFrequency: s.changeFrequency, priority: s.priority })),
+    // "Strauß selbst binden" – only once it is public (switch on and all prices set).
+    ...(configuratorLive(configurator) ? [{ url: abs(routes.configurator), changeFrequency: "weekly" as const, priority: 0.7 }] : []),
     ]),
     // German topic pages (other languages get their own, see intl pages).
     ...germanOnly(landingPages.map((l) => ({ url: abs(`/${l.slug}`), changeFrequency: "monthly" as const, priority: 0.6 }))),

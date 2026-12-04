@@ -13,7 +13,7 @@ import { LANGUAGE_NAMES_DE } from "./order-utils";
 export type AdminCollection =
   | "products" | "categories" | "occasions" | "extras" | "delivery-zones"
   | "coupons" | "faqs" | "reviews" | "landing-pages" | "pages" | "partners";
-export type SingletonCollection = "settings" | "homepage" | "subscription";
+export type SingletonCollection = "settings" | "homepage" | "subscription" | "configurator";
 export type OptionSource = "categories" | "occasions" | "products" | "faqs" | "extras";
 
 export type FieldType =
@@ -1034,7 +1034,102 @@ export const subscriptionSchema: SingletonSchema = {
   ],
 };
 
-export const SINGLETON_SCHEMAS: SingletonSchema[] = [settingsSchema, homepageSchema, subscriptionSchema];
+const CONFIGURATOR_TIERS: FieldOption[] = [
+  { value: "green", label: "Grün & Beiwerk" }, { value: "standard", label: "Standard" }, { value: "rose", label: "Rosen" },
+  { value: "special", label: "Besondere Blumen" }, { value: "deko", label: "Deko" },
+];
+const CONFIGURATOR_GROUPS: FieldOption[] = [
+  { value: "rosen", label: "Rosen" }, { value: "gerbera", label: "Gerbera" }, { value: "lilien", label: "Lilien" }, { value: "inkalilien", label: "Inkalilien" },
+  { value: "nelken", label: "Nelken" }, { value: "chrysanthemen", label: "Chrysanthemen" }, { value: "santini", label: "Santini" },
+  { value: "besondere", label: "Besondere" }, { value: "gruen", label: "Grün" }, { value: "deko", label: "Deko" },
+];
+
+/** "Strauß selbst binden" (content/configurator.json, src/lib/configurator.ts). */
+export const configuratorSchema: SingletonSchema = {
+  collection: "configurator",
+  slug: "konfigurator",
+  title: "Strauß selbst binden",
+  description: "Konfigurator: Preise pro Stiel, Papier, Regeln und welche Blumen wählbar sind. Öffentlich sichtbar erst, wenn der Schalter an ist UND alle Preise eingetragen sind.",
+  sections: [
+    {
+      title: "Allgemein",
+      fields: [
+        { key: "enabled", label: "Konfigurator für Kund:innen einschalten", type: "boolean", span: "full", hint: "Aus: nur ihr seht die Seite (Vorschau), kein Link im Shop." },
+        { key: "sameDay", label: "Same Day möglich", type: "boolean", span: "full", hint: "Aus: selbst gebundene Sträuße frühestens am nächsten Liefertag." },
+        { key: "minStems", label: "Mindestens (Stiele)", type: "number", required: true, min: 1, max: 80, span: "third" },
+        { key: "maxStems", label: "Höchstens (Stiele)", type: "number", required: true, min: 1, max: 80, span: "third" },
+        { key: "bindingFee", label: "Bindegebühr (€, 0 = keine)", type: "number", nullable: true, min: 0, step: 0.1, span: "third" },
+        { key: "greenCounts", label: "Grün zählt zur Stielzahl", type: "boolean", span: "full" },
+      ],
+    },
+    {
+      title: "Preis pro Stiel",
+      description: "Jede Blume gehört zu einer Preisstufe. Leer = noch kein Preis (dann geht der Konfigurator nicht live).",
+      fields: [
+        {
+          key: "tiers", label: "Preisstufen", type: "list", itemLabel: "Preisstufe", fixedLength: true, span: "full",
+          fields: [
+            { key: "id", label: "ID", type: "text", readonly: true, span: "third" },
+            { key: "label", label: "Name", type: "text", required: true, span: "third" },
+            { key: "price", label: "Preis pro Stiel (€)", type: "number", nullable: true, min: 0, step: 0.1, span: "third" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Papier",
+      description: "Jede Farbe wird im Konfigurator gezeichnet – ein Foto ist nicht nötig. Neue Farbe: Zeile hinzufügen, ID klein und ohne Leerzeichen (z. B. gold).",
+      fields: [
+        {
+          key: "papers", label: "Papierfarben", type: "list", itemLabel: "Papier", span: "full",
+          fields: [
+            { key: "id", label: "ID", type: "text", required: true, span: "third", placeholder: "gold" },
+            { key: "name", label: "Name", type: "text", required: true, span: "third" },
+            { key: "color", label: "Farbe (Hex)", type: "text", required: true, span: "third", placeholder: "#c59a6b" },
+            { key: "price", label: "Preis (€, 0 = inklusive)", type: "number", nullable: true, min: 0, step: 0.1, span: "third" },
+            { key: "active", label: "Wählbar", type: "boolean", span: "third" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Blumen",
+      description: "„Wählbar“ aus = die Blume erscheint nicht (z. B. ausverkauft oder Bild noch nicht freigegeben).",
+      fields: [
+        {
+          key: "flowers", label: "Blumen", type: "list", itemLabel: "Blume", fixedLength: true, span: "full",
+          fields: [
+            { key: "name", label: "Name", type: "text", required: true, span: "third" },
+            { key: "tier", label: "Preisstufe", type: "select", required: true, options: CONFIGURATOR_TIERS, span: "third" },
+            { key: "active", label: "Wählbar", type: "boolean", span: "third" },
+            { key: "group", label: "Gruppe", type: "select", required: true, options: CONFIGURATOR_GROUPS, span: "third" },
+            {
+              key: "role", label: "Platz im Strauß", type: "select", required: true, span: "third",
+              options: [{ value: "focal", label: "Blüte (Mitte)" }, { value: "filler", label: "Beiwerk (außen)" }, { value: "green", label: "Grün (hinten)" }, { value: "deco", label: "Deko (vorne)" }],
+            },
+            { key: "topView", label: "Bild zeigt die Blüte von oben", type: "boolean", span: "third" },
+            { key: "id", label: "ID", type: "text", readonly: true, span: "third" },
+            { key: "image", label: "Bild", type: "text", readonly: true, span: "full" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Blumenarten",
+      fields: [
+        {
+          key: "groups", label: "Gruppen (Reiter im Konfigurator)", type: "list", itemLabel: "Gruppe", fixedLength: true, span: "full",
+          fields: [
+            { key: "id", label: "ID", type: "text", readonly: true, span: "third" },
+            { key: "name", label: "Name", type: "text", required: true, span: "third" },
+          ],
+        },
+      ],
+    },
+  ],
+};
+
+export const SINGLETON_SCHEMAS: SingletonSchema[] = [settingsSchema, homepageSchema, subscriptionSchema, configuratorSchema];
 
 export function singletonByCollection(collection: string) {
   return SINGLETON_SCHEMAS.find((s) => s.collection === collection) ?? null;

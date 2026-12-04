@@ -3,9 +3,9 @@ import "server-only";
 import { after } from "next/server";
 import { bookCourierSafely } from "@/lib/courier";
 import { randomBytes, randomInt, timingSafeEqual } from "node:crypto";
-import type { CartItem, Coupon, DeliveryZone, Extra, Order, OrderAnalytics, OrderLine, OrderStatus, Product, SizeId } from "@/types";
+import type { CartItem, ConfiguratorConfig, Coupon, DeliveryZone, Extra, Order, OrderAnalytics, OrderLine, OrderStatus, Product, SizeId } from "@/types";
 import type { CreatePaymentResult, PaymentMethodId, PaymentProviderId } from "@/types/payments";
-import { addOrder, getAllProducts, getCoupons, getDeliveryZones, getExtras, getOfferById, getOrderById, getOrders, getSettings, readCollection, updateOffer, updateOrder, writeCollection } from "@/lib/cms";
+import { addOrder, getAllProducts, getConfigurator, getCoupons, getDeliveryZones, getExtras, getOfferById, getOrderById, getOrders, getSettings, readCollection, updateOffer, updateOrder, writeCollection } from "@/lib/cms";
 import { findZone, getAvailableDays, getLocalNow, normalizePostalCode } from "@/lib/delivery";
 import checkoutDe from "@/i18n/messages/de/checkout";
 import type { Locale } from "@/i18n/config";
@@ -15,6 +15,8 @@ import { isOfferPayable, offerOrderLines, offerOrderParts, offerTotals } from "@
 import { markOfferPaidForOrder, offerLocale, withOfferLock } from "@/lib/offers";
 import { sendOrderConfirmation } from "@/lib/mail";
 import { attachFloristBudgets, EMPTY_BUDGETS, getFloristBudgets } from "@/lib/florist-budget";
+import { bouquetOrder, bouquetSpots, bouquetPreviewUrl, checkBouquet, configuratorLive, configuratorReady, CONFIGURATOR_PATH, CONFIGURATOR_PRODUCT_ID, describeBouquet, parseBouquetSelection } from "@/lib/configurator";
+import { isAdminAuthenticated } from "@/lib/admin-session";
 import {
   cleanString, isIsoDate, LIMITS, validateCustomerFields, validateDeliveryFields, validateGreetingFields, validateRecipientFields,
   type FieldErrors, type OrderPayload, type OrderPayloadItem,
@@ -113,10 +115,14 @@ export function parseOrderItems(input: unknown, opts: { greetingMaxChars: number
     if (Object.keys(gErr).length) return { ok: false, status: 400, message: api.checkGreeting, errors: gErr };
     const colorId = cleanString(it.colorId, 40);
     const floristNote = typeof it.floristNote === "string" ? it.floristNote.replace(/\r\n/g, "\n").trim().slice(0, 300) || undefined : undefined;
+    // "Strauß selbst binden": the composition travels with the item; a bouquet under another product id (or the other way round) is invalid.
+    const bouquet = it.bouquet === undefined ? undefined : parseBouquetSelection(it.bouquet);
+    if (bouquet === null || Boolean(bouquet) !== (productId === CONFIGURATOR_PRODUCT_ID)) return { ok: false, status: 400, message: api.invalidItem };
     items.push({
       productId, sizeId, quantity, extras,
       ...(colorId && { colorId }),
       ...(floristNote && { floristNote }),
+      ...(bouquet && { bouquet }),
       message: greeting.message || undefined,
       anonymous: greeting.anonymous,
       senderName: greeting.anonymous ? undefined : greeting.senderName,
@@ -209,13 +215,66 @@ export type CreateOrderResult =
 
 interface ResolvedLine {
   line: OrderLine;
-  product: Product;
+  /** What the delivery engine needs to know about the line. */
+  product: Pick<Product, "sameDayCapable" | "deliverable">;
   cartItem: CartItem; // for computeTotals
 }
 
-export function resolveLines(items: OrderPayloadItem[], products: Product[], extras: Extra[]): { ok: true; lines: ResolvedLine[] } | { ok: false; message: string } {
+/** Name of a self-bound bouquet on order, slip and mails. */
+export const BOUQUET_LINE_NAME = "Strauß selbst gebunden";
+
+const BOUQUET_ERRORS: Record<"paper" | "unknown" | "min" | "max" | "price", string> = {
+  paper: "Das gewählte Papier ist nicht mehr verfügbar. Bitte stelle deinen Strauß neu zusammen.",
+  unknown: "Eine Blume aus deinem selbst gebundenen Strauß ist nicht mehr verfügbar. Bitte stelle ihn neu zusammen.",
+  min: "Dein selbst gebundener Strauß hat zu wenige Stiele. Bitte stelle ihn neu zusammen.",
+  max: "Dein selbst gebundener Strauß hat zu viele Stiele. Bitte stelle ihn neu zusammen.",
+  price: "Der Strauß zum Selbstbinden ist derzeit nicht bestellbar.",
+};
+
+/**
+ * `configurator`: the config for self-bound bouquets (`null`/absent = not orderable). `preview`
+ * lets a signed-in admin order while the public switch is still off.
+ */
+export function resolveLines(items: OrderPayloadItem[], products: Product[], extras: Extra[], configurator?: { config: ConfiguratorConfig; preview?: boolean } | null): { ok: true; lines: ResolvedLine[] } | { ok: false; message: string } {
   const lines: ResolvedLine[] = [];
+  const resolveExtras = (it: OrderPayloadItem): OrderLine["extras"] | null => {
+    const out: OrderLine["extras"] = [];
+    for (const ex of it.extras) {
+      const extra = extras.find((e) => e.id === ex.extraId && e.active);
+      if (!extra) return null;
+      out.push({ extraId: extra.id, name: extra.name, quantity: ex.quantity, unitPrice: extra.price, ...(extra.image && { image: extra.image }) });
+    }
+    return out;
+  };
   for (const it of items) {
+    if (it.bouquet) {
+      const config = configurator?.config;
+      if (!config || !(configuratorLive(config) || (configurator.preview && configuratorReady(config)))) return { ok: false, message: BOUQUET_ERRORS.price };
+      const checked = checkBouquet(config, it.bouquet);
+      if (!checked.ok) return { ok: false, message: BOUQUET_ERRORS[checked.code] };
+      const lineExtras = resolveExtras(it);
+      if (!lineExtras) return { ok: false, message: "Ein Extra in deinem Warenkorb ist nicht mehr verfügbar." };
+      // The picture shows the customer's own arrangement and places (ignored where they do not match the stems).
+      const image = bouquetPreviewUrl({ ...it.bouquet, order: bouquetOrder(config, it.bouquet), spots: bouquetSpots(it.bouquet, config) });
+      const sizeLabel = `${checked.stemCount} Stiele`;
+      lines.push({
+        product: { sameDayCapable: config.sameDay, deliverable: true },
+        line: {
+          productId: CONFIGURATOR_PRODUCT_ID, productName: BOUQUET_LINE_NAME, sizeId: it.sizeId, sizeLabel, stems: checked.stemCount,
+          quantity: it.quantity, unitPrice: checked.total, image, extras: lineExtras,
+          message: it.message, anonymous: it.anonymous, senderName: it.senderName,
+          ...(it.floristNote && { floristNote: it.floristNote }),
+          // A custom line: no catalog product, the description says what to bind.
+          custom: true, description: describeBouquet(checked.bouquet), bouquet: checked.bouquet,
+        },
+        cartItem: {
+          id: `${CONFIGURATOR_PRODUCT_ID}-${lines.length}`, productId: CONFIGURATOR_PRODUCT_ID, sizeId: it.sizeId, quantity: it.quantity, bouquet: it.bouquet,
+          extras: lineExtras.map((e) => ({ extraId: e.extraId, quantity: e.quantity, name: e.name, price: e.unitPrice, image: e.image ?? "" })),
+          snapshot: { slug: CONFIGURATOR_PATH.slice(1), name: BOUQUET_LINE_NAME, tagline: checked.bouquet.paperName, image, sizeLabel, unitPrice: checked.total, sameDayCapable: config.sameDay },
+        },
+      });
+      continue;
+    }
     const product = products.find((p) => p.id === it.productId && p.active);
     if (!product) return { ok: false, message: "Ein Artikel in deinem Warenkorb ist nicht mehr verfügbar. Bitte prüfe den Warenkorb." };
     if (!product.deliverable) return { ok: false, message: `„${product.name}" kann derzeit nicht geliefert werden.` };
@@ -227,12 +286,8 @@ export function resolveLines(items: OrderPayloadItem[], products: Product[], ext
     if ((product.stock !== null && product.stock < it.quantity) || (size.stock !== undefined && size.stock < it.quantity)) {
       return { ok: false, message: `„${product.name}" ist in dieser Menge leider nicht mehr verfügbar.` };
     }
-    const lineExtras: OrderLine["extras"] = [];
-    for (const ex of it.extras) {
-      const extra = extras.find((e) => e.id === ex.extraId && e.active);
-      if (!extra) return { ok: false, message: "Ein Extra in deinem Warenkorb ist nicht mehr verfügbar." };
-      lineExtras.push({ extraId: extra.id, name: extra.name, quantity: ex.quantity, unitPrice: extra.price, ...(extra.image && { image: extra.image }) });
-    }
+    const lineExtras = resolveExtras(it);
+    if (!lineExtras) return { ok: false, message: "Ein Extra in deinem Warenkorb ist nicht mehr verfügbar." };
     // Products with colours need one chosen – the florist must know which.
     const colors = product.colorOptions ?? [];
     const color = colors.length ? colors.find((c) => c.id === it.colorId) : undefined;
@@ -366,7 +421,12 @@ export async function priceOrder(input: { items: OrderPayloadItem[]; zip: string
     getAllProducts(), getExtras(), getDeliveryZones(), getCoupons(), getSettings(),
   ]);
 
-  const resolved = resolveLines(input.items, products, extras);
+  // Self-bound bouquets: priced from the configurator document; while its switch is off only a signed-in admin may order (preview).
+  const hasBouquet = input.items.some((i) => i.bouquet);
+  const configurator = hasBouquet
+    ? { config: await getConfigurator(), preview: await isAdminAuthenticated().catch(() => false) }
+    : null;
+  const resolved = resolveLines(input.items, products, extras, configurator);
   if (!resolved.ok) return { ok: false, status: 409, code: "items", message: resolved.message, errors: { items: resolved.message } };
   const lines = resolved.lines;
 

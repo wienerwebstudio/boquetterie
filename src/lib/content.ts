@@ -16,7 +16,7 @@ import {
 } from "@/lib/cms-localized";
 
 export {
-  getSubscription, getLandingPages, getLandingPageBySlug, getOrderById, getOrdersByEmail, getCoupons,
+  getSubscription, getConfigurator, getLandingPages, getLandingPageBySlug, getOrderById, getOrdersByEmail, getCoupons,
 } from "@/lib/cms";
 
 export const getSettings = async () => getSettingsIn(await currentLocale());

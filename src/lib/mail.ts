@@ -8,7 +8,7 @@ import { getAllProducts, getExtras, getOccasions, getPartners, getSettings, read
 import { getFloristBudgets } from "@/lib/florist-budget";
 import * as templates from "@/lib/mail/templates";
 import { floristReadyTime, getLocalNow, isSelfDeliveryDay } from "@/lib/delivery";
-import type { MailBrand, MailMessages, RenderedMail } from "@/lib/mail/templates";
+import type { BouquetTexts, MailBrand, MailMessages, RenderedMail } from "@/lib/mail/templates";
 import { formatReminderDate } from "@/lib/mail/reminders";
 import { DEFAULT_LOCALE, isLocale, LOCALE_INFO, type Locale } from "@/i18n/config";
 import { loadMessages } from "@/i18n/messages";
@@ -255,9 +255,11 @@ export function mailBrand(settings: SiteSettings): MailBrand {
 /* ---------------- Language of customer mails ---------------- */
 
 /** Language of a customer mail: the stored/requested locale when valid, else German. */
-export async function customerMailLang(locale: unknown): Promise<{ locale: Locale; m: MailMessages }> {
+export async function customerMailLang(locale: unknown): Promise<{ locale: Locale; m: MailMessages; bouquet: BouquetTexts }> {
   const l = isLocale(locale) ? locale : DEFAULT_LOCALE;
-  return { locale: l, m: (await loadMessages(l)).mail };
+  const messages = await loadMessages(l);
+  const c = messages.configurator;
+  return { locale: l, m: messages.mail, bouquet: { name: c.cart.name, paper: c.paper.group, names: c.names } };
 }
 
 /**

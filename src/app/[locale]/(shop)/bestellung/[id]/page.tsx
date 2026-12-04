@@ -17,6 +17,7 @@ import { OrderPlacedCleanup } from "@/components/checkout/order-placed-cleanup";
 import { AdsPurchase } from "@/components/checkout/ads-purchase";
 import { SMALL_BUSINESS } from "@/lib/vat";
 import { whatsappSupport } from "@/lib/social";
+import { describeBouquet, isBouquetPreview } from "@/lib/configurator";
 
 export const dynamic = "force-dynamic";
 
@@ -62,7 +63,7 @@ export default async function OrderStatusPage({ params, searchParams }: Props) {
   if (!raw || !tokenMatches(raw.token, token)) return <NotFoundView />;
 
   const [order, settings] = [publicOrderView(raw), await getSettings()];
-  const { m, fmt, price, dateLong } = await getI18n();
+  const { m, fmt, price, dateLong, locale } = await getI18n();
   const t = m.checkout.order;
   const vat = m.cart.vat[SMALL_BUSINESS ? "smallBusiness" : "standard"];
   const definitions = settings.orderStatuses;
@@ -175,15 +176,20 @@ export default async function OrderStatusPage({ params, searchParams }: Props) {
             {order.lines.map((line, i) => (
               <li key={`${line.productId}-${line.sizeId}-${i}`} className="flex gap-4 py-4 first:pt-0 last:pb-0">
                 <div className="relative size-16 shrink-0 overflow-hidden rounded-sm bg-ivory-200">
-                  {line.image && <Image src={line.image} alt="" fill sizes="64px" className="object-cover" />}
+                  {line.image && <Image src={line.image} alt="" fill sizes="64px" className="object-cover" unoptimized={isBouquetPreview(line.image)} />}
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-baseline justify-between gap-3">
-                    <p className="font-serif text-[19px] leading-tight text-ink">{line.productName}</p>
+                    <p className="font-serif text-[19px] leading-tight text-ink">{line.bouquet && locale !== "de" ? m.configurator.cart.name : line.productName}</p>
                     <p className="shrink-0 text-[14px] font-semibold tabular-nums text-ink">{price(line.unitPrice * line.quantity)}</p>
                   </div>
                   <p className="text-[12.5px] text-ink-muted">{[line.custom ? "" : line.sizeLabel, line.quantity > 1 ? `${line.quantity}×` : ""].filter(Boolean).join(" · ")}</p>
-                  {line.description && <p className="mt-1 whitespace-pre-line text-[12.5px] text-ink-muted">{line.description}</p>}
+                  {line.description && (
+                    <p className="mt-1 whitespace-pre-line text-[12.5px] text-ink-muted">
+                      {/* A self-bound bouquet reads in the visitor's language; everything else as stored. */}
+                      {line.bouquet && locale !== "de" ? describeBouquet(line.bouquet, { paperLabel: m.configurator.paper.group, names: m.configurator.names }) : line.description}
+                    </p>
+                  )}
                   {line.extras.length > 0 && (
                     <ul className="mt-2 flex flex-col gap-1">
                       {line.extras.map((e) => (

@@ -392,6 +392,87 @@ export interface LandingPage {
   seo: { title: string; description: string };
 }
 
+/* ---------------- Bouquet configurator ("Strauß selbst binden") ---------------- */
+
+/** Where a stem sits in the bound bouquet (drives the preview layout). */
+export type BouquetRole = "focal" | "filler" | "green" | "deco";
+
+export interface ConfiguratorTier {
+  id: string;
+  label: string;
+  /** Price per stem in EUR; `null` = not set yet (the configurator cannot go live). */
+  price: number | null;
+}
+
+export interface ConfiguratorPaper {
+  id: string;
+  name: string;
+  /** Paper colour (hex) – the wrapping is drawn in it, there is no photo per colour. */
+  color: string;
+  price: number | null;
+  active: boolean;
+}
+
+export interface ConfiguratorGroup { id: string; name: string }
+
+export interface ConfiguratorFlower {
+  id: string;
+  name: string;
+  group: string;
+  /** Cut-out head, square, transparent, the bloom in the middle. */
+  image: string;
+  tier: string;
+  role: BouquetRole;
+  active: boolean;
+  /** The image shows the bloom from above (roses, carnations): it fills the cut-out and is turned freely in the bouquet. */
+  topView?: boolean;
+}
+
+/** content/configurator.json */
+export interface ConfiguratorConfig {
+  /** Public switch. Off: only signed-in admins see the page (preview). */
+  enabled: boolean;
+  /** Same-day delivery for self-bound bouquets. */
+  sameDay: boolean;
+  minStems: number;
+  maxStems: number;
+  /** Whether greenery counts towards min/max. */
+  greenCounts: boolean;
+  /** Fee for binding, EUR; `null` = not set yet. */
+  bindingFee: number | null;
+  tiers: ConfiguratorTier[];
+  papers: ConfiguratorPaper[];
+  groups: ConfiguratorGroup[];
+  flowers: ConfiguratorFlower[];
+}
+
+/** What the customer put together: paper + stems per flower id. */
+export interface BouquetSelection {
+  paperId: string;
+  stems: Record<string, number>;
+  /**
+   * Where the customer put each bloom: flower ids from the middle of the bouquet outwards
+   * (focal flowers only, one entry per stem). Missing or not matching `stems`: a default
+   * arrangement is used.
+   */
+  order?: string[];
+  /**
+   * Greenery, fillers and decoration the customer moved by hand: key `flowerId#n` (the n-th stem
+   * of that flower) → place as two steps `0…61` (see `spotOffset` in `lib/configurator`). Stems
+   * without an entry keep their default place.
+   */
+  spots?: Record<string, [number, number]>;
+}
+
+/** Composition stored on the order line. */
+export interface OrderBouquet {
+  paperId: string;
+  paperName: string;
+  paperPrice: number;
+  bindingFee: number;
+  stems: { id: string; name: string; quantity: number; unitPrice: number }[];
+}
+
 /* ---------------- Cart & Orders ---------------- */
 
 export interface CartExtra {
@@ -418,6 +499,8 @@ export interface CartItem {
   colorId?: string;
   /** Wish to the florist ("eine Farbe tauschen …") – depends on availability. */
   floristNote?: string;
+  /** "Strauß selbst binden": paper + stems. `productId` is then `CONFIGURATOR_PRODUCT_ID`; the price is recomputed on the server. */
+  bouquet?: BouquetSelection;
   extras: CartExtra[];
   /** Display snapshot – prices are re-validated server-side when the order is created. */
   snapshot: {
@@ -469,6 +552,8 @@ export interface OrderLine {
   custom?: boolean;
   /** What the florist binds for a custom line (from the offer), e.g. "Strauß nur aus rosa Tulpen". */
   description?: string;
+  /** "Strauß selbst binden": the composition, snapshot at order time (names and prices as charged). Such a line is also `custom`. */
+  bouquet?: OrderBouquet;
 }
 
 export interface OrderCourier {

@@ -4,6 +4,7 @@ import { runContentMigrations } from "@/lib/content-migrations";
 import type {
   Category, CmsPage, Coupon, DeliveryZone, Extra, FAQ, HomepageContent, LandingPage,
   Occasion, Offer, CustomRequest, ContactMessage, Partner, Product, Review, SiteSettings, SubscriptionConfig, Order, NewsletterSubscriber, CheckoutDraft,
+  ConfiguratorConfig,
 } from "@/types";
 import type { OutreachContact, OutreachSend, OutreachTemplate, OutreachUnsubscribe } from "@/types/outreach";
 import type { PartnerLedgerEntry, PartnerPortalDoc } from "@/types/partner-portal";
@@ -21,6 +22,8 @@ import { starterTemplates } from "@/lib/outreach/starter-templates";
 type Collection =
   | "products" | "occasions" | "categories" | "extras" | "delivery-zones" | "coupons"
   | "faqs" | "reviews" | "subscription" | "settings" | "homepage" | "pages" | "landing-pages" | "partners"
+  /** "Strauß selbst binden" (src/lib/configurator.ts). */
+  | "configurator"
   /** Content translations per language (src/lib/i18n-content.ts). */
   | `i18n-${string}`
   /** Topic pages of other languages. */
@@ -86,6 +89,7 @@ export async function writeCollection(name: Collection, value: unknown) {
 export const getSettings = () => readCollection<SiteSettings>("settings");
 export const getHomepage = () => readCollection<HomepageContent>("homepage");
 export const getSubscription = () => readCollection<SubscriptionConfig>("subscription");
+export const getConfigurator = () => readCollection<ConfiguratorConfig>("configurator");
 export const getOccasions = async () =>
   (await readCollection<Occasion[]>("occasions")).sort((a, b) => a.sortOrder - b.sortOrder);
 export const getCategories = async () =>

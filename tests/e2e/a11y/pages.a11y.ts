@@ -18,6 +18,15 @@ const PAGES: { path: string; name: string; withCart?: boolean; prepare?: (page: 
   { path: "/widerruf", name: "Widerrufsbelehrung" },
   { path: "/vertrag-widerrufen", name: "Vertrag widerrufen" },
   { path: "/anlaesse/geburtstag", name: "Anlass Geburtstag" },
+  { path: "/strauss-binden", name: "Strauß selbst binden (leer)" },
+  {
+    path: "/strauss-binden", name: "Strauß selbst binden (mit Blumen, Blüte aufgenommen)",
+    prepare: async (page) => {
+      const rose = page.getByTestId("flower-rose-dunkelrot").getByRole("button", { name: /hinzufügen/ });
+      for (let i = 0; i < 3; i++) await rose.click();
+      await page.getByTestId("bouquet-preview").locator('button[data-slot="0"]').click();
+    },
+  },
   { path: "/anfrage", name: "Anfrage" },
   { path: "/ar/enquiry", name: "Anfrage (Arabisch, RTL)" },
 ];
@@ -41,6 +50,7 @@ for (const entry of PAGES) {
     if (entry.withCart) await seedCart(page);
     await gotoPage(page, entry.path);
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+    if (entry.prepare) await entry.prepare(page);
     if (entry.withCart) await expect(page.getByText("Amour").first()).toBeAttached(); // cart hydrated (summary may be collapsed)
     // Let entrance animations (fade-up) finish – axe measures contrast on the rendered state.
     await page.waitForTimeout(800);

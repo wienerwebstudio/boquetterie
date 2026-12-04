@@ -30,6 +30,7 @@ import { FaqTeaser } from "@/components/home/faq-teaser";
 import { Newsletter } from "@/components/home/newsletter";
 import { InstagramFollow } from "@/components/content/instagram-follow";
 import { profileLinks, whatsappSupport } from "@/lib/social";
+import { ConfiguratorTeaser } from "@/components/configurator/configurator-teaser";
 
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await getSettings();
@@ -80,6 +81,7 @@ export default async function HomePage() {
       <Bestsellers content={home.bestsellers} products={bestsellers.slice(0, 8)} />
       <OccasionGrid content={home.occasions} occasions={homeOccasions} />
       <GiftFinderEntry />
+      <ConfiguratorTeaser />
       <Collections content={home.collections} categories={homeCollections} />
       <RequestOnlyTeaser products={allProducts.filter((p) => p.active && p.requestOnly).sort((a, b) => (a.sortOrder ?? 999) - (b.sortOrder ?? 999)).slice(0, 4)} />
       <Seasonal content={home.seasonal} products={seasonalProducts.slice(0, 3)} />

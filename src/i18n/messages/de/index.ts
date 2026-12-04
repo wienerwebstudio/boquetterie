@@ -19,6 +19,7 @@ import mail from "./mail";
 import offer from "./offer";
 import pay from "./pay";
 import inquiry from "./inquiry";
+import configurator from "./configurator";
 
 const de = {
   common,
@@ -37,6 +38,7 @@ const de = {
   offer,
   pay,
   inquiry,
+  configurator,
 };
 
 export default de;

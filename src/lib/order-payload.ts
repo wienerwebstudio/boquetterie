@@ -3,7 +3,7 @@
  * field-level validators shared by the client (inline validation) and the
  * server (authoritative validation). Pure & isomorphic – no I/O here.
  */
-import type { PaymentMethodConfig, SizeId } from "@/types";
+import type { BouquetSelection, PaymentMethodConfig, SizeId } from "@/types";
 import { fmt } from "@/i18n/format";
 import checkoutDe from "@/i18n/messages/de/checkout";
 
@@ -21,6 +21,8 @@ export interface OrderPayloadItem {
   senderName?: string;
   colorId?: string;
   floristNote?: string;
+  /** "Strauß selbst binden": the composition; `productId` is then `CONFIGURATOR_PRODUCT_ID`. */
+  bouquet?: BouquetSelection;
 }
 
 export interface OrderPayloadRecipient {

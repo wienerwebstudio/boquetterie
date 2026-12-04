@@ -5,6 +5,7 @@ import { LOCALE_INFO, type Locale } from "@/i18n/config";
 import { fmt, formatDateLongIn, formatPriceIn, plural } from "@/i18n/format";
 import type { Messages } from "@/i18n/messages/de";
 import germanMail from "@/i18n/messages/de/mail";
+import { describeBouquet, isBouquetPreview } from "@/lib/configurator";
 
 /**
  * Transactional e-mail templates.
@@ -26,15 +27,29 @@ export type MailMessages = Messages["mail"];
 export interface MailLang {
   locale?: Locale;
   m?: MailMessages;
+  /** Texts for self-bound bouquets in the customer's language (flower names by id); German mails use the order's own texts. */
+  bouquet?: BouquetTexts;
 }
+
+export interface BouquetTexts { name: string; paper: string; names: Record<string, string | undefined> }
 
 interface Lang {
   locale: Locale;
   m: MailMessages;
+  bouquet?: BouquetTexts;
 }
 
 const GERMAN: Lang = { locale: "de", m: germanMail };
-const langOf = (input: MailLang): Lang => ({ locale: input.locale ?? "de", m: input.m ?? germanMail });
+const langOf = (input: MailLang): Lang => ({ locale: input.locale ?? "de", m: input.m ?? germanMail, bouquet: input.bouquet });
+
+type Line = Order["lines"][number];
+/** Name and description of a line in a CUSTOMER mail: a self-bound bouquet reads in the customer's language. */
+const translated = (l: Line, L: Lang) => (l.bouquet && L.bouquet && L.locale !== "de" ? L.bouquet : null);
+const customerLineName = (l: Line, L: Lang) => translated(l, L)?.name ?? l.productName;
+const customerLineDescription = (l: Line, L: Lang) => {
+  const b = translated(l, L);
+  return b && l.bouquet ? describeBouquet(l.bouquet, { paperLabel: b.paper, names: b.names }) : l.description;
+};
 const priceIn = (L: Lang, value: number) => formatPriceIn(L.locale, value);
 
 export interface MailBrand {
@@ -100,6 +115,8 @@ type Block =
 export function mailImageUrl(siteUrl: string, src: string, width: 160 | 480 = 160) {
   if (!src) return "";
   if (/^https?:\/\//.test(src)) return src;
+  // Picture of a self-bound bouquet: rendered by its own route (already a small JPEG), not by the image optimizer.
+  if (isBouquetPreview(src)) return `${siteUrl}${src}`;
   return `${siteUrl}/_next/image?url=${encodeURIComponent(src)}&w=${width}&q=75`;
 }
 
@@ -159,8 +176,8 @@ function renderBlockHtml(b: Block, L: Lang): string {
               return `<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:6px;"><tr>${thumb ? `<td width="40" style="width:40px;padding-right:8px;vertical-align:middle;">${thumb}</td>` : ""}<td style="font-family:${FONT};font-size:13px;color:${C.muted};vertical-align:middle;">${label}</td></tr></table>`;
             })
             .join("");
-          const img = imgCell(mailImageUrl(b.siteUrl, l.image), l.productName, 64, 80);
-          return `<tr>${img ? `<td width="76" style="width:76px;padding:12px 12px 12px 0;border-bottom:1px solid ${C.line};vertical-align:top;">${img}</td>` : ""}<td style="padding:12px 12px 12px 0;border-bottom:1px solid ${C.line};font-family:${FONT};font-size:14px;line-height:1.5;color:${C.ink};vertical-align:top;"><strong style="font-weight:600;">${l.quantity > 1 ? `${l.quantity} × ` : ""}${escapeHtml(l.productName)}</strong><br>${customerLineMeta(l, L) ? `<span style="color:${C.muted};font-size:13px;">${escapeHtml(customerLineMeta(l, L))}</span>` : ""}${l.description ? `<br><span style="font-size:13px;color:${C.muted};">${escapeHtml(l.description).replace(/\n/g, "<br>")}</span>` : ""}${l.floristNote ? `<br><span style="font-size:13px;color:${C.muted};">${escapeHtml(fmt(L.m.order.floristNote, { note: l.floristNote }))}</span>` : ""}${extras}</td><td align="right" style="padding:12px 0;border-bottom:1px solid ${C.line};font-family:${FONT};font-size:14px;color:${C.ink};vertical-align:top;white-space:nowrap;">${escapeHtml(priceIn(L, l.unitPrice * l.quantity))}</td></tr>`;
+          const img = imgCell(mailImageUrl(b.siteUrl, l.image), customerLineName(l, L), 64, 80);
+          return `<tr>${img ? `<td width="76" style="width:76px;padding:12px 12px 12px 0;border-bottom:1px solid ${C.line};vertical-align:top;">${img}</td>` : ""}<td style="padding:12px 12px 12px 0;border-bottom:1px solid ${C.line};font-family:${FONT};font-size:14px;line-height:1.5;color:${C.ink};vertical-align:top;"><strong style="font-weight:600;">${l.quantity > 1 ? `${l.quantity} × ` : ""}${escapeHtml(customerLineName(l, L))}</strong><br>${customerLineMeta(l, L) ? `<span style="color:${C.muted};font-size:13px;">${escapeHtml(customerLineMeta(l, L))}</span>` : ""}${customerLineDescription(l, L) ? `<br><span style="font-size:13px;color:${C.muted};">${escapeHtml(customerLineDescription(l, L) ?? "").replace(/\n/g, "<br>")}</span>` : ""}${l.floristNote ? `<br><span style="font-size:13px;color:${C.muted};">${escapeHtml(fmt(L.m.order.floristNote, { note: l.floristNote }))}</span>` : ""}${extras}</td><td align="right" style="padding:12px 0;border-bottom:1px solid ${C.line};font-family:${FONT};font-size:14px;color:${C.ink};vertical-align:top;white-space:nowrap;">${escapeHtml(priceIn(L, l.unitPrice * l.quantity))}</td></tr>`;
         })
         .join("")}</table>`;
     case "floristItems":
@@ -216,7 +233,7 @@ function renderBlockText(b: Block, L: Lang): string {
       return b.order.lines
         .map((l) => {
           const extras = l.extras.map((e) => `   + ${e.quantity > 1 ? `${e.quantity} × ` : ""}${e.name} (${priceIn(L, e.unitPrice * e.quantity)})`).join("\n");
-          return `- ${l.quantity > 1 ? `${l.quantity} × ` : ""}${l.productName}${customerLineMeta(l, L) ? `, ${customerLineMeta(l, L).replace(" · ", ", ")}` : ""} – ${priceIn(L, l.unitPrice * l.quantity)}${l.description ? `\n  ${l.description.replace(/\n/g, " ")}` : ""}${l.floristNote ? `\n  ${fmt(L.m.order.floristNote, { note: l.floristNote })}` : ""}${extras ? `\n${extras}` : ""}`;
+          return `- ${l.quantity > 1 ? `${l.quantity} × ` : ""}${customerLineName(l, L)}${customerLineMeta(l, L) ? `, ${customerLineMeta(l, L).replace(" · ", ", ")}` : ""} – ${priceIn(L, l.unitPrice * l.quantity)}${customerLineDescription(l, L) ? `\n  ${(customerLineDescription(l, L) ?? "").replace(/\n/g, ", ")}` : ""}${l.floristNote ? `\n  ${fmt(L.m.order.floristNote, { note: l.floristNote })}` : ""}${extras ? `\n${extras}` : ""}`;
         })
         .join("\n");
     case "floristItems":

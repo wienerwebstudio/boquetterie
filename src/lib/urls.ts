@@ -7,6 +7,7 @@ export const routes = {
   occasion: (slug: string) => `/anlaesse/${slug}`,
   extras: "/geschenksets",
   giftFinder: "/geschenkfinder",
+  configurator: "/strauss-binden",
   business: "/firmenkunden",
   reminder: "/erinnerung",
   subscription: "/blumen-abo",

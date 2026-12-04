@@ -165,6 +165,7 @@ export function buildPayload(data: CheckoutData, items: CartItem[], couponCode: 
       productId: i.productId, sizeId: i.sizeId, quantity: i.quantity,
       ...(i.colorId && { colorId: i.colorId }),
       ...(i.floristNote && { floristNote: i.floristNote }),
+      ...(i.bouquet && { bouquet: i.bouquet }),
       extras: i.extras.map((e) => ({ extraId: e.extraId, quantity: e.quantity })),
       ...greeting,
     })),

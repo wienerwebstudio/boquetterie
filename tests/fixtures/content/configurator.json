@@ -1,0 +1,641 @@
+{
+  "enabled": true,
+  "sameDay": false,
+  "minStems": 7,
+  "maxStems": 40,
+  "greenCounts": true,
+  "bindingFee": 6,
+  "tiers": [
+    {
+      "id": "green",
+      "label": "Grün & Beiwerk",
+      "price": 1.5
+    },
+    {
+      "id": "standard",
+      "label": "Standard",
+      "price": 2.5
+    },
+    {
+      "id": "rose",
+      "label": "Rosen",
+      "price": 4
+    },
+    {
+      "id": "special",
+      "label": "Besondere Blumen",
+      "price": 5
+    },
+    {
+      "id": "deko",
+      "label": "Deko",
+      "price": 3
+    }
+  ],
+  "papers": [
+    {
+      "id": "rosa",
+      "name": "Rosa",
+      "color": "#f2b8c6",
+      "price": 2,
+      "active": true
+    },
+    {
+      "id": "weiss",
+      "name": "Weiß",
+      "color": "#f7f4ee",
+      "price": 2,
+      "active": true
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "color": "#dd4f8b",
+      "price": 2,
+      "active": true
+    },
+    {
+      "id": "lila",
+      "name": "Lila",
+      "color": "#8a68b5",
+      "price": 2,
+      "active": true
+    },
+    {
+      "id": "weinrot",
+      "name": "Weinrot",
+      "color": "#6d2f3b",
+      "price": 2,
+      "active": true
+    },
+    {
+      "id": "schwarz",
+      "name": "Schwarz",
+      "color": "#1f1f22",
+      "price": 2,
+      "active": true
+    },
+    {
+      "id": "gruen",
+      "name": "Dunkelgrün",
+      "color": "#2f4a34",
+      "price": 2,
+      "active": true
+    },
+    {
+      "id": "blau",
+      "name": "Blau",
+      "color": "#3d6eb5",
+      "price": 2,
+      "active": true
+    },
+    {
+      "id": "kraft",
+      "name": "Kraft",
+      "color": "#c59a6b",
+      "price": 2,
+      "active": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "rosen",
+      "name": "Rosen"
+    },
+    {
+      "id": "gerbera",
+      "name": "Gerbera"
+    },
+    {
+      "id": "lilien",
+      "name": "Lilien"
+    },
+    {
+      "id": "inkalilien",
+      "name": "Inkalilien"
+    },
+    {
+      "id": "nelken",
+      "name": "Nelken"
+    },
+    {
+      "id": "chrysanthemen",
+      "name": "Chrysanthemen"
+    },
+    {
+      "id": "santini",
+      "name": "Santini"
+    },
+    {
+      "id": "besondere",
+      "name": "Besondere"
+    },
+    {
+      "id": "gruen",
+      "name": "Grün"
+    },
+    {
+      "id": "deko",
+      "name": "Deko"
+    }
+  ],
+  "flowers": [
+    {
+      "id": "rose-dunkelrot",
+      "name": "Rose Dunkelrot",
+      "group": "rosen",
+      "image": "/images/konfigurator/rose-dunkelrot.webp",
+      "tier": "rose",
+      "role": "focal",
+      "active": true,
+      "topView": true
+    },
+    {
+      "id": "rose-pink",
+      "name": "Rose Pink",
+      "group": "rosen",
+      "image": "/images/konfigurator/rose-pink.webp",
+      "tier": "rose",
+      "role": "focal",
+      "active": true,
+      "topView": true
+    },
+    {
+      "id": "rose-rosa-gefuellt",
+      "name": "Rose Rosa, gefüllt",
+      "group": "rosen",
+      "image": "/images/konfigurator/rose-rosa-gefuellt.webp",
+      "tier": "rose",
+      "role": "focal",
+      "active": true,
+      "topView": true
+    },
+    {
+      "id": "rose-cremeweiss",
+      "name": "Rose Cremeweiß",
+      "group": "rosen",
+      "image": "/images/konfigurator/rose-cremeweiss.webp",
+      "tier": "rose",
+      "role": "focal",
+      "active": true,
+      "topView": true
+    },
+    {
+      "id": "rose-creme-rosa-rand",
+      "name": "Rose Creme mit rosa Rand",
+      "group": "rosen",
+      "image": "/images/konfigurator/rose-creme-rosa-rand.webp",
+      "tier": "rose",
+      "role": "focal",
+      "active": true,
+      "topView": true
+    },
+    {
+      "id": "rose-orange-roter-rand",
+      "name": "Rose Orange mit rotem Rand",
+      "group": "rosen",
+      "image": "/images/konfigurator/rose-orange-roter-rand.webp",
+      "tier": "rose",
+      "role": "focal",
+      "active": true,
+      "topView": true
+    },
+    {
+      "id": "sprayrose-apricot",
+      "name": "Sprayrose Apricot",
+      "group": "rosen",
+      "image": "/images/konfigurator/sprayrose-apricot.webp",
+      "tier": "rose",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "sprayrose-dunkelrot",
+      "name": "Sprayrose Dunkelrot",
+      "group": "rosen",
+      "image": "/images/konfigurator/sprayrose-dunkelrot.webp",
+      "tier": "rose",
+      "role": "focal",
+      "active": false
+    },
+    {
+      "id": "gerbera-rot",
+      "name": "Gerbera Rot",
+      "group": "gerbera",
+      "image": "/images/konfigurator/gerbera-rot.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "gerbera-orange",
+      "name": "Gerbera Orange",
+      "group": "gerbera",
+      "image": "/images/konfigurator/gerbera-orange.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "gerbera-gelb",
+      "name": "Gerbera Gelb",
+      "group": "gerbera",
+      "image": "/images/konfigurator/gerbera-gelb.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "gerbera-rosa",
+      "name": "Gerbera Rosa",
+      "group": "gerbera",
+      "image": "/images/konfigurator/gerbera-rosa.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "gerbera-cremegelb-rosa-mitte",
+      "name": "Gerbera Cremegelb mit rosa Mitte",
+      "group": "gerbera",
+      "image": "/images/konfigurator/gerbera-cremegelb-rosa-mitte.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "gerbera-weiss",
+      "name": "Gerbera Weiß",
+      "group": "gerbera",
+      "image": "/images/konfigurator/gerbera-weiss.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": false
+    },
+    {
+      "id": "lilie-weiss",
+      "name": "Lilie Weiß",
+      "group": "lilien",
+      "image": "/images/konfigurator/lilie-weiss.webp",
+      "tier": "special",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "lilie-rosa",
+      "name": "Lilie Rosa",
+      "group": "lilien",
+      "image": "/images/konfigurator/lilie-rosa.webp",
+      "tier": "special",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "lilie-korallorange",
+      "name": "Lilie Korallorange",
+      "group": "lilien",
+      "image": "/images/konfigurator/lilie-korallorange.webp",
+      "tier": "special",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "inkalilie-lila",
+      "name": "Inkalilie Lila",
+      "group": "inkalilien",
+      "image": "/images/konfigurator/inkalilie-lila.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "inkalilie-cremeweiss",
+      "name": "Inkalilie Cremeweiß",
+      "group": "inkalilien",
+      "image": "/images/konfigurator/inkalilie-cremeweiss.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "inkalilie-orange",
+      "name": "Inkalilie Orange",
+      "group": "inkalilien",
+      "image": "/images/konfigurator/inkalilie-orange.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": false
+    },
+    {
+      "id": "nelke-rot",
+      "name": "Nelke Rot",
+      "group": "nelken",
+      "image": "/images/konfigurator/nelke-rot.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true,
+      "topView": true
+    },
+    {
+      "id": "nelke-cremeweiss",
+      "name": "Nelke Cremeweiß",
+      "group": "nelken",
+      "image": "/images/konfigurator/nelke-cremeweiss.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true,
+      "topView": true
+    },
+    {
+      "id": "nelke-weiss-pinker-rand",
+      "name": "Nelke Weiß mit pinkem Rand",
+      "group": "nelken",
+      "image": "/images/konfigurator/nelke-weiss-pinker-rand.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true,
+      "topView": true
+    },
+    {
+      "id": "nelke-rosa-creme",
+      "name": "Nelke Rosa-Creme",
+      "group": "nelken",
+      "image": "/images/konfigurator/nelke-rosa-creme.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true,
+      "topView": true
+    },
+    {
+      "id": "chrysantheme-weiss-gruene-mitte",
+      "name": "Chrysantheme Weiß",
+      "group": "chrysanthemen",
+      "image": "/images/konfigurator/chrysantheme-weiss-gruene-mitte.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "chrysantheme-gelb-gruene-mitte",
+      "name": "Chrysantheme Gelb",
+      "group": "chrysanthemen",
+      "image": "/images/konfigurator/chrysantheme-gelb-gruene-mitte.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "chrysantheme-dunkelrot-gelbe-mitte",
+      "name": "Chrysantheme Dunkelrot",
+      "group": "chrysanthemen",
+      "image": "/images/konfigurator/chrysantheme-dunkelrot-gelbe-mitte.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "chrysantheme-violett-weisser-rand",
+      "name": "Chrysantheme Violett mit weißem Rand",
+      "group": "chrysanthemen",
+      "image": "/images/konfigurator/chrysantheme-violett-weisser-rand.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "chrysantheme-gefuellt-weiss",
+      "name": "Chrysantheme Weiß, gefüllt",
+      "group": "chrysanthemen",
+      "image": "/images/konfigurator/chrysantheme-gefuellt-weiss.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "chrysantheme-gefuellt-flieder",
+      "name": "Chrysantheme Flieder, gefüllt",
+      "group": "chrysanthemen",
+      "image": "/images/konfigurator/chrysantheme-gefuellt-flieder.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "santini-mauve",
+      "name": "Santini Mauve",
+      "group": "santini",
+      "image": "/images/konfigurator/santini-mauve.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "santini-purpur",
+      "name": "Santini Purpur",
+      "group": "santini",
+      "image": "/images/konfigurator/santini-purpur.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "santini-limettengruen",
+      "name": "Santini Limettengrün",
+      "group": "santini",
+      "image": "/images/konfigurator/santini-limettengruen.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "santini-hellrosa",
+      "name": "Santini Hellrosa",
+      "group": "santini",
+      "image": "/images/konfigurator/santini-hellrosa.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "santini-gelb",
+      "name": "Santini Gelb",
+      "group": "santini",
+      "image": "/images/konfigurator/santini-gelb.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "santini-weiss-gruene-mitte",
+      "name": "Santini Weiß",
+      "group": "santini",
+      "image": "/images/konfigurator/santini-weiss-gruene-mitte.webp",
+      "tier": "standard",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "lisianthus-cremeweiss",
+      "name": "Lisianthus Cremeweiß",
+      "group": "besondere",
+      "image": "/images/konfigurator/lisianthus-cremeweiss.webp",
+      "tier": "special",
+      "role": "focal",
+      "active": true,
+      "topView": true
+    },
+    {
+      "id": "levkoje-weiss",
+      "name": "Levkoje Weiß",
+      "group": "besondere",
+      "image": "/images/konfigurator/levkoje-weiss.webp",
+      "tier": "special",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "levkoje-pink",
+      "name": "Levkoje Pink",
+      "group": "besondere",
+      "image": "/images/konfigurator/levkoje-pink.webp",
+      "tier": "special",
+      "role": "focal",
+      "active": false
+    },
+    {
+      "id": "glockenblume-violett",
+      "name": "Glockenblume Violett",
+      "group": "besondere",
+      "image": "/images/konfigurator/glockenblume-violett.webp",
+      "tier": "special",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "distel-blau",
+      "name": "Distel Blau",
+      "group": "besondere",
+      "image": "/images/konfigurator/distel-blau.webp",
+      "tier": "special",
+      "role": "filler",
+      "active": true
+    },
+    {
+      "id": "nadelkissenprotea-korallorange",
+      "name": "Nadelkissen-Protea Korallorange",
+      "group": "besondere",
+      "image": "/images/konfigurator/nadelkissenprotea-korallorange.webp",
+      "tier": "special",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "leucadendron-bordeaux",
+      "name": "Leucadendron Bordeaux",
+      "group": "besondere",
+      "image": "/images/konfigurator/leucadendron-bordeaux.webp",
+      "tier": "special",
+      "role": "focal",
+      "active": true
+    },
+    {
+      "id": "anthurie-rot",
+      "name": "Anthurie Rot",
+      "group": "besondere",
+      "image": "/images/konfigurator/anthurie-rot.webp",
+      "tier": "special",
+      "role": "focal",
+      "active": false
+    },
+    {
+      "id": "wachsblume-zartrosa",
+      "name": "Wachsblume Zartrosa",
+      "group": "besondere",
+      "image": "/images/konfigurator/wachsblume-zartrosa.webp",
+      "tier": "green",
+      "role": "filler",
+      "active": true
+    },
+    {
+      "id": "goldrute-gelb",
+      "name": "Goldrute Gelb",
+      "group": "besondere",
+      "image": "/images/konfigurator/goldrute-gelb.webp",
+      "tier": "green",
+      "role": "filler",
+      "active": true
+    },
+    {
+      "id": "limonium-rosa-flieder",
+      "name": "Limonium Rosa-Flieder",
+      "group": "besondere",
+      "image": "/images/konfigurator/limonium-rosa-flieder.webp",
+      "tier": "green",
+      "role": "filler",
+      "active": true
+    },
+    {
+      "id": "ilex-orange",
+      "name": "Ilex Orange",
+      "group": "besondere",
+      "image": "/images/konfigurator/ilex-orange.webp",
+      "tier": "special",
+      "role": "filler",
+      "active": true
+    },
+    {
+      "id": "ilex-rot",
+      "name": "Ilex Rot",
+      "group": "besondere",
+      "image": "/images/konfigurator/ilex-rot.webp",
+      "tier": "special",
+      "role": "filler",
+      "active": true
+    },
+    {
+      "id": "eukalyptus",
+      "name": "Eukalyptus",
+      "group": "gruen",
+      "image": "/images/konfigurator/eukalyptus.webp",
+      "tier": "green",
+      "role": "green",
+      "active": true
+    },
+    {
+      "id": "schleierkraut-weiss",
+      "name": "Schleierkraut Weiß",
+      "group": "gruen",
+      "image": "/images/konfigurator/schleierkraut-weiss.webp",
+      "tier": "green",
+      "role": "filler",
+      "active": true
+    },
+    {
+      "id": "bindegruen-schmalblaettrig",
+      "name": "Bindegrün",
+      "group": "gruen",
+      "image": "/images/konfigurator/bindegruen-schmalblaettrig.webp",
+      "tier": "green",
+      "role": "green",
+      "active": true
+    },
+    {
+      "id": "herzstecker-rot",
+      "name": "Herzstecker Rot",
+      "group": "deko",
+      "image": "/images/konfigurator/herzstecker-rot.webp",
+      "tier": "deko",
+      "role": "deco",
+      "active": true
+    },
+    {
+      "id": "glitzerkugel-stecker-gold",
+      "name": "Glitzerkugel Gold",
+      "group": "deko",
+      "image": "/images/konfigurator/glitzerkugel-stecker-gold.webp",
+      "tier": "deko",
+      "role": "deco",
+      "active": true
+    }
+  ]
+}

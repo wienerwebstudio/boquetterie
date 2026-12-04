@@ -48,6 +48,10 @@ export const events = {
   contactSubmitted: "contact_submitted",
   giftFinderStarted: "gift_finder_started",
   giftFinderCompleted: "gift_finder_completed",
+  // "Strauß selbst binden"
+  configuratorStarted: "configurator_started",
+  configuratorFlowerAdded: "configurator_flower_added",
+  configuratorCompleted: "configurator_completed",
   businessLead: "business_lead",
   reminderCreated: "reminder_created",
   reviewClicked: "review_clicked",
