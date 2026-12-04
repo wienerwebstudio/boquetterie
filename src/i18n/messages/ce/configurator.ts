@@ -98,7 +98,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, меттиг {n}",
     extra: "Букетехь: {name}",
     picked: "Хаьржина: {name}",
-    swapHint: "Хийцархьама кхечу зезагах пӀелг тоха",
+    swapHint: "Текхаде я кхечу зезагах пӀелг тоха",
+    moveHint: "Меттахдаккхархьама текхаде",
+    dragHint: "Зезагаш пӀелгаца меттахдаха",
+    dragLong: "Букетехь муьлхха а зезаг кхечу метте текхадан мегар ду – я, дӀадаккха лаахь, букетах ара.",
+    moved: "Меттахдаьккхина: {name}",
     removeOne: "ДӀаяккха",
     deselect: "Харжар дӀадаккха",
     undo: "Юхадаккха",
@@ -108,7 +112,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Зезагийн терхи",
     done: "Кийча ю",
     keepBinding: "Кхин дӀа вовшахтоха",
-    stage: "Шун букет – хийца я дӀадаккха лаахь, зезагах пӀелг тоха",
+    stage: "Шун букет – зезаг кхечу метте текхаде я, хийца я дӀадаккха лаахь, цунах пӀелг тоха",
   },
 
   papers: {

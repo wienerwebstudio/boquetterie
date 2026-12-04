@@ -1107,6 +1107,7 @@ export const configuratorSchema: SingletonSchema = {
               key: "role", label: "Platz im Strauß", type: "select", required: true, span: "third",
               options: [{ value: "focal", label: "Blüte (Mitte)" }, { value: "filler", label: "Beiwerk (außen)" }, { value: "green", label: "Grün (hinten)" }, { value: "deco", label: "Deko (vorne)" }],
             },
+            { key: "topView", label: "Bild zeigt die Blüte von oben", type: "boolean", span: "third" },
             { key: "id", label: "ID", type: "text", readonly: true, span: "third" },
             { key: "image", label: "Bild", type: "text", readonly: true, span: "full" },
           ],

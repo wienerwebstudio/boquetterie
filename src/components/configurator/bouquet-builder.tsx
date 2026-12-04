@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
-import { ArrowLeft, CalendarDays, Check, Clock, MapPin, Minus, Shuffle, ShoppingBag, Trash2, Undo2, X } from "lucide-react";
+import { ArrowLeft, CalendarDays, Check, Clock, MapPin, Minus, Move, Shuffle, ShoppingBag, Trash2, Undo2, X } from "lucide-react";
 import type { BouquetSelection, ConfiguratorConfig, ConfiguratorFlower, ISODate } from "@/types";
 import { Button } from "@/components/ui/button";
 import Link from "@/components/ui/link";
@@ -15,9 +15,9 @@ import { useUi } from "@/store/ui";
 import { useI18n } from "@/i18n/client";
 import { plural } from "@/i18n/format";
 import { addDays, isValidAustrianPostalCode, normalizePostalCode, sameDayCutoffOn } from "@/lib/delivery";
-import { layoutBouquet, type BouquetItem } from "@/lib/bouquet-layout";
+import { layoutBouquet, leavesBouquet, nearestBloom, spotAt, type BouquetItem } from "@/lib/bouquet-layout";
 import {
-  activeFlowers, activePapers, bouquetPreviewUrl, canAdd, checkBouquet, CONFIGURATOR_PATH, CONFIGURATOR_PRODUCT_ID,
+  activeFlowers, activePapers, bouquetPreviewUrl, bouquetSpots, canAdd, checkBouquet, CONFIGURATOR_PATH, CONFIGURATOR_PRODUCT_ID,
   runningPrice, stemTotals, tierPrice,
 } from "@/lib/configurator";
 import { FLORIST_NOTE_MAX } from "@/lib/cart-helpers";
@@ -35,8 +35,10 @@ const reducedMotion = () => typeof window !== "undefined" && window.matchMedia?.
 
 /**
  * "Strauß selbst binden" as a small game: the bouquet is the stage, the flowers lie on a shelf
- * below. Tap a flower – it flies into the bouquet. Tap a bloom in the bouquet to pick it up,
- * then another one to swap the two, or remove it. Paper colours change the wrapping at once.
+ * below. Tap a flower – it flies into the bouquet. In the bouquet every flower can be dragged:
+ * a bloom changes places with the one it is dropped on, greenery and decoration stay where they
+ * are dropped, and a flower dragged out of the bouquet is removed. A tap picks a bloom up (then
+ * a tap on another one swaps the two). Paper colours change the wrapping at once.
  *
  * The picture is `layoutBouquet` of the selection; prices come from the configurator document
  * and are computed again on the server when the order is created.
@@ -59,6 +61,7 @@ export function BouquetBuilder({ config, preview = false }: { config: Configurat
   const storedPaperId = useBouquet((s) => s.paperId);
   const stems = useBouquet((s) => s.stems);
   const order = useBouquet((s) => s.order);
+  const spots = useBouquet((s) => s.spots);
   const canUndo = useBouquet((s) => s.history.length > 0);
   const store = useBouquet;
   // Nothing chosen yet: the first paper wraps the bouquet.
@@ -67,6 +70,8 @@ export function BouquetBuilder({ config, preview = false }: { config: Configurat
   const [view, setView] = useState<View>("build");
   const [group, setGroup] = useState(groups[0]?.id ?? "");
   const [picked, setPicked] = useState<string | null>(null);
+  /** The tip "flowers can be moved" goes away once the customer has done it. */
+  const [hasDragged, setHasDragged] = useState(false);
   const [floristNote, setFloristNote] = useState("");
   const [announce, setAnnounce] = useState("");
   const started = useRef(false);
@@ -86,7 +91,11 @@ export function BouquetBuilder({ config, preview = false }: { config: Configurat
     return () => window.clearTimeout(id);
   }, []);
 
-  const sel: BouquetSelection = useMemo(() => ({ paperId, stems, order }), [paperId, stems, order]);
+  const sel: BouquetSelection = useMemo(() => {
+    // Only places of greenery and decoration that is in the bouquet – what the server accepts and draws.
+    const placed = bouquetSpots({ paperId, stems, spots }, config);
+    return { paperId, stems, order, ...(Object.keys(placed).length ? { spots: placed } : {}) };
+  }, [config, paperId, stems, order, spots]);
   const paper = papers.find((p) => p.id === paperId) ?? null;
   const picture = useMemo(() => layoutBouquet(config, sel), [config, sel]);
   const totals = stemTotals(config, stems);
@@ -152,9 +161,9 @@ export function BouquetBuilder({ config, preview = false }: { config: Configurat
     track(events.configuratorFlowerAdded, { flower_id: flower.id, group: flower.group });
     setAnnounce(`${nameOf(flower)}: ${(stems[flower.id] ?? 0) + 1}. ${countText(totals.total + 1)}`);
   };
-  const removeFlower = (flowerId: string, slot?: number) => {
+  const removeFlower = (flowerId: string, slot?: number, nth?: number) => {
     const f = flowerById(flowerId);
-    store.getState().remove(flowerId, slot);
+    store.getState().remove(flowerId, slot, nth);
     setPicked(null);
     if (f) setAnnounce(`${nameOf(f)}: ${Math.max(0, (stems[flowerId] ?? 1) - 1)}. ${countText(Math.max(0, totals.total - 1))}`);
   };
@@ -173,6 +182,26 @@ export function BouquetBuilder({ config, preview = false }: { config: Configurat
     setPicked(it.key);
     const f = flowerById(it.flowerId);
     if (f) setAnnounce(fmt(t.game.picked, { name: nameOf(f) }));
+  };
+  /** Which stem of its flower an item is (`rose#2` → 2). */
+  const nthOf = (it: BouquetItem) => Number(it.key.slice(it.key.lastIndexOf("#") + 1));
+  /** A flower was dragged and dropped at `to` (stage units). */
+  const onDrop = (it: BouquetItem, to: { x: number; y: number }) => {
+    setHasDragged(true);
+    if (leavesBouquet(picture, to)) { removeFlower(it.flowerId, it.slot, nthOf(it)); return; }
+    const f = flowerById(it.flowerId);
+    if (it.slot === undefined) {
+      // Greenery, fillers, decoration: they stay where they are put.
+      store.getState().place(it.key, spotAt(picture, to));
+    } else {
+      // A bloom of the dome changes places with the one it was dropped on.
+      const target = nearestBloom(picture, to);
+      setPicked(null);
+      if (!target || target.slot === undefined || target.slot === it.slot) return;
+      store.getState().swap(it.slot, target.slot);
+    }
+    try { navigator.vibrate?.(6); } catch { /* not supported */ }
+    if (f) setAnnounce(fmt(t.game.moved, { name: nameOf(f) }));
   };
   const bloomLabel = (it: BouquetItem) => {
     const f = flowerById(it.flowerId);
@@ -257,12 +286,13 @@ export function BouquetBuilder({ config, preview = false }: { config: Configurat
       <div className="grid gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-12">
         {/* ---------- Stage ---------- */}
         <div className="lg:sticky lg:top-28 lg:self-start">
-          <div ref={stageRef} data-fab-avoid className="relative scroll-mt-[4.6rem] overflow-hidden rounded-2xl border border-line bg-gradient-to-b from-[#f1ebe1] to-[#e2d8c8]">
+          {/* The room of the picture covers the whole frame (`scene="fill"` needs the size container). */}
+          <div ref={stageRef} data-fab-avoid className="relative scroll-mt-[4.6rem] overflow-hidden rounded-2xl border border-line bg-gradient-to-b from-[#f1ebe1] to-[#e2d8c8] [container-type:inline-size]">
             {view === "build" ? (
               // Phone: as high as the screen allows between site header and shelf, so the whole bouquet is always in view.
-              <BouquetPreview picture={picture} alt={t.game.stage} className="mx-auto h-[clamp(240px,calc(100dvh-21.2rem),560px)] max-w-full lg:h-auto lg:w-full lg:max-w-[460px]" onItem={onBloom} itemLabel={bloomLabel} selected={picked} />
+              <BouquetPreview picture={picture} alt={t.game.stage} scene="fill" className="mx-auto w-[min(100%,calc(clamp(240px,calc(100dvh-21.2rem),560px)/1.336))] lg:w-full lg:max-w-[460px]" onItem={onBloom} onMove={onDrop} itemLabel={bloomLabel} selected={picked} />
             ) : (
-              <BouquetPreview picture={picture} alt={alt} className="mx-auto w-full max-w-[250px] sm:max-w-[340px] lg:max-w-[460px]" />
+              <BouquetPreview picture={picture} alt={alt} scene="fill" className="mx-auto w-full max-w-[250px] sm:max-w-[340px] lg:max-w-[460px]" />
             )}
 
             {view === "build" && totals.total === 0 && (
@@ -283,13 +313,19 @@ export function BouquetBuilder({ config, preview = false }: { config: Configurat
                   <div className="absolute inset-x-3 bottom-3 flex animate-pop items-center gap-2 rounded-full bg-forest py-1.5 pl-4 pr-1.5 text-ivory shadow-lift" data-testid="picked-bar">
                     <p className="min-w-0 flex-1 truncate text-[13px]">
                       <span className="font-semibold">{nameOf(pickedFlower)}</span>
-                      {pickedItem.slot !== undefined && order.length > 1 && <span className="text-ivory/75"> · {t.game.swapHint}</span>}
+                      {pickedItem.slot === undefined ? <span className="text-ivory/75"> · {t.game.moveHint}</span> : order.length > 1 && <span className="text-ivory/75"> · {t.game.swapHint}</span>}
                     </p>
-                    <button type="button" onClick={() => removeFlower(pickedItem.flowerId, pickedItem.slot)} className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full bg-ivory px-3.5 text-[13px] font-semibold text-forest">
+                    <button type="button" onClick={() => removeFlower(pickedItem.flowerId, pickedItem.slot, nthOf(pickedItem))} className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full bg-ivory px-3.5 text-[13px] font-semibold text-forest">
                       <Trash2 className="size-3.5" aria-hidden /> {t.game.removeOne}
                     </button>
                     <button type="button" onClick={() => setPicked(null)} aria-label={t.game.deselect} className="grid size-9 shrink-0 place-items-center rounded-full text-ivory/85 hover:text-ivory"><X className="size-4" aria-hidden /></button>
                   </div>
+                )}
+                {/* Tip, until it has been done once: every flower in the bouquet can be moved. */}
+                {!pickedItem && !hasDragged && totals.total >= 2 && (
+                  <p className="pointer-events-none absolute inset-x-0 bottom-3 mx-auto flex w-fit max-w-[calc(100%-1.5rem)] animate-fade-up items-center gap-1.5 rounded-full bg-white/92 px-3.5 py-1.5 text-[12.5px] font-semibold text-forest shadow-soft" data-testid="drag-hint">
+                    <Move className="size-3.5 shrink-0" aria-hidden /> <span className="truncate">{t.game.dragHint}</span>
+                  </p>
                 )}
               </>
             )}
@@ -388,7 +424,7 @@ export function BouquetBuilder({ config, preview = false }: { config: Configurat
           <section aria-labelledby={`${uid}-h`} data-testid="shelf" data-fab-lift
             className="fixed inset-x-0 bottom-[calc(4.75rem+env(safe-area-inset-bottom))] z-40 min-w-0 border-t border-line bg-ivory shadow-[0_-10px_30px_-20px_rgba(35,35,31,0.35)] lg:static lg:z-auto lg:border-0 lg:bg-transparent lg:shadow-none">
             <h2 id={`${uid}-h`} ref={headingRef} tabIndex={-1} className="sr-only outline-none lg:not-sr-only lg:font-serif lg:text-[2rem] lg:leading-tight lg:text-ink">{t.flowers.title}</h2>
-            <p className="mt-1 hidden text-[14px] text-ink-muted lg:block">{t.game.tapHint}</p>
+            <p className="mt-1 hidden text-[14px] text-ink-muted lg:block">{t.game.tapHint} {t.game.dragLong}</p>
             {!config.greenCounts && <p className="mt-1 hidden text-[13px] text-ink-muted lg:block">{t.flowers.greenNote}</p>}
             <div role="group" aria-label={t.flowers.groups} className="flex gap-1.5 overflow-x-auto px-4 pt-2.5 [scrollbar-width:none] lg:mt-5 lg:flex-wrap lg:px-0 lg:pt-0">
               <button type="button" aria-pressed={group === PAPER_GROUP} data-testid="group-paper" onClick={() => setGroup(PAPER_GROUP)}

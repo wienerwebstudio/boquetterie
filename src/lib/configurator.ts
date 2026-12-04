@@ -165,6 +165,36 @@ export function bouquetOrder(config: Flowers, sel: BouquetSelection): string[] {
   return sel.order;
 }
 
+/* ---------------- places chosen by hand ---------------- */
+
+/** A place is stored in steps, so page, picture code and server draw exactly the same. */
+const SPOT_STEPS = 62;
+/** Steps cover offsets of ±`SPOT_SPAN` (in units of the bouquet's radius) around the middle of the dome. */
+const SPOT_SPAN = 1.3;
+const SPOT_KEY = /^([a-z0-9]+(?:-[a-z0-9]+)*)#(\d{1,2})$/;
+
+/** Step → offset from the middle of the dome, in units of the bouquet's radius. */
+export const spotOffset = (step: number) => ((step - (SPOT_STEPS - 1) / 2) / ((SPOT_STEPS - 1) / 2)) * SPOT_SPAN;
+/** Offset → nearest step. */
+export const spotStep = (offset: number) => Math.max(0, Math.min(SPOT_STEPS - 1, Math.round((offset / SPOT_SPAN) * ((SPOT_STEPS - 1) / 2) + (SPOT_STEPS - 1) / 2)));
+
+const validStep = (v: unknown): v is number => typeof v === "number" && Number.isInteger(v) && v >= 0 && v < SPOT_STEPS;
+
+/** The entries of `spots` that point at a stem of the selection, in a fixed order. Without `config` the role is not checked. */
+export function bouquetSpots(sel: BouquetSelection, config?: Flowers): Record<string, [number, number]> {
+  const out: [string, number, [number, number]][] = [];
+  for (const [key, value] of Object.entries(sel.spots ?? {})) {
+    const m = SPOT_KEY.exec(key);
+    if (!m || !Array.isArray(value) || value.length !== 2 || !validStep(value[0]) || !validStep(value[1])) continue;
+    const n = Number(m[2]);
+    if (!(n < (sel.stems[m[1]] ?? 0)) || `${m[1]}#${n}` !== key) continue;
+    if (config) { const role = config.flowers.find((f) => f.id === m[1])?.role; if (!role || role === "focal") continue; }
+    out.push([m[1], n, [value[0], value[1]]]);
+  }
+  out.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] - b[1]));
+  return Object.fromEntries(out.map(([id, n, v]) => [`${id}#${n}`, v]));
+}
+
 /* ---------------- text & code ---------------- */
 
 /** "3 × Rose Dunkelrot" per line, then the paper – what the florist binds. `names` translates flower ids (customer mails). */
@@ -181,20 +211,25 @@ const ORDER_CHARS = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVW
 /**
  * URL-safe, canonical code of a composition: `kraft_eukalyptus.2_rose-dunkelrot.3` (stems sorted by id).
  * An arrangement follows after `~`: one character per place, the index of the flower in the sorted
- * stem list (`kraft_rose-pink.2_rose-rot.1~010`).
+ * stem list (`kraft_rose-pink.2_rose-rot.1~010`). Places chosen by hand follow after a second `~`:
+ * four characters per stem – flower index, number of the stem, and the two steps of its place.
  */
 export function bouquetCode(sel: BouquetSelection): string {
   const stems = Object.entries(sel.stems).filter(([, q]) => q > 0).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0));
   const code = [sel.paperId, ...stems.map(([id, q]) => `${id}.${q}`)].join("_");
-  if (!sel.order?.length || stems.length > ORDER_CHARS.length) return code;
+  if (stems.length > ORDER_CHARS.length) return code;
   const index = new Map(stems.map(([id], i) => [id, i]));
-  if (sel.order.some((id) => !index.has(id))) return code;
-  return `${code}~${sel.order.map((id) => ORDER_CHARS[index.get(id)!]).join("")}`;
+  const order = sel.order?.length && sel.order.every((id) => index.has(id)) ? sel.order.map((id) => ORDER_CHARS[index.get(id)!]).join("") : "";
+  const spots = Object.entries(bouquetSpots(sel)).map(([key, [x, y]]) => {
+    const at = key.lastIndexOf("#");
+    return ORDER_CHARS[index.get(key.slice(0, at))!] + ORDER_CHARS[Number(key.slice(at + 1))] + ORDER_CHARS[x] + ORDER_CHARS[y];
+  }).join("");
+  return spots ? `${code}~${order}~${spots}` : order ? `${code}~${order}` : code;
 }
 
 export function parseBouquetCode(input: string): BouquetSelection | null {
   if (!input || input.length > 2600) return null;
-  const [code, orderPart, ...rest] = input.split("~");
+  const [code, orderPart, spotPart, ...rest] = input.split("~");
   if (rest.length) return null;
   const [paperId, ...parts] = code.split("_");
   if (!ID.test(paperId) || parts.length > 80) return null;
@@ -211,14 +246,24 @@ export function parseBouquetCode(input: string): BouquetSelection | null {
   if (total > MAX_TOTAL_STEMS) return null;
   if (orderPart === undefined) return { paperId, stems };
   const ids = Object.keys(stems).sort();
-  if (!orderPart || orderPart.length > MAX_TOTAL_STEMS) return null;
+  // With places after a second `~` the arrangement may be empty (`…~~0a3k`).
+  if ((!orderPart && spotPart === undefined) || orderPart.length > MAX_TOTAL_STEMS) return null;
   const order: string[] = [];
   for (const ch of orderPart) {
     const id = ids[ORDER_CHARS.indexOf(ch)];
     if (!id) return null;
     order.push(id);
   }
-  return { paperId, stems, order };
+  const sel: BouquetSelection = { paperId, stems, ...(order.length ? { order } : {}) };
+  if (spotPart === undefined) return sel;
+  if (!spotPart || spotPart.length % 4 || spotPart.length > MAX_TOTAL_STEMS * 4) return null;
+  const spots: Record<string, [number, number]> = {};
+  for (let i = 0; i < spotPart.length; i += 4) {
+    const [id, n, x, y] = [ids[ORDER_CHARS.indexOf(spotPart[i])], ORDER_CHARS.indexOf(spotPart[i + 1]), ORDER_CHARS.indexOf(spotPart[i + 2]), ORDER_CHARS.indexOf(spotPart[i + 3])];
+    if (!id || n < 0 || n >= stems[id] || x < 0 || y < 0 || `${id}#${n}` in spots) return null;
+    spots[`${id}#${n}`] = [x, y];
+  }
+  return { ...sel, spots };
 }
 
 export const bouquetPreviewUrl = (sel: BouquetSelection) => `${BOUQUET_PREVIEW_PREFIX}${bouquetCode(sel)}`;
@@ -236,8 +281,20 @@ export function parseBouquetSelection(input: unknown): BouquetSelection | null {
     if (!ID.test(id) || id.length > 60 || typeof q !== "number" || !Number.isInteger(q) || q < 1 || q > MAX_PER_FLOWER) return null;
     out[id] = q;
   }
-  const order = (input as Record<string, unknown>).order;
-  if (order === undefined) return { paperId, stems: out };
-  if (!Array.isArray(order) || order.length > MAX_TOTAL_STEMS || order.some((id) => typeof id !== "string" || !(id in out))) return null;
-  return { paperId, stems: out, order: order as string[] };
+  const { order, spots } = input as Record<string, unknown>;
+  const sel: BouquetSelection = { paperId, stems: out };
+  if (order !== undefined) {
+    if (!Array.isArray(order) || order.length > MAX_TOTAL_STEMS || order.some((id) => typeof id !== "string" || !(id in out))) return null;
+    sel.order = order as string[];
+  }
+  if (spots !== undefined) {
+    if (!spots || typeof spots !== "object" || Array.isArray(spots)) return null;
+    const entries = Object.entries(spots as Record<string, unknown>);
+    if (entries.length > MAX_TOTAL_STEMS) return null;
+    const kept = bouquetSpots({ ...sel, spots: spots as Record<string, [number, number]> });
+    // Every entry must be a place of a stem that is in the bouquet – nothing is dropped silently.
+    if (Object.keys(kept).length !== entries.length) return null;
+    if (entries.length) sel.spots = kept;
+  }
+  return sel;
 }

@@ -98,7 +98,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, {n}. yer",
     extra: "Bukette: {name}",
     picked: "{name} seçildi",
-    swapHint: "Yer değiştirmek için başka bir çiçeğe dokunun",
+    swapHint: "Sürükleyin veya başka bir çiçeğe dokunun",
+    moveHint: "Taşımak için sürükleyin",
+    dragHint: "Çiçekleri parmağınızla taşıyın",
+    dragLong: "Buketteki her çiçeği başka bir yere sürükleyebilir, çıkarmak isterseniz buketin dışına bırakabilirsiniz.",
+    moved: "{name} taşındı",
     removeOne: "Çıkar",
     deselect: "Seçimi kaldır",
     undo: "Geri al",
@@ -108,7 +112,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Çiçek tezgâhı",
     done: "Tamam",
     keepBinding: "Oluşturmaya devam et",
-    stage: "Buketiniz – yerini değiştirmek veya çıkarmak için bir çiçeğe dokunun",
+    stage: "Buketiniz – bir çiçeği başka bir yere sürükleyin ya da başka bir çiçekle değiştirmek veya çıkarmak için dokunun",
   },
 
   papers: {

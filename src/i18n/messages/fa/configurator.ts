@@ -98,7 +98,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}، جایگاه {n}",
     extra: "{name} در دسته‌گل",
     picked: "{name} انتخاب شد",
-    swapHint: "برای جابه‌جایی روی گل دیگری بزنید",
+    swapHint: "بکشید یا روی گل دیگری بزنید",
+    moveHint: "برای جابه‌جایی بکشید",
+    dragHint: "گل‌ها را با انگشت جابه‌جا کنید",
+    dragLong: "در دسته‌گل می‌توانید هر گل را به جای دیگری بکشید – یا برای حذف، آن را بیرون بکشید.",
+    moved: "{name} جابه‌جا شد",
     removeOne: "حذف",
     deselect: "لغو انتخاب",
     undo: "واگرد",
@@ -108,7 +112,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "پیشخوان گل",
     done: "تمام شد",
     keepBinding: "ادامهٔ چیدن",
-    stage: "دسته‌گل شما – برای جابه‌جایی یا حذف، روی یک گل بزنید",
+    stage: "دسته‌گل شما – یک گل را به جای دیگری بکشید یا برای تعویض یا حذف روی آن بزنید",
   },
 
   papers: {

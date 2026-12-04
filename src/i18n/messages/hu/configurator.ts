@@ -98,7 +98,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, {n}. hely",
     extra: "{name} a csokorban",
     picked: "{name} kiválasztva",
-    swapHint: "Cseréhez koppints egy másik virágra",
+    swapHint: "Húzd arrébb, vagy koppints egy másik virágra",
+    moveHint: "Áthelyezéshez húzd arrébb",
+    dragHint: "A virágokat az ujjaddal mozgathatod",
+    dragLong: "A csokorban bármelyik virágot áthúzhatod egy másik helyre – vagy ki a csokorból, ha el szeretnéd távolítani.",
+    moved: "{name} áthelyezve",
     removeOne: "Eltávolítás",
     deselect: "Kijelölés megszüntetése",
     undo: "Visszavonás",
@@ -108,7 +112,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Virágpult",
     done: "Kész",
     keepBinding: "Összeállítás folytatása",
-    stage: "A te csokrod – koppints egy virágra a cseréhez vagy az eltávolításhoz",
+    stage: "A te csokrod – húzz át egy virágot egy másik helyre, vagy koppints rá a cseréhez vagy az eltávolításhoz",
   },
 
   papers: {

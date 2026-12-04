@@ -98,7 +98,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, posición {n}",
     extra: "{name} en el ramo",
     picked: "Has elegido {name}",
-    swapHint: "Toca otra flor para intercambiarlas",
+    swapHint: "Arrastra o toca otra flor",
+    moveHint: "Arrastra para mover",
+    dragHint: "Mueve las flores con el dedo",
+    dragLong: "En el ramo puedes arrastrar cada flor a otro sitio, o fuera de él para quitarla.",
+    moved: "Has movido {name}",
     removeOne: "Quitar",
     deselect: "Deseleccionar",
     undo: "Deshacer",
@@ -108,7 +112,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Mostrador de flores",
     done: "Listo",
     keepBinding: "Seguir creando",
-    stage: "Tu ramo: toca una flor para intercambiarla o quitarla",
+    stage: "Tu ramo: arrastra una flor a otro sitio o tócala para intercambiarla o quitarla",
   },
 
   papers: {

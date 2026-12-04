@@ -1,4 +1,4 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Locator, type Page } from "@playwright/test";
 import { ADMIN_PASSWORD, PLZ_SERVED, gotoPage } from "./helpers";
 
 /**
@@ -14,6 +14,16 @@ const add = async (page: Page, id: string, times: number) => {
 };
 
 /** 3 dark red roses, 2 cream roses, 2 carnations, 2 eucalyptus = 9 stems, € 36,00 with paper and binding. */
+/** Drags with the mouse in small steps, like a hand does (a single jump would not start a drag). */
+const drag = async (page: Page, from: Locator, to: Locator | { x: number; y: number }) => {
+  const centre = async (l: Locator) => { const b = (await l.boundingBox())!; return { x: b.x + b.width / 2, y: b.y + b.height / 2 }; };
+  const a = await centre(from), b = "x" in to ? to : await centre(to);
+  await page.mouse.move(a.x, a.y);
+  await page.mouse.down();
+  for (let i = 1; i <= 6; i++) await page.mouse.move(a.x + ((b.x - a.x) * i) / 6, a.y + ((b.y - a.y) * i) / 6);
+  await page.mouse.up();
+};
+
 const bindBouquet = async (page: Page) => {
   await add(page, "rose-dunkelrot", 3);
   await add(page, "rose-cremeweiss", 2);
@@ -88,6 +98,19 @@ test.describe("Strauß selbst binden", () => {
     await expect(preview.locator("[data-layer='foliage']")).toHaveCount(1);
     await expect(preview.getByRole("button", { name: "Rose Dunkelrot, Platz 1" })).toBeAttached();
 
+    /* ---- Blüte ziehen: sie tauscht den Platz mit der, auf der sie abgelegt wird ---- */
+    await expect(flowerAt(0)).toHaveAttribute("data-flower", "rose-dunkelrot");
+    await expect(flowerAt(3)).toHaveAttribute("data-flower", "rose-cremeweiss");
+    await expect(page.getByTestId("drag-hint")).toBeVisible();
+    await drag(page, preview.locator('button[data-slot="0"]'), preview.locator('button[data-slot="3"]'));
+    await expect(flowerAt(0)).toHaveAttribute("data-flower", "rose-cremeweiss");
+    await expect(flowerAt(3)).toHaveAttribute("data-flower", "rose-dunkelrot");
+    await expect(page.getByTestId("picked-bar")).toHaveCount(0); // a drag is not a tap
+    await expect(page.getByTestId("drag-hint")).toHaveCount(0); // the tip has done its job
+    await expect(preview.locator("[data-layer='focal']")).toHaveCount(7);
+    await expect(price).toContainText("36,00");
+    await page.getByRole("button", { name: "Rückgängig" }).click();
+
     /* ---- Blüte aufnehmen und mit einer anderen tauschen ---- */
     await expect(flowerAt(0)).toHaveAttribute("data-flower", "rose-dunkelrot");
     await expect(flowerAt(3)).toHaveAttribute("data-flower", "rose-cremeweiss");
@@ -117,12 +140,39 @@ test.describe("Strauß selbst binden", () => {
     await expect(preview.locator("[data-layer='focal']")).toHaveCount(7);
     await expect(price).toContainText("36,00");
 
-    /* ---- Der Strauß übersteht ein Neuladen (Sitzung), samt Papier und Anordnung ---- */
+    /* ---- Beiwerk verschieben: es bleibt, wo es abgelegt wird; aus dem Strauß gezogen ist es entfernt ---- */
+    await add(page, "schleierkraut-weiss", 2);
+    await expect(price).toContainText("39,00");
+    const sprig = preview.locator('[data-key="schleierkraut-weiss#0"]');
+    const placeOf = (l: Locator) => l.evaluate((el: HTMLElement) => `${el.style.left} ${el.style.top}`);
+    const start = await placeOf(sprig);
+    const at = (await sprig.locator("button").boundingBox())!;
+    await drag(page, sprig.locator("button"), { x: at.x + at.width / 2 - 34, y: at.y + at.height / 2 - 22 });
+    await expect.poll(() => placeOf(sprig)).not.toBe(start);
+    const moved = await placeOf(sprig);
+    await expect(price).toContainText("39,00"); // moving costs nothing
+    const stage = (await preview.boundingBox())!;
+    await drag(page, preview.locator('[data-key="schleierkraut-weiss#1"] button'), { x: stage.x + stage.width / 2, y: stage.y + stage.height * 0.94 });
+    await expect(preview.locator("[data-layer='filler']")).toHaveCount(1);
+    await expect(price).toContainText("37,50");
+    await page.getByRole("button", { name: "Rückgängig" }).click();
+    await expect(preview.locator("[data-layer='filler']")).toHaveCount(2);
+    expect(await placeOf(sprig)).toBe(moved);
+    // With the keyboard: arrow keys move a picked-up sprig.
+    await sprig.locator("button").focus();
+    await page.keyboard.press("ArrowRight");
+    await expect.poll(() => placeOf(sprig)).not.toBe(moved);
+    await page.getByRole("button", { name: "Rückgängig" }).click();
+    await expect.poll(() => placeOf(sprig)).toBe(moved);
+
+    /* ---- Der Strauß übersteht ein Neuladen (Sitzung), samt Papier, Anordnung und verschobenem Beiwerk ---- */
     const placed = await flowerAt(0).getAttribute("data-flower");
     await page.reload();
-    await expect(page.getByTestId("bouquet-price")).toContainText("36,00");
+    await expect(page.getByTestId("bouquet-price")).toContainText("39,00");
     await expect(preview.locator("img[data-layer='paper-back']")).toHaveAttribute("src", /1f1f22-hinten\.webp$/);
     await expect(flowerAt(0)).toHaveAttribute("data-flower", placed!);
+    await expect.poll(() => placeOf(preview.locator('[data-key="schleierkraut-weiss#0"]'))).toBe(moved);
+    await expect(preview.locator("img[data-layer='scene']")).toHaveAttribute("src", /szene\/raum\.webp$/);
 
     /* ---- Fertig: Zusammenfassung ---- */
     await page.getByTestId("bouquet-next").click();
@@ -130,7 +180,7 @@ test.describe("Strauß selbst binden", () => {
     await expect(summary).toContainText("Rose Dunkelrot");
     await expect(summary).toContainText("Papier Schwarz");
     await expect(summary).toContainText("Binden von Hand");
-    await expect(page.getByTestId("bouquet-total")).toContainText("36,00");
+    await expect(page.getByTestId("bouquet-total")).toContainText("39,00");
     await expect(page.getByText(/Die Vorschau ist eine Illustration/)).toBeVisible();
     await expect(page.getByTestId("bouquet-preview")).toHaveAttribute("aria-label", /Papier Schwarz mit 3 × Rose Dunkelrot/);
     await page.getByRole("button", { name: "Weiter binden" }).click();

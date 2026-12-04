@@ -98,7 +98,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, plek {n}",
     extra: "{name} in het boeket",
     picked: "{name} geselecteerd",
-    swapHint: "Tik op een andere bloem om te wisselen",
+    swapHint: "Sleep of tik op een andere bloem",
+    moveHint: "Sleep om te verplaatsen",
+    dragHint: "Verplaats bloemen met je vinger",
+    dragLong: "In het boeket kun je elke bloem naar een andere plek slepen – of eruit, om die te verwijderen.",
+    moved: "{name} verplaatst",
     removeOne: "Verwijderen",
     deselect: "Selectie opheffen",
     undo: "Ongedaan maken",
@@ -108,7 +112,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Bloementoonbank",
     done: "Klaar",
     keepBinding: "Verder binden",
-    stage: "Jouw boeket – tik op een bloem om die te wisselen of te verwijderen",
+    stage: "Jouw boeket – sleep een bloem naar een andere plek of tik erop om die te wisselen of te verwijderen",
   },
 
   papers: {

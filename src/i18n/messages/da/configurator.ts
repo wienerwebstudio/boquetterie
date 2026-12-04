@@ -98,7 +98,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, plads {n}",
     extra: "{name} i buketten",
     picked: "{name} valgt",
-    swapHint: "Tryk på en anden blomst for at bytte",
+    swapHint: "Træk, eller tryk på en anden blomst",
+    moveHint: "Træk for at flytte",
+    dragHint: "Flyt blomsterne med fingeren",
+    dragLong: "I buketten kan du trække hver blomst hen til en anden plads – eller helt ud for at fjerne den.",
+    moved: "{name} flyttet",
     removeOne: "Fjern",
     deselect: "Fravælg",
     undo: "Fortryd",
@@ -108,7 +112,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Blomsterdisken",
     done: "Færdig",
     keepBinding: "Bind videre",
-    stage: "Din buket – tryk på en blomst for at bytte den eller fjerne den",
+    stage: "Din buket – træk en blomst hen til en anden plads, eller tryk på den for at bytte den eller fjerne den",
   },
 
   papers: {

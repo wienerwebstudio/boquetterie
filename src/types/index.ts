@@ -424,6 +424,8 @@ export interface ConfiguratorFlower {
   tier: string;
   role: BouquetRole;
   active: boolean;
+  /** The image shows the bloom from above (roses, carnations): it fills the cut-out and is turned freely in the bouquet. */
+  topView?: boolean;
 }
 
 /** content/configurator.json */
@@ -454,6 +456,12 @@ export interface BouquetSelection {
    * arrangement is used.
    */
   order?: string[];
+  /**
+   * Greenery, fillers and decoration the customer moved by hand: key `flowerId#n` (the n-th stem
+   * of that flower) → place as two steps `0…61` (see `spotOffset` in `lib/configurator`). Stems
+   * without an entry keep their default place.
+   */
+  spots?: Record<string, [number, number]>;
 }
 
 /** Composition stored on the order line. */

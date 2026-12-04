@@ -98,7 +98,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, vendi {n}",
     extra: "{name} në buqetë",
     picked: "U zgjodh: {name}",
-    swapHint: "Prekni një lule tjetër për ndërrim",
+    swapHint: "Tërhiqeni ose prekni një lule tjetër",
+    moveHint: "Tërhiqeni për ta lëvizur",
+    dragHint: "Lëvizini lulet me gisht",
+    dragLong: "Në buqetë mund ta tërhiqni çdo lule në një vend tjetër – ose jashtë saj, për ta hequr.",
+    moved: "U zhvendos: {name}",
     removeOne: "Hiq",
     deselect: "Anulo zgjedhjen",
     undo: "Zhbëj",
@@ -108,7 +112,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Banaku i luleve",
     done: "Gati",
     keepBinding: "Vazhdo lidhjen",
-    stage: "Buqeta juaj – prekni një lule për ta ndërruar ose hequr",
+    stage: "Buqeta juaj – tërhiqni një lule në një vend tjetër ose prekeni për ta ndërruar ose hequr",
   },
 
   papers: {

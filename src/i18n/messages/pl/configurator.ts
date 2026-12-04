@@ -108,7 +108,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, miejsce {n}",
     extra: "{name} w bukiecie",
     picked: "Wybrano: {name}",
-    swapHint: "Dotknij innego kwiatu, aby je zamienić",
+    swapHint: "Przeciągnij lub dotknij innego kwiatu",
+    moveHint: "Przeciągnij, aby przesunąć",
+    dragHint: "Przesuwaj kwiaty palcem",
+    dragLong: "W bukiecie możesz przeciągnąć każdy kwiat w inne miejsce – albo poza bukiet, aby go usunąć.",
+    moved: "Przesunięto: {name}",
     removeOne: "Usuń",
     deselect: "Odznacz",
     undo: "Cofnij",
@@ -118,7 +122,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Lada z kwiatami",
     done: "Gotowe",
     keepBinding: "Komponuj dalej",
-    stage: "Twój bukiet – dotknij kwiatu, aby go zamienić lub usunąć",
+    stage: "Twój bukiet – przeciągnij kwiat w inne miejsce albo dotknij go, aby go zamienić lub usunąć",
   },
 
   papers: {

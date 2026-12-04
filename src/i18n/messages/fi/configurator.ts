@@ -98,7 +98,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, paikka {n}",
     extra: "{name} kimpussa",
     picked: "{name} valittu",
-    swapHint: "Vaihda napauttamalla toista kukkaa",
+    swapHint: "Vedä tai napauta toista kukkaa",
+    moveHint: "Siirrä vetämällä",
+    dragHint: "Siirrä kukkia sormella",
+    dragLong: "Voit vetää kimpussa minkä tahansa kukan toiseen paikkaan – tai kimpusta ulos, jos haluat poistaa sen.",
+    moved: "{name} siirretty",
     removeOne: "Poista",
     deselect: "Poista valinta",
     undo: "Kumoa",
@@ -108,7 +112,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Kukkatiski",
     done: "Valmis",
     keepBinding: "Jatka sitomista",
-    stage: "Kimppusi – napauta kukkaa vaihtaaksesi tai poistaaksesi sen",
+    stage: "Kimppusi – vedä kukka toiseen paikkaan tai napauta sitä vaihtaaksesi tai poistaaksesi sen",
   },
 
   papers: {

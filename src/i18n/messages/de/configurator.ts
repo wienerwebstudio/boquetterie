@@ -94,13 +94,17 @@ const configurator = {
     deko: "Deko",
   },
 
-  /** The bouquet as a game: tap flowers into it, pick blooms up, swap and remove them. */
+  /** The bouquet as a game: tap flowers into it, drag them to another place, pick blooms up, swap and remove them. */
   game: {
     tapHint: "Tippe unten auf eine Blume – sie wandert in deinen Strauß.",
     bloom: "{name}, Platz {n}",
     extra: "{name} im Strauß",
     picked: "{name} ausgewählt",
-    swapHint: "Andere Blüte antippen zum Tauschen",
+    swapHint: "Ziehen oder andere Blüte antippen",
+    moveHint: "Ziehen zum Verschieben",
+    dragHint: "Blüten mit dem Finger verschieben",
+    dragLong: "Im Strauß kannst du jede Blüte an einen anderen Platz ziehen – oder hinaus, um sie zu entfernen.",
+    moved: "{name} verschoben",
     removeOne: "Entfernen",
     deselect: "Auswahl aufheben",
     undo: "Rückgängig",
@@ -110,7 +114,7 @@ const configurator = {
     shelf: "Blumen-Theke",
     done: "Fertig",
     keepBinding: "Weiter binden",
-    stage: "Dein Strauß – tippe eine Blüte an, um sie zu tauschen oder zu entfernen",
+    stage: "Dein Strauß – ziehe eine Blüte an einen anderen Platz oder tippe sie an, um sie zu tauschen oder zu entfernen",
   },
 
   papers: {

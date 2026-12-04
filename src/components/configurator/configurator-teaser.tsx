@@ -31,7 +31,7 @@ export async function ConfiguratorTeaser({ compact = false }: { compact?: boolea
     <section aria-labelledby="configurator-teaser-title" className={compact ? "container-x pb-10 sm:pb-14" : "bg-sage"} data-testid="configurator-teaser">
       <div className={compact ? "rounded-lg bg-sage px-5 py-6 sm:px-8" : "container-x py-10 sm:py-12"}>
         <div className="flex flex-col items-center gap-6 sm:flex-row sm:gap-10">
-          {picture && <BouquetPreview picture={picture} alt="" className={compact ? "w-[140px] shrink-0" : "w-[190px] shrink-0 sm:w-[230px]"} />}
+          {picture && <BouquetPreview picture={picture} alt="" className={compact ? "w-[140px] shrink-0 rounded-xl" : "w-[190px] shrink-0 rounded-2xl shadow-soft sm:w-[230px]"} />}
           <div className="min-w-0 flex-1 text-center sm:text-left">
             <p className="eyebrow mb-3">{t.eyebrow}</p>
             <h2 id="configurator-teaser-title" className="display-3 text-balance text-ink">{t.title}</h2>

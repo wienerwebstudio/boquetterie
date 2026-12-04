@@ -108,7 +108,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, místo {n}",
     extra: "{name} v kytici",
     picked: "Vybráno: {name}",
-    swapHint: "Klepnutím na jiný květ je prohodíte",
+    swapHint: "Přetáhněte, nebo klepněte na jiný květ",
+    moveHint: "Přetažením přesunete",
+    dragHint: "Květy přesouvejte prstem",
+    dragLong: "V kytici můžete každý květ přetáhnout na jiné místo – nebo ven, pokud ho chcete odebrat.",
+    moved: "Přesunuto: {name}",
     removeOne: "Odebrat",
     deselect: "Zrušit výběr",
     undo: "Vrátit zpět",
@@ -118,7 +122,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Květinový pult",
     done: "Hotovo",
     keepBinding: "Pokračovat ve vázání",
-    stage: "Vaše kytice – klepnutím na květ ho vyměníte nebo odeberete",
+    stage: "Vaše kytice – přetažením květ přesunete na jiné místo, klepnutím ho vyměníte nebo odeberete",
   },
 
   papers: {

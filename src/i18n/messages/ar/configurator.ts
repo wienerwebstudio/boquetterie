@@ -112,7 +112,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}، الموضع {n}",
     extra: "{name} في الباقة",
     picked: "تم اختيار {name}",
-    swapHint: "انقروا على زهرة أخرى للتبديل",
+    swapHint: "اسحبوها أو انقروا على زهرة أخرى",
+    moveHint: "اسحبوا للتحريك",
+    dragHint: "حرّكوا الزهور بإصبعكم",
+    dragLong: "يمكنكم سحب أي زهرة في الباقة إلى موضع آخر – أو إلى خارجها لإزالتها.",
+    moved: "تم تحريك {name}",
     removeOne: "إزالة",
     deselect: "إلغاء التحديد",
     undo: "تراجع",
@@ -122,7 +126,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "ركن الزهور",
     done: "تم",
     keepBinding: "متابعة التنسيق",
-    stage: "باقتكم – انقروا على زهرة لتبديلها أو إزالتها",
+    stage: "باقتكم – اسحبوا زهرة إلى موضع آخر أو انقروا عليها لتبديلها أو إزالتها",
   },
 
   papers: {

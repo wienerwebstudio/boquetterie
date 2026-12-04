@@ -98,7 +98,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, posizione {n}",
     extra: "{name} nel bouquet",
     picked: "Hai scelto {name}",
-    swapHint: "Tocca un altro fiore per scambiarli",
+    swapHint: "Trascina o tocca un altro fiore",
+    moveHint: "Trascina per spostare",
+    dragHint: "Sposta i fiori con il dito",
+    dragLong: "Nel bouquet puoi trascinare ogni fiore in un altro punto, oppure fuori per toglierlo.",
+    moved: "Hai spostato {name}",
     removeOne: "Togli",
     deselect: "Deseleziona",
     undo: "Annulla",
@@ -108,7 +112,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Banco dei fiori",
     done: "Fatto",
     keepBinding: "Continua a comporre",
-    stage: "Il tuo bouquet: tocca un fiore per scambiarlo o toglierlo",
+    stage: "Il tuo bouquet: trascina un fiore in un altro punto oppure toccalo per scambiarlo o toglierlo",
   },
 
   papers: {

@@ -98,7 +98,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, място {n}",
     extra: "{name} в букета",
     picked: "Избрано: {name}",
-    swapHint: "Докоснете друго цвете, за да ги размените",
+    swapHint: "Плъзнете или докоснете друго цвете",
+    moveHint: "Плъзнете, за да преместите",
+    dragHint: "Местете цветята с пръст",
+    dragLong: "В букета можете да плъзнете всяко цвете на друго място – или извън него, за да го премахнете.",
+    moved: "Преместено: {name}",
     removeOne: "Премахнете",
     deselect: "Откажете избора",
     undo: "Отмяна",
@@ -108,7 +112,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Щанд с цветя",
     done: "Готово",
     keepBinding: "Продължете съставянето",
-    stage: "Вашият букет – докоснете цвете, за да го размените или премахнете",
+    stage: "Вашият букет – плъзнете цвете на друго място или го докоснете, за да го размените или премахнете",
   },
 
   papers: {

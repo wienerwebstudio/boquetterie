@@ -455,7 +455,27 @@ export const CONTENT_MIGRATIONS: ContentMigration[] = [
     id: "2026-12-04-configurator-paper-colours",
     fromRepo: { configurator: configuratorPapersFromRepo },
   },
+  {
+    // Bouquet configurator: roses, carnations and lisianthus got pictures from above – a stored
+    // document learns which flowers these are (they are sized and turned differently) (04.12.2026).
+    id: "2026-12-04-configurator-top-view",
+    fromRepo: { configurator: configuratorTopViewFromRepo },
+  },
 ];
+
+/** Flowers of a stored configurator document take the `topView` mark of the repository (matched by id); nothing else changes. */
+export function configuratorTopViewFromRepo(stored: unknown, repo: unknown): unknown {
+  const isObj = (v: unknown): v is Obj => Boolean(v) && typeof v === "object" && !Array.isArray(v);
+  if (!isObj(stored) || !isObj(repo) || !Array.isArray(stored.flowers) || !Array.isArray(repo.flowers)) return stored;
+  const top = new Set(repo.flowers.filter((f) => isObj(f) && f.topView === true).map((f) => (f as Obj).id));
+  let changed = false;
+  const flowers = stored.flowers.map((f) => {
+    if (!isObj(f) || !top.has(f.id) || f.topView === true) return f;
+    changed = true;
+    return { ...f, topView: true };
+  });
+  return changed ? { ...stored, flowers } : stored;
+}
 
 /**
  * A stored configurator document whose papers have no `color` yet gets the papers of the

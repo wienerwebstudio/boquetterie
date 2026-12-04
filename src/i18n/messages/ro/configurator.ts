@@ -102,7 +102,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, locul {n}",
     extra: "{name} în buchet",
     picked: "Selectat: {name}",
-    swapHint: "Atinge altă floare ca să le schimbi între ele",
+    swapHint: "Trage sau atinge altă floare",
+    moveHint: "Trage ca să muți",
+    dragHint: "Mută florile cu degetul",
+    dragLong: "În buchet poți trage orice floare în alt loc – sau în afara lui, ca să o elimini.",
+    moved: "Mutat: {name}",
     removeOne: "Elimină",
     deselect: "Deselectează",
     undo: "Anulează",
@@ -112,7 +116,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Tejgheaua cu flori",
     done: "Gata",
     keepBinding: "Compune mai departe",
-    stage: "Buchetul tău – atinge o floare ca să-i schimbi locul sau să o elimini",
+    stage: "Buchetul tău – trage o floare în alt loc sau atinge-o ca să o schimbi cu alta ori să o elimini",
   },
 
   papers: {

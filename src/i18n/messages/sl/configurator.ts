@@ -108,7 +108,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, mesto {n}",
     extra: "{name} v šopku",
     picked: "Izbrano: {name}",
-    swapHint: "Za zamenjavo tapnite drug cvet",
+    swapHint: "Povlecite ali tapnite drug cvet",
+    moveHint: "Povlecite za premik",
+    dragHint: "Cvetove premikajte s prstom",
+    dragLong: "V šopku lahko vsak cvet povlečete na drugo mesto – ali ven iz šopka, da ga odstranite.",
+    moved: "Premaknjeno: {name}",
     removeOne: "Odstrani",
     deselect: "Prekliči izbiro",
     undo: "Razveljavi",
@@ -118,7 +122,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Cvetlični pult",
     done: "Končano",
     keepBinding: "Nadaljuj z vezavo",
-    stage: "Vaš šopek – tapnite cvet, da ga zamenjate ali odstranite",
+    stage: "Vaš šopek – cvet povlecite na drugo mesto ali ga tapnite, da ga zamenjate ali odstranite",
   },
 
   papers: {

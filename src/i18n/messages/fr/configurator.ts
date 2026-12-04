@@ -98,7 +98,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, place {n}",
     extra: "{name} dans le bouquet",
     picked: "Sélection : {name}",
-    swapHint: "Touchez une autre fleur pour les échanger",
+    swapHint: "Faites glisser ou touchez une autre fleur",
+    moveHint: "Faites glisser pour déplacer",
+    dragHint: "Déplacez les fleurs du bout du doigt",
+    dragLong: "Dans le bouquet, vous pouvez faire glisser chaque fleur vers un autre emplacement – ou hors du bouquet pour la retirer.",
+    moved: "Déplacement : {name}",
     removeOne: "Retirer",
     deselect: "Annuler la sélection",
     undo: "Annuler",
@@ -108,7 +112,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Étal de fleurs",
     done: "Terminé",
     keepBinding: "Continuer à composer",
-    stage: "Votre bouquet – touchez une fleur pour l’échanger ou la retirer",
+    stage: "Votre bouquet – faites glisser une fleur vers un autre emplacement, ou touchez-la pour l’échanger ou la retirer",
   },
 
   papers: {

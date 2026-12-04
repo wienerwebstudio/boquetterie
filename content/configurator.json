@@ -147,7 +147,8 @@
       "image": "/images/konfigurator/rose-dunkelrot.webp",
       "tier": "rose",
       "role": "focal",
-      "active": true
+      "active": true,
+      "topView": true
     },
     {
       "id": "rose-pink",
@@ -156,7 +157,8 @@
       "image": "/images/konfigurator/rose-pink.webp",
       "tier": "rose",
       "role": "focal",
-      "active": true
+      "active": true,
+      "topView": true
     },
     {
       "id": "rose-rosa-gefuellt",
@@ -165,7 +167,8 @@
       "image": "/images/konfigurator/rose-rosa-gefuellt.webp",
       "tier": "rose",
       "role": "focal",
-      "active": true
+      "active": true,
+      "topView": true
     },
     {
       "id": "rose-cremeweiss",
@@ -174,7 +177,8 @@
       "image": "/images/konfigurator/rose-cremeweiss.webp",
       "tier": "rose",
       "role": "focal",
-      "active": true
+      "active": true,
+      "topView": true
     },
     {
       "id": "rose-creme-rosa-rand",
@@ -183,7 +187,8 @@
       "image": "/images/konfigurator/rose-creme-rosa-rand.webp",
       "tier": "rose",
       "role": "focal",
-      "active": true
+      "active": true,
+      "topView": true
     },
     {
       "id": "rose-orange-roter-rand",
@@ -192,7 +197,8 @@
       "image": "/images/konfigurator/rose-orange-roter-rand.webp",
       "tier": "rose",
       "role": "focal",
-      "active": true
+      "active": true,
+      "topView": true
     },
     {
       "id": "sprayrose-apricot",
@@ -327,7 +333,8 @@
       "image": "/images/konfigurator/nelke-rot.webp",
       "tier": "standard",
       "role": "focal",
-      "active": true
+      "active": true,
+      "topView": true
     },
     {
       "id": "nelke-cremeweiss",
@@ -336,7 +343,8 @@
       "image": "/images/konfigurator/nelke-cremeweiss.webp",
       "tier": "standard",
       "role": "focal",
-      "active": true
+      "active": true,
+      "topView": true
     },
     {
       "id": "nelke-weiss-pinker-rand",
@@ -345,7 +353,8 @@
       "image": "/images/konfigurator/nelke-weiss-pinker-rand.webp",
       "tier": "standard",
       "role": "focal",
-      "active": true
+      "active": true,
+      "topView": true
     },
     {
       "id": "nelke-rosa-creme",
@@ -354,7 +363,8 @@
       "image": "/images/konfigurator/nelke-rosa-creme.webp",
       "tier": "standard",
       "role": "focal",
-      "active": true
+      "active": true,
+      "topView": true
     },
     {
       "id": "chrysantheme-weiss-gruene-mitte",
@@ -471,7 +481,8 @@
       "image": "/images/konfigurator/lisianthus-cremeweiss.webp",
       "tier": "special",
       "role": "focal",
-      "active": true
+      "active": true,
+      "topView": true
     },
     {
       "id": "levkoje-weiss",

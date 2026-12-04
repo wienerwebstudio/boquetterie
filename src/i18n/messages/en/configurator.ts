@@ -98,7 +98,11 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     bloom: "{name}, position {n}",
     extra: "{name} in the bouquet",
     picked: "{name} selected",
-    swapHint: "Tap another bloom to swap",
+    swapHint: "Drag, or tap another bloom",
+    moveHint: "Drag to move",
+    dragHint: "Move blooms with your finger",
+    dragLong: "In the bouquet you can drag any bloom to a different spot – or out of it to remove it.",
+    moved: "{name} moved",
     removeOne: "Remove",
     deselect: "Deselect",
     undo: "Undo",
@@ -108,7 +112,7 @@ const configurator: NonNullable<PartialMessages["configurator"]> = {
     shelf: "Flower counter",
     done: "Done",
     keepBinding: "Keep building",
-    stage: "Your bouquet – tap a bloom to swap or remove it",
+    stage: "Your bouquet – drag a bloom to a different spot, or tap it to swap or remove it",
   },
 
   papers: {

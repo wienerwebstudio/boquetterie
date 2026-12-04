@@ -4,7 +4,11 @@ Seite `/strauss-binden` (in allen Sprachen unter demselben Pfad, z. B. `/en/stra
 Spiel: oben die Bühne mit dem Strauß im Einschlagpapier, unten die Theke mit Papierfarben und Blumen.
 
 - Blume an der Theke antippen → sie fliegt in den Strauß (nächster Platz in der Kuppel).
+- **Verschieben mit dem Finger (oder der Maus):** Jede Blume im Strauß lässt sich ziehen. Eine Blüte der Kuppel
+  tauscht den Platz mit der Blüte, auf der sie abgelegt wird. Grün, Beiwerk und Deko bleiben genau dort, wo man sie
+  ablegt. Wer eine Blume aus dem Strauß hinauszieht (sie wird dabei blass), entfernt sie.
 - Blüte im Strauß antippen → aufgenommen; eine zweite antippen tauscht die beiden, „Entfernen“ nimmt sie heraus.
+  Tastatur: Aufgenommenes Grün/Beiwerk mit den Pfeiltasten verschieben.
 - „Rückgängig“, „Neu mischen“, „Auswahl leeren“ an der Bühne; Papierfarbe wechselt sofort.
 - „Fertig“ → Zusammenfassung mit Wunsch an die Floristik, PLZ/Liefertag → Warenkorb.
 
@@ -57,10 +61,21 @@ Bild im Repo (siehe unten).
   Beiwerk und Deko obenauf. Gleiche Auswahl + gleiche Anordnung = gleiches Bild.
 - Die **Anordnung** gehört zur Auswahl: `bouquet.order` = Blumen-IDs von der Mitte nach außen (nur Blüten mit
   `role: "focal"`). Passt sie nicht exakt zu den Stielen, gilt die Standard-Anordnung (`bouquetOrder`).
-- Ebenen: Einschlagpapier, dunkles Laub, Blüten, Vorderseite des Papiers (die Blumen sitzen IM Papier).
+- **Von Hand gesetzte Plätze** gehören ebenfalls zur Auswahl: `bouquet.spots` = `{ "blumen-id#n": [x, y] }` für
+  Grün, Beiwerk und Deko (n = der wievielte Stiel dieser Blume). `x`/`y` sind Stufen 0–61 rund um die Mitte der
+  Kuppel, gemessen am Radius des Straußes (`spotOffset`) – so bleibt eine verschobene Blume an ihrer Stelle im
+  Strauß, auch wenn er wächst. Stiele ohne Eintrag sitzen am Standardplatz; Einträge für Blüten der Kuppel
+  werden ignoriert (`bouquetSpots`).
+- **Der Raum:** Der Strauß steht wie auf den Produktfotos auf dem Sideboard vor der sonnigen Wand
+  (`public/images/konfigurator/szene/raum.webp`, in `SCENE` vergrößert und so gelegt, dass das Sideboard unter
+  dem Fuß des Straußes liegt – Linie `FLOOR`). Darunter liegt ein weicher Schatten.
+- Ebenen: Raum, Schatten, Einschlagpapier, dunkles Laub, Blüten, eine weiche Schattierung zum Rand (macht aus den
+  flachen Bildern eine Kuppel), Vorderseite des Papiers (die Blumen sitzen IM Papier).
   Die Seite zeichnet sie als HTML-Ebenen (`BouquetPreview`), der Server dieselben mit sharp:
   `GET /api/configurator/preview/<code>` liefert ein JPEG (Warenkorb, Bestellung, Mails).
-  `<code>` = `papier_blume.anzahl_…[~anordnung]` (`bouquetCode`), z. B. `rosa_eukalyptus.2_rose-dunkelrot.3~111`.
+  `<code>` = `papier_blume.anzahl_…[~anordnung[~plätze]]` (`bouquetCode`), z. B.
+  `rosa_eukalyptus.2_rose-dunkelrot.3~111` oder mit einem verschobenen Eukalyptus `…~111~01u0`
+  (je vier Zeichen: Blume, Stiel, x, y).
 
 ## Einschlagpapier
 
@@ -77,7 +92,12 @@ Schatten und Falten des Fotos erhalten bleiben (`src/lib/bouquet-paper.ts`).
 ## Blumenbilder
 
 `public/images/konfigurator/<id>.webp`: quadratisch (300 px), transparent, **der Blütenkopf in der Mitte** (aus dem
-Stielfoto ausgeschnitten). Neue Blume: Bild so ablegen, Eintrag in `flowers[]` ergänzen (Repo + Migration bzw.
+Stielfoto ausgeschnitten).
+
+**Blüten von oben (`topView: true`):** Rosen, Nelken und Lisianthus haben ein eigenes Bild von oben (Higgsfield,
+nach dem jeweiligen Stielfoto) – so sehen sie im Strauß aus wie auf den Produktfotos. Die Blüte füllt das Bild
+ganz aus; im Strauß wird jede ein wenig anders gedreht und minimal anders groß, damit keine zwei gleich aussehen.
+Im Admin: Häkchen „Bild zeigt die Blüte von oben“ an der Blume. Alle anderen Blumen sind Seitenansichten. Neue Blume: Bild so ablegen, Eintrag in `flowers[]` ergänzen (Repo + Migration bzw.
 Datenbank), Übersetzungen in `src/i18n/messages/*/configurator.ts` (`names`).
 
 ## Analytics

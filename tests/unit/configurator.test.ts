@@ -6,9 +6,9 @@ import path from "node:path";
 import type { ConfiguratorConfig } from "@/types";
 import {
   bouquetCode, bouquetOrder, bouquetPreviewUrl, canAdd, checkBouquet, configuratorIssues, configuratorLive, configuratorReady, CONFIGURATOR_PRODUCT_ID,
-  defaultOrder, describeBouquet, isBouquetPreview, MAX_DECO, parseBouquetCode, parseBouquetSelection, runningPrice, stemTotals,
+  bouquetSpots, defaultOrder, describeBouquet, isBouquetPreview, MAX_DECO, parseBouquetCode, parseBouquetSelection, runningPrice, spotOffset, spotStep, stemTotals,
 } from "@/lib/configurator";
-import { domeSlots, layoutBouquet, PAPER_BASE, paperColor, paperImageUrl, STAGE_ASPECT, STATIC_PAPER_COLORS } from "@/lib/bouquet-layout";
+import { domeSlots, FLOOR, layoutBouquet, leavesBouquet, nearestBloom, PAPER_BASE, paperColor, paperImageUrl, SCENE, spotAt, STAGE_ASPECT, STATIC_PAPER_COLORS } from "@/lib/bouquet-layout";
 import { parseOrderItems, resolveLines } from "@/lib/orders";
 import { describeLines } from "@/lib/checkout-drafts";
 import { mailImageUrl, orderConfirmation } from "@/lib/mail/templates";
@@ -91,6 +91,43 @@ describe("content/configurator.json", () => {
   });
 });
 
+describe("pictures from above", () => {
+  it("roses, carnations and lisianthus are marked; the room photo is there", () => {
+    const top = repo.flowers.filter((f) => f.topView).map((f) => f.id);
+    expect(top).toHaveLength(11);
+    expect(top.every((id) => /^(rose|nelke|lisianthus)-/.test(id))).toBe(true);
+    expect(fs.existsSync(path.join(process.cwd(), "public", SCENE.src))).toBe(true);
+    // The sideboard of the enlarged room reaches the line the bouquet stands on, and the room covers the stage.
+    const top0 = FLOOR - SCENE.foot * SCENE.zoom * STAGE_ASPECT;
+    expect(top0).toBeLessThanOrEqual(0);
+    expect(top0 + SCENE.zoom * STAGE_ASPECT).toBeGreaterThanOrEqual(STAGE_ASPECT);
+  });
+
+  it("a stored document learns the mark from the repository – nothing else changes", async () => {
+    const { configuratorTopViewFromRepo, CONTENT_MIGRATIONS } = await import("@/lib/content-migrations");
+    expect(CONTENT_MIGRATIONS.some((m) => m.id === "2026-12-04-configurator-top-view")).toBe(true);
+    const stored = { ...repo, enabled: true, bindingFee: 5, flowers: repo.flowers.map((f) => ({ ...f, topView: undefined, name: `${f.name}!` })) };
+    const out = configuratorTopViewFromRepo(stored, repo) as ConfiguratorConfig;
+    expect(out.flowers.filter((f) => f.topView).map((f) => f.id)).toEqual(repo.flowers.filter((f) => f.topView).map((f) => f.id));
+    expect(out.flowers.every((f) => f.name.endsWith("!"))).toBe(true);
+    expect(out.bindingFee).toBe(5);
+    expect(configuratorTopViewFromRepo(out, repo)).toBe(out);
+    expect(configuratorTopViewFromRepo(repo, repo)).toBe(repo);
+  });
+
+  it("a bloom seen from above is turned its own way and keeps that turn when others are added", () => {
+    const one = layoutBouquet(priced, { paperId: "kraft", stems: { "rose-dunkelrot": 9 } }).items;
+    const rots = one.map((i) => i.rot);
+    expect(new Set(rots).size).toBeGreaterThan(6);
+    expect(rots.every((r) => Math.abs(r) <= 75)).toBe(true);
+    const more = layoutBouquet(priced, { paperId: "kraft", stems: { "rose-dunkelrot": 12 } }).items;
+    for (const i of one) expect(more.find((m) => m.key === i.key)!.rot, i.key).toBe(i.rot);
+    // A side view (gerbera) only leans outwards a little.
+    const side = layoutBouquet(priced, { paperId: "kraft", stems: { "gerbera-rot": 9 } }).items;
+    expect(side.every((i) => Math.abs(i.rot) <= 16)).toBe(true);
+  });
+});
+
 describe("migration: papers become colours", () => {
   it("a stored first-version document gets the repository's papers and keeps an entered price", async () => {
     const { configuratorPapersFromRepo, CONTENT_MIGRATIONS } = await import("@/lib/content-migrations");
@@ -170,6 +207,39 @@ describe("code and preview", () => {
     for (const bad of ["rosa_rose-pink.2~", "rosa_rose-pink.2~05", "rosa_rose-pink.2~0~0", "rosa_rose-pink.2~!!"]) expect(parseBouquetCode(bad), bad).toBeNull();
   });
 
+  it("places chosen by hand travel in the code: four characters per moved stem", () => {
+    const stems = { "rose-pink": 2, eukalyptus: 2, "schleierkraut-weiss": 1 };
+    // sorted stems: eukalyptus(0), rose-pink(1), schleierkraut-weiss(2)
+    const moved = { paperId: "rosa", stems, spots: { "schleierkraut-weiss#0": [5, 61] as [number, number], "eukalyptus#1": [30, 0] as [number, number] } };
+    expect(bouquetCode(moved)).toBe("rosa_eukalyptus.2_rose-pink.2_schleierkraut-weiss.1~~01u0205Z");
+    expect(parseBouquetCode(bouquetCode(moved))).toEqual({ paperId: "rosa", stems, spots: { "eukalyptus#1": [30, 0], "schleierkraut-weiss#0": [5, 61] } });
+    const both = { ...moved, order: ["rose-pink", "rose-pink"] };
+    expect(bouquetCode(both)).toBe("rosa_eukalyptus.2_rose-pink.2_schleierkraut-weiss.1~11~01u0205Z");
+    expect(parseBouquetCode(bouquetCode(both))).toEqual({ ...both, spots: { "eukalyptus#1": [30, 0], "schleierkraut-weiss#0": [5, 61] } });
+    // Entries for stems that are not there are left out of the code.
+    expect(bouquetCode({ paperId: "rosa", stems, spots: { "eukalyptus#2": [1, 1], "tulpe#0": [1, 1], "eukalyptus#0": [62, 1] } })).toBe("rosa_eukalyptus.2_rose-pink.2_schleierkraut-weiss.1");
+    for (const bad of ["rosa_eukalyptus.2~~", "rosa_eukalyptus.2~~01u", "rosa_eukalyptus.2~~02u0", "rosa_eukalyptus.2~~10u0", "rosa_eukalyptus.2~~01u001u0", "rosa_eukalyptus.2~~01!0", "rosa_eukalyptus.2~~01u0~x"]) {
+      expect(parseBouquetCode(bad), bad).toBeNull();
+    }
+    // Steps are symmetric around the middle and round-trip.
+    expect(spotOffset(0)).toBeCloseTo(-spotOffset(61));
+    for (const step of [0, 17, 30, 31, 61]) expect(spotStep(spotOffset(step))).toBe(step);
+    expect(spotStep(99)).toBe(61);
+    expect(spotStep(-99)).toBe(0);
+  });
+
+  it("a payload may carry places – only for stems of the bouquet, never for blooms of the dome in the picture", () => {
+    const stems = { "rose-pink": 2, eukalyptus: 2 };
+    const spots = { "eukalyptus#1": [10, 20] };
+    expect(parseBouquetSelection({ paperId: "rosa", stems, spots })).toEqual({ paperId: "rosa", stems, spots });
+    expect(parseBouquetSelection({ paperId: "rosa", stems, spots: {} })).toEqual({ paperId: "rosa", stems });
+    for (const bad of [{ "eukalyptus#2": [1, 1] }, { "tulpe#0": [1, 1] }, { "eukalyptus#0": [1, 62] }, { "eukalyptus#0": [1.5, 2] }, { "eukalyptus#0": [1] }, { "eukalyptus#00": [1, 1] }, { eukalyptus: [1, 1] }, [], "x"]) {
+      expect(parseBouquetSelection({ paperId: "rosa", stems, spots: bad }), JSON.stringify(bad)).toBeNull();
+    }
+    // With the configuration, a place for a bloom of the dome is ignored (blooms change places instead).
+    expect(bouquetSpots({ paperId: "rosa", stems, spots: { "rose-pink#0": [1, 1], "eukalyptus#0": [2, 3] } }, priced)).toEqual({ "eukalyptus#0": [2, 3] });
+  });
+
   it("the customer's arrangement counts only when it lists exactly the focal stems", () => {
     const stems = { "rose-pink": 2, "rose-dunkelrot": 1, eukalyptus: 2 };
     expect(defaultOrder(priced, stems)).toEqual(["rose-dunkelrot", "rose-pink", "rose-pink"]);
@@ -230,6 +300,49 @@ describe("picture", () => {
     // Painted from the top down, so each bloom covers the stem end of the one above it.
     expect(blooms.map((i) => i.y)).toEqual([...blooms.map((i) => i.y)].sort((x, y) => x - y));
     for (const i of items) expectOnStage(i);
+  });
+
+  it("a flower moved by hand stays where it was put; the others keep their places", () => {
+    const stems = { "rose-dunkelrot": 7, eukalyptus: 2, "schleierkraut-weiss": 2, "herzstecker-rot": 1 };
+    const before = layoutBouquet(priced, { paperId: "kraft", stems });
+    const item = before.items.find((i) => i.key === "schleierkraut-weiss#1")!;
+    // Dropped a little left of and above the middle of the dome.
+    const drop = { x: before.hand.x - before.hand.unit * 0.5, y: before.hand.y - before.hand.unit * 0.4 };
+    const spot = spotAt(before, drop);
+    const after = layoutBouquet(priced, { paperId: "kraft", stems, spots: { [item.key]: spot } });
+    const moved = after.items.find((i) => i.key === item.key)!;
+    expect(Math.abs(moved.x - drop.x)).toBeLessThan(before.hand.unit * 0.03);
+    expect(Math.abs(moved.y - drop.y)).toBeLessThan(before.hand.unit * 0.03);
+    expect(moved.size).toBe(item.size);
+    for (const i of before.items) if (i.key !== item.key) expect(after.items.find((a) => a.key === i.key), i.key).toEqual(i);
+    expect(after.items.map((i) => i.key)).toEqual(before.items.map((i) => i.key));
+    // Greenery turns with its place: it always points away from the middle.
+    const green = layoutBouquet(priced, { paperId: "kraft", stems, spots: { "eukalyptus#0": spotAt(before, { x: before.hand.x + before.hand.unit, y: before.hand.y }) } }).items.find((i) => i.key === "eukalyptus#0")!;
+    expect(Math.abs(green.rot - 90)).toBeLessThan(3); // to the right of the middle (places are stored in steps)
+    // A place far outside is pulled back to the rim of the bouquet; the drop itself would take the flower out.
+    const far = { x: before.hand.x + 0.6, y: before.hand.y };
+    expect(leavesBouquet(before, far)).toBe(true);
+    expect(leavesBouquet(before, drop)).toBe(false);
+    const pulled = layoutBouquet(priced, { paperId: "kraft", stems, spots: { [item.key]: spotAt(before, far) } }).items.find((i) => i.key === item.key)!;
+    expect(pulled.x - before.hand.x).toBeLessThan(before.hand.unit * 1.25);
+    // The bouquet grows: the moved flower keeps its place relative to the dome.
+    const grown = layoutBouquet(priced, { paperId: "kraft", stems: { ...stems, "rose-dunkelrot": 20 }, spots: { [item.key]: spot } });
+    const g = grown.items.find((i) => i.key === item.key)!;
+    expect((g.x - grown.hand.x) / grown.hand.unit).toBeCloseTo((moved.x - after.hand.x) / after.hand.unit, 3);
+  });
+
+  it("a dropped bloom finds the nearest place; the picture has room, shadow and shade", () => {
+    const pic = layoutBouquet(priced, { paperId: "kraft", stems: { "rose-dunkelrot": 9, eukalyptus: 1 } });
+    for (const bloom of pic.items.filter((i) => i.slot !== undefined)) expect(nearestBloom(pic, { x: bloom.x + 0.004, y: bloom.y - 0.004 })!.slot).toBe(bloom.slot);
+    expect(nearestBloom(layoutBouquet(priced, { paperId: "kraft", stems: { eukalyptus: 1 } }), { x: 0.5, y: 0.5 })).toBeNull();
+    // The wrapping stands on the line of the sideboard, its shadow under the foot.
+    expect(pic.paper.y + pic.paper.h).toBeCloseTo(FLOOR, 3);
+    expect(Math.abs(pic.shadow.y - FLOOR)).toBeLessThan(0.03);
+    expect(pic.shade!.r).toBeGreaterThan(pic.foliage!.r);
+    const empty = layoutBouquet(priced, { paperId: "kraft", stems: {} });
+    expect(empty.shade).toBeNull();
+    expect(empty.foliage).toBeNull();
+    expect(empty.hand.reach).toBeGreaterThan(0.3);
   });
 
   it("the largest bouquet still fits the stage and the blooms shrink as it grows", () => {
