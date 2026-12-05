@@ -6,6 +6,7 @@
     "intro": "Izberite šopek, določite dan in časovno okno, kurir pa ga prinese na naslov prejemnika. Rože dostavljamo v vseh 23 dunajskih okrajev, od ponedeljka do nedelje.",
     "image": "/images/hero/hero-wide.jpg",
     "productFilter": {
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -53,6 +54,7 @@
         "liebe",
         "einfach-so"
       ],
+      "diversify": 1,
       "limit": 8
     },
     "sections": [
@@ -139,6 +141,8 @@
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
     "productFilter": {
       "sameDayOnly": true,
+      "sort": "price-asc",
+      "diversify": 2,
       "limit": 8
     },
     "sections": [

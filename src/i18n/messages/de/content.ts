@@ -58,6 +58,7 @@ const content = {
     windows: "Zeitfenster",
     chooseWindow: "Im Checkout wählst du, wann geliefert wird: {windows}.",
     deliveryDaysNow: "Liefertage sind derzeit {days}.",
+    noDeliveryOn: "An diesen Tagen liefern wir nicht: {dates}.",
     nobodyHomeTitle: "Wenn niemand zu Hause ist",
     nobodyHomeText: "Der Kurier bringt den Strauß an die Empfängeradresse. Ist niemand da, wird er nach Möglichkeit bei Nachbar:innen abgegeben. Du bekommst eine E-Mail, sobald der Strauß unterwegs ist, und eine weitere nach der Zustellung.",
     zonesLabel: "Liefergebiete",

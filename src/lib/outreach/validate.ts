@@ -4,6 +4,7 @@ import {
   type OutreachTemplate, type OutreachTemplateCategory, type OutreachVideo,
 } from "@/types/outreach";
 import { isValidEmail, normalizeEmail } from "./format";
+import { isLegalBasis, parseDay } from "./legal";
 
 /**
  * Validation of admin input for outreach (pure). File references are only accepted
@@ -95,7 +96,9 @@ export function keyOfUrl(url: string | undefined): string {
   return m ? m[1] : "";
 }
 
-export type ContactInput = Pick<OutreachContact, "company" | "salutation" | "firstName" | "lastName" | "email" | "phone" | "district" | "category" | "website" | "notes" | "status" | "tags" | "language">;
+export type ContactInput = Pick<OutreachContact,
+  "company" | "salutation" | "firstName" | "lastName" | "email" | "phone" | "district" | "category" | "website" | "notes" | "status" | "tags" | "language"
+  | "legalBasis" | "consentAt" | "consentNote" | "ecgCheckedAt">;
 
 export function parseContactInput(input: unknown): Result<ContactInput> {
   const c = obj(input);
@@ -115,6 +118,14 @@ export function parseContactInput(input: unknown): Result<ContactInput> {
     .map((s) => String(s).trim().slice(0, 40))
     .filter(Boolean)
     .slice(0, 20);
+  // Legal basis (§ 174 TKG): saving an incomplete basis is allowed – sending is blocked
+  // until it is complete (src/lib/outreach/legal.ts). Malformed dates are rejected here.
+  const consentRaw = str(c.consentAt, 20);
+  const ecgRaw = str(c.ecgCheckedAt, 20);
+  const consentAt = parseDay(consentRaw);
+  const ecgCheckedAt = parseDay(ecgRaw);
+  if (consentRaw && !consentAt) return { ok: false, error: "Das Datum der Einwilligung ist ungültig." };
+  if (ecgRaw && !ecgCheckedAt) return { ok: false, error: "Das Datum der ECG-Prüfung ist ungültig." };
   return {
     ok: true,
     value: {
@@ -127,6 +138,10 @@ export function parseContactInput(input: unknown): Result<ContactInput> {
       status,
       tags: [...new Set(tags)],
       language: c.language === "en" ? "en" : "de",
+      legalBasis: isLegalBasis(c.legalBasis) ? c.legalBasis : undefined,
+      consentAt: consentAt || undefined,
+      consentNote: str(c.consentNote, 500) || undefined,
+      ecgCheckedAt: ecgCheckedAt || undefined,
     },
   };
 }

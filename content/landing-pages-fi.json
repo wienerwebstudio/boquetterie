@@ -6,6 +6,7 @@
     "intro": "Wieniläisen kukkakaupan käsin sitomia kimppuja, jotka kuriiri tuo perille viikon jokaisena päivänä. Sinä valitset päivän ja aikaikkunan, me hoidamme loput.",
     "image": "/images/hero/hero-wien-tram-wide.jpg",
     "productFilter": {
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -54,6 +55,7 @@
         "danke",
         "einfach-so"
       ],
+      "diversify": 1,
       "limit": 8
     },
     "sections": [
@@ -142,6 +144,8 @@
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
     "productFilter": {
       "sameDayOnly": true,
+      "sort": "price-asc",
+      "diversify": 2,
       "limit": 8
     },
     "sections": [

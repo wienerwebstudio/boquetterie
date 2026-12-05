@@ -2723,7 +2723,7 @@
     },
     "f-payment": {
       "question": "Cilat mënyra pagese ka?",
-      "answer": "Mënyrat e disponueshme të pagesës i shihni në hapin e fundit të porosisë. Pagesa bëhet në mënyrë të sigurt përmes një ofruesi shërbimesh pagese – të dhënat e kartës suaj nuk vijnë kurrë te ne.",
+      "answer": "Mënyrat e pagesës: {zahlungsarten}. Mënyrat e disponueshme të pagesës i shihni në hapin e fundit të porosisë. Pagesa bëhet në mënyrë të sigurt përmes një ofruesi shërbimesh pagese – të dhënat e kartës suaj nuk vijnë kurrë te ne.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "A mund të dërgoj lule në firma ose hotele?",
       "answer": "Po. Në arkë shkruani emrin e firmës ose të hotelit dhe – nëse e dini – departamentin ose numrin e dhomës. Dorëzimi bëhet në recepsion.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "A mund të dërgoj lule në Vjenë nga jashtë vendit?",
+      "answer": "Po. Mund të porosisni online nga kudo në botë – dyqani është i disponueshëm në 25 gjuhë. Dorëzojmë në të 23 rrethet e Vjenës, ndërsa ditën e dorëzimit dhe intervalin kohor i zgjidhni vetë. Mënyrat e pagesës: {zahlungsarten}. Për pyetje, ekipi ynë ju ndihmon personalisht përmes WhatsApp.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,7 +2929,7 @@
   "settings": {
     "claim": "Lule që thonë më shumë.",
     "seo": {
-      "defaultTitle": "Blumora – dërgesë lulesh në Vjenë",
+      "defaultTitle": "Dërgo lule në Vjenë – po atë ditë dhe të dielën | Blumora",
       "defaultDescription": "Dërgesë lulesh në gjithë Vjenën: buqeta të lidhura rishtas në të 23 rrethet. Po atë ditë deri në 18:30 (të dielën deri në 17:45), ekspres brenda 1–2 orësh pa pagesë shtesë."
     },
     "announcement": {

@@ -80,6 +80,7 @@ const layout: NonNullable<PartialMessages["layout"]> = {
       giftFinder: "Hediye bulucu",
       reminder: "Hatırlatıcı",
       business: "Kurumsal müşteriler",
+      press: "Basın",
       imprint: "Künye",
       privacy: "Gizlilik",
       terms: "Genel İşlem Koşulları",

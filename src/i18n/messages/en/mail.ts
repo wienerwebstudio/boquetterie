@@ -111,6 +111,7 @@ const mail: NonNullable<PartialMessages["mail"]> = {
     photos: "We'd especially love a photo of the bouquet – you can send up to three pictures.",
     cta: "Write a review",
     note: "It only takes a moment. We read your review before it is published in the shop.",
+    alsoPublic: "If you like, you can also share your experience – positive or critical – publicly:",
     footer: "You're receiving this email once because you placed an order with us.",
   },
   reminders: {

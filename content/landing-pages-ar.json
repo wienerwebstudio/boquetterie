@@ -6,6 +6,7 @@
     "intro": "توصيل الورد في فيينا إلى جميع الأحياء الـ23، طوال أيام الأسبوع. اختاروا الباقة وتاريخ التوصيل وفترة زمنية مدتها ساعة – ونتولّى نحن الباقي.",
     "image": "/images/hero/hero-wide.jpg",
     "productFilter": {
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -54,6 +55,7 @@
         "danke",
         "jahrestag"
       ],
+      "diversify": 1,
       "limit": 8
     },
     "sections": [
@@ -141,6 +143,8 @@
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
     "productFilter": {
       "sameDayOnly": true,
+      "sort": "price-asc",
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -334,7 +338,12 @@
     "image": "/images/products/sortiment/rosenkuss-1.jpg",
     "productFilter": {
       "occasions": [
-        "hochzeit"
+        "hochzeit",
+        "jahrestag"
+      ],
+      "colors": [
+        "weiss",
+        "creme"
       ],
       "limit": 8
     },

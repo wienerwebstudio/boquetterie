@@ -32,6 +32,10 @@ export const CATEGORY_LABELS: Record<OutreachCategory, string> = {
   hotel: "Hotel",
   buero: "Büro/Firma",
   restaurant: "Restaurant/Café",
+  presse: "Presse/Redaktion",
+  community: "Community/Expat",
+  hochzeit: "Hochzeitsplanung",
+  event: "Eventlocation",
   sonstiges: "Sonstiges",
 };
 

@@ -124,6 +124,8 @@ const mail = {
     photos: "Ein Foto vom Strauß freut uns besonders – du kannst bis zu drei Bilder mitschicken.",
     cta: "Bewertung schreiben",
     note: "Das dauert nur einen Moment. Deine Bewertung wird von uns gelesen und erst danach im Shop veröffentlicht.",
+    /** Before the Google/Trustpilot links (only when set in the settings) – the same for every customer. */
+    alsoPublic: "Wenn du magst, kannst du deine Erfahrung – ob gut oder kritisch – auch öffentlich teilen:",
     footer: "Du erhältst diese E-Mail einmalig, weil du bei uns bestellt hast.",
   },
   reminders: {

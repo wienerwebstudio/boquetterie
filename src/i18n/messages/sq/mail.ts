@@ -111,6 +111,7 @@ const mail: NonNullable<PartialMessages["mail"]> = {
     photos: "Një foto e buqetës na gëzon veçanërisht – mund të dërgoni deri në tri foto.",
     cta: "Shkruani një vlerësim",
     note: "Kjo zgjat vetëm një moment. Vlerësimin tuaj e lexojmë ne dhe vetëm pas kësaj publikohet në dyqan.",
+    alsoPublic: "Nëse dëshironi, mund ta ndani përvojën tuaj – pozitive ose kritike – edhe publikisht:",
     footer: "E merrni këtë e-mail vetëm një herë, sepse keni porositur te ne.",
   },
   reminders: {

@@ -80,6 +80,7 @@ const layout: NonNullable<PartialMessages["layout"]> = {
       giftFinder: "Gjetësi i dhuratave",
       reminder: "Kujtesë",
       business: "Klientë biznesi",
+      press: "Shtypi",
       imprint: "Njoftim ligjor",
       privacy: "Privatësia",
       terms: "Kushtet e përgjithshme",

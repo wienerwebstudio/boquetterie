@@ -25,19 +25,19 @@ export function cmsMetadata(page: CmsPageType | null, fallbackTitle: string, can
 }
 
 /**
- * Metadata for legal pages: their text exists only in German, so other languages
- * point their canonical at the German URL and stay out of the index.
+ * Metadata for legal pages: their text exists only in German, so other languages stay out of
+ * the index (noindex, follow) with a self-referencing canonical – Google advises against
+ * combining noindex with a canonical to another URL.
  */
 export async function legalMetadata(page: CmsPageType | null, fallbackTitle: string, canonical: string): Promise<Metadata> {
   const locale = await currentLocale();
-  const meta = await pageMetadata({
+  return pageMetadata({
     title: page?.seo.title ?? fallbackTitle,
     description: page?.seo.description,
     path: canonical,
     noindex: isPlaceholderPage(page) || locale !== "de",
     locales: ["de"],
   });
-  return locale === "de" ? meta : { ...meta, alternates: { ...meta.alternates, canonical } };
 }
 
 /** Shown above a legal text in every language but German: the German version applies. */

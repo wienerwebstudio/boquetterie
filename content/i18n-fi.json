@@ -2723,7 +2723,7 @@
     },
     "f-payment": {
       "question": "Mitä maksutapoja on käytössä?",
-      "answer": "Näet käytettävissä olevat maksutavat tilauksen viimeisessä vaiheessa. Maksu tapahtuu turvallisesti maksupalveluntarjoajan kautta – korttitietosi eivät koskaan päädy meille.",
+      "answer": "Maksutavat: {zahlungsarten}. Näet käytettävissä olevat maksutavat tilauksen viimeisessä vaiheessa. Maksu tapahtuu turvallisesti maksupalveluntarjoajan kautta – korttitietosi eivät koskaan päädy meille.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "Voinko lähettää kukkia yrityksiin tai hotelleihin?",
       "answer": "Kyllä. Kirjoita kassalla yrityksen tai hotellin nimi ja – jos tiedossa – osasto tai huoneen numero. Toimitus tehdään vastaanottoon.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Voinko lähettää kukkia Wieniin ulkomailta?",
+      "answer": "Kyllä. Voit tilata verkosta mistä päin maailmaa tahansa – kauppa on saatavilla 25 kielellä. Toimitamme kaikkiin Wienin 23 kaupunginosaan, ja toimituspäivän sekä aikaikkunan valitset itse. Maksutavat: {zahlungsarten}. Jos sinulla on kysyttävää, tiimimme auttaa sinua henkilökohtaisesti WhatsAppissa.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,8 +2929,8 @@
   "settings": {
     "claim": "Kukkia, jotka sanovat enemmän.",
     "seo": {
-      "defaultTitle": "Blumora – kukkatoimitus Wienissä",
-      "defaultDescription": "Kukkatoimitus koko Wieniin: tuoreeltaan sidottuja kimppuja kaikkiin 23 kaupunginosaan. Samana päivänä klo 18:30 asti (sunnuntaisin 17:45), pikatoimitus 1–2 tunnissa ilman lisämaksua."
+      "defaultTitle": "Lähetä kukkia Wieniin – samana päivänä | Blumora",
+      "defaultDescription": "Tuoreet kimput kaikkiin Wienin 23 kaupunginosaan. Samana päivänä, kun tilaat klo 18:30 mennessä (su 17:45), pikatoimitus 1–2 tunnissa saatavuuden mukaan."
     },
     "announcement": {
       "messages": [

@@ -29,7 +29,7 @@ const STEPS = [
 ] as const;
 
 export default async function SubscriptionPage() {
-  const [settings, config, { m }] = await Promise.all([getSettings(), getSubscription(), getI18n()]);
+  const [settings, config, { m, locale }] = await Promise.all([getSettings(), getSubscription(), getI18n()]);
   const t = m.home.subscription;
   const enabled = settings.subscriptionEnabled && config.enabled;
 
@@ -51,7 +51,7 @@ export default async function SubscriptionPage() {
 
   return (
     <>
-      <JsonLd data={breadcrumbLd([{ name: t.title, url: routes.subscription }], settings)} />
+      <JsonLd data={breadcrumbLd([{ name: m.content.homeCrumb, url: "/" }, { name: t.title, url: routes.subscription }], settings, locale)} />
 
       {/* Hero */}
       <section className="container-x pt-6 sm:pt-8">

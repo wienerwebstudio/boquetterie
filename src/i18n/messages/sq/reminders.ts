@@ -131,6 +131,8 @@ const reminders: NonNullable<PartialMessages["reminders"]> = {
     },
     sentTitle: "Faleminderit për vlerësimin tuaj.",
     sentText: "Çdo vlerësim e lexojmë personalisht. Sapo ta miratojmë, shfaqet në dyqan.",
+    alsoPublicTitle: "Ta ndani edhe publikisht?",
+    alsoPublicText: "Nëse dëshironi, mund ta ndani përvojën tuaj – pozitive ose kritike – edhe në një nga këto platforma. Kjo i ndihmon të tjerët të zgjedhin.",
     toBouquets: "Te buqetat",
     label: "Shkruani një vlerësim",
     rating: "Vlerësimi juaj",

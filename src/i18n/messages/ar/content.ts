@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "الفترات الزمنية",
     chooseWindow: "تختارون عند إتمام الطلب موعد التوصيل: {windows}.",
     deliveryDaysNow: "أيام التوصيل حاليًا: {days}.",
+    noDeliveryOn: "لا يوجد توصيل في هذه الأيام: {dates}.",
     nobodyHomeTitle: "إذا لم يكن أحد في المنزل",
     nobodyHomeText: "يحمل ساعي التوصيل الباقة إلى عنوان المستلم. وإذا لم يكن أحد موجودًا، تُسلَّم إلى الجيران قدر الإمكان. تصلكم رسالة بريد إلكتروني عندما تكون الباقة في الطريق، وأخرى بعد التسليم.",
     zonesLabel: "مناطق التوصيل",

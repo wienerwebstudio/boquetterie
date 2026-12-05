@@ -185,6 +185,12 @@ const product: NonNullable<PartialMessages["product"]> = {
     allFlowers: "Összes virág megtekintése",
   },
 
+  links: {
+    occasions: "Ezekre az alkalmakra illik",
+    delivery: "Szállítási lehetőségek",
+    colors: "Más színekben",
+  },
+
   reviews: {
     eyebrow: "Vélemények",
     title: "Értékelések: {name}",

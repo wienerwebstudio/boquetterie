@@ -5,7 +5,7 @@
     "headline": "Send blomster til Wien – bundet i hånden og leveret med bud.",
     "intro": "Blomsterlevering i Wien til alle 23 bydele, alle ugens dage. Vælg en buket, en leveringsdato og et tidsrum på en time – vi klarer resten.",
     "image": "/images/hero/hero-wide.jpg",
-    "productFilter": { "limit": 8 },
+    "productFilter": {"diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Sådan sender du blomster til Wien",
@@ -40,7 +40,7 @@
     "headline": "Send blomster fra Danmark til Wien – på dansk, hele vejen.",
     "intro": "Bor du i København, Aarhus eller et helt andet sted, og har du et menneske, du holder af, i Wien? Bestil online på dansk, betal med dit sædvanlige kort, og få en håndbundet buket leveret til døren.",
     "image": "/images/editorial/strauss-fenster-stephansdom.jpg",
-    "productFilter": { "occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "limit": 8 },
+    "productFilter": {"occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "diversify": 1, "limit": 8},
     "sections": [
       {
         "heading": "Bestil fra Danmark",
@@ -110,7 +110,7 @@
     "headline": "Blomster leveret i dag i Wien – samme dag eller ekspres på 1–2 timer.",
     "intro": "Glemt en fødselsdag, eller vil du bare lyse nogens dag op? Bestil inden kl. 18.30 (søndag inden kl. 17.45), så kan din buket stadig nå frem i Wien i dag.",
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
-    "productFilter": { "sameDayOnly": true, "limit": 8 },
+    "productFilter": {"sameDayOnly": true, "sort": "price-asc", "diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Frister for levering samme dag",

@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Časovna okna",
     chooseWindow: "V blagajni izberete, kdaj bo dostava: {windows}.",
     deliveryDaysNow: "Dnevi dostave so trenutno {days}.",
+    noDeliveryOn: "Na te dni ne dostavljamo: {dates}.",
     nobodyHomeTitle: "Če nikogar ni doma",
     nobodyHomeText: "Kurir prinese šopek na naslov prejemnika. Če nikogar ni doma, ga po možnosti odda sosedom. Ko je šopek na poti, prejmete e-poštno sporočilo, po dostavi pa še eno.",
     zonesLabel: "Območja dostave",

@@ -1,8 +1,8 @@
 "use client";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import Link from "@/components/ui/link";
-import { ArrowRight, Check, ImagePlus, Video, X } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ArrowRight, Check, ExternalLink, ImagePlus, Video, X } from "lucide-react";
+import { Button, buttonClasses } from "@/components/ui/button";
 import { Checkbox, Input, Textarea } from "@/components/ui/input";
 import { cn } from "@/lib/format";
 import { onRadioGroupKeyDown, rovingTabIndex } from "@/lib/roving-radio";
@@ -108,7 +108,14 @@ function FoundViaQuestion({ source, other, onSource, onOther }: {
   );
 }
 
-export function ReviewForm({ orderId, token, defaultName, className, askFoundVia = true }: { orderId: string; token: string; defaultName?: string; className?: string; askFoundVia?: boolean }) {
+/**
+ * `externalLinks`: Blumora's profiles on review platforms (src/lib/review-links.ts). Offered after
+ * sending to everyone, whatever the rating – never only to happy customers.
+ */
+export function ReviewForm({ orderId, token, defaultName, className, askFoundVia = true, externalLinks = [] }: {
+  orderId: string; token: string; defaultName?: string; className?: string; askFoundVia?: boolean;
+  externalLinks?: { platform: string; label: string; href: string }[];
+}) {
   const [source, setSource] = useState<FoundViaSource | "">("");
   const [sourceOther, setSourceOther] = useState("");
   const [form, setForm] = useState<FormState>({ name: defaultName ?? "", rating: 0, text: "", website: "", consent: false });
@@ -286,6 +293,19 @@ export function ReviewForm({ orderId, token, defaultName, className, askFoundVia
           <p className="mt-3 max-w-md text-[15px] leading-relaxed text-ink-muted">
             {t.sentText}
           </p>
+          {externalLinks.length > 0 && (
+            <div className="mt-6 border-t border-line pt-6">
+              <h3 className="text-[15px] font-semibold text-ink">{t.alsoPublicTitle}</h3>
+              <p className="mt-2 max-w-md text-[14px] leading-relaxed text-ink-muted">{t.alsoPublicText}</p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                {externalLinks.map((l) => (
+                  <a key={l.platform} href={l.href} target="_blank" rel="noopener" className={buttonClasses({ variant: "outline", size: "sm" })}>
+                    {l.label} <ExternalLink className="size-4" aria-hidden />
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
           <Button href="/blumen" variant="link" className="mt-6" iconRight={<ArrowRight className="size-4" aria-hidden />}>{t.toBouquets}</Button>
         </div>
       </div>

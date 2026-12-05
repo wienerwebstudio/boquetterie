@@ -5,7 +5,7 @@
     "headline": "ارسال گل در وین – دسته‌گل‌هایی که با دست بسته می‌شوند.",
     "intro": "دسته‌گل را آنلاین انتخاب کنید، روز و بازهٔ زمانی تحویل را تعیین کنید و ما آن را به هر 23 منطقهٔ وین می‌فرستیم. هر دسته‌گل مخصوص سفارش شما بسته می‌شود.",
     "image": "/images/hero/hero-wien-tram-wide.jpg",
-    "productFilter": { "limit": 8 },
+    "productFilter": {"diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "ارسال گل در وین چگونه انجام می‌شود",
@@ -39,7 +39,7 @@
     "headline": "ارسال گل به وین از خارج از کشور.",
     "intro": "عزیزی در وین دارید و خودتان آنجا نیستید؟ دسته‌گل را از هر جای دنیا آنلاین سفارش دهید؛ یک گل‌فروشی در وین آن را می‌بندد و پیک آن را به دست گیرنده می‌رساند.",
     "image": "/images/editorial/strauss-fenster-stephansdom.jpg",
-    "productFilter": { "occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "limit": 8 },
+    "productFilter": {"occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "diversify": 1, "limit": 8},
     "sections": [
       {
         "heading": "از هر کشوری، در چند قدم",
@@ -108,7 +108,7 @@
     "headline": "ارسال گل در همان روز در وین.",
     "intro": "تا ساعت 18:30 سفارش دهید – یکشنبه‌ها تا 17:45 – تا دسته‌گل همان روز در وین تحویل داده شود، تا زمانی که بازهٔ زمانی آزادی باشد.",
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
-    "productFilter": { "sameDayOnly": true, "limit": 8 },
+    "productFilter": {"sameDayOnly": true, "sort": "price-asc", "diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "مهلت سفارش برای همان روز",
@@ -244,7 +244,7 @@
     "headline": "گل برای عروسی در وین.",
     "intro": "تبریکی برای عروس و داماد: دسته‌گل‌هایی شیک و روشن، با دست بسته‌شده و ارسال‌شده به نشانی دلخواه در وین.",
     "image": "/images/products/sortiment/rosenkuss-1.jpg",
-    "productFilter": { "occasions": ["hochzeit"], "limit": 8 },
+    "productFilter": {"occasions": ["hochzeit", "jahrestag"], "colors": ["weiss", "creme"], "limit": 8},
     "sections": [
       {
         "heading": "شیک و روشن",

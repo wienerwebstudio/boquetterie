@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Tidsrum",
     chooseWindow: "I kassen vælger du, hvornår der skal leveres: {windows}.",
     deliveryDaysNow: "Leveringsdage er i øjeblikket {days}.",
+    noDeliveryOn: "Vi leverer ikke på disse dage: {dates}.",
     nobodyHomeTitle: "Hvis ingen er hjemme",
     nobodyHomeText: "Buddet bringer buketten til modtagerens adresse. Er ingen hjemme, afleveres den om muligt hos en nabo. Du får en e-mail, så snart buketten er på vej, og endnu en efter leveringen.",
     zonesLabel: "Leveringsområder",

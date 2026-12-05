@@ -2718,7 +2718,7 @@
     },
     "f-payment": {
       "question": "Hangi ödeme seçenekleri var?",
-      "answer": "Kullanılabilir ödeme yöntemlerini siparişin son adımında görürsünüz. Ödeme, bir ödeme hizmeti sağlayıcısı üzerinden güvenli şekilde yapılır – kart bilgileriniz asla bize ulaşmaz.",
+      "answer": "Ödeme yöntemleri: {zahlungsarten}. Kullanılabilir ödeme yöntemlerini siparişin son adımında görürsünüz. Ödeme, bir ödeme hizmeti sağlayıcısı üzerinden güvenli şekilde yapılır – kart bilgileriniz asla bize ulaşmaz.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "Ekspres teslimat var mı?",
       "answer": "Evet – 1–2 saat içinde ekspres teslimat, ek ücret yok. Her zamanki gibi sipariş verin ve ödeme adımında bugünün en erken zaman aralığını seçin – „Ekspres“ olarak işaretlidir. Pazartesiden cumartesiye 18:30'a kadar ya da pazar günleri 17:45'e kadar sipariş verirseniz ve adresiniz için hâlâ boş bir zaman aralığı varsa bu mümkündür.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Yurt dışından Viyana'ya çiçek gönderebilir miyim?",
+      "answer": "Evet. Dünyanın her yerinden online sipariş verebilirsiniz – mağazamız 25 dilde kullanılabilir. Viyana'nın 23 ilçesinin tamamına teslimat yapıyoruz; teslimat gününü ve saat aralığını siz seçersiniz. Ödeme yöntemleri: {zahlungsarten}. Sorularınız için ekibimiz WhatsApp üzerinden size bizzat yardımcı olur.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,8 +2929,8 @@
   "settings": {
     "claim": "Daha fazlasını anlatan çiçekler.",
     "seo": {
-      "defaultTitle": "Blumora – Viyana'da çiçek teslimatı",
-      "defaultDescription": "Viyana'nın her yerine çiçek teslimatı: taze hazırlanmış buketler 23 bölgenin tamamına. Aynı gün 18:30'a kadar (pazar 17:45'e kadar), 1–2 saatte ekspres, ek ücret yok."
+      "defaultTitle": "Viyana Çiçek Siparişi – Aynı Gün ve Pazar Teslimat | Blumora",
+      "defaultDescription": "Viyana'nın 23 bölgesine taze buketler. Aynı gün teslimat için 18:30'a kadar (pazar 17:45) sipariş verin; müsaitliğe göre 1–2 saatte ekspres."
     },
     "announcement": {
       "messages": [

@@ -3,8 +3,11 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Check, Clock, DoorOpen, Euro, type LucideProps } from "lucide-react";
 import type { DeliveryZone, SiteSettings } from "@/types";
-import { getDeliveryZones, getFaqs, getPageBySlug, getSettings } from "@/lib/content";
-import { describeSameDayCutoff, describeZone, getAvailableDays, getLocalNow } from "@/lib/delivery";
+import { getDeliveryZones, getFaqs, getLandingPages, getPageBySlug, getSettings } from "@/lib/content";
+import { deliveryPageLinks } from "@/lib/internal-links";
+import { getLandingVerdicts } from "@/lib/seo/indexability-server";
+import { TopicLinks } from "@/components/home/topic-links";
+import { describeSameDayCutoff, describeZone, getAvailableDays, getLocalNow, upcomingBlackoutDates } from "@/lib/delivery";
 import { cn } from "@/lib/format";
 import { routes } from "@/lib/urls";
 import { breadcrumbLd, faqLd, JsonLd } from "@/lib/seo";
@@ -32,10 +35,11 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function DeliveryPage() {
   const [page, zones, faqs, settings, i18n] = await Promise.all([getPageBySlug(SLUG), getDeliveryZones(), getFaqs(), getSettings(), getI18n()]);
   if (!page) notFound();
+  const [landingPages, landingVerdicts] = await Promise.all([getLandingPages(i18n.locale), getLandingVerdicts(i18n.locale)]);
 
   const deliveryFaqs = faqs.filter((f) => f.category === FAQ_CATEGORY);
   const now = getLocalNow(settings.timezone);
-  const { m, fmt, price, href } = i18n;
+  const { m, fmt, price, href, dateLong } = i18n;
   const t = m.content.delivery;
 
   // Everything in the summary below is derived from the active zones – no hard-coded districts or prices.
@@ -43,6 +47,8 @@ export default async function DeliveryPage() {
   const hasFreeThreshold = zones.some((z) => z.fee > 0 && z.freeFrom !== null);
   const windowLabels = [...new Set(zones.flatMap((z) => z.windows.filter((w) => w.active).map((w) => w.label)))];
   const deliveryDays = WEEKDAYS.filter((d) => zones.some((z) => z.deliveryDays.includes(d.index))).map((d) => t.weekdays[d.key]);
+  // Holiday closures as a sentence (GEO G-7) – the calendar alone answers "Do you deliver on 25 December?" for nobody but buyers.
+  const blackout = upcomingBlackoutDates(settings.blackoutDates, now.date).slice(0, MAX_BLACKOUT_DATES);
 
   return (
     <article>
@@ -81,6 +87,7 @@ export default async function DeliveryPage() {
               <SummaryItem icon={Clock} title={windowLabels.length === 3 ? t.threeWindows : t.windows}>
                 {fmt(t.chooseWindow, { windows: joinOr(windowLabels, t.or) })}
                 {deliveryDays.length > 0 && <> {fmt(t.deliveryDaysNow, { days: deliveryDays.join(", ") })}</>}
+                {blackout.length > 0 && <> <span data-testid="delivery-blackout">{fmt(t.noDeliveryOn, { dates: blackout.map(dateLong).join("; ") })}</span></>}
               </SummaryItem>
             )}
             <SummaryItem icon={DoorOpen} title={t.nobodyHomeTitle}>
@@ -137,7 +144,13 @@ export default async function DeliveryPage() {
         </section>
       )}
 
-      <JsonLd data={breadcrumbLd([{ name: m.content.homeCrumb, url: "/" }, { name: page.title, url: routes.delivery }], settings)} />
+      {/* Delivery topic pages of the language (hub, same day, weekend, hospital, hotel …) – only pages that pass the indexability gate. */}
+      <TopicLinks
+        id="delivery-topics"
+        items={deliveryPageLinks(landingPages.filter((p) => landingVerdicts.get(p.slug)?.indexable), i18n.locale, { sameDayEnabled: settings.sameDayEnabled })}
+      />
+
+      <JsonLd data={breadcrumbLd([{ name: m.content.homeCrumb, url: "/" }, { name: page.title, url: routes.delivery }], settings, i18n.locale)} />
     </article>
   );
 }
@@ -233,6 +246,9 @@ function SummaryItem({ icon: Icon, title, children }: { icon: React.ComponentTyp
     </li>
   );
 }
+
+/** Upcoming blackout dates named in the summary (the calendar shows all of them). */
+const MAX_BLACKOUT_DATES = 10;
 
 /** Monday first, matching `DeliveryZone.deliveryDays` (0 = Sunday). */
 const WEEKDAYS = [

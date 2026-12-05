@@ -185,6 +185,12 @@ const product: NonNullable<PartialMessages["product"]> = {
     allFlowers: "دیدن همهٔ گل‌ها",
   },
 
+  links: {
+    occasions: "مناسب برای این مناسبت‌ها",
+    delivery: "گزینه‌های ارسال",
+    colors: "در رنگ‌های دیگر",
+  },
+
   reviews: {
     eyebrow: "نظرها",
     title: "نظرها دربارهٔ {name}",

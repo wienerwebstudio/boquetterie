@@ -6,6 +6,7 @@
     "intro": "Оберіть букет, дату й годину – кур’єр привезе квіти на будь-яку адресу в усіх 23 районах Відня. Замовити можна з Відня або з-за кордону.",
     "image": "/images/hero/hero-wide.jpg",
     "productFilter": {
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -138,6 +139,8 @@
     "image": "/images/products/sortiment/bluetenfreude-1.jpg",
     "productFilter": {
       "sameDayOnly": true,
+      "sort": "price-asc",
+      "diversify": 2,
       "limit": 8
     },
     "sections": [

@@ -149,7 +149,10 @@ describe("ganz Wien / Same Day / Express + new phone (2026-11-24)", () => {
       pages: [{ slug: "impressum", sections: [{ paragraphs: [`Telefon: ${OLD_PHONE}`] }] }],
       "i18n-en": { settings: { seo: { defaultDescription: "edited in admin" }, announcement: { messages: T.en.announcement.from }, trust: [{ title: "a", text: T.en.trustDistricts.from }, T.en.trustCard.from] }, homepage: { hero: { eyebrow: T.en.eyebrow.from } }, faqs: { "f-today": { question: "q" } } },
     });
-    await runContentMigrations(store, CONTENT_MIGRATIONS, memoryStore({}));
+    // Without the later home-title and on-page migrations, which rewrite this description and the
+    // hero eyebrow once more (tested below and in seo-onpage.test.ts), and the GEO FAQ (tested below).
+    const later = ["2026-12-05-seo-home-titles", "2026-12-05-seo-onpage", "2026-12-05-geo-faq-abroad"];
+    await runContentMigrations(store, CONTENT_MIGRATIONS.filter((m) => !later.includes(m.id)), memoryStore({}));
     const s = store.docs.get("content/settings") as { brand: { phone: string }; seo: { defaultDescription: string }; announcement: { messages: string[] }; trust: { icon: string; title: string; text: string }[] };
     expect(s.brand.phone).toBe(NEW_PHONE);
     expect(s.seo.defaultDescription).toBe(de.seo.to);
@@ -245,5 +248,152 @@ describe("imprint: web-design credit at the top", () => {
     expect(imprintCreditFirst(out)).toBe(out);
     const other = { slug: "agb", sections: [{ heading: "A" }, { heading: "Webdesign & Umsetzung" }] };
     expect(imprintCreditFirst(other)).toBe(other);
+  });
+});
+
+describe("SEO home titles per language (2026-12-05)", () => {
+  const read = (file: string) => JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", `${file}.json`), "utf8"));
+  const doc = (l: string) => (l === "de" ? "settings" : `i18n-${l}`);
+  const seoOf = (l: string, d: { seo?: unknown; settings?: { seo?: unknown } }) => (l === "de" ? d.seo : d.settings?.seo) as { defaultTitle: string; defaultDescription: string };
+
+  it("puts the keyword first and the brand last, keeps descriptions short", async () => {
+    const { HOME_SEO_UPDATES } = await import("@/lib/content-updates-home-seo");
+    expect(Object.keys(HOME_SEO_UPDATES)).toEqual(expect.arrayContaining(["de", "en", "fr", "tr", "bks", "ru", "uk", "ro", "pl"]));
+    for (const [l, u] of Object.entries(HOME_SEO_UPDATES)) {
+      expect(u!.title![0].startsWith("Blumora – "), l).toBe(true);
+      expect(u!.title![1].endsWith(" | Blumora"), l).toBe(true);
+      expect(u!.title![1].startsWith("Blumora"), l).toBe(false);
+      expect(u!.title![1].length, l).toBeLessThanOrEqual(66);
+      if (u!.description) expect(u!.description[1].length, l).toBeLessThanOrEqual(160);
+    }
+    expect(HOME_SEO_UPDATES.fr!.title![1]).toContain("Autriche");
+    expect(HOME_SEO_UPDATES.en!.title![1]).toContain("Vienna, Austria");
+  });
+
+  it("the repository content already holds the new texts", async () => {
+    const { HOME_SEO_UPDATES } = await import("@/lib/content-updates-home-seo");
+    for (const [l, u] of Object.entries(HOME_SEO_UPDATES)) {
+      const seo = seoOf(l, read(doc(l)));
+      expect(seo.defaultTitle, l).toBe(u!.title![1]);
+      if (u!.description) expect(seo.defaultDescription, l).toBe(u!.description[1]);
+    }
+  });
+
+  it("follows the earlier express migration: the seeded description of 2026-11 ends up as the new one", async () => {
+    const { VIENNA_EXPRESS_TEXTS: T } = await import("@/lib/content-updates-vienna-express");
+    const { HOME_SEO_UPDATES } = await import("@/lib/content-updates-home-seo");
+    expect(HOME_SEO_UPDATES.de!.description![0]).toBe(T.de.seo.to);
+    const store = memoryStore({ settings: { seo: { defaultTitle: HOME_SEO_UPDATES.de!.title![0], defaultDescription: T.de.seo.from } } });
+    await runContentMigrations(store, CONTENT_MIGRATIONS, memoryStore({}));
+    expect((store.docs.get("content/settings") as { seo: object }).seo).toEqual({ defaultTitle: HOME_SEO_UPDATES.de!.title![1], defaultDescription: HOME_SEO_UPDATES.de!.description![1] });
+  });
+
+  it("changes stored values only while they equal the previous text, and is idempotent", async () => {
+    const { HOME_SEO_UPDATES } = await import("@/lib/content-updates-home-seo");
+    const m = CONTENT_MIGRATIONS.find((x) => x.id === "2026-12-05-seo-home-titles")!;
+    expect(m).toBeDefined();
+    const de = HOME_SEO_UPDATES.de!;
+    const en = HOME_SEO_UPDATES.en!;
+    const store = memoryStore({
+      settings: { brand: { name: "Blumora" }, seo: { siteUrl: "https://blumora.at", defaultTitle: de.title![0], defaultDescription: de.description![0] } },
+      "i18n-en": { products: {}, settings: { claim: "x", seo: { defaultTitle: en.title![0], defaultDescription: "edited in admin" } } },
+      "i18n-fr": { settings: { seo: { defaultTitle: "Mon titre", defaultDescription: "Ma description" } } },
+    });
+    await runContentMigrations(store, [m]);
+    const s = store.docs.get("content/settings") as { brand: { name: string }; seo: { siteUrl: string; defaultTitle: string; defaultDescription: string } };
+    expect(s.seo).toEqual({ siteUrl: "https://blumora.at", defaultTitle: de.title![1], defaultDescription: de.description![1] });
+    expect(s.brand.name).toBe("Blumora");
+    const e = store.docs.get("content/i18n-en") as { products: object; settings: { claim: string; seo: { defaultTitle: string; defaultDescription: string } } };
+    expect(e.settings).toEqual({ claim: "x", seo: { defaultTitle: en.title![1], defaultDescription: "edited in admin" } });
+    expect(e.products).toEqual({});
+    expect(store.writes).not.toContain("content/i18n-fr");
+    for (const name of ["settings", "i18n-en"]) {
+      const after = store.docs.get(`content/${name}`);
+      expect(migrateDocument(m, name, after)).toBe(after);
+    }
+  });
+});
+
+describe("SEO delivery-hub titles EN/TR (2026-12-05)", () => {
+  it("changes the title of that one page while unchanged; the repository already holds it", async () => {
+    const { DELIVERY_PAGE_TITLE_UPDATES } = await import("@/lib/content-updates-home-seo");
+    const m = CONTENT_MIGRATIONS.find((x) => x.id === "2026-12-05-seo-delivery-page-titles")!;
+    for (const u of DELIVERY_PAGE_TITLE_UPDATES) {
+      const name = `landing-pages-${u.locale}`;
+      const repo = JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", `${name}.json`), "utf8")) as { slug: string; seo: { title: string } }[];
+      expect(repo.find((p) => p.slug === u.slug)!.seo.title).toBe(u.title[1]);
+      const old = [{ slug: "other", seo: { title: u.title[0] } }, { slug: u.slug, seo: { title: u.title[0], description: "d" } }];
+      const out = migrateDocument(m, name, old) as typeof old;
+      expect(out[0]).toBe(old[0]);
+      expect(out[1].seo).toEqual({ title: u.title[1], description: "d" });
+      expect(migrateDocument(m, name, out)).toBe(out);
+      const edited = [{ slug: u.slug, seo: { title: "Admin title" } }];
+      expect(migrateDocument(m, name, edited)).toBe(edited);
+    }
+  });
+});
+
+describe("GEO payment FAQ (2026-12-05)", () => {
+  it("adds the {zahlungsarten} lead in every language while the old answer is unchanged; the repository already holds it", async () => {
+    const { PAYMENT_FAQ_UPDATES } = await import("@/lib/content-updates-geo");
+    const m = CONTENT_MIGRATIONS.find((x) => x.id === "2026-12-05-geo-faq-payment-methods")!;
+    expect(m).toBeDefined();
+    for (const [locale, u] of Object.entries(PAYMENT_FAQ_UPDATES)) {
+      const name = locale === "de" ? "faqs" : `i18n-${locale}`;
+      const file = JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", `${name}.json`), "utf8"));
+      const repoAnswer: string = locale === "de" ? file.find((f: { id: string }) => f.id === "f-payment").answer : file.faqs["f-payment"].answer;
+      expect(repoAnswer.startsWith(`${u.lead} ${u.from}`), locale).toBe(true);
+      expect(repoAnswer).toContain("{zahlungsarten}");
+
+      const oldAnswer = repoAnswer.slice(u.lead.length + 1);
+      const old = locale === "de"
+        ? [{ id: "f-where", answer: "x" }, { id: "f-payment", answer: oldAnswer }]
+        : { products: {}, faqs: { "f-where": { answer: "x" }, "f-payment": { question: "q", answer: oldAnswer } } };
+      const out = migrateDocument(m, name, old);
+      expect(out).not.toBe(old);
+      const outAnswer = locale === "de" ? (out as { answer: string }[])[1].answer : (out as { faqs: Record<string, { answer: string }> }).faqs["f-payment"].answer;
+      expect(outAnswer).toBe(repoAnswer);
+      expect(migrateDocument(m, name, out)).toBe(out); // idempotent
+      const edited = locale === "de" ? [{ id: "f-payment", answer: "Admin-Text" }] : { faqs: { "f-payment": { answer: "Admin text" } } };
+      expect(migrateDocument(m, name, edited)).toBe(edited);
+    }
+  });
+});
+
+describe("GEO FAQ from abroad (2026-12-05)", () => {
+  it("adds f-abroad once in German, the translations and the English from-abroad page; the repository already holds it", async () => {
+    const { ABROAD_FAQ } = await import("@/lib/content-updates-geo");
+    const m = CONTENT_MIGRATIONS.find((x) => x.id === "2026-12-05-geo-faq-abroad")!;
+    const repoFaqs = JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", "faqs.json"), "utf8")) as { id: string; answer: string; sortOrder: number }[];
+    const repoAbroad = repoFaqs.find((f) => f.id === "f-abroad")!;
+    expect(repoAbroad.answer).toBe(ABROAD_FAQ.de!.answer);
+    expect(repoAbroad.sortOrder).toBe(10.5);
+
+    const old = repoFaqs.filter((f) => f.id !== "f-abroad");
+    const out = migrateDocument(m, "faqs", old) as typeof repoFaqs;
+    expect(out.map((f) => f.id)).toEqual(repoFaqs.map((f) => f.id));
+    expect(migrateDocument(m, "faqs", out)).toBe(out);
+
+    for (const [locale, t] of Object.entries(ABROAD_FAQ)) {
+      if (locale === "de") continue;
+      const repo = JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", `i18n-${locale}.json`), "utf8")) as { faqs: Record<string, { question: string; answer: string }> };
+      expect(repo.faqs["f-abroad"], locale).toMatchObject(t!);
+      expect(t!.answer, locale).toContain("{zahlungsarten}");
+      const doc = { products: {}, faqs: { "f-where": { answer: "x" } } };
+      const next = migrateDocument(m, `i18n-${locale}`, doc) as typeof doc & { faqs: Record<string, unknown> };
+      expect(next.faqs["f-abroad"]).toEqual({ ...t, category: "bestellung" });
+      expect(migrateDocument(m, `i18n-${locale}`, next)).toBe(next);
+      const edited = { faqs: { "f-abroad": { question: "Admin", answer: "Admin" } } };
+      expect(migrateDocument(m, `i18n-${locale}`, edited)).toBe(edited);
+    }
+    expect(ABROAD_FAQ.ce).toBeUndefined();
+
+    const pages = [{ slug: "send-flowers-from-abroad", faqIds: ["f-payment"] }, { slug: "other", faqIds: ["f-payment"] }];
+    const p = migrateDocument(m, "landing-pages-en", pages) as typeof pages;
+    expect(p[0].faqIds).toEqual(["f-abroad", "f-payment"]);
+    expect(p[1]).toBe(pages[1]);
+    expect(migrateDocument(m, "landing-pages-en", p)).toBe(p);
+    const repoEn = JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", "landing-pages-en.json"), "utf8")) as { slug: string; faqIds: string[] }[];
+    expect(repoEn.find((x) => x.slug === "send-flowers-from-abroad")!.faqIds[0]).toBe("f-abroad");
   });
 });

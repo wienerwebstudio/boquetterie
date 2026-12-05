@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Zaman aralıkları",
     chooseWindow: "Ödeme adımında teslimat zamanını seçersiniz: {windows}.",
     deliveryDaysNow: "Teslimat günleri şu anda: {days}.",
+    noDeliveryOn: "Şu günlerde teslimat yapmıyoruz: {dates}.",
     nobodyHomeTitle: "Evde kimse yoksa",
     nobodyHomeText: "Kurye buketi alıcı adresine getirir. Kimse yoksa mümkünse komşulara bırakılır. Buket yola çıktığında ve teslim edildikten sonra size birer e-posta gönderilir.",
     zonesLabel: "Teslimat alanları",

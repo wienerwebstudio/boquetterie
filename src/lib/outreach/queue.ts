@@ -1,5 +1,6 @@
-import type { OutreachContact, OutreachSend } from "@/types/outreach";
+import type { OutreachContact, OutreachSend, OutreachTemplate } from "@/types/outreach";
 import { normalizeEmail } from "./format";
+import { legalBlockReason } from "./legal";
 
 /**
  * Pure queue decisions for outreach sends: daily limit, which queued mails are due,
@@ -75,17 +76,30 @@ export type SendDecision = { send: true } | { send: false; reason: string; cance
 
 /**
  * Last check right before a queued mail goes out. Unsubscribed addresses are never
- * mailed; a follow-up only goes to contacts still "Angeschrieben".
+ * mailed, nor contacts without a complete legal basis (src/lib/outreach/legal.ts);
+ * a follow-up only goes to contacts still "Angeschrieben".
  */
-export function sendDecision(send: OutreachSend, contact: OutreachContact | undefined, unsubscribed: Set<string>): SendDecision {
+export function sendDecision(send: OutreachSend, contact: OutreachContact | undefined, unsubscribed: Set<string>, today?: string): SendDecision {
   if (!contact) return { send: false, reason: "Kontakt gelöscht", cancel: true };
   if (unsubscribed.has(normalizeEmail(contact.email)) || unsubscribed.has(normalizeEmail(send.email))) {
     return { send: false, reason: "Adresse hat sich abgemeldet" };
   }
+  const legal = legalBlockReason(contact, today);
+  if (legal) return { send: false, reason: legal };
   if (send.kind === "followup" && contact.status !== "angeschrieben") {
     return { send: false, reason: `Nachfassen entfällt – Status ist nicht mehr „Angeschrieben“` };
   }
   return { send: true };
+}
+
+/**
+ * Text in square brackets that is not a link (`[Artikeltitel]`, `[…]`): a draft placeholder
+ * that must be replaced by hand before sending. Returns the first few, empty = fine.
+ */
+export function unresolvedPlaceholders(template: Pick<OutreachTemplate, "subject" | "body" | "headline">): string[] {
+  const text = [template.subject, template.headline ?? "", template.body].join("\n");
+  const found = text.match(/\[[^\]\n]*\](?!\()/g) ?? [];
+  return [...new Set(found)].slice(0, 5);
 }
 
 /** The follow-up to queue once `send` went out (null when none was requested). */

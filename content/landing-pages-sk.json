@@ -5,7 +5,7 @@
     "headline": "Doručenie kvetov vo Viedni – ručne viazané kytice až k dverám.",
     "intro": "Vyberte si kyticu, určte deň a časové okno a kuriér ju prinesie na adresu príjemcu. Doručujeme do všetkých 23 viedenských obvodov, od pondelka do nedele.",
     "image": "/images/hero/hero-wide.jpg",
-    "productFilter": { "limit": 8 },
+    "productFilter": {"diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Ako funguje doručenie kvetov vo Viedni",
@@ -39,7 +39,7 @@
     "headline": "Kvety zo Slovenska do Viedne – poslané na diaľku, doručené osobne.",
     "intro": "Máte rodinu, priateľov alebo kolegov vo Viedni? Kyticu objednáte online zo Slovenska a kuriér ju vo Viedni doručí v deň a časové okno, ktoré si vyberiete.",
     "image": "/images/hero/hero-wien-tram-wide.jpg",
-    "productFilter": { "occasions": ["geburtstag", "danke", "liebe", "einfach-so"], "limit": 8 },
+    "productFilter": {"occasions": ["geburtstag", "danke", "liebe", "einfach-so"], "diversify": 1, "limit": 8},
     "sections": [
       {
         "heading": "Objednáte zo Slovenska, kvety prídu vo Viedni",
@@ -108,7 +108,7 @@
     "headline": "Doručenie kvetov v ten istý deň vo Viedni.",
     "intro": "Spomenuli ste si na poslednú chvíľu? Pri objednávke do 18:30 (v nedeľu do 17:45) doručíme kyticu vo Viedni ešte dnes.",
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
-    "productFilter": { "sameDayOnly": true, "limit": 8 },
+    "productFilter": {"sameDayOnly": true, "sort": "price-asc", "diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Uzávierky objednávok",
@@ -322,7 +322,7 @@
     "headline": "Kvety na svadbu – blahoželanie novomanželom vo Viedni.",
     "intro": "Nemôžete byť na svadbe osobne alebo chcete novomanželov prekvapiť? Svetlú, slávnostnú kyticu doručíme na adresu vo Viedni v deň, ktorý si zvolíte.",
     "image": "/images/products/sortiment/rosenkuss-1.jpg",
-    "productFilter": { "occasions": ["hochzeit"], "limit": 8 },
+    "productFilter": {"occasions": ["hochzeit", "jahrestag"], "colors": ["weiss", "creme"], "limit": 8},
     "sections": [
       {
         "heading": "Kytica ako svadobné blahoželanie",

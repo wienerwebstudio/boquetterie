@@ -60,7 +60,7 @@ export function Hero({ hero, facts = [], whatsapp }: { hero: HomepageContent["he
 
           {/* Copy */}
           <div className="order-2 lg:order-1 lg:col-span-6 lg:pr-6 xl:col-span-6 xl:pr-10">
-            {/* The search phrase ("Blumenversand Wien") is the h1; the brand line stays the big visual headline. */}
+            {/* The search phrase ("Blumen liefern lassen in ganz Wien") is the h1; the brand line stays the big visual headline. */}
             <h1 id="hero-title" className="eyebrow animate-fade-up">{hero.eyebrow}</h1>
             <p className="display-1 mt-4 max-w-[12ch] text-balance text-ink animate-fade-up [animation-delay:80ms]">
               {hero.headline}

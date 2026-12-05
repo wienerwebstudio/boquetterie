@@ -8,6 +8,8 @@ import type {
 import type { OutreachContact, OutreachSend, OutreachTemplate, OutreachUnsubscribe } from "@/types/outreach";
 import type { PartnerLedgerEntry, PartnerPortalDoc } from "@/types/partner-portal";
 import { starterTemplates } from "@/lib/outreach/starter-templates";
+import type { SeoCsvImport, SeoDailyTotal, SeoGscMeta, SeoInspection, SeoManualSnapshot, SeoShard, SeoTaskState, SeoTrackedKeyword } from "@/lib/seo/types";
+import { SEED_KEYWORDS, SEED_SNAPSHOT } from "@/lib/seo/config";
 
 /**
  * Content repository.
@@ -362,3 +364,45 @@ export async function getPartnerLedgerEntries(): Promise<PartnerLedgerEntry[]> {
 export async function savePartnerLedgerEntries(list: PartnerLedgerEntry[]) {
   await getStore().set("data", "partner-ledger", list);
 }
+
+/* ---------------- SEO module (runtime data, see docs/SEO-DASHBOARD.md) ---------------- */
+
+/** Reads a runtime document and seeds it once when it does not exist yet (seed failures only warn). */
+async function readSeeded<T>(name: string, seed: T): Promise<T> {
+  const store = getStore();
+  const value = await store.get<T>("data", name);
+  if (value !== null) return value;
+  await store.set("data", name, seed).catch((err: unknown) => {
+    console.warn(`[blumora] could not seed "${name}":`, err instanceof Error ? err.message : err);
+  });
+  return seed;
+}
+
+/** Stored overrides of the SEO settings (merged with the code defaults in src/lib/seo/config.ts). */
+export const getSeoConfigDoc = () => readDataDoc<unknown>("seo-config", null);
+export const saveSeoConfigDoc = (value: unknown) => getStore().set("data", "seo-config", value);
+/** Tracked keywords; the owner's eight queries are seeded once. */
+export const getSeoKeywords = () => readSeeded<SeoTrackedKeyword[]>("seo-keywords", SEED_KEYWORDS);
+export const saveSeoKeywords = (list: SeoTrackedKeyword[]) => getStore().set("data", "seo-keywords", list);
+/** Owner figures (positions, indexing) with date; the 2026-12-03 values are seeded once. */
+export const getSeoManualSnapshots = () => readSeeded<SeoManualSnapshot[]>("seo-manual-snapshots", [SEED_SNAPSHOT]);
+export const saveSeoManualSnapshots = (list: SeoManualSnapshot[]) => getStore().set("data", "seo-manual-snapshots", list);
+/** Search Console CSV snapshots (fallback without API). */
+export const getSeoCsvImports = () => readDataDoc<SeoCsvImport[]>("seo-csv-imports", []);
+export const saveSeoCsvImports = (list: SeoCsvImport[]) => getStore().set("data", "seo-csv-imports", list);
+/** State of the SEO tasks (the tasks themselves are recomputed). */
+export const getSeoTaskStates = () => readDataDoc<SeoTaskState[]>("seo-tasks", []);
+export const saveSeoTaskStates = (list: SeoTaskState[]) => getStore().set("data", "seo-tasks", list);
+/** Search Console API sync status, daily totals, month shards and URL inspection sample. */
+export const getSeoGscMeta = () => readDataDoc<SeoGscMeta>("seo-gsc-meta", {});
+export const saveSeoGscMeta = (meta: SeoGscMeta) => getStore().set("data", "seo-gsc-meta", meta);
+export const getSeoGscDaily = () => readDataDoc<SeoDailyTotal[]>("seo-gsc-daily", []);
+export const saveSeoGscDaily = (list: SeoDailyTotal[]) => getStore().set("data", "seo-gsc-daily", list);
+const shardDoc = (kind: "qp" | "cp", month: string) => {
+  if (!/^\d{4}-\d{2}$/.test(month)) throw new Error(`Invalid shard month "${month}"`);
+  return `seo-gsc-${kind}-${month}`;
+};
+export const getSeoShard = (kind: "qp" | "cp", month: string) => readDataDoc<SeoShard | null>(shardDoc(kind, month), null);
+export const saveSeoShard = (shard: SeoShard) => getStore().set("data", shardDoc(shard.kind, shard.month), shard);
+export const getSeoInspections = () => readDataDoc<SeoInspection[]>("seo-inspections", []);
+export const saveSeoInspections = (list: SeoInspection[]) => getStore().set("data", "seo-inspections", list.slice(-2000));

@@ -21,14 +21,14 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function ExtrasPage() {
-  const [settings, extras, products, { m, price }] = await Promise.all([getSettings(), getExtras(), getAllProducts(), getI18n()]);
+  const [settings, extras, products, { m, price, locale }] = await Promise.all([getSettings(), getExtras(), getAllProducts(), getI18n()]);
   const t = m.shop.extras;
   // Admin-curated picks (the `bestseller` flag is an editorial recommendation, not a sales ranking).
   const suggestions = products.filter((p) => p.bestseller).slice(0, 3);
 
   return (
     <>
-      <JsonLd data={breadcrumbLd([{ name: t.title, url: routes.extras }], settings)} />
+      <JsonLd data={breadcrumbLd([{ name: m.content.homeCrumb, url: "/" }, { name: t.title, url: routes.extras }], settings, locale)} />
 
       <section className="container-x pt-6 sm:pt-8">
         <Breadcrumbs items={[{ label: t.title }]} />

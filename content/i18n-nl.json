@@ -2723,7 +2723,7 @@
     },
     "f-payment": {
       "question": "Welke betaalmogelijkheden zijn er?",
-      "answer": "De beschikbare betaalmethoden zie je in de laatste stap van je bestelling. Je betaalt veilig via een betaaldienstverlener – je kaartgegevens komen nooit bij ons terecht.",
+      "answer": "Betaalmethoden: {zahlungsarten}. De beschikbare betaalmethoden zie je in de laatste stap van je bestelling. Je betaalt veilig via een betaaldienstverlener – je kaartgegevens komen nooit bij ons terecht.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "Kan ik bloemen naar bedrijven of hotels sturen?",
       "answer": "Ja. Vul bij het afrekenen de naam van het bedrijf of hotel in en – als je die weet – de afdeling of het kamernummer. Er wordt bezorgd bij de receptie of balie.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Kan ik vanuit het buitenland bloemen naar Wenen sturen?",
+      "answer": "Ja. Je kunt van overal ter wereld online bestellen – de shop is beschikbaar in 25 talen. We bezorgen in alle 23 districten van Wenen, en de bezorgdag en het tijdvak kies je zelf. Betaalmethoden: {zahlungsarten}. Heb je vragen, dan helpt ons team je persoonlijk via WhatsApp.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,7 +2929,7 @@
   "settings": {
     "claim": "Bloemen die meer zeggen.",
     "seo": {
-      "defaultTitle": "Blumora – bloemen laten bezorgen in Wenen",
+      "defaultTitle": "Bloemen bezorgen in Wenen – dezelfde dag en op zondag | Blumora",
       "defaultDescription": "Bloemen laten bezorgen in heel Wenen: vers gebonden boeketten in alle 23 districten. Same day tot 18:30 uur (zondag tot 17:45), express binnen 1–2 uur zonder meerprijs."
     },
     "announcement": {

@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Przedziały czasowe",
     chooseWindow: "W kasie wybierasz, kiedy nastąpi dostawa: {windows}.",
     deliveryDaysNow: "Obecnie dostarczamy w następujące dni: {days}.",
+    noDeliveryOn: "W te dni nie dostarczamy: {dates}.",
     nobodyHomeTitle: "Gdy nikogo nie ma w domu",
     nobodyHomeText: "Kurier dostarcza bukiet pod adres odbiorcy. Jeśli nikogo nie ma, w miarę możliwości zostawia go u sąsiadów. Otrzymasz e-mail, gdy bukiet będzie w drodze, i kolejny po doręczeniu.",
     zonesLabel: "Obszary dostaw",

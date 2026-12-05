@@ -2718,7 +2718,7 @@
     },
     "f-payment": {
       "question": "Milyen fizetési lehetőségek vannak?",
-      "answer": "Az elérhető fizetési módokat a rendelés utolsó lépésében látod. A fizetés biztonságosan, egy fizetési szolgáltatón keresztül történik – a kártyaadataid soha nem jutnak el hozzánk.",
+      "answer": "Fizetési módok: {zahlungsarten}. Az elérhető fizetési módokat a rendelés utolsó lépésében látod. A fizetés biztonságosan, egy fizetési szolgáltatón keresztül történik – a kártyaadataid soha nem jutnak el hozzánk.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "Van expressz kiszállítás?",
       "answer": "Igen – expressz kiszállítás 1–2 órán belül, felár nélkül. Rendelj a szokásos módon, és a pénztárnál válaszd a mai legkorábbi idősávot – „Expressz” jelöléssel szerepel. Ez akkor működik, ha hétfőtől szombatig 18:30-ig vagy vasárnap 17:45-ig rendelsz, és a címedre még van szabad idősáv.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Küldhetek virágot Bécsbe külföldről?",
+      "answer": "Igen. A világ bármely pontjáról rendelhetsz online – az üzlet 25 nyelven érhető el. Bécs mind a 23 kerületébe szállítunk, a szállítás napját és az idősávot te választod ki. Fizetési módok: {zahlungsarten}. Kérdés esetén csapatunk személyesen segít WhatsAppon.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,7 +2929,7 @@
   "settings": {
     "claim": "Virágok, amelyek többet mondanak.",
     "seo": {
-      "defaultTitle": "Blumora – virágküldés Bécsben",
+      "defaultTitle": "Virágküldés Bécsbe – aznap és vasárnap is | Blumora",
       "defaultDescription": "Virágkiszállítás egész Bécsben: frissen kötött csokrok mind a 23 kerületbe. Aznapi kiszállítás 18:30-ig (vasárnap 17:45-ig), expressz 1–2 órán belül felár nélkül."
     },
     "announcement": {

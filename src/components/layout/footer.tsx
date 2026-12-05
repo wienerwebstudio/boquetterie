@@ -10,11 +10,13 @@ import { SMALL_BUSINESS } from "@/lib/vat";
 import { getI18n } from "@/i18n/server";
 import { footerSocialLinks } from "@/lib/social";
 import { SocialMark } from "@/components/icons/social";
+import { FooterLanguageLinks } from "@/components/layout/language-switcher";
+import { isPressLocale } from "@/lib/press-page";
 
 type FooterLink = { label: string; href: string } | { label: string; consent: true };
 
 export async function Footer({ settings }: { settings: SiteSettings }) {
-  const { m, fmt } = await getI18n();
+  const { m, fmt, locale } = await getI18n();
   const social = footerSocialLinks(settings);
   const nav = m.layout.nav;
   const t = m.layout.footer;
@@ -36,6 +38,8 @@ export async function Footer({ settings }: { settings: SiteSettings }) {
     ] },
     { title: t.columns.company, links: [
       { label: nav.about, href: routes.about }, { label: t.links.business, href: "/firmenkunden" },
+      // Press page only where it is translated (src/lib/press-page.ts).
+      ...(isPressLocale(locale) ? [{ label: t.links.press, href: routes.press }] : []),
       { label: t.links.imprint, href: routes.legal.imprint },
       { label: t.links.privacy, href: routes.legal.privacy }, { label: t.links.terms, href: routes.legal.terms },
       { label: t.links.withdrawal, href: routes.legal.withdrawal },
@@ -90,6 +94,7 @@ export async function Footer({ settings }: { settings: SiteSettings }) {
             </nav>
           ))}
         </div>
+        <FooterLanguageLinks />
         <div className="mt-14 flex flex-col gap-6 border-t border-line pt-8 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-wrap items-center gap-2">
             {payments.map((p) => <PaymentMark key={p.id} id={p.id} />)}

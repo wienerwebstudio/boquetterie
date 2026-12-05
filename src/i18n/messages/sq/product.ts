@@ -185,6 +185,12 @@ const product: NonNullable<PartialMessages["product"]> = {
     allFlowers: "Shikoni të gjitha lulet",
   },
 
+  links: {
+    occasions: "Përshtatet për këto raste",
+    delivery: "Opsionet e dërgesës",
+    colors: "Në ngjyra të tjera",
+  },
+
   reviews: {
     eyebrow: "Mendime",
     title: "Vlerësime për {name}",

@@ -111,6 +111,7 @@ const mail: NonNullable<PartialMessages["mail"]> = {
     photos: "Še posebej nas razveseli fotografija šopka – priložite lahko do tri slike.",
     cta: "Napišite oceno",
     note: "To traja le trenutek. Vašo oceno preberemo in jo šele nato objavimo v trgovini.",
+    alsoPublic: "Če želite, lahko svojo izkušnjo – pozitivno ali kritično – delite tudi javno:",
     footer: "To e-poštno sporočilo ste prejeli enkratno, ker ste pri nas oddali naročilo.",
   },
   reminders: {

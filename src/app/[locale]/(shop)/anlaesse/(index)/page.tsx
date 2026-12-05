@@ -21,11 +21,11 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function OccasionsPage() {
-  const [occasions, settings, { m }] = await Promise.all([getOccasions(), getSettings(), getI18n()]);
+  const [occasions, settings, { m, locale }] = await Promise.all([getOccasions(), getSettings(), getI18n()]);
   const t = m.shop.occasions;
   return (
     <div className="container-x pb-20 pt-6 sm:pt-8 lg:pb-28">
-      <JsonLd data={breadcrumbLd([{ name: m.shop.breadcrumbs.occasions, url: routes.occasions }], settings)} />
+      <JsonLd data={breadcrumbLd([{ name: m.shop.breadcrumbs.home, url: "/" }, { name: m.shop.breadcrumbs.occasions, url: routes.occasions }], settings, locale)} />
       <Breadcrumbs items={[{ label: m.shop.breadcrumbs.occasions }]} />
       <header className="mt-8 max-w-3xl sm:mt-12">
         <p className="eyebrow mb-3">{t.eyebrow}</p>

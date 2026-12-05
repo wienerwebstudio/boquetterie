@@ -131,6 +131,8 @@ const reminders: NonNullable<PartialMessages["reminders"]> = {
     },
     sentTitle: "Kiitos arvostelustasi.",
     sentText: "Luemme jokaisen arvostelun henkilökohtaisesti. Kun olemme hyväksyneet sen, se näkyy kaupassa.",
+    alsoPublicTitle: "Jaatko sen myös julkisesti?",
+    alsoPublicText: "Halutessasi voit jakaa kokemuksesi – myönteisen tai kriittisen – myös jollakin näistä palveluista. Se auttaa muita valitsemaan.",
     toBouquets: "Kimppuihin",
     label: "Kirjoita arvostelu",
     rating: "Arviosi",

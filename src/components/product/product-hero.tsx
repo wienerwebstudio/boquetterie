@@ -5,7 +5,8 @@ import { ProductGallery, type GalleryFocus } from "./gallery";
 import { ProductConfigurator } from "./configurator";
 import { PricePendingPanel } from "./price-pending";
 import { RequestOnlyPanel } from "./request-only-panel";
-import { defaultSize } from "@/lib/cart-helpers";
+import { defaultSize, findSize } from "@/lib/cart-helpers";
+import { useSizeFromUrl } from "@/hooks/use-size-from-url";
 import { useI18n } from "@/i18n/client";
 import { events, track } from "@/components/analytics/track";
 
@@ -13,7 +14,10 @@ import { events, track } from "@/components/analytics/track";
 export function ProductHero({ product, extras, greetingCard }: { product: Product; extras: Extra[]; greetingCard: SiteSettings["greetingCard"] }) {
   const { m, fmt, locale } = useI18n();
   const t = m.product.gallery;
-  const [size, setSize] = useState<ProductSize>(() => defaultSize(product));
+  // Same size as the configurator: the visitor's choice, else the variant URL (`?groesse=`), else the default.
+  const urlSizeId = useSizeFromUrl(product);
+  const [chosenSize, setSize] = useState<ProductSize | null>(null);
+  const size = chosenSize ?? (urlSizeId ? findSize(product, urlSizeId) : defaultSize(product));
 
   // view_item once per product page (price of the pre-selected size; none while the price is pending).
   const viewed = useRef<string | null>(null);

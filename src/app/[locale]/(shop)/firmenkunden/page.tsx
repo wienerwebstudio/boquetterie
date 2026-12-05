@@ -38,7 +38,7 @@ const NEXT_STEPS = ["send", "reply", "offer"] as const;
 const isPlaceholder = (v: string) => v.trim().startsWith("[");
 
 export default async function BusinessPage() {
-  const [settings, { m, href }] = await Promise.all([getSettings(), getI18n()]);
+  const [settings, { m, href, locale }] = await Promise.all([getSettings(), getI18n()]);
   const { brand } = settings;
   const t = m.content.business;
 
@@ -147,7 +147,7 @@ export default async function BusinessPage() {
         </div>
       </section>
 
-      <JsonLd data={breadcrumbLd([{ name: m.content.homeCrumb, url: "/" }, { name: t.title, url: PATH }], settings)} />
+      <JsonLd data={breadcrumbLd([{ name: m.content.homeCrumb, url: "/" }, { name: t.title, url: PATH }], settings, locale)} />
     </article>
   );
 }

@@ -42,7 +42,7 @@ function groupFaqs(faqs: FAQ[]) {
 }
 
 export default async function FaqPage() {
-  const [faqs, settings, { m }] = await Promise.all([getFaqs(), getSettings(), getI18n()]);
+  const [faqs, settings, { m, locale }] = await Promise.all([getFaqs(), getSettings(), getI18n()]);
   const t = m.content.faq;
   const groups = groupFaqs(faqs).map((g) => ({ ...g, label: t.groups[g.key] }));
   const wa = whatsappSupport(settings);
@@ -124,7 +124,7 @@ export default async function FaqPage() {
       </div>
 
       {faqs.length > 0 && <JsonLd data={faqLd(faqs)} />}
-      <JsonLd data={breadcrumbLd([{ name: m.content.homeCrumb, url: "/" }, { name: m.content.faqTitle, url: routes.faq }], settings)} />
+      <JsonLd data={breadcrumbLd([{ name: m.content.homeCrumb, url: "/" }, { name: m.content.faqTitle, url: routes.faq }], settings, locale)} />
     </article>
   );
 }

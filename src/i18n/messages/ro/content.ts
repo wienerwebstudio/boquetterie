@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Intervale orare",
     chooseWindow: "La finalizarea comenzii alegi când se face livrarea: {windows}.",
     deliveryDaysNow: "Zilele de livrare sunt momentan {days}.",
+    noDeliveryOn: "În aceste zile nu livrăm: {dates}.",
     nobodyHomeTitle: "Dacă nu e nimeni acasă",
     nobodyHomeText: "Curierul duce buchetul la adresa destinatarului. Dacă nu e nimeni acolo, îl lasă, pe cât posibil, la vecini. Primești un e-mail imediat ce buchetul e pe drum și încă unul după livrare.",
     zonesLabel: "Zone de livrare",

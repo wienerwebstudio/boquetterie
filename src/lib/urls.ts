@@ -12,6 +12,7 @@ export const routes = {
   subscription: "/blumen-abo",
   delivery: "/lieferung",
   about: "/ueber-uns",
+  press: "/presse",
   contact: "/kontakt",
   customRequest: "/anfrage",
   faq: "/faq",

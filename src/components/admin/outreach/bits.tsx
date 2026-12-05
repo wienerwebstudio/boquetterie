@@ -54,6 +54,11 @@ export function TrackingChips({ opened, clicked }: { opened: boolean; clicked: b
 
 export const TRACKING_NOTE = "Öffnungen sind ungefähr – manche Postfächer laden keine Bilder (dann fehlt die Öffnung), andere laden sie automatisch vor (dann steht „geöffnet“, obwohl niemand gelesen hat).";
 
+/** Contact without a complete legal basis (§ 174 TKG) – nothing is sent until it is entered. */
+export function LegalBlockChip({ reason }: { reason: string }) {
+  return <span title={reason} className="inline-block rounded-sm bg-[#f8f0e4] px-1.5 py-0.5 text-[11px] font-semibold text-warn">Rechtsgrundlage fehlt</span>;
+}
+
 export function UnsubscribedChip() {
   return <span className="rounded-sm bg-ivory-200 px-1.5 py-0.5 text-[11px] font-semibold text-ink-muted">abgemeldet</span>;
 }

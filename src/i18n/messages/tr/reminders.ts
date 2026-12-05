@@ -131,6 +131,8 @@ const reminders: NonNullable<PartialMessages["reminders"]> = {
     },
     sentTitle: "Değerlendirmeniz için teşekkürler.",
     sentText: "Her değerlendirmeyi kişisel olarak okuyoruz. Onayladıktan sonra mağazada görünür.",
+    alsoPublicTitle: "Herkese açık olarak da paylaşmak ister misiniz?",
+    alsoPublicText: "Dilerseniz deneyiminizi – olumlu ya da eleştirel – bu platformlardan birinde de paylaşabilirsiniz. Bu, başkalarının seçim yapmasına yardımcı olur.",
     toBouquets: "Buketlere git",
     label: "Değerlendirme yaz",
     rating: "Puanınız",

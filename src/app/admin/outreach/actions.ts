@@ -10,7 +10,9 @@ import { OUTREACH_CATEGORIES, OUTREACH_STATUSES, type OutreachCategory, type Out
 import { isValidEmail, normalizeEmail, STATUS_LABELS } from "@/lib/outreach/format";
 import { applyImport, previewImport, type ImportPreview } from "@/lib/outreach/import";
 import { parseContactInput, parseTemplateInput } from "@/lib/outreach/validate";
+import { LEGAL_BASIS_LABELS } from "@/lib/outreach/legal";
 import { newId } from "@/lib/outreach/tokens";
+import { missingStarterTemplates } from "@/lib/outreach/starter-templates";
 import { DEFAULT_FOLLOW_UP_DAYS, localToUtc } from "@/lib/outreach/queue";
 import {
   cancelSends, processOutreachQueue, queueOutreach, resubscribeOutreach, sendOutreachTest, unsubscribedSet, unsubscribeOutreach,
@@ -42,7 +44,8 @@ export async function saveOutreachContactAction(id: string | null, input: unknow
   if (clash) return { ok: false, message: `Diese E-Mail-Adresse gehört schon zu „${clash.company || clash.email}“.`, id: clash.id };
   const at = nowIso();
   if (!id) {
-    const contact: OutreachContact = { id: newId("ctc"), ...v, noteEntries: [], history: [{ at, type: "created", text: "Kontakt angelegt" }], createdAt: at, updatedAt: at };
+    const created = v.legalBasis ? ` – Rechtsgrundlage: ${LEGAL_BASIS_LABELS[v.legalBasis]}` : "";
+    const contact: OutreachContact = { id: newId("ctc"), ...v, noteEntries: [], history: [{ at, type: "created", text: `Kontakt angelegt${created}` }], createdAt: at, updatedAt: at };
     await saveOutreachContacts([...contacts, contact]);
     revalidate();
     return { ok: true, message: "Kontakt angelegt.", id: contact.id };
@@ -53,6 +56,11 @@ export async function saveOutreachContactAction(id: string | null, input: unknow
   const history = [...old.history];
   if (old.status !== v.status) history.push({ at, type: "status", text: `Status: ${STATUS_LABELS[old.status]} → ${STATUS_LABELS[v.status]}` });
   else history.push({ at, type: "updated", text: "Daten bearbeitet" });
+  // Audit trail for the legal basis (§ 174 TKG): who may be mailed, and since when.
+  const legal = (c: Pick<OutreachContact, "legalBasis" | "consentAt" | "consentNote" | "ecgCheckedAt">) =>
+    [c.legalBasis ? LEGAL_BASIS_LABELS[c.legalBasis] : "keine", c.consentAt && `seit ${c.consentAt}`, c.consentNote && `Nachweis: ${c.consentNote}`, c.ecgCheckedAt && `ECG geprüft ${c.ecgCheckedAt}`]
+      .filter(Boolean).join(", ");
+  if (legal(old) !== legal(v)) history.push({ at, type: "updated", text: `Rechtsgrundlage: ${legal(v)}` });
   contacts[idx] = { ...old, ...v, history, updatedAt: at };
   await saveOutreachContacts(contacts);
   revalidate();
@@ -176,6 +184,18 @@ export async function duplicateOutreachTemplateAction(id: string): Promise<Outre
   await saveOutreachTemplates([...templates, copy]);
   revalidate();
   return { ok: true, message: "Vorlage dupliziert.", id: copy.id };
+}
+
+/** Adds starter templates shipped after the list was seeded; existing templates stay untouched. */
+export async function addMissingStarterTemplatesAction(): Promise<OutreachActionResult> {
+  const blocked = await guard();
+  if (blocked) return blocked;
+  const templates = await getOutreachTemplates();
+  const missing = missingStarterTemplates(templates, nowIso());
+  if (!missing.length) return { ok: true, message: "Alle Startvorlagen sind schon vorhanden." };
+  await saveOutreachTemplates([...templates, ...missing]);
+  revalidate();
+  return { ok: true, message: `${missing.length} Startvorlage${missing.length === 1 ? "" : "n"} ergänzt.` };
 }
 
 export async function deleteOutreachTemplateAction(id: string): Promise<OutreachActionResult> {

@@ -88,6 +88,27 @@ export function findZone(plz: string, zones: DeliveryZone[]) {
   return zones.find((z) => z.active && zoneContains(z, normalized)) ?? null;
 }
 
+/** The postal codes of Vienna's 23 districts: 1010, 1020 … 1230. */
+export const VIENNA_DISTRICT_POSTAL_CODES = Array.from({ length: 23 }, (_, i) => String(1010 + i * 10));
+
+/**
+ * Does an active zone deliver to every one of Vienna's 23 districts? True also when further zones
+ * (e.g. the Lower Austrian surroundings) are active – "Lieferung in ganz Wien" stays correct.
+ */
+export function coversAllOfVienna(zones: DeliveryZone[]) {
+  return VIENNA_DISTRICT_POSTAL_CODES.every((plz) => findZone(plz, zones) !== null);
+}
+
+/**
+ * Blackout dates (`settings.blackoutDates`) from `today` on – sorted, without duplicates or
+ * malformed entries. Shown as text on /lieferung and in /llms.txt (GEO, docs/seo/GEO.md G-7), so
+ * "Liefert ihr am 25. Dezember?" has an answer outside the date picker. Without `today` all valid
+ * dates are returned.
+ */
+export function upcomingBlackoutDates(dates: readonly string[] | undefined, today?: string): string[] {
+  return [...new Set(dates ?? [])].filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && (!today || d >= today)).sort();
+}
+
 export interface DeliveryDay {
   date: ISODate;
   sameDay: boolean;

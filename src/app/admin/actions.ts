@@ -2,7 +2,10 @@
 
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { readCollection, writeCollection } from "@/lib/cms";
+import { after } from "next/server";
+import { getSettings, readCollection, writeCollection } from "@/lib/cms";
+import { indexNowKey, indexNowUrlsFor, submitIndexNow } from "@/lib/indexnow";
+import { liveLocales } from "@/i18n/config";
 import { requireAdmin } from "@/lib/admin-session";
 import { slugify } from "@/lib/format";
 import { cleanEmpty, getPath, isPlainObject, setPath, type Json } from "@/components/admin/paths";
@@ -189,6 +192,25 @@ function revalidateAll() {
   revalidatePath("/", "layout");
 }
 
+/**
+ * IndexNow ping for the public URLs of a saved entity (src/lib/indexnow.ts) – after the response,
+ * only with INDEXNOW_KEY; a failure is logged and never affects the save.
+ */
+function pingIndexNow(collection: string, entity: Json) {
+  if (!indexNowKey()) return;
+  after(async () => {
+    try {
+      const { seo } = await getSettings();
+      const urls = indexNowUrlsFor(collection, entity as Record<string, unknown>, seo.siteUrl, liveLocales());
+      if (!urls.length) return;
+      const res = await submitIndexNow(urls, seo.siteUrl);
+      if (!res.sent && res.reason !== "no-urls") console.warn(`[indexnow] ${collection}: nicht gesendet (${res.reason ?? res.status})`);
+    } catch (e) {
+      console.warn("[indexnow] fehlgeschlagen", e instanceof Error ? e.message : e);
+    }
+  });
+}
+
 /* ---------------- public actions ---------------- */
 
 /**
@@ -223,6 +245,7 @@ export async function saveEntity(collection: string, originalId: string | null, 
     else list[idx] = prepared;
     await writeCollection(schema.collection, list);
     revalidateAll();
+    pingIndexNow(schema.collection, prepared);
     result = { ok: true, id, data: prepared };
   } catch (e) {
     return { ok: false, error: e instanceof Error ? e.message : "Speichern fehlgeschlagen." };

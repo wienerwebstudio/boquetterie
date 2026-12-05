@@ -279,6 +279,11 @@ export interface SiteSettings {
   };
   /** The WhatsApp chat is answered around the clock – only then does the shop say "24/7" / "rund um die Uhr". */
   whatsappSupport247?: boolean;
+  /**
+   * Blumora's profiles on review platforms (full https URLs). Shown to every customer after their
+   * own review and in the review request mail (src/lib/review-links.ts). Empty/missing = hidden.
+   */
+  reviewLinks?: { google?: string; trustpilot?: string };
   announcement: {
     enabled: boolean;
     messages: string[];
@@ -385,6 +390,14 @@ export interface LandingPage {
     /** Season slugs – a product matches when it has at least one of them (e.g. "herbst", "ganzjaehrig"). */
     seasons?: string[];
     sameDayOnly?: boolean;
+    /** Highest base price in € (e.g. a "günstig" page). */
+    maxPrice?: number;
+    /** Order of the grid. Default: "bestseller" for same-day pages, otherwise "recommended". */
+    sort?: "recommended" | "bestseller" | "new" | "price-asc" | "price-desc";
+    /** Product slugs shown first, in this order (only active products; they need not match the filter). */
+    pin?: string[];
+    /** Prefer variety: at most this many products per category before the rest fills the grid. */
+    diversify?: number;
     limit?: number;
   };
   sections: RichSection[];

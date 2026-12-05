@@ -5,7 +5,7 @@
     "headline": "Send blomster til Wien – bundet for hånd og levert med bud.",
     "intro": "Blomsterlevering i Wien til alle 23 bydeler, sju dager i uken. Velg bukett, leveringsdato og et tidsvindu på én time – vi tar oss av resten.",
     "image": "/images/hero/hero-wide.jpg",
-    "productFilter": { "limit": 8 },
+    "productFilter": {"diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Slik sender du blomster til Wien",
@@ -40,7 +40,7 @@
     "headline": "Send blomster fra Norge til Wien.",
     "intro": "Bor du i Oslo, Bergen eller et annet sted i Norge og har noen du er glad i i Wien? Bestill på nett, betal med kortet du pleier å bruke, og få en håndbundet bukett levert på døren.",
     "image": "/images/editorial/strauss-fenster-stephansdom.jpg",
-    "productFilter": { "occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "limit": 8 },
+    "productFilter": {"occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "diversify": 1, "limit": 8},
     "sections": [
       {
         "heading": "Bestilling fra Norge",
@@ -110,7 +110,7 @@
     "headline": "Blomster levert i dag i Wien – samme dag og ekspress.",
     "intro": "Bestill mandag til lørdag innen kl. 18:30 eller søndag innen kl. 17:45, så kan buketten komme fram samme dag – med ekspress på 1–2 timer uten tillegg i prisen.",
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
-    "productFilter": { "sameDayOnly": true, "limit": 8 },
+    "productFilter": {"sameDayOnly": true, "sort": "price-asc", "diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Bestillingsfrister for levering samme dag",

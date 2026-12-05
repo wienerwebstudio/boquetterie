@@ -87,6 +87,7 @@ const layout: NonNullable<PartialMessages["layout"]> = {
       giftFinder: "مكتشف الهدايا",
       reminder: "تذكير",
       business: "عملاء الشركات",
+      press: "الصحافة",
       imprint: "بيانات الناشر",
       privacy: "حماية البيانات",
       terms: "الشروط والأحكام العامة",

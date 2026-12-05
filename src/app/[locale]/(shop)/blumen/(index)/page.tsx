@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { getCategories, getCategoryBySlug, getSettings } from "@/lib/content";
 import { routes } from "@/lib/urls";
-import { hasQueryParams, pageMetadata } from "@/lib/metadata";
+import { pageMetadata } from "@/lib/metadata";
+import { hasFilterParams } from "@/lib/shop-filters";
 import { ShopPage } from "@/components/shop/shop-page";
 import type { RawSearchParams } from "@/components/shop/shop-listing";
 import { getI18n } from "@/i18n/server";
@@ -13,7 +14,7 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
     description: category?.seo.description,
     path: routes.shop,
     // Filtered/sorted variants point to the base listing and stay out of the index.
-    noindex: hasQueryParams(sp),
+    noindex: hasFilterParams(sp),
   });
 }
 

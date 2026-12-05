@@ -185,6 +185,12 @@ const product: NonNullable<PartialMessages["product"]> = {
     allFlowers: "Массо а зезагашка хьажа",
   },
 
+  links: {
+    occasions: "Бахьанаш",
+    delivery: "ДӀакхачор",
+    colors: "Бос",
+  },
+
   reviews: {
     eyebrow: "Дешнаш",
     title: "{name}: отзываш",

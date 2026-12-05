@@ -2718,7 +2718,7 @@
     },
     "f-payment": {
       "question": "¿Qué formas de pago hay?",
-      "answer": "Verás las formas de pago disponibles en el último paso del pedido. El pago se realiza de forma segura a través de un proveedor de servicios de pago: los datos de tu tarjeta nunca llegan a nosotros.",
+      "answer": "Formas de pago: {zahlungsarten}. Verás las formas de pago disponibles en el último paso del pedido. El pago se realiza de forma segura a través de un proveedor de servicios de pago: los datos de tu tarjeta nunca llegan a nosotros.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "¿Hay entrega exprés?",
       "answer": "Sí: entrega exprés en 1–2 horas, sin coste adicional. Pide como siempre y elige en el pago la primera franja horaria de hoy; está marcada como «Exprés». Funciona si pides de lunes a sábado hasta las 18:30 o los domingos hasta las 17:45 y aún queda una franja libre para tu dirección.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "¿Puedo enviar flores a Viena desde el extranjero?",
+      "answer": "Sí. Puedes pedir online desde cualquier lugar del mundo: la tienda está disponible en 25 idiomas. Entregamos en los 23 distritos de Viena, y tú eliges el día de entrega y la franja horaria. Formas de pago: {zahlungsarten}. Si tienes preguntas, nuestro equipo te ayuda personalmente por WhatsApp.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,7 +2929,7 @@
   "settings": {
     "claim": "Flores que dicen más.",
     "seo": {
-      "defaultTitle": "Blumora – flores a domicilio en Viena",
+      "defaultTitle": "Enviar flores a Viena (Austria) – en el día y domingos | Blumora",
       "defaultDescription": "Entrega de flores en toda Viena: ramos recién atados a los 23 distritos. En el mismo día hasta las 18:30 (domingos hasta las 17:45), exprés en 1–2 horas sin coste adicional."
     },
     "announcement": {

@@ -6,7 +6,14 @@
     "intro": "Букет, де, хенан юкъ харжалаш – курьеро зезагаш Венан 23 кӀоштах муьлххачу а кӀошта дӀакхачадо. Лахахь – иза муха хуьлу а, хӀун хаа деза а.",
     "image": "/images/hero/hero-wien-tram-wide.jpg",
     "productFilter": {
-      "occasions": ["geburtstag", "liebe", "danke", "jahrestag", "einfach-so"],
+      "occasions": [
+        "geburtstag",
+        "liebe",
+        "danke",
+        "jahrestag",
+        "einfach-so"
+      ],
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -44,7 +51,13 @@
     "intro": "Шу Соьлжа-ГӀалахь, Москвахь я кхечу мехкахь ду, шун гергара нах Венахь бехаш бу? Букет онлайн заказ елаш – Венан курьеро иза нийсса неӀаре дӀакхачадо.",
     "image": "/images/editorial/strauss-fenster-stephansdom.jpg",
     "productFilter": {
-      "occasions": ["geburtstag", "liebe", "danke", "jahrestag"],
+      "occasions": [
+        "geburtstag",
+        "liebe",
+        "danke",
+        "jahrestag"
+      ],
+      "diversify": 1,
       "limit": 8
     },
     "sections": [
@@ -120,8 +133,17 @@
     "intro": "Вина де тӀаьххьарчу минотехь дагадеана? Венахь букет заказ йинчу дийнахь дӀакхача мега – адресна мукъа хенан юкъ йолуш елахь.",
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
     "productFilter": {
-      "occasions": ["geburtstag", "liebe", "danke", "jahrestag", "gute-besserung", "einfach-so"],
+      "occasions": [
+        "geburtstag",
+        "liebe",
+        "danke",
+        "jahrestag",
+        "gute-besserung",
+        "einfach-so"
+      ],
       "sameDayOnly": true,
+      "sort": "price-asc",
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -225,7 +247,14 @@
     "intro": "Керлачу доьзална я нускалан доьзална сирла, исбаьхьа букет – куьйга вовшахтоьхна, ловзаран дийнахь я цул хьалха дӀакхачийна.",
     "image": "/images/products/sortiment/rosenkuss-1.jpg",
     "productFilter": {
-      "occasions": ["hochzeit"],
+      "occasions": [
+        "hochzeit",
+        "jahrestag"
+      ],
+      "colors": [
+        "weiss",
+        "creme"
+      ],
       "limit": 8
     },
     "sections": [

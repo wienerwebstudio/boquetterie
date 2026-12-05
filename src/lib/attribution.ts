@@ -6,13 +6,13 @@
  */
 
 export const CHANNELS = [
-  "chatgpt", "perplexity", "gemini", "copilot", "google", "google_ads", "bing", "instagram", "facebook", "tiktok",
+  "chatgpt", "perplexity", "gemini", "copilot", "claude", "google", "google_ads", "bing", "instagram", "facebook", "tiktok",
   "whatsapp", "trustpilot", "email", "referral", "direct",
 ] as const;
 export type Channel = (typeof CHANNELS)[number];
 
 export const CHANNEL_LABELS: Record<Channel, string> = {
-  chatgpt: "ChatGPT", perplexity: "Perplexity", gemini: "Gemini", copilot: "Copilot", google: "Google (organisch)",
+  chatgpt: "ChatGPT", perplexity: "Perplexity", gemini: "Gemini", copilot: "Copilot", claude: "Claude", google: "Google (organisch)",
   google_ads: "Google Ads", bing: "Bing", instagram: "Instagram", facebook: "Facebook", tiktok: "TikTok",
   whatsapp: "WhatsApp", trustpilot: "Trustpilot", email: "E-Mail", referral: "Andere Website", direct: "Direkt / unbekannt",
 };
@@ -56,6 +56,7 @@ export function classifyChannel(source: string, host: string, medium: string, pa
   if (/perplexity/.test(s)) return "perplexity";
   if (/gemini|bard/.test(s)) return "gemini";
   if (/copilot/.test(s)) return "copilot";
+  if (/claude\.ai|(^|\W)claude(\W|$)|anthropic/.test(s)) return "claude";
   if (/(^|\W)ig(\W|$)|instagram/.test(s)) return "instagram";
   if (params.has("fbclid") || /facebook|(^|\W)fb(\W|$)|fb\.com|messenger/.test(s)) return "facebook";
   if (/tiktok/.test(s)) return "tiktok";

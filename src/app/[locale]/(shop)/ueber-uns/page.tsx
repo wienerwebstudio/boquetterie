@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { getPageBySlug, getSettings } from "@/lib/content";
-import { JsonLd, breadcrumbLd } from "@/lib/seo";
+import { getDeliveryZones, getPageBySlug, getSettings } from "@/lib/content";
+import { JsonLd, breadcrumbLd, entityPageLd, organizationLd } from "@/lib/seo";
+import { liveLocales } from "@/i18n/config";
 import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/ui/reveal";
@@ -28,13 +29,14 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function AboutPage() {
-  const [page, settings, { m }] = await Promise.all([getPageBySlug(SLUG), getSettings(), getI18n()]);
+  const [page, settings, zones, { m, locale }] = await Promise.all([getPageBySlug(SLUG), getSettings(), getDeliveryZones(), getI18n()]);
   if (!page) notFound();
   const t = m.content.about;
 
   return (
     <>
-      <JsonLd data={breadcrumbLd([{ name: t.title, url: routes.about }], settings)} />
+      <JsonLd data={breadcrumbLd([{ name: m.content.homeCrumb, url: "/" }, { name: t.title, url: routes.about }], settings, locale)} />
+      <JsonLd data={entityPageLd("AboutPage", { name: page.title, path: routes.about }, settings, locale, organizationLd(settings, zones, liveLocales()))} />
 
       {/* Intro */}
       <section className="container-x pt-6 sm:pt-8">

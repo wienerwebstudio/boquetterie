@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "@/components/ui/link";
 import { notFound } from "next/navigation";
 import { Mail, Phone, MapPin, Clock, ArrowRight, PenLine } from "lucide-react";
-import { getFaqs, getPageBySlug, getSettings } from "@/lib/content";
+import { getDeliveryZones, getFaqs, getPageBySlug, getSettings } from "@/lib/content";
 import { routes } from "@/lib/urls";
-import { breadcrumbLd, JsonLd } from "@/lib/seo";
+import { breadcrumbLd, entityPageLd, JsonLd, organizationLd } from "@/lib/seo";
+import { liveLocales } from "@/i18n/config";
 import { cn } from "@/lib/format";
 import { PageHeader } from "@/components/content/page-header";
 import { RichSections, cmsMetadata } from "@/components/content/cms-page";
@@ -29,7 +30,7 @@ const FAQ_ANCHORS = new Set(["lieferung", "bestellung", "produkt"]);
 const faqHref = (category?: string) => (category && FAQ_ANCHORS.has(category) ? `${routes.faq}#${category}` : routes.faq);
 
 export default async function ContactPage() {
-  const [page, settings, faqs, { m }] = await Promise.all([getPageBySlug(SLUG), getSettings(), getFaqs(), getI18n()]);
+  const [page, settings, faqs, zones, { m, locale }] = await Promise.all([getPageBySlug(SLUG), getSettings(), getFaqs(), getDeliveryZones(), getI18n()]);
   if (!page) notFound();
 
   const { brand } = settings;
@@ -145,7 +146,8 @@ export default async function ContactPage() {
         )}
       </div>
 
-      <JsonLd data={breadcrumbLd([{ name: m.content.homeCrumb, url: "/" }, { name: page.title, url: routes.contact }], settings)} />
+      <JsonLd data={breadcrumbLd([{ name: m.content.homeCrumb, url: "/" }, { name: page.title, url: routes.contact }], settings, locale)} />
+      <JsonLd data={entityPageLd("ContactPage", { name: page.title, path: routes.contact }, settings, locale, organizationLd(settings, zones, liveLocales()))} />
     </article>
   );
 }

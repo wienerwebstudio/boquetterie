@@ -1,5 +1,6 @@
 import type { OutreachCategory, OutreachContact, OutreachSend, OutreachStatus } from "@/types/outreach";
 import { contactLabel, contactName, normalizeEmail } from "./format";
+import { legalBlockReason } from "./legal";
 
 /** Lean contact row for the admin list and the send composer (client components). */
 export interface ContactRow {
@@ -14,13 +15,15 @@ export interface ContactRow {
   tags: string[];
   lastMailedAt?: string;
   unsubscribed: boolean;
+  /** Why no mail may go out (missing/incomplete legal basis, § 174 TKG); null = basis complete. */
+  legalBlock: string | null;
   sent: number;
   opened: boolean;
   clicked: boolean;
   queued: number;
 }
 
-export function contactRows(contacts: OutreachContact[], sends: OutreachSend[], unsubscribed: Set<string>): ContactRow[] {
+export function contactRows(contacts: OutreachContact[], sends: OutreachSend[], unsubscribed: Set<string>, today?: string): ContactRow[] {
   const byContact = new Map<string, OutreachSend[]>();
   for (const s of sends) {
     const list = byContact.get(s.contactId) ?? [];
@@ -43,6 +46,7 @@ export function contactRows(contacts: OutreachContact[], sends: OutreachSend[], 
         tags: c.tags,
         lastMailedAt: c.lastMailedAt,
         unsubscribed: unsubscribed.has(normalizeEmail(c.email)),
+        legalBlock: legalBlockReason(c, today),
         sent: sent.length,
         opened: sent.some((s) => s.opens > 0),
         clicked: sent.some((s) => s.clicks.length > 0),
@@ -57,9 +61,11 @@ export interface RowFilter {
   category: string;
   district: string;
   q: string;
+  /** "" = all, "ok" = legal basis complete, "fehlt" = blocked. */
+  legal: "" | "ok" | "fehlt";
 }
 
-export const EMPTY_FILTER: RowFilter = { status: "", category: "", district: "", q: "" };
+export const EMPTY_FILTER: RowFilter = { status: "", category: "", district: "", q: "", legal: "" };
 
 export function filterRows(rows: ContactRow[], f: RowFilter): ContactRow[] {
   const q = f.q.trim().toLowerCase();
@@ -67,6 +73,7 @@ export function filterRows(rows: ContactRow[], f: RowFilter): ContactRow[] {
   return rows.filter((r) =>
     (!f.status || r.status === f.status) &&
     (!f.category || r.category === f.category) &&
+    (!f.legal || (f.legal === "ok") === (r.legalBlock === null)) &&
     (!d || r.district.toLowerCase().includes(d)) &&
     (!q || [r.label, r.name, r.company, r.email, r.district, ...r.tags].some((v) => v.toLowerCase().includes(q))),
   );

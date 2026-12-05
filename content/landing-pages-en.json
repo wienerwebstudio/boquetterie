@@ -5,7 +5,7 @@
     "headline": "Send flowers to Vienna, Austria – hand-tied and delivered by courier.",
     "intro": "Flower delivery in Vienna to all 23 districts, seven days a week. Choose a bouquet, pick the delivery date and a one-hour time slot – we take care of the rest.",
     "image": "/images/hero/hero-wide.jpg",
-    "productFilter": { "limit": 8 },
+    "productFilter": { "diversify": 2, "limit": 8 },
     "sections": [
       {
         "heading": "How flower delivery in Vienna works",
@@ -22,28 +22,29 @@
         ]
       },
       {
-        "heading": "Need it today?",
+        "heading": "Need it today? Express in 1–2 hours",
         "paragraphs": [
-          "Same-day delivery in Vienna is possible for orders placed by 18:30 (Sundays by 17:45), as long as a time slot is still free for the address. You'll see the earliest possible slot once you've entered the postcode."
+          "Same-day delivery in Vienna is possible for orders placed by 18:30 (Sundays by 17:45), as long as a time slot is still free for the address. You'll see the earliest possible slot once you've entered the postcode.",
+          "Today's earliest slot is marked “Express” at checkout: your bouquet arrives within 1–2 hours, at no extra cost, subject to availability. More on [same-day flower delivery in Vienna](/same-day-flower-delivery-vienna)."
         ]
       }
     ],
-    "faqIds": ["f-where", "f-date", "f-window", "f-nobody"],
+    "faqIds": ["f-where", "f-today", "f-express", "f-date", "f-window", "f-nobody"],
     "seo": {
-      "title": "Send Flowers to Vienna, Austria – Flower Delivery",
+      "title": "Send Flowers to Vienna, Austria – How It Works",
       "description": "Flower delivery in Vienna: hand-tied bouquets, delivered by courier to all 23 districts, 7 days a week, with one-hour time slots from 9:00 to 22:00."
     }
   },
   {
     "slug": "send-flowers-from-abroad",
     "title": "Send flowers to Vienna from abroad",
-    "headline": "Send flowers to Vienna from the UK, the USA or anywhere else.",
+    "headline": "Send flowers to Vienna from anywhere in the world.",
     "intro": "Living in London, New York or elsewhere, with someone special in Vienna? Order online in English, pay with your usual card and have a hand-tied bouquet delivered to their door.",
     "image": "/images/editorial/strauss-fenster-stephansdom.jpg",
-    "productFilter": { "occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "limit": 8 },
+    "productFilter": { "occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "diversify": 1, "limit": 8 },
     "sections": [
       {
-        "heading": "Ordering from the UK or the USA",
+        "heading": "Ordering from abroad",
         "paragraphs": [
           "The whole shop, the checkout and your order e-mails are in English. Prices are in euros, and you can pay by credit or debit card, Apple Pay, Google Pay, Klarna or eps – international cards work too.",
           "All you need is the recipient's address in Vienna. Enter the postcode (Vienna postcodes run from 1010 to 1230) and you'll see straight away which delivery days and time slots are available, and what delivery to that district costs."
@@ -57,15 +58,27 @@
         ]
       },
       {
+        "heading": "Today, on a Sunday or within 1–2 hours",
+        "paragraphs": [
+          "We deliver on all seven days of the week, Sundays included. For same-day delivery, order by 18:30 Vienna time (Sundays by 17:45). Today's earliest slot is marked “Express” at checkout: delivery within 1–2 hours at no extra cost, subject to availability."
+        ]
+      },
+      {
+        "heading": "In your language, with a real person on WhatsApp",
+        "paragraphs": [
+          "Besides English and German, the shop is available in many other languages – pick yours in the language menu. Questions before or after you order? Message us on WhatsApp and you'll get a personal reply."
+        ]
+      },
+      {
         "heading": "From a Viennese florist, not a parcel",
         "paragraphs": [
           "Your bouquet is hand-tied in Vienna by a local partner florist and taken to the door by courier – it doesn't travel across borders in a box. If no one is home, the courier will try to leave it with a neighbour, and you'll be kept up to date by e-mail."
         ]
       }
     ],
-    "faqIds": ["f-payment", "f-date", "f-window", "f-nobody", "f-anon"],
+    "faqIds": ["f-abroad", "f-payment", "f-today", "f-express", "f-date", "f-window", "f-nobody", "f-anon"],
     "seo": {
-      "title": "Send Flowers to Vienna from the UK or USA",
+      "title": "Send Flowers to Vienna from Abroad",
       "description": "Send flowers to Vienna, Austria from abroad: order in English, pay by international card, Apple Pay or Google Pay. Hand-tied, delivered by courier."
     }
   },
@@ -110,13 +123,27 @@
     "headline": "Same-day flower delivery in Vienna.",
     "intro": "Forgot a birthday, or simply want to brighten someone's day? Order by 18:30 (Sundays by 17:45) and your bouquet can still arrive in Vienna today.",
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
-    "productFilter": { "sameDayOnly": true, "limit": 8 },
+    "productFilter": { "sameDayOnly": true, "sort": "price-asc", "diversify": 2, "limit": 8 },
     "sections": [
       {
         "heading": "Order deadlines",
         "paragraphs": [
           "Same-day flower delivery in Vienna is possible for orders placed Monday to Saturday by 18:30 and on Sundays by 17:45, as long as a time slot is still free for the address. The time slot you choose ends at least two hours after you order, so the florist has time to tie the bouquet and the courier time to bring it.",
           "The later you order, the fewer slots remain. Enter the postcode and you'll see which slots are still possible today – before you pay. We can't promise same-day delivery, but you'll always know what's available."
+        ]
+      },
+      {
+        "heading": "Express delivery in 1–2 hours",
+        "paragraphs": [
+          "In a hurry? Order as usual and choose today's earliest time slot at checkout – it's marked “Express”. Your bouquet then arrives within 1–2 hours, at no extra cost, subject to availability.",
+          "Express works when you order Monday to Saturday by 18:30 or on Sundays by 17:45 (Vienna time) and a slot is still free for the address. Enter the postcode to see whether express is still possible today – before you pay."
+        ]
+      },
+      {
+        "heading": "Sunday flower delivery in Vienna",
+        "paragraphs": [
+          "We deliver on Sundays too, with one-hour time slots between 9:00 and 22:00. For delivery on the same Sunday, order by 17:45.",
+          "[Mother's Day](/mothers-day-flowers-vienna) is always on a Sunday, and in 2027 [Valentine's Day](/valentines-day-flowers-vienna) falls on a Sunday as well – order early on such days so your preferred slot is still free."
         ]
       },
       {
@@ -127,10 +154,10 @@
         ]
       }
     ],
-    "faqIds": ["f-today", "f-where", "f-window"],
+    "faqIds": ["f-today", "f-express", "f-where", "f-window"],
     "seo": {
       "title": "Same-Day Flower Delivery Vienna – Order by 18:30",
-      "description": "Same-day flower delivery in Vienna: order Mon–Sat by 18:30, Sun by 17:45, while time slots are free. Hand-tied bouquets, delivered by courier."
+      "description": "Same-day flower delivery in Vienna, Sundays included: order by 18:30 (Sun 17:45). Express in 1–2 hours at no extra cost, while a slot is free."
     }
   },
   {
@@ -262,7 +289,12 @@
     "headline": "Flowers for hotel guests in Vienna.",
     "intro": "A friend on a city break, a partner away on business, or newlyweds on their honeymoon: welcome them to Vienna with a bouquet waiting at their hotel.",
     "image": "/images/editorial/strauss-wiener-kaffeehaus.jpg",
-    "productFilter": { "occasions": ["jahrestag", "geburtstag", "liebe", "einfach-so"], "limit": 8 },
+    "productFilter": {
+      "occasions": ["jahrestag", "geburtstag", "liebe", "einfach-so"],
+      "colors": ["weiss", "creme"],
+      "diversify": 1,
+      "limit": 8
+    },
     "sections": [
       {
         "heading": "How delivery to a hotel works",
@@ -318,6 +350,49 @@
     "seo": {
       "title": "Corporate Flowers Vienna – Office & Client Gifts",
       "description": "Corporate flowers in Vienna for companies and international organisations: bouquets and plants delivered to reception, in one-hour time slots."
+    }
+  },
+  {
+    "slug": "hospital-flower-delivery-vienna",
+    "title": "Flowers to a hospital in Vienna",
+    "headline": "Hospital flower delivery in Vienna.",
+    "intro": "Someone you love is in hospital in Vienna and you can't be there? Send a hand-tied bouquet: we deliver to hospitals in all 23 districts, seven days a week – also when you order from abroad.",
+    "image": "/images/products/sortiment/gelb-bouquet-1.jpg",
+    "productFilter": { "occasions": ["gute-besserung", "einfach-so"], "colors": ["gelb", "orange", "rosa"], "limit": 8 },
+    "sections": [
+      {
+        "heading": "Check with the ward first",
+        "paragraphs": [
+          "Whether cut flowers are allowed in a patient's room is up to each hospital, often to each ward. Please ask the patient, a relative or the ward before you order, so the bouquet ends up where it brings joy.",
+          "We have left potted plants out of this selection on purpose: rules for plants with soil in patient rooms differ. A bouquet simply goes into a vase of water."
+        ]
+      },
+      {
+        "heading": "How the bouquet finds the right room",
+        "paragraphs": [
+          "At checkout, enter the patient's full name as the recipient and the hospital's address as the delivery address. Put the ward and room number into the note for the courier, so the flowers can be matched to the right person.",
+          "How the handover works – at the main reception or on the ward – depends on the hospital's own rules. We keep you informed about the status of your order by e-mail."
+        ]
+      },
+      {
+        "heading": "Today or on the day you choose",
+        "paragraphs": [
+          "Pick the delivery date in the calendar and a one-hour time slot between 9:00 and 22:00 Vienna time, weekends included. A daytime slot is usually a better choice than a late evening one, so the flowers can be brought to the room calmly.",
+          "In a hurry? Order Monday to Saturday by 18:30 or on Sunday by 17:45 (Vienna time) and same-day delivery is possible while a time slot is free for the address. The earliest slot of the day is marked \"Express\" at checkout – delivery within 1–2 hours at no extra charge."
+        ]
+      },
+      {
+        "heading": "Ordering from abroad",
+        "paragraphs": [
+          "The shop is available in 25 languages, prices are in euros, and payment is handled securely by a payment provider. If you have a question, we answer personally, also on WhatsApp.",
+          "Bright, friendly colours – yellow, orange, soft pink – work well in a hospital room, and a small or medium bouquet fits a bedside table better than a large one. More ideas: [send flowers from abroad](/send-flowers-from-abroad)."
+        ]
+      }
+    ],
+    "faqIds": ["f-today", "f-express", "f-window", "f-anon"],
+    "seo": {
+      "title": "Hospital Flower Delivery Vienna – Get-Well Flowers",
+      "description": "Send flowers to a patient in a Vienna hospital: hand-tied bouquets, one-hour slots from 9:00 to 22:00, same-day delivery possible. Tips on ward and room."
     }
   }
 ]

@@ -2718,7 +2718,7 @@
     },
     "f-payment": {
       "question": "Quali metodi di pagamento ci sono?",
-      "answer": "I metodi di pagamento disponibili li vedi nell'ultimo passaggio dell'ordine. Il pagamento avviene in modo sicuro tramite un fornitore di servizi di pagamento – i dati della tua carta non arrivano mai a noi.",
+      "answer": "Metodi di pagamento: {zahlungsarten}. I metodi di pagamento disponibili li vedi nell'ultimo passaggio dell'ordine. Il pagamento avviene in modo sicuro tramite un fornitore di servizi di pagamento – i dati della tua carta non arrivano mai a noi.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "C'è una consegna express?",
       "answer": "Sì – consegna express in 1–2 ore, senza sovrapprezzo. Ordina come al solito e al pagamento scegli la prima fascia oraria di oggi – è contrassegnata con «Express». Funziona se ordini dal lunedì al sabato entro le 18:30 o la domenica entro le 17:45 e c'è ancora una fascia libera per il tuo indirizzo.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Posso inviare fiori a Vienna dall'estero?",
+      "answer": "Sì. Puoi ordinare online da qualsiasi parte del mondo – il negozio è disponibile in 25 lingue. Consegniamo in tutti i 23 distretti di Vienna, e il giorno di consegna e la fascia oraria li scegli tu. Metodi di pagamento: {zahlungsarten}. Per qualsiasi domanda il nostro team ti aiuta di persona su WhatsApp.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,7 +2929,7 @@
   "settings": {
     "claim": "Fiori che dicono di più.",
     "seo": {
-      "defaultTitle": "Blumora – consegna fiori a domicilio a Vienna",
+      "defaultTitle": "Consegna fiori a Vienna – in giornata e la domenica | Blumora",
       "defaultDescription": "Consegna fiori in tutta Vienna: bouquet composti freschi in tutti i 23 distretti. In giornata entro le 18:30 (domenica entro le 17:45), express in 1–2 ore senza sovrapprezzo."
     },
     "announcement": {

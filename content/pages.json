@@ -11,13 +11,13 @@
   },
   {
     "slug": "lieferung",
-    "title": "Lieferung & Versand",
+    "title": "Lieferung in Wien: Kosten, Tage und Zeitfenster",
     "intro": "Wir liefern in alle 23 Wiener Bezirke. Lieferkosten (gratis, 4,90 € oder 7,90 €), Liefertage und Zeitfenster hängen von der Empfängeradresse ab – gib die Postleitzahl ein und du siehst alles auf einen Blick.",
     "sections": [
       {"heading": "So läuft die Lieferung ab", "paragraphs": ["Dein Strauß wird für deine Bestellung frisch gebunden. Ein Kurier holt ihn direkt in der Floristik ab und bringt ihn ohne Zwischenstopp zur Empfängeradresse – im Zeitfenster, das du gewählt hast. Ist niemand da, wird der Strauß nach Möglichkeit bei Nachbar:innen abgegeben.", "Zu jeder Bestellung erhältst du eine Bestätigung per E-Mail und einen Link, mit dem du den Status verfolgen kannst."]},
       {"heading": "Lieferung an Firmen, Hotels und Krankenhäuser", "paragraphs": ["Gib im Checkout Firmen- oder Hotelnamen sowie Abteilung, Station oder Zimmernummer an. Wir liefern an Rezeption oder Empfang. Bitte beachte, dass manche Einrichtungen keine Blumen auf Stationen erlauben."]}
     ],
-    "seo": {"title": "Lieferung & Versand – Blumen liefern lassen in Wien", "description": "Liefergebiete, Lieferkosten, Liefertage und Zeitfenster für Blumenlieferungen in Wien."}
+    "seo": {"title": "Lieferkosten & Lieferzeiten in Wien", "description": "Lieferkosten und Lieferzeiten in Wien: alle 23 Bezirke, gratis, 4,90 € oder 7,90 €, stündliche Zeitfenster 9–22 Uhr an allen sieben Tagen."}
   },
   {
     "slug": "kontakt",
@@ -114,5 +114,18 @@
       {"heading": "9. Muster-Widerrufsformular", "paragraphs": ["Wenn Sie einen Vertrag über Waren widerrufen möchten, für die ein gesetzliches Widerrufsrecht besteht, können Sie folgendes Formular verwenden:", "An:\nBlumora – Tunahan Ceylan\nBachgasse 22/11\n1160 Wien, Österreich\nE-Mail: office@blumora.at", "Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren:", "Ware(n): __________________________\nBestellt am: _______________________\nErhalten am: ______________________\nBestellnummer: _____________________\nName des/der Verbraucher(s):\nAnschrift des/der Verbraucher(s):\nDatum: ____________________________\nUnterschrift: ______________________ (nur bei Mitteilung auf Papier)", "(*) Unzutreffendes streichen."]},
       {"heading": "10. Kontakt", "paragraphs": ["Bei Fragen zu Bestellungen, Stornierungen, Rücksendungen oder gesetzlichen Verbraucherrechten kontaktieren Sie uns bitte:", "Blumora\nE-Mail: office@blumora.at\nTelefon: +43 670 2023515\nWebsite: https://blumora.at"]}
     ]
+  },
+  {
+    "slug": "presse",
+    "title": "Presse & Fakten",
+    "intro": "Kurzbeschreibung, Fakten, Logo und Kontakt – für Redaktionen, Blogs und alle, die über Blumora schreiben möchten.",
+    "sections": [
+      {"heading": "Blumora in einem Satz", "paragraphs": ["Blumora ist ein Online-Blumenversand nur für Wien: Jeder Strauß wird für die einzelne Bestellung von einer Wiener Partner-Floristik gebunden und per Kurier in alle 23 Bezirke geliefert – Montag bis Sonntag, bestellbar in 25 Sprachen."]},
+      {"heading": "Kurzbeschreibung", "paragraphs": ["Bestellt wird im Onlineshop unter blumora.at – auf Deutsch, Englisch oder in 23 weiteren Sprachen, auch aus dem Ausland. Kundinnen und Kunden wählen Strauß, Liefertag und ein einstündiges Zeitfenster zwischen 9 und 22 Uhr. Eine Wiener Partner-Floristik bindet den Strauß frisch, ein Kurier bringt ihn direkt zur Empfängeradresse – nach Hause, ins Büro, ins Hotel, ins Restaurant oder ins Krankenhaus.", "Bezahlt wird sicher online; Fragen beantwortet das Team persönlich per WhatsApp und E-Mail."]},
+      {"heading": "Fakten auf einen Blick", "paragraphs": ["- Liefergebiet: alle 23 Wiener Bezirke\n- Liefertage: Montag bis Sonntag (an einzelnen Feiertagen keine Lieferung – der Shop zeigt die freien Tage)\n- Zeitfenster: einstündig, zwischen 9 und 22 Uhr\n- Lieferung am selben Tag: bei Bestellung bis 18:30 Uhr (sonntags bis 17:45 Uhr), solange für die Adresse ein Zeitfenster frei ist\n- Express: je nach Verfügbarkeit in 1–2 Stunden, ohne Aufpreis\n- Floristik: jeder Strauß wird von einer Wiener Partner-Floristik frisch gebunden\n- Sprachen: Onlineshop in 25 Sprachen\n- Kundenservice: persönlich per WhatsApp und E-Mail\n- Bezahlung: sicher online\n- Website: https://blumora.at"]},
+      {"heading": "Pressekontakt", "paragraphs": ["Anfragen, Fotos unserer Sträuße und Gesprächswünsche bitte an office@blumora.at – wir antworten so schnell wie möglich."]},
+      {"heading": "Logo", "paragraphs": ["Das Blumora-Logo zum Herunterladen: [Logo (PNG)](/images/brand/logo-horizontal.png) und [Bildmarke (PNG)](/images/brand/logo-mark.png). Bitte das Logo nicht verändern."]}
+    ],
+    "seo": {"title": "Presse & Fakten – Blumenversand Wien", "description": "Presseinfos zu Blumora: Kurzbeschreibung, Fakten (alle 23 Bezirke, Mo–So, Zeitfenster 9–22 Uhr, 25 Sprachen), Logo und Pressekontakt."}
   }
 ]

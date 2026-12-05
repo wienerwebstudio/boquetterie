@@ -102,6 +102,19 @@ export function parseShopParams(raw: RawParams): ShopParams {
   };
 }
 
+/**
+ * True when a listing URL carries a filter or sort parameter – such variants stay out of the
+ * index (noindex,follow, canonical on the base URL). Tracking parameters (utm_*, gclid, fbclid,
+ * srsltid, …) and unknown parameters do not count: a shared or tracked link to /blumen/rosen
+ * is still the same page and must not send a noindex signal.
+ */
+export function hasFilterParams(raw: Record<string, string | string[] | undefined>): boolean {
+  return [...FILTER_KEYS, "sort"].some((key) => {
+    const v = raw[key];
+    return Array.isArray(v) ? v.some(Boolean) : Boolean(v);
+  });
+}
+
 /** Serialise back to a query string – defaults are omitted so URLs stay clean. */
 export function serializeShopParams(p: ShopParams): URLSearchParams {
   const sp = new URLSearchParams();

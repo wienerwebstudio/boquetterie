@@ -5,7 +5,7 @@
     "headline": "Enviar flores a Viena, Austria.",
     "intro": "Ramos atados a mano y entregados en los 23 distritos de Viena. Elige tu ramo, la fecha y una franja horaria de una hora.",
     "image": "/images/hero/hero-wide.jpg",
-    "productFilter": { "limit": 8 },
+    "productFilter": {"diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Enviar flores a Viena (Austria), paso a paso",
@@ -34,7 +34,7 @@
     "headline": "Enviar flores a Viena desde España o Latinoamérica.",
     "intro": "¿Tu hermana estudia en Viena, tu madre vive allí o un amigo celebra algo lejos de ti? Pide desde casa y un mensajero le lleva el ramo en Viena.",
     "image": "/images/editorial/strauss-fenster-stephansdom.jpg",
-    "productFilter": { "occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "limit": 8 },
+    "productFilter": {"occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "diversify": 1, "limit": 8},
     "sections": [
       {
         "heading": "Pedir desde lejos, entregar en Viena",
@@ -98,7 +98,7 @@
     "headline": "Envío de flores en el día en Viena.",
     "intro": "¿Te has acordado hoy? Pide antes de las 18:30 (domingos, 17:45) y tu ramo se entrega hoy mismo en Viena.",
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
-    "productFilter": { "sameDayOnly": true, "limit": 8 },
+    "productFilter": {"sameDayOnly": true, "sort": "price-asc", "diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Cómo funciona la entrega en el mismo día",
@@ -272,7 +272,7 @@
     "headline": "Flores para una boda en Viena.",
     "intro": "¿Te casas en Viena o te ha invitado alguien que se casa allí? Envía un ramo a los novios, a casa o al hotel, en la fecha que elijas.",
     "image": "/images/products/sortiment/rosenkuss-1.jpg",
-    "productFilter": { "occasions": ["hochzeit"], "limit": 8 },
+    "productFilter": {"occasions": ["hochzeit", "jahrestag"], "colors": ["weiss", "creme"], "limit": 8},
     "sections": [
       {
         "heading": "Felicitar a los novios con flores",

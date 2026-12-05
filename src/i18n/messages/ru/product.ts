@@ -185,6 +185,12 @@ const product: NonNullable<PartialMessages["product"]> = {
     allFlowers: "Смотреть все цветы",
   },
 
+  links: {
+    occasions: "Подходит для этих поводов",
+    delivery: "Варианты доставки",
+    colors: "В других цветах",
+  },
+
   reviews: {
     eyebrow: "Отзывы",
     title: "Отзывы о товаре {name}",

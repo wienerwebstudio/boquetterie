@@ -5,7 +5,7 @@
  * the form and `saveEntity` validates against the same schema on the server.
  * Keep this file free of server-only imports – it is shared with the client.
  */
-import { COLOR_OPTIONS, SEASON_OPTIONS, SIZE_OPTIONS, STYLE_OPTIONS } from "@/lib/catalog";
+import { COLOR_OPTIONS, SEASON_OPTIONS, SIZE_OPTIONS, SORT_OPTIONS, STYLE_OPTIONS } from "@/lib/catalog";
 import type { Json } from "./paths";
 import { LOCALES } from "@/i18n/config";
 import { LANGUAGE_NAMES_DE } from "./order-utils";
@@ -506,7 +506,7 @@ export const faqSchema: EntitySchema = {
       title: "Frage",
       fields: [
         { key: "question", label: "Frage", type: "text", required: true, span: "full" },
-        { key: "answer", label: "Antwort", type: "textarea", required: true, span: "full", rows: 5 },
+        { key: "answer", label: "Antwort", type: "textarea", required: true, span: "full", rows: 5, hint: "{zahlungsarten} wird im Shop durch die Zahlarten ersetzt, die der Checkout gerade anbietet (in jeder Sprache)." },
         { key: "category", label: "Kategorie", type: "select", options: [
           { value: "lieferung", label: "Lieferung" }, { value: "bestellung", label: "Bestellung" }, { value: "produkt", label: "Produkt" },
         ] },
@@ -619,6 +619,10 @@ export const landingPageSchema: EntitySchema = {
         { key: "productFilter.category", label: "Kategorie", type: "select", optionsFrom: "categories" },
         { key: "productFilter.colors", label: "Farben (mindestens eine muss zutreffen)", type: "multiselect", options: asOptions(COLOR_OPTIONS), span: "full" },
         { key: "productFilter.seasons", label: "Saisons (mindestens eine muss zutreffen)", type: "multiselect", options: asOptions(SEASON_OPTIONS), span: "full" },
+        { key: "productFilter.maxPrice", label: "Höchstpreis (€)", type: "number", min: 0, step: 0.1, span: "third" },
+        { key: "productFilter.pin", label: "Diese Produkte zuerst zeigen", type: "multiselect", optionsFrom: "products", ordered: true, span: "full", hint: "Nur aktive Produkte erscheinen; sie müssen nicht zum Filter passen." },
+        { key: "productFilter.sort", label: "Reihenfolge", type: "select", options: asOptions([...SORT_OPTIONS]), span: "third", hint: "Leer: Empfohlen (Same-Day-Seiten: Bestseller)." },
+        { key: "productFilter.diversify", label: "Höchstens je Kategorie", type: "number", min: 1, span: "third", hint: "Mehr Abwechslung: so viele Produkte je Kategorie, dann der Rest." },
         { key: "productFilter.limit", label: "Maximale Anzahl", type: "number", min: 1, span: "third" },
         { key: "productFilter.sameDayOnly", label: "Nur Same-Day-fähige Produkte", type: "boolean", span: "third" },
       ],
@@ -755,6 +759,14 @@ export const settingsSchema: SingletonSchema = {
         { key: "brand.social.facebook", label: "Facebook", type: "text" },
         { key: "brand.social.pinterest", label: "Pinterest", type: "text" },
         { key: "brand.social.tiktok", label: "TikTok", type: "text" },
+      ],
+    },
+    {
+      title: "Bewertungsplattformen",
+      description: "Links zu euren Profilen zum Bewerten. Sie erscheinen nach dem Absenden einer eigenen Bewertung (/bewertung) und in der Bewertungs-Mail – für alle Kund:innen gleich, unabhängig von den Sternen (kein Filtern nach zufriedenen Kund:innen, keine Gegenleistung). Leer = ausgeblendet.",
+      fields: [
+        { key: "reviewLinks.google", label: "Google-Bewertungslink", type: "text", placeholder: "https://g.page/r/…/review", hint: "Im Google-Unternehmensprofil unter „Nach Rezensionen fragen“. Nur Links zu Google werden angezeigt." },
+        { key: "reviewLinks.trustpilot", label: "Trustpilot-Profil", type: "text", placeholder: "https://www.trustpilot.com/review/blumora.at", hint: "Nur Links zu trustpilot.com werden angezeigt." },
       ],
     },
     {

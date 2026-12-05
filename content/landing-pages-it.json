@@ -5,7 +5,7 @@
     "headline": "Consegna fiori a Vienna, in tutti i 23 distretti",
     "intro": "Bouquet composti a mano da un fiorista viennese e consegnati dal corriere, sette giorni su sette. Tu scegli il giorno e la fascia oraria, noi pensiamo al resto.",
     "image": "/images/hero/hero-wien-tram-wide.jpg",
-    "productFilter": { "limit": 8 },
+    "productFilter": {"diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Come funziona la consegna fiori a Vienna",
@@ -40,7 +40,7 @@
     "headline": "Inviare fiori a Vienna dall'Italia",
     "intro": "Un'amica che vive a Vienna, un figlio in Erasmus, un collega in Austria: da casa tua in Italia ordini online e un corriere consegna il bouquet a Vienna.",
     "image": "/images/editorial/strauss-fenster-stephansdom.jpg",
-    "productFilter": { "occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "limit": 8 },
+    "productFilter": {"occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "diversify": 1, "limit": 8},
     "sections": [
       {
         "heading": "Da Milano, Roma o Palermo fino a Vienna",
@@ -110,7 +110,7 @@
     "headline": "Consegna fiori in giornata a Vienna",
     "intro": "Ordina entro le 18:30, la domenica entro le 17:45: il bouquet arriva ancora oggi, ovunque a Vienna.",
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
-    "productFilter": { "sameDayOnly": true, "limit": 8 },
+    "productFilter": {"sameDayOnly": true, "sort": "price-asc", "diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Fiori oggi stesso, anche all'ultimo minuto",
@@ -323,7 +323,7 @@
     "headline": "Fiori per un matrimonio a Vienna",
     "intro": "Gli sposi festeggiano a Vienna e tu vuoi far arrivare i tuoi auguri? Un bouquet elegante, composto a mano e consegnato il giorno che scegli.",
     "image": "/images/products/sortiment/rosenkuss-1.jpg",
-    "productFilter": { "occasions": ["hochzeit"], "limit": 8 },
+    "productFilter": {"occasions": ["hochzeit", "jahrestag"], "colors": ["weiss", "creme"], "limit": 8},
     "sections": [
       {
         "heading": "Auguri agli sposi, con i fiori",

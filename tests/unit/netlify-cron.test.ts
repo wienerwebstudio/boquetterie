@@ -3,6 +3,7 @@ import { cronBaseUrl, triggerCron } from "../../netlify/lib/cron-trigger";
 import * as reviewFn from "../../netlify/functions/cron-review-requests.mjs";
 import * as remindersFn from "../../netlify/functions/cron-reminders.mjs";
 import * as staleFn from "../../netlify/functions/cron-stale-orders.mjs";
+import * as seoFn from "../../netlify/functions/cron-seo-sync.mjs";
 
 const silent = () => ({ log: vi.fn(), error: vi.fn() });
 
@@ -10,6 +11,7 @@ describe("Netlify scheduled functions", () => {
   it("run once a day", () => {
     expect(reviewFn.config.schedule).toMatch(/^\d+ \d+ \* \* \*$/);
     expect(remindersFn.config.schedule).toMatch(/^\d+ \d+ \* \* \*$/);
+    expect(seoFn.config.schedule).toMatch(/^\d+ \d+ \* \* \*$/);
   });
 
   it("expires stale unpaid orders every hour", () => {

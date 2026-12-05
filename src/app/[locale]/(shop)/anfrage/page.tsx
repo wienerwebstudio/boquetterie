@@ -30,7 +30,7 @@ const EXAMPLES: { icon: React.ComponentType<LucideProps>; key: "early" | "market
  * `?produkt=<slug>` preselects a shop product (links from product pages). See docs/INQUIRIES.md.
  */
 export default async function CustomRequestPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
-  const [sp, settings, products, { m }] = await Promise.all([searchParams, getSettings(), getAllProducts(), getI18n()]);
+  const [sp, settings, products, { m, locale }] = await Promise.all([searchParams, getSettings(), getAllProducts(), getI18n()]);
   const t = m.inquiry;
   const options = products
     .filter((p) => p.active)
@@ -68,7 +68,7 @@ export default async function CustomRequestPage({ searchParams }: { searchParams
         </div>
       </div>
 
-      <JsonLd data={breadcrumbLd([{ name: m.content.homeCrumb, url: "/" }, { name: t.eyebrow, url: PATH }], settings)} />
+      <JsonLd data={breadcrumbLd([{ name: m.content.homeCrumb, url: "/" }, { name: t.eyebrow, url: PATH }], settings, locale)} />
     </article>
   );
 }

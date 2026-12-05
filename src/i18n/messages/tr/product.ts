@@ -185,6 +185,12 @@ const product: NonNullable<PartialMessages["product"]> = {
     allFlowers: "Tüm çiçekleri görüntüle",
   },
 
+  links: {
+    occasions: "Bu günler için uygun",
+    delivery: "Teslimat seçenekleri",
+    colors: "Diğer renklerde",
+  },
+
   reviews: {
     eyebrow: "Yorumlar",
     title: "{name} hakkında değerlendirmeler",

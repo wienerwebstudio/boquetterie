@@ -2718,7 +2718,7 @@
     },
     "f-payment": {
       "question": "Aké sú možnosti platby?",
-      "answer": "Dostupné spôsoby platby uvidíte v poslednom kroku objednávky. Platí sa bezpečne cez poskytovateľa platobných služieb – údaje o vašej karte sa k nám nikdy nedostanú.",
+      "answer": "Spôsoby platby: {zahlungsarten}. Dostupné spôsoby platby uvidíte v poslednom kroku objednávky. Platí sa bezpečne cez poskytovateľa platobných služieb – údaje o vašej karte sa k nám nikdy nedostanú.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "Ponúkate expresné doručenie?",
       "answer": "Áno – expresné doručenie do 1–2 hodín, bez príplatku. Objednajte ako zvyčajne a pri platbe zvoľte najskoršie dnešné časové okno – je označené ako „Expres“. Funguje to, ak objednáte od pondelka do soboty do 18:30 alebo v nedeľu do 17:45 a pre vašu adresu je ešte voľné okno.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Môžem poslať kvety do Viedne zo zahraničia?",
+      "answer": "Áno. Objednať môžete online odkiaľkoľvek na svete – obchod je dostupný v 25 jazykoch. Doručujeme do všetkých 23 viedenských obvodov, deň doručenia a časové okno si vyberiete sami. Spôsoby platby: {zahlungsarten}. S otázkami vám náš tím osobne pomôže cez WhatsApp.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,7 +2929,7 @@
   "settings": {
     "claim": "Kvety, ktoré povedia viac.",
     "seo": {
-      "defaultTitle": "Blumora – doručenie kvetov vo Viedni",
+      "defaultTitle": "Doručenie kvetov vo Viedni – aj v ten istý deň | Blumora",
       "defaultDescription": "Doručenie kvetov v celej Viedni: čerstvo viazané kytice do všetkých 23 obvodov. V ten istý deň do 18:30 (v nedeľu do 17:45), expres do 1–2 hodín bez príplatku."
     },
     "announcement": {

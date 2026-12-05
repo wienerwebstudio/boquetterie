@@ -2435,7 +2435,7 @@
       "headline": "Order flowers online",
       "intro": "Hand-tied bouquets for all of Vienna. Choose your bouquet and pick the delivery date.",
       "seo": {
-        "title": "Order Flowers Online for Delivery in Vienna, Austria",
+        "title": "Order Flowers Online – Delivery in Vienna, Austria",
         "description": "Order flowers online for delivery in Vienna, Austria. Hand-tied bouquets delivered on the date you choose – Blumora."
       }
     },
@@ -2718,7 +2718,7 @@
     },
     "f-payment": {
       "question": "What payment options are there?",
-      "answer": "You'll see the available payment methods in the last step of your order. Payment is processed securely by a payment provider – your card details never reach us.",
+      "answer": "Payment methods: {zahlungsarten}. You'll see the available payment methods in the last step of your order. Payment is processed securely by a payment provider – your card details never reach us.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "Do you offer express delivery?",
       "answer": "Yes – express delivery in 1–2 hours, at no extra cost. Just order as usual and choose today's earliest time slot at checkout – it is marked “Express”. This works if you order Monday to Saturday by 6:30 pm or on Sundays by 5:45 pm and a time slot is still free for your address.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Can I send flowers to Vienna from abroad?",
+      "answer": "Yes. You can order online from anywhere in the world – the shop is available in 25 languages. We deliver to all 23 districts of Vienna, and you choose the delivery day and time slot yourself. Payment methods: {zahlungsarten}. If you have questions, our team is happy to help you in person on WhatsApp.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2764,10 +2769,10 @@
       ]
     },
     "lieferung": {
-      "title": "Delivery & shipping",
+      "title": "Delivery in Vienna: fees, days and time slots",
       "intro": "We deliver to all 23 districts of Vienna. Delivery costs (free, €4.90 or €7.90), delivery days and time slots depend on the recipient's address – enter the postcode and you'll see everything at a glance.",
       "seo": {
-        "title": "Delivery – Flower Delivery in Vienna, Austria",
+        "title": "Delivery Areas, Fees & Times in Vienna",
         "description": "Delivery areas, delivery costs, delivery days and time slots for flower deliveries in Vienna, Austria."
       },
       "sections": [
@@ -2798,6 +2803,47 @@
           "heading": "How to reach us",
           "paragraphs": [
             "[Placeholder: email, phone and opening hours are taken from the settings and must be added there.]"
+          ]
+        }
+      ]
+    },
+    "presse": {
+      "title": "Press & facts",
+      "intro": "Short description, facts, logo and contact – for editors, bloggers and anyone writing about Blumora.",
+      "seo": {
+        "title": "Press & Facts – Flower Delivery Vienna",
+        "description": "Press information on Blumora: short description, facts (all 23 districts, Mon–Sun, one-hour windows 9 am–10 pm, 25 languages), logo and press contact."
+      },
+      "sections": [
+        {
+          "heading": "Blumora in one sentence",
+          "paragraphs": [
+            "Blumora is an online flower delivery service for Vienna only: every bouquet is hand-tied for the individual order by a Viennese partner florist and delivered by courier to all 23 districts – Monday to Sunday, orderable in 25 languages."
+          ]
+        },
+        {
+          "heading": "Short description",
+          "paragraphs": [
+            "Orders are placed in the online shop at blumora.at – in German, English or 23 other languages, also from abroad. Customers choose the bouquet, the delivery day and a one-hour window between 9 am and 10 pm. A Viennese partner florist ties the bouquet fresh, and a courier takes it straight to the recipient – at home, at the office, at a hotel, a restaurant or a hospital.",
+            "Payment is secure and online; the team answers questions personally on WhatsApp and by e-mail."
+          ]
+        },
+        {
+          "heading": "Facts at a glance",
+          "paragraphs": [
+            "- Delivery area: all 23 districts of Vienna\n- Delivery days: Monday to Sunday (no delivery on a few public holidays – the shop shows the available days)\n- Time windows: one hour each, between 9 am and 10 pm\n- Same-day delivery: for orders by 6:30 pm (Sundays by 5:45 pm) while a window is free for the address\n- Express: within 1–2 hours depending on availability, at no extra charge\n- Florists: every bouquet is hand-tied fresh by a Viennese partner florist\n- Languages: online shop in 25 languages\n- Customer service: personal, on WhatsApp and by e-mail\n- Payment: secure, online\n- Website: https://blumora.at"
+          ]
+        },
+        {
+          "heading": "Press contact",
+          "paragraphs": [
+            "For enquiries, photos of our bouquets and interview requests, please write to office@blumora.at – we reply as quickly as we can."
+          ]
+        },
+        {
+          "heading": "Logo",
+          "paragraphs": [
+            "Download the Blumora logo: [Logo (PNG)](/images/brand/logo-horizontal.png) and [Brand mark (PNG)](/images/brand/logo-mark.png). Please do not alter the logo."
           ]
         }
       ]
@@ -2924,8 +2970,8 @@
   "settings": {
     "claim": "Flowers that say more.",
     "seo": {
-      "defaultTitle": "Blumora – Flower Delivery in Vienna, Austria",
-      "defaultDescription": "Flower delivery across all of Vienna: freshly tied bouquets to all 23 districts. Same day until 6:30 pm (Sundays until 5:45 pm), express in 1–2 hours at no extra cost."
+      "defaultTitle": "Flower Delivery Vienna, Austria – Same Day & Sundays | Blumora",
+      "defaultDescription": "Flowers delivered to all 23 districts of Vienna, Austria. Same day: order by 6:30 pm (Sun 5:45 pm); express in 1–2 hours at no extra cost, where available."
     },
     "announcement": {
       "messages": [

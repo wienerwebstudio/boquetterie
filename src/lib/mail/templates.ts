@@ -45,6 +45,8 @@ export interface MailBrand {
   logoUrl?: string; // optional absolute URL, e.g. `${siteUrl}/images/brand/logo-horizontal.png`
   /** WhatsApp chat link (settings `brand.social.whatsapp`) and whether it is staffed 24/7. */
   whatsapp?: { href: string; is247: boolean };
+  /** Review platform profiles (settings `reviewLinks`, src/lib/review-links.ts) – review request mail only. */
+  reviewLinks?: { label: string; href: string }[];
 }
 
 export interface RenderedMail {
@@ -711,6 +713,10 @@ export function reviewRequest(input: { order: Order; brand: MailBrand; reviewUrl
       { type: "p", text: t.photos },
       { type: "button", label: t.cta, url: reviewUrl },
       { type: "p", text: t.note, muted: true },
+      // Google/Trustpilot – the same for every customer (no gating), only when set in the settings.
+      ...(brand.reviewLinks?.length
+        ? [{ type: "p" as const, text: t.alsoPublic, muted: true }, ...brand.reviewLinks.map((l) => ({ type: "link" as const, label: l.label, url: l.href }))]
+        : []),
     ],
     footerNotes: [t.footer],
   }, L);

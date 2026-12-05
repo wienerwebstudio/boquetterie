@@ -10,8 +10,18 @@
  * See docs/OUTREACH.md.
  */
 
-export const OUTREACH_CATEGORIES = ["florist", "bestattung", "hotel", "buero", "restaurant", "sonstiges"] as const;
+export const OUTREACH_CATEGORIES = [
+  "florist", "bestattung", "hotel", "buero", "restaurant", "presse", "community", "hochzeit", "event", "sonstiges",
+] as const;
 export type OutreachCategory = (typeof OUTREACH_CATEGORIES)[number];
+
+/**
+ * Why Blumora may e-mail this contact at all (§ 174 TKG 2021: advertising e-mails need
+ * prior consent – in Austria also between businesses). Without a basis nothing is sent.
+ * See docs/OUTREACH.md "Rechtliches" and src/lib/outreach/legal.ts.
+ */
+export const OUTREACH_LEGAL_BASES = ["einwilligung", "bestandskunde", "presse-themenvorschlag", "einkauf-partneranfrage"] as const;
+export type OutreachLegalBasis = (typeof OUTREACH_LEGAL_BASES)[number];
 
 export const OUTREACH_STATUSES = ["neu", "angeschrieben", "geantwortet", "termin", "partner", "kein-interesse"] as const;
 export type OutreachStatus = (typeof OUTREACH_STATUSES)[number];
@@ -61,6 +71,14 @@ export interface OutreachContact {
   updatedAt: string;
   /** Last real (non-test) outreach mail, ISO. */
   lastMailedAt?: string;
+  /** Legal basis for e-mails; missing = blocked (src/lib/outreach/legal.ts). */
+  legalBasis?: OutreachLegalBasis;
+  /** Day consent was given / the customer relationship began (YYYY-MM-DD). */
+  consentAt?: string;
+  /** Proof: how and where consent was given (conversation, form, order number …). */
+  consentNote?: string;
+  /** Day the address was last checked against the RTR ECG list (YYYY-MM-DD). */
+  ecgCheckedAt?: string;
 }
 
 export interface OutreachFile {

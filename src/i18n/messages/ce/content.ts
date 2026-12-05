@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Хенан юкъаш",
     chooseWindow: "Заказ кечъеш аша харжа, маца дӀакхачо деза: {windows}.",
     deliveryDaysNow: "ХӀинца дӀакхачоран денош: {days}.",
+    noDeliveryOn: "Цу деношкахь дӀакхачор хир дац: {dates}.",
     nobodyHomeTitle: "ЦӀахь цхьа а вацахь",
     nobodyHomeText: "Курьеро букет схьаэцархочун адресе юьгу. Цхьа а вацахь, таро елахь, луларшка дӀалур ю. Букет новкъа яьлча а, дӀакхачийначул тӀаьхьа а шуна e-mail кхочур ю.",
     zonesLabel: "ДӀакхачоран зонаш",

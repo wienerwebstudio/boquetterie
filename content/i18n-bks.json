@@ -2718,7 +2718,7 @@
     },
     "f-payment": {
       "question": "Koje su mogućnosti plaćanja?",
-      "answer": "Dostupne načine plaćanja vidjet ćete u posljednjem koraku narudžbe. Plaća se sigurno preko pružaoca platnih usluga – podaci Vaše kartice nikada ne dolaze do nas.",
+      "answer": "Načini plaćanja: {zahlungsarten}. Dostupne načine plaćanja vidjet ćete u posljednjem koraku narudžbe. Plaća se sigurno preko pružaoca platnih usluga – podaci Vaše kartice nikada ne dolaze do nas.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "Imate li ekspresnu dostavu?",
       "answer": "Da – ekspresna dostava za 1–2 sata, bez doplate. Naručite kao i obično i na blagajni odaberite najraniji današnji termin – označen je s „Ekspres“. To je moguće ako naručite od ponedjeljka do subote do 18:30 sati ili nedjeljom do 17:45 sati i za Vašu adresu još ima slobodan termin.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Mogu li iz inostranstva poslati cvijeće u Beč?",
+      "answer": "Da. Možete naručiti online s bilo kojeg mjesta na svijetu – shop je dostupan na 25 jezika. Dostavljamo u sva 23 bečka okruga, a dan dostave i vremenski termin birate sami. Načini plaćanja: {zahlungsarten}. Za pitanja Vam naš tim lično pomaže putem WhatsAppa.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,8 +2929,8 @@
   "settings": {
     "claim": "Cvijeće koje kaže više.",
     "seo": {
-      "defaultTitle": "Blumora – dostava cvijeća u Beču",
-      "defaultDescription": "Dostava cvijeća u cijelom Beču: svježe aranžirani buketi u sva 23 okruga. Isti dan do 18:30 sati (nedjeljom do 17:45), ekspres za 1–2 sata bez doplate."
+      "defaultTitle": "Dostava cvijeća Beč – isti dan i nedjeljom | Blumora",
+      "defaultDescription": "Svježi buketi u sva 23 bečka okruga. Za dostavu isti dan naručite do 18:30 (nedjeljom do 17:45), ekspres za 1–2 sata ovisno o dostupnosti."
     },
     "announcement": {
       "messages": [

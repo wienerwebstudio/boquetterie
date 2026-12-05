@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Time slots",
     chooseWindow: "At checkout, you choose when the delivery arrives: {windows}.",
     deliveryDaysNow: "Delivery days are currently {days}.",
+    noDeliveryOn: "No deliveries on these days: {dates}.",
     nobodyHomeTitle: "If nobody is home",
     nobodyHomeText: "The courier brings the bouquet to the recipient's address. If nobody is there, it will be left with a neighbour where possible. You'll get an email as soon as the bouquet is on its way, and another one after delivery.",
     zonesLabel: "Delivery areas",

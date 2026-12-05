@@ -2718,7 +2718,7 @@
     },
     "f-payment": {
       "question": "Jakie są metody płatności?",
-      "answer": "Dostępne metody płatności zobaczysz w ostatnim kroku zamówienia. Płatność odbywa się bezpiecznie przez operatora płatności – dane twojej karty nigdy do nas nie trafiają.",
+      "answer": "Metody płatności: {zahlungsarten}. Dostępne metody płatności zobaczysz w ostatnim kroku zamówienia. Płatność odbywa się bezpiecznie przez operatora płatności – dane twojej karty nigdy do nas nie trafiają.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "Czy jest dostawa ekspresowa?",
       "answer": "Tak – dostawa ekspresowa w 1–2 godziny, bez dopłaty. Zamów jak zwykle i przy płatności wybierz najwcześniejszy dzisiejszy przedział czasowy – jest oznaczony jako „Ekspres”. Działa to, jeśli zamówisz od poniedziałku do soboty do 18:30 lub w niedzielę do 17:45 i dla twojego adresu jest jeszcze wolny przedział.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Czy mogę wysłać kwiaty do Wiednia z zagranicy?",
+      "answer": "Tak. Możesz zamówić online z dowolnego miejsca na świecie – sklep jest dostępny w 25 językach. Dostarczamy do wszystkich 23 dzielnic Wiednia, a dzień dostawy i przedział czasowy wybierasz sam. Metody płatności: {zahlungsarten}. W razie pytań nasz zespół pomoże ci osobiście przez WhatsApp.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,8 +2929,8 @@
   "settings": {
     "claim": "Kwiaty, które mówią więcej.",
     "seo": {
-      "defaultTitle": "Blumora – kwiaty z dostawą w Wiedniu",
-      "defaultDescription": "Dostawa kwiatów w całym Wiedniu: świeżo wiązane bukiety do wszystkich 23 dzielnic. Tego samego dnia do 18:30 (w niedzielę do 17:45), ekspres w 1–2 godziny bez dopłaty."
+      "defaultTitle": "Kwiaty z dostawą w Wiedniu – tego samego dnia | Blumora",
+      "defaultDescription": "Świeże bukiety do wszystkich 23 dzielnic Wiednia. Tego samego dnia przy zamówieniu do 18:30 (w niedzielę 17:45), ekspres w 1–2 godziny w miarę możliwości."
     },
     "announcement": {
       "messages": [

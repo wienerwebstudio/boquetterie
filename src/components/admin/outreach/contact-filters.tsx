@@ -36,7 +36,7 @@ export function ContactFilters({ rows, filter, onChange, idPrefix }: { rows: Con
           </button>
         ))}
       </div>
-      <div className="grid gap-2 sm:grid-cols-[1fr_180px_160px]">
+      <div className="grid gap-2 sm:grid-cols-[1fr_180px_180px_150px]">
         <label className="relative block">
           <span className="sr-only">Suche</span>
           <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-ink-soft" aria-hidden />
@@ -54,6 +54,14 @@ export function ContactFilters({ rows, filter, onChange, idPrefix }: { rows: Con
           <select value={filter.category} onChange={(e) => onChange({ ...filter, category: e.target.value })} className={inputCls}>
             <option value="">Alle Kategorien</option>
             {OUTREACH_CATEGORIES.map((c) => <option key={c} value={c}>{CATEGORY_LABELS[c]}</option>)}
+          </select>
+        </label>
+        <label className="block">
+          <span className="sr-only">Rechtsgrundlage</span>
+          <select value={filter.legal} onChange={(e) => onChange({ ...filter, legal: e.target.value as RowFilter["legal"] })} className={inputCls}>
+            <option value="">Rechtsgrundlage: alle</option>
+            <option value="ok">Rechtsgrundlage vollständig</option>
+            <option value="fehlt">Rechtsgrundlage fehlt</option>
           </select>
         </label>
         <label className="block">

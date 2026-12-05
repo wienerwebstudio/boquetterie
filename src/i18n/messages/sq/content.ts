@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Intervalet kohore",
     chooseWindow: "Gjatë përfundimit të porosisë zgjidhni kur të bëhet dërgesa: {windows}.",
     deliveryDaysNow: "Ditët e dërgesës aktualisht janë {days}.",
+    noDeliveryOn: "Në këto ditë nuk bëjmë dërgesa: {dates}.",
     nobodyHomeTitle: "Nëse nuk ka njeri në shtëpi",
     nobodyHomeText: "Korrieri e sjell buqetën në adresën e marrësit. Nëse nuk ka njeri, sipas mundësisë ua lë fqinjëve. Do të merrni një e-mail sapo buqeta të jetë në rrugë dhe një tjetër pas dorëzimit.",
     zonesLabel: "Zonat e dërgesës",
