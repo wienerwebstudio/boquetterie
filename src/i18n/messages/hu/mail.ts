@@ -111,6 +111,7 @@ const mail: NonNullable<PartialMessages["mail"]> = {
     photos: "Különösen örülünk egy fotónak a csokorról – legfeljebb három képet küldhetsz.",
     cta: "Értékelés írása",
     note: "Csak egy pillanat. Az értékelésedet elolvassuk, és csak ezután tesszük közzé a webáruházban.",
+    alsoPublic: "Ha szeretnéd, a tapasztalatodat – akár pozitív, akár kritikus – nyilvánosan is megoszthatod:",
     footer: "Ezt az e-mailt egyszer kapod meg, mert rendeltél nálunk.",
   },
   reminders: {

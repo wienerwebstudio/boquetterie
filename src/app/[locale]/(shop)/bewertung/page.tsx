@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Search } from "lucide-react";
-import { getOrderById } from "@/lib/content";
+import { getOrderById, getSettings } from "@/lib/content";
+import { reviewLinks } from "@/lib/review-links";
 import { routes } from "@/lib/urls";
 import { tokenMatches } from "@/lib/mail/reminders";
 import { hasSubmittedReview } from "@/lib/mail/review-requests";
@@ -33,7 +34,7 @@ function Notice({ title, text, cta }: { title: string; text: string; cta?: { lab
 }
 
 export default async function ReviewPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
-  const [sp, { m, fmt, dateLong }] = await Promise.all([searchParams, getI18n()]);
+  const [sp, { m, fmt, dateLong }, settings] = await Promise.all([searchParams, getI18n(), getSettings()]);
   const t = m.reminders.review;
   const orderId = typeof sp.order === "string" ? sp.order.trim().toUpperCase() : "";
   const token = typeof sp.token === "string" ? sp.token : "";
@@ -63,7 +64,7 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
         <section aria-labelledby="review-heading" className="mx-auto max-w-2xl rounded-md border border-line bg-white/70 p-6 shadow-soft sm:p-10">
           <p className="eyebrow mb-3">{t.sectionEyebrow}</p>
           <h2 id="review-heading" className="display-3 text-ink">{t.sectionTitle}</h2>
-          <ReviewForm orderId={order.id} token={order.token} defaultName={defaultName} askFoundVia={!order.foundVia} className="mt-8" />
+          <ReviewForm orderId={order.id} token={order.token} defaultName={defaultName} askFoundVia={!order.foundVia} externalLinks={reviewLinks(settings)} className="mt-8" />
         </section>
       </div>
     </article>

@@ -185,6 +185,12 @@ const product: NonNullable<PartialMessages["product"]> = {
     allFlowers: "Zobrazit všechny květiny",
   },
 
+  links: {
+    occasions: "Hodí se k těmto příležitostem",
+    delivery: "Možnosti doručení",
+    colors: "V jiných barvách",
+  },
+
   reviews: {
     eyebrow: "Hodnocení",
     title: "Hodnocení: {name}",

@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
-import type { Locale } from "@/i18n/config";
+import { liveLocales, type Locale } from "@/i18n/config";
 import Image from "next/image";
 import Link from "@/components/ui/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Clock } from "lucide-react";
-import { getAllProducts, getCategories, getFaqsByIds, getLandingPageBySlug, getLandingPages, getSettings } from "@/lib/content";
-import { applyFilter, sortProducts } from "@/lib/catalog";
+import { getAllProducts, getCategories, getFaqsByIds, getLandingPageBySlug, getLandingPages, getOccasions, getSettings } from "@/lib/content";
+import { landingProducts } from "@/lib/landing-products";
+import { getLandingVerdicts, isListingIndexable } from "@/lib/seo/indexability-server";
+import { LANDING_HREFLANG_GROUPS, landingHreflangGroup, landingLanguageAlternates } from "@/lib/landing-hreflang";
 import { routes } from "@/lib/urls";
 import { JsonLd, breadcrumbLd, faqLd } from "@/lib/seo";
 import { cn } from "@/lib/format";
@@ -17,8 +19,13 @@ import { Reveal } from "@/components/ui/reveal";
 import { PostalCodeCheck } from "@/components/shop/postal-code-check";
 import { ParagraphBlock } from "@/components/content/prose";
 import { relatedLandingPages } from "@/lib/landing-links";
+import { landingParent } from "@/lib/internal-links";
+import { LinkList } from "@/components/links/link-list";
 import { ProductGrid } from "@/components/shop/product-grid";
 import { getI18n } from "@/i18n/server";
+import { TrustBar } from "@/components/home/trust-bar";
+import { fmtRich } from "@/components/content/rich-text";
+import { whatsappSupport } from "@/lib/social";
 
 type Params = Promise<{ locale: string; slug: string }>;
 
@@ -36,9 +43,19 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const { locale, slug } = await params;
   const page = await getLandingPageBySlug(slug, locale);
   if (!page) return {};
+  const lang = (page.locale ?? "de") as Locale;
+  // hreflang to the equivalent topic pages of other languages (src/lib/landing-hreflang.ts) –
+  // only those that pass the same quality gate, so the set is the same on every member.
+  const group = landingHreflangGroup(lang, page.slug);
+  const groupLocales = group ? liveLocales().filter((l) => LANDING_HREFLANG_GROUPS[group][l]) : [];
+  const verdicts = new Map(await Promise.all([...new Set([lang, ...groupLocales])].map(async (l) => [l, await getLandingVerdicts(l)] as const)));
+  const isListed = (l: Locale, s: string) => verdicts.get(l)?.get(s)?.indexable === true;
   return pageMetadata({
-    title: page.seo.title, description: page.seo.description, path: `/${page.slug}`, locales: [page.locale ?? "de"] as Locale[],
+    title: page.seo.title, description: page.seo.description, path: `/${page.slug}`, locales: [lang],
+    languages: landingLanguageAlternates(lang, page.slug, isListed, liveLocales()),
     ...(page.image && { image: { url: page.image } }),
+    // Quality gate (src/lib/seo/indexability.ts): too few products, placeholder, duplicate … → noindex,follow.
+    noindex: !isListed(lang, page.slug),
   });
 }
 
@@ -47,16 +64,23 @@ export default async function LandingPage({ params }: { params: Params }) {
   const page = await getLandingPageBySlug(slug, locale);
   if (!page) notFound();
 
-  const [settings, products, categories, faqs, landingPages, { m }] = await Promise.all([
-    getSettings(), getAllProducts(), getCategories(), getFaqsByIds(page.faqIds), getLandingPages(locale), getI18n(),
+  const [settings, products, categories, occasions, faqs, landingPages, { m, locale: lang }] = await Promise.all([
+    getSettings(), getAllProducts(), getCategories(), getOccasions(), getFaqsByIds(page.faqIds), getLandingPages(locale), getI18n(),
   ]);
   const t = m.content.landing;
-  const related = relatedLandingPages(landingPages, page.slug);
+  // Other languages: grouped by topic kind, delivery hub + same day of the language always included.
+  const related = relatedLandingPages(landingPages, page.slug, 8, page.locale ?? "de");
+
+  // Breadcrumb parent (delivery → /lieferung, one occasion → /anlaesse/x, roses/funeral/budget → /blumen/x),
+  // only when that listing is indexable itself.
+  const parentCandidate = landingParent(page, page.locale ?? "de", occasions, categories, m.layout.nav.delivery);
+  const parent = parentCandidate && (!parentCandidate.listing || (await isListingIndexable(parentCandidate.listing.kind, parentCandidate.listing.slug)))
+    ? parentCandidate : null;
   const f = page.productFilter;
-  const list = sortProducts(
-    applyFilter(products, { occasions: f.occasions, category: f.category, colors: f.colors, seasons: f.seasons, sameDayOnly: f.sameDayOnly }, categories),
-    f.sameDayOnly ? "bestseller" : "recommended",
-  ).slice(0, f.limit ?? 8);
+  const list = landingProducts(f, products, categories);
+
+  // Same trust facts and WhatsApp support as the home page – organic visitors often land here first.
+  const wa = whatsappSupport(settings);
 
   const shopHref = f.category ? routes.category(f.category)
     : f.colors?.length ? `${routes.shop}?farbe=${f.colors.join(",")}${f.occasions?.length ? `&anlass=${f.occasions.join(",")}` : ""}`
@@ -65,12 +89,16 @@ export default async function LandingPage({ params }: { params: Params }) {
 
   return (
     <div className="pb-20 lg:pb-28">
-      <JsonLd data={breadcrumbLd([{ name: page.title, url: `/${page.slug}` }], settings)} />
+      <JsonLd data={breadcrumbLd([
+        { name: m.content.homeCrumb, url: "/" },
+        ...(parent ? [{ name: parent.label, url: parent.href }] : []),
+        { name: page.title, url: `/${page.slug}` },
+      ], settings, lang)} />
       {faqs.length > 0 && <JsonLd data={faqLd(faqs)} />}
 
       {/* Hero */}
       <section className="container-x pt-6 sm:pt-8">
-        <Breadcrumbs items={[{ label: page.title }]} />
+        <Breadcrumbs items={[...(parent ? [{ label: parent.label, href: parent.href }] : []), { label: page.title }]} />
         <div className={cn("mt-6 grid grid-cols-1 items-center gap-8 sm:mt-8", page.image && "lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-16")}>
           <div className={cn("order-2 lg:order-1", !page.image && "max-w-3xl")}>
             <p className="eyebrow mb-3">{page.title}</p>
@@ -87,6 +115,11 @@ export default async function LandingPage({ params }: { params: Params }) {
           )}
         </div>
       </section>
+
+      {/* Trust facts from the settings (same strip as on the home page). */}
+      <div className="mt-12 sm:mt-16">
+        <TrustBar items={settings.trust} />
+      </div>
 
       {/* Products */}
       {list.length > 0 && (
@@ -106,7 +139,8 @@ export default async function LandingPage({ params }: { params: Params }) {
               {t.viewAll} <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden />
             </Link>
           </div>
-          <ProductGrid products={list} />
+          {/* Below the hero: no image preloads that would compete with the hero image (LCP). */}
+          <ProductGrid products={list} priorityCount={page.image ? 0 : 4} />
         </section>
       )}
 
@@ -144,6 +178,17 @@ export default async function LandingPage({ params }: { params: Params }) {
               <Link href={routes.faq} className="group mt-4 inline-flex items-center gap-2 text-sm font-semibold text-forest">
                 {m.content.allFaqs} <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden />
               </Link>
+              {wa && (
+                <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-ink-muted" data-testid="landing-whatsapp">
+                  {fmtRich(wa.is247 ? m.layout.social.faqMissing247 : m.layout.social.faqMissing, {
+                    link: (
+                      <a href={wa.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-forest underline underline-offset-4">
+                        WhatsApp<span className="sr-only"> {m.layout.social.newTab}</span>
+                      </a>
+                    ),
+                  })}
+                </p>
+              )}
             </div>
             <Accordion items={faqs.map((q) => ({ id: q.id, title: q.question, content: <p>{q.answer}</p> }))} />
           </div>
@@ -152,22 +197,14 @@ export default async function LandingPage({ params }: { params: Params }) {
 
       {/* Internal links: every landing page is reachable from its neighbours. */}
       {related.length > 0 && (
-        <nav className="container-x mt-20 lg:mt-28" aria-labelledby="landing-related">
+        <div className="container-x mt-20 lg:mt-28">
           <div className="border-t border-line pt-10 sm:pt-12">
-            <p className="eyebrow mb-3">{t.relatedEyebrow}</p>
-            <h2 id="landing-related" className="display-3 text-balance text-ink">{t.relatedTitle}</h2>
-            <ul className="mt-8 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-4">
-              {related.map((r) => (
-                <li key={r.slug} className="border-b border-line">
-                  <Link href={`/${r.slug}`} className="group flex min-h-12 items-center justify-between gap-3 py-3 text-[15px] text-ink transition-colors hover:text-forest">
-                    <span>{r.title}</span>
-                    <ArrowRight className="size-4 shrink-0 text-ink-soft transition-transform group-hover:translate-x-1 group-hover:text-forest" aria-hidden />
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <LinkList
+              id="landing-related" eyebrow={t.relatedEyebrow} title={t.relatedTitle} columns={4}
+              items={related.map((r) => ({ href: `/${r.slug}`, label: r.title, key: r.slug }))}
+            />
           </div>
-        </nav>
+        </div>
       )}
 
       {/* Closing CTA */}

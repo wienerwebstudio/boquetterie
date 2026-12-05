@@ -37,7 +37,7 @@ const STEPS = [
 ] as const;
 
 export default async function ReminderPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
-  const [sp, occasions, settings, capabilities, { m, fmt }] = await Promise.all([searchParams, getOccasions(), getSettings(), getCapabilities(), getI18n()]);
+  const [sp, occasions, settings, capabilities, { m, fmt, locale }] = await Promise.all([searchParams, getOccasions(), getSettings(), getCapabilities(), getI18n()]);
   const t = m.reminders.page;
   const status = typeof sp.status === "string" ? STATUS_NOTES[sp.status] : undefined;
   const note = status ? { tone: status.tone, ...t.status[status.key] } : undefined;
@@ -113,7 +113,7 @@ export default async function ReminderPage({ searchParams }: { searchParams: Pro
         </div>
       </div>
 
-      <JsonLd data={breadcrumbLd([{ name: t.breadcrumbHome, url: "/" }, { name: t.breadcrumb, url: "/erinnerung" }], settings)} />
+      <JsonLd data={breadcrumbLd([{ name: t.breadcrumbHome, url: "/" }, { name: t.breadcrumb, url: "/erinnerung" }], settings, locale)} />
     </article>
   );
 }

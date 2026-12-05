@@ -85,6 +85,7 @@ const layout: NonNullable<PartialMessages["layout"]> = {
       giftFinder: "Підбір подарунка",
       reminder: "Нагадування",
       business: "Корпоративним клієнтам",
+      press: "Для преси",
       imprint: "Вихідні дані",
       privacy: "Захист даних",
       terms: "Умови продажу",

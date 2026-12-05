@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Aikaikkunat",
     chooseWindow: "Kassalla valitset, milloin toimitus tapahtuu: {windows}.",
     deliveryDaysNow: "Toimituspäivät ovat tällä hetkellä {days}.",
+    noDeliveryOn: "Emme toimita näinä päivinä: {dates}.",
     nobodyHomeTitle: "Jos kukaan ei ole kotona",
     nobodyHomeText: "Kuriiri tuo kimpun vastaanottajan osoitteeseen. Jos ketään ei ole paikalla, se jätetään mahdollisuuksien mukaan naapurille. Saat sähköpostin heti, kun kimppu on matkalla, ja toisen toimituksen jälkeen.",
     zonesLabel: "Toimitusalueet",

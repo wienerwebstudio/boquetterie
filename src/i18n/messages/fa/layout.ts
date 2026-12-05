@@ -80,6 +80,7 @@ const layout: NonNullable<PartialMessages["layout"]> = {
       giftFinder: "هدیه‌یاب",
       reminder: "یادآوری",
       business: "مشتریان سازمانی",
+      press: "رسانه‌ها",
       imprint: "اطلاعات ناشر (Impressum)",
       privacy: "حریم خصوصی",
       terms: "شرایط و ضوابط",

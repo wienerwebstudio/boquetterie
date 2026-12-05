@@ -1,20 +1,42 @@
 # Outreach – persönliche E-Mails an Betriebe
 
-Admin → **Outreach** (Gruppe „Verkauf“). Für Partneranfragen an Wiener Floristiken und Angebote an Bestatter, Hotels, Büros, Restaurants/Cafés. Jede Mail geht **einzeln an genau einen Kontakt** – nie eine Sammelmail mit mehreren Empfängern.
+Admin → **Outreach** (Gruppe „Verkauf“). Für Partneranfragen an Wiener Floristiken, Angebote an Bestatter, Hotels, Büros, Restaurants/Cafés und Themenvorschläge an Redaktionen. Jede Mail geht **einzeln an genau einen Kontakt** – nie eine Sammelmail mit mehreren Empfängern – und **nur an Kontakte mit vollständiger Rechtsgrundlage** (siehe [Rechtliches](#rechtliches)).
 
 ## Bereiche
 
 | Seite | Inhalt |
 | --- | --- |
-| `/admin/outreach` | Kontakte mit Zählern je Status, Filter (Status, Kategorie, Bezirk/PLZ, Suche), Auswahl → „Ausgewählte anschreiben“, CSV-Export, Warteschlange |
+| `/admin/outreach` | Kontakte mit Zählern je Status, Filter (Status, Kategorie, Rechtsgrundlage, Bezirk/PLZ, Suche), Auswahl → „Ausgewählte anschreiben“, CSV-Export, Warteschlange |
 | `/admin/outreach/kontakte/<id>` | Daten, Status, Notizen mit Zeitstempel, gesendete Mails mit Öffnungen/Klicks, kompletter Verlauf, „Als abgemeldet markieren“, Löschen (`neu` = anlegen) |
-| `/admin/outreach/import` | CSV/TSV-Datei oder aus Excel einfügen, Vorschau, doppelte Adressen überspringen oder aktualisieren |
+| `/admin/outreach/import` | CSV/TSV-Datei oder aus Excel einfügen, Vorschau, doppelte Adressen überspringen oder aktualisieren. Optionale Spalten „Rechtsgrundlage“ (Einwilligung, Bestandskunde, Presse, Einkauf), „Einwilligung am“, „Nachweis“, „ECG geprüft am“ (Datum `JJJJ-MM-TT` oder `TT.MM.JJJJ`); beim Aktualisieren überschreibt nur ein nicht leerer Wert |
 | `/admin/outreach/vorlagen` | Vorlagen anlegen, bearbeiten, duplizieren, löschen; Editor mit Live-Vorschau und Test-Mail |
 | `/admin/outreach/senden` | Vorlage + Kontakte wählen, jetzt senden oder planen, Nachfassen |
 | `/admin/outreach/versand` | Warteschlange (abbrechen), Protokoll, „Warteschlange jetzt abarbeiten“ |
 | `/admin/outreach/export` | CSV (UTF-8 mit BOM, Semikolon) mit Status, Abmeldung, letzter Mail, geöffnet/geklickt |
 
+Kategorien: Florist, Bestattung, Hotel, Büro/Firma, Restaurant/Café, Presse/Redaktion, Community/Expat, Hochzeitsplanung, Eventlocation, Sonstiges (Import erkennt z. B. „Redaktion“, „Magazin“ → Presse; „Expat“ → Community; „Hochzeit“ → Hochzeitsplanung; „Location“, „Palais“ → Eventlocation).
+
 Statusablauf: **Neu → Angeschrieben → Geantwortet → Termin → Partner/Kunde → Kein Interesse**. Nach dem ersten Versand springt „Neu“ automatisch auf „Angeschrieben“; alles andere setzt ihr von Hand.
+
+## Rechtliches
+
+> Keine Rechtsberatung. **Vor dem ersten echten Versand** die Einschätzung unten vom WKO-Rechtsservice oder einer Anwältin/einem Anwalt bestätigen lassen (offene externe Aufgabe). Hintergrund und Quellen: [`docs/seo/OFFPAGE.md`](./seo/OFFPAGE.md) §4.
+
+- **§ 174 TKG 2021:** E-Mails zur Direktwerbung brauchen die **vorherige Einwilligung** der Empfänger:innen – laut WKO auch zwischen Unternehmen. Ausnahme nur für eigene Kund:innen unter engen Bedingungen. Empfänger:innen auf der **ECG-Liste der RTR** dürfen keine unerbetene kommerzielle Kommunikation bekommen.
+- Darum hat jeder Kontakt ein Feld **Rechtsgrundlage** (Kontakt bearbeiten → „Rechtsgrundlage für E-Mails“). **Leer = kein Versand.** Kontakte, die vor dieser Regel angelegt wurden, haben keine Rechtsgrundlage und sind damit gesperrt, bis sie eingetragen ist – es braucht keine Datenmigration.
+
+| Rechtsgrundlage | Pflichtangaben | Nur für Kategorie |
+| --- | --- | --- |
+| Einwilligung liegt vor | Datum + Nachweis (wie/wo erteilt) | alle |
+| Bestandskunde (Ausnahme § 174 TKG) | Nachweis (z. B. Bestellnummer) + ECG-Prüfdatum | alle |
+| Presse: Themenvorschlag | ECG-Prüfdatum | Presse/Redaktion, Community/Expat |
+| Einkauf: Partneranfrage an Floristik | ECG-Prüfdatum | Florist |
+
+- „Presse: Themenvorschlag“ und „Einkauf: Partneranfrage“ beruhen auf der Annahme, dass sachliche Redaktionsanfragen bzw. Einkaufsanfragen keine Direktwerbung sind – **genau das rechtlich bestätigen lassen**. Angebote an Hotels, Büros, Lokale, Eventlocations und Hochzeitsplanung ohne Einwilligung: persönlich oder per Brief, nicht per Mail; Einwilligung im Gespräch einholen und dann hier eintragen.
+- Die Sperre greift an drei Stellen: in der Empfängerliste (ausgegraut, Hinweis „Rechtsgrundlage fehlt“), beim Einplanen (übersprungen mit Grund) und unmittelbar vor dem Versand (auch für schon geplante Mails und Nachfassen → „übersprungen“). Code: `src/lib/outreach/legal.ts` (`legalBlockReason`), `sendDecision` in `queue.ts`.
+- Jede Änderung der Rechtsgrundlage steht mit Zeitstempel im Verlauf des Kontakts; der CSV-Export enthält die Spalten „Rechtsgrundlage“, „Einwilligung am“, „Nachweis“, „ECG geprüft am“.
+- ECG-Liste vor jeder Aktion neu prüfen und das Datum aktualisieren (Abgleich bei der RTR).
+- **Entwurfs-Platzhalter:** Vorlagen mit Text in eckigen Klammern, der kein Link ist (`[Artikeltitel]`, `[…]`), werden weder eingeplant noch gesendet – so gehen Entwürfe aus `docs/seo/OUTREACH-LISTEN.md` nicht versehentlich mit Lücken raus.
 
 ## Vorlagen
 
@@ -24,7 +46,8 @@ Statusablauf: **Neu → Angeschrieben → Geantwortet → Termin → Partner/Kun
 - Grußformel („Herzliche Grüße / Ihr Blumora-Team“), Signatur (E-Mail, Telefon, Adresse aus den Einstellungen – Platzhalter mit „[“ werden weggelassen), Abmeldelink und Fußzeile kommen automatisch dazu.
 - **Kopfbild** (optional, wird auf 1200 × 600 zugeschnitten), **Anhänge** (PDF bis 10 MB, Bilder; zusammen ≤ 20 MB, max. 8) werden als echte Mail-Anhänge verschickt und unten in der Mail als „Chips“ genannt.
 - **Video**: wird nie angehängt. Video hochladen (MP4/MOV/WebM, ≤ 50 MB) oder Link einfügen (YouTube, Vimeo …) und ein Vorschaubild hochladen – der Play-Knopf wird beim Upload ins Bild eingesetzt (funktioniert in jedem Mailprogramm).
-- Startvorlagen werden beim ersten Aufruf angelegt (Partneranfrage Florist, B2B Bestattungshaus, Hotel, Büro & Firmen, Restaurant & Café, Nachfass-Mail, Hotel und Büro auf Englisch). Sie enthalten nur belegte Fakten (23 Bezirke, Mo–So, Stundenfenster 9–22 Uhr, Same-Day bis 18:30/So 17:45, Partner-Floristik, Kurier). Konditionen, Preise, Abrechnung: immer als Gesprächsangebot – bitte vor dem ersten Versand lesen und anpassen.
+- Startvorlagen werden beim ersten Aufruf angelegt (Partneranfrage Florist, B2B Bestattungshaus, Hotel, Büro & Firmen, Restaurant & Café, Nachfass-Mail, Hotel und Büro auf Englisch). Dazu die Entwürfe V1–V7 aus `docs/seo/OUTREACH-LISTEN.md` (Ratgeberliste, Presse DE/EN, Communitymedien, Expat EN, Hotel-Concierge EN, Hochzeitsplanung DE/EN, Eventlocation; Name beginnt mit „Entwurf“). Was nur die Inhaber wissen oder freigeben müssen (Gründungsgeschichte, Ansprechperson, Kennzahlen, Artikeltitel, Sprache), steht in `[…]` – solche Vorlagen zeigt die Liste als „Entwurf – Platzhalter offen“, und das Tool plant oder sendet sie erst, wenn alle Klammern ersetzt sind.
+- Neue Startvorlagen kommen in eine bestehende Liste nicht automatisch: Unter Vorlagen erscheint dann „N fehlende Startvorlagen ergänzen“. Ergänzt werden nur Vorlagen, deren ID fehlt; bestehende und bearbeitete Vorlagen bleiben unverändert (gelöschte Startvorlagen kommen damit zurück). Sie enthalten nur belegte Fakten (23 Bezirke, Mo–So, Stundenfenster 9–22 Uhr, Same-Day bis 18:30/So 17:45, Partner-Floristik, Kurier). Konditionen, Preise, Abrechnung: immer als Gesprächsangebot – bitte vor dem ersten Versand lesen und anpassen.
 - Geplante Mails werden beim Versand mit der dann aktuellen Vorlage erzeugt – Änderungen an einer Vorlage gelten also auch für schon geplante Mails.
 
 ## Senden
@@ -67,7 +90,7 @@ Alles über `src/lib/cms.ts`, Laufzeitdokumente (`kind = data`, JSON-Store oder 
 
 Read-modify-write wie bei Bestellungen („last write wins“). Dateien liegen unter `outreach/JJJJ/MM/…` im Upload-Speicher (lokal, Netlify Blobs oder S3) und werden über `/media/outreach/…` ausgeliefert.
 
-Code: `src/lib/outreach/*` (format, render, import, queue, tokens, validate, service), `src/app/admin/outreach/*`, `src/components/admin/outreach/*`, Tests `tests/unit/outreach-*.test.ts`.
+Code: `src/lib/outreach/*` (format, legal, render, import, queue, tokens, validate, service), `src/app/admin/outreach/*`, `src/components/admin/outreach/*`, Tests `tests/unit/outreach-*.test.ts`.
 
 ## Umgebungsvariablen
 

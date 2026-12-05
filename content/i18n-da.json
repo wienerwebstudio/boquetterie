@@ -2723,7 +2723,7 @@
     },
     "f-payment": {
       "question": "Hvilke betalingsmuligheder er der?",
-      "answer": "De tilgængelige betalingsmåder ser du i bestillingens sidste trin. Betalingen sker sikkert via en betalingsudbyder – dine kortoplysninger kommer aldrig til os.",
+      "answer": "Betalingsmåder: {zahlungsarten}. De tilgængelige betalingsmåder ser du i bestillingens sidste trin. Betalingen sker sikkert via en betalingsudbyder – dine kortoplysninger kommer aldrig til os.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "Kan jeg sende blomster til virksomheder eller hoteller?",
       "answer": "Ja. Angiv virksomhedens eller hotellets navn i kassen og – hvis du kender den – afdeling eller værelsesnummer. Der leveres til receptionen.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Kan jeg sende blomster til Wien fra udlandet?",
+      "answer": "Ja. Du kan bestille online fra hvor som helst i verden – butikken findes på 25 sprog. Vi leverer til alle Wiens 23 bydele, og leveringsdag og tidsvindue vælger du selv. Betalingsmåder: {zahlungsarten}. Har du spørgsmål, hjælper vores team dig personligt på WhatsApp.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,8 +2929,8 @@
   "settings": {
     "claim": "Blomster, der siger mere.",
     "seo": {
-      "defaultTitle": "Blumora – blomsterlevering i Wien",
-      "defaultDescription": "Få blomster leveret i hele Wien: friskbundne buketter til alle 23 bydele. Samme dag ved bestilling inden kl. 18.30 (søndag inden 17.45), ekspres på 1–2 timer uden ekstra betaling."
+      "defaultTitle": "Send blomster til Wien – samme dag og søndag | Blumora",
+      "defaultDescription": "Friskbundne buketter til alle 23 bydele i Wien. Levering samme dag ved bestilling inden kl. 18.30 (søndag 17.45), ekspres på 1–2 timer efter tilgængelighed."
     },
     "announcement": {
       "messages": [

@@ -12,7 +12,7 @@ import { cn, formatDateShort } from "@/lib/format";
 import type { QueueResult } from "@/lib/outreach/service";
 import { ContactFilters } from "./contact-filters";
 import { SELECTION_KEY } from "./contacts-board";
-import { OutreachStatusBadge, TrackingChips, UnsubscribedChip, btnPrimary } from "./bits";
+import { LegalBlockChip, OutreachStatusBadge, TrackingChips, UnsubscribedChip, btnPrimary } from "./bits";
 
 export interface TemplateOption { id: string; name: string; category: OutreachTemplateCategory; language: string }
 
@@ -57,9 +57,10 @@ export function SendComposer({ templates, rows, recentIds, sentToday, limit, tod
   const recent = useMemo(() => new Set(recentIds), [recentIds]);
   const byId = useMemo(() => new Map(rows.map((r) => [r.id, r])), [rows]);
   const visible = useMemo(() => filterRows(rows, filter), [rows, filter]);
-  const selectable = visible.filter((r) => !r.unsubscribed);
+  const mailable = (r: ContactRow) => !r.unsubscribed && r.legalBlock === null;
+  const selectable = visible.filter(mailable);
   const allSelected = selectable.length > 0 && selectable.every((r) => selected.has(r.id));
-  const chosen = [...selected].map((id) => byId.get(id)).filter((r): r is ContactRow => Boolean(r && !r.unsubscribed));
+  const chosen = [...selected].map((id) => byId.get(id)).filter((r): r is ContactRow => Boolean(r && mailable(r)));
   const chosenRecent = chosen.filter((r) => recent.has(r.id));
   const count = allowRecent ? chosen.length : chosen.length - chosenRecent.length;
   const left = Math.max(0, limit - sentToday);
@@ -99,7 +100,7 @@ export function SendComposer({ templates, rows, recentIds, sentToday, limit, tod
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
       <div className="min-w-0 space-y-4">
-        <Card title="1. Empfänger wählen" description="Jeder ausgewählte Kontakt bekommt eine eigene Mail – nie eine Sammelmail. Abgemeldete Adressen sind ausgegraut.">
+        <Card title="1. Empfänger wählen" description="Jeder ausgewählte Kontakt bekommt eine eigene Mail – nie eine Sammelmail. Abgemeldete Adressen und Kontakte ohne vollständige Rechtsgrundlage (§ 174 TKG) sind ausgegraut.">
           <ContactFilters rows={rows} filter={filter} onChange={setFilter} idPrefix="send" />
           <div className="mt-4 flex items-center justify-between gap-3 border-b border-line pb-2 text-[13px]">
             <label className="inline-flex items-center gap-2 font-semibold">
@@ -110,11 +111,12 @@ export function SendComposer({ templates, rows, recentIds, sentToday, limit, tod
           </div>
           <ul className="max-h-[520px] divide-y divide-line overflow-y-auto">
             {visible.map((r) => (
-              <li key={r.id} className={cn("flex items-center gap-3 py-2.5", r.unsubscribed && "opacity-50")}>
-                <input type="checkbox" checked={selected.has(r.id)} disabled={r.unsubscribed} onChange={() => toggle(r.id)} aria-label={`${r.label} auswählen`} className="size-4 shrink-0 accent-forest" />
+              <li key={r.id} className={cn("flex items-center gap-3 py-2.5", !mailable(r) && "opacity-50")}>
+                <input type="checkbox" checked={selected.has(r.id)} disabled={!mailable(r)} onChange={() => toggle(r.id)} aria-label={`${r.label} auswählen`} className="size-4 shrink-0 accent-forest" />
                 <div className="min-w-0 flex-1">
                   <p className="truncate text-[14px] font-semibold text-ink">{r.label}</p>
                   <p className="truncate text-[12px] text-ink-muted">{[CATEGORY_LABELS[r.category], r.district, r.email].filter(Boolean).join(" · ")}</p>
+                  {!r.unsubscribed && r.legalBlock && <LegalBlockChip reason={r.legalBlock} />}
                 </div>
                 <div className="flex shrink-0 flex-col items-end gap-1">
                   <OutreachStatusBadge status={r.status} />

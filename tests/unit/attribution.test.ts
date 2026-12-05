@@ -13,6 +13,9 @@ describe("attribution", () => {
     expect(touch("https://l.instagram.com/", "https://blumora.at/?utm_source=ig").channel).toBe("instagram");
     expect(touch("https://de.trustpilot.com/review/blumora.at").channel).toBe("trustpilot");
     expect(touch("https://www.perplexity.ai/").channel).toBe("perplexity");
+    expect(touch("https://claude.ai/").channel).toBe("claude");
+    expect(touch("", "https://blumora.at/?utm_source=claude.ai").channel).toBe("claude");
+    expect(touch("https://www.claudesmith-florist.example/").channel).toBe("referral");
     expect(touch("", "https://blumora.at/?utm_source=newsletter&utm_medium=email").channel).toBe("email");
     expect(touch("https://www.meinbezirk.at/wien").channel).toBe("referral");
     expect(touch("").channel).toBe("direct");

@@ -186,6 +186,13 @@ const product = {
     allFlowers: "Alle Blumen ansehen",
   },
 
+  /** Internal link modules on the product page (src/components/product/context-links.tsx, color-siblings.tsx). */
+  links: {
+    occasions: "Passt zu diesen Anlässen",
+    delivery: "Passende Lieferoptionen",
+    colors: "In anderen Farben",
+  },
+
   reviews: {
     eyebrow: "Stimmen",
     title: "Bewertungen zu {name}",

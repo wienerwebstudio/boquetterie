@@ -2718,7 +2718,7 @@
     },
     "f-payment": {
       "question": "Ce metode de plată există?",
-      "answer": "Metodele de plată disponibile le vezi în ultimul pas al comenzii. Plata se face în siguranță printr-un procesator de plăți – datele cardului tău nu ajung niciodată la noi.",
+      "answer": "Metode de plată: {zahlungsarten}. Metodele de plată disponibile le vezi în ultimul pas al comenzii. Plata se face în siguranță printr-un procesator de plăți – datele cardului tău nu ajung niciodată la noi.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "Aveți livrare express?",
       "answer": "Da – livrare express în 1–2 ore, fără cost suplimentar. Comandă ca de obicei și alege la plată cel mai devreme interval orar de azi – este marcat cu „Express”. Funcționează dacă comanzi de luni până sâmbătă până la ora 18:30 sau duminica până la ora 17:45 și mai este liber un interval pentru adresa ta.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Pot trimite flori la Viena din străinătate?",
+      "answer": "Da. Poți comanda online de oriunde din lume – magazinul este disponibil în 25 de limbi. Livrăm în toate cele 23 de districte ale Vienei, iar ziua livrării și intervalul orar le alegi tu. Metode de plată: {zahlungsarten}. Pentru întrebări, echipa noastră te ajută personal pe WhatsApp.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,8 +2929,8 @@
   "settings": {
     "claim": "Flori care spun mai mult.",
     "seo": {
-      "defaultTitle": "Blumora – livrare de flori în Viena",
-      "defaultDescription": "Livrare de flori în toată Viena: buchete legate proaspăt în toate cele 23 de districte. În aceeași zi până la 18:30 (duminica până la 17:45), express în 1–2 ore fără cost suplimentar."
+      "defaultTitle": "Livrare flori Viena – în aceeași zi și duminica | Blumora",
+      "defaultDescription": "Buchete proaspete în toate cele 23 de districte ale Vienei. Comandă până la 18:30 (duminica 17:45) pentru livrare azi; express în 1–2 ore, după disponibilitate."
     },
     "announcement": {
       "messages": [

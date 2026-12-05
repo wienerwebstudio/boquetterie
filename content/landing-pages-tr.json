@@ -6,6 +6,7 @@
     "intro": "Viyana çiçek siparişi birkaç adımda: Elde hazırlanan buketler Viyana'nın 23 bölgesinin tamamına, istediğiniz gün ve saatte teslim edilir.",
     "image": "/images/hero/hero-wide.jpg",
     "productFilter": {
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -37,7 +38,7 @@
       "f-payment"
     ],
     "seo": {
-      "title": "Viyana'ya çiçek gönder – Viyana çiçek siparişi",
+      "title": "Viyana'ya çiçek gönder – teslimat nasıl işler",
       "description": "Viyana'ya çiçek gönderin: elde hazırlanan buketler, istediğiniz tarih ve bir saatlik zaman aralığı. Viyana'nın 23 bölgesine teslimat."
     }
   },
@@ -53,6 +54,7 @@
         "jahrestag",
         "liebe"
       ],
+      "diversify": 1,
       "limit": 8
     },
     "sections": [
@@ -139,6 +141,8 @@
     "image": "/images/editorial/florist.jpg",
     "productFilter": {
       "sameDayOnly": true,
+      "sort": "price-asc",
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -545,7 +549,12 @@
     "image": "/images/products/sortiment/rosenkuss-1.jpg",
     "productFilter": {
       "occasions": [
-        "hochzeit"
+        "hochzeit",
+        "jahrestag"
+      ],
+      "colors": [
+        "weiss",
+        "creme"
       ],
       "limit": 8
     },

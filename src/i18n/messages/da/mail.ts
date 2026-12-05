@@ -111,6 +111,7 @@ const mail: NonNullable<PartialMessages["mail"]> = {
     photos: "Vi bliver særligt glade for et billede af buketten – du kan sende op til tre billeder med.",
     cta: "Skriv en anmeldelse",
     note: "Det tager kun et øjeblik. Din anmeldelse bliver læst af os og først derefter offentliggjort i shoppen.",
+    alsoPublic: "Hvis du har lyst, kan du også dele din oplevelse – positiv eller kritisk – offentligt:",
     footer: "Du modtager denne e-mail én gang, fordi du har bestilt hos os.",
   },
   reminders: {

@@ -2723,7 +2723,7 @@
     },
     "f-payment": {
       "question": "Vilka betalningssätt finns det?",
-      "answer": "De tillgängliga betalningssätten ser du i beställningens sista steg. Betalningen sker säkert via en betaltjänstleverantör – dina kortuppgifter når aldrig oss.",
+      "answer": "Betalningssätt: {zahlungsarten}. De tillgängliga betalningssätten ser du i beställningens sista steg. Betalningen sker säkert via en betaltjänstleverantör – dina kortuppgifter når aldrig oss.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "Kan jag skicka blommor till företag eller hotell?",
       "answer": "Ja. Ange företagets eller hotellets namn i kassan och – om du vet det – avdelning eller rumsnummer. Leveransen sker till receptionen.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Kan jag skicka blommor till Wien från utlandet?",
+      "answer": "Ja. Du kan beställa online var du än befinner dig i världen – butiken finns på 25 språk. Vi levererar till alla Wiens 23 stadsdelar, och leveransdag och tidsfönster väljer du själv. Betalningssätt: {zahlungsarten}. Har du frågor hjälper vårt team dig personligen via WhatsApp.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,7 +2929,7 @@
   "settings": {
     "claim": "Blommor som säger mer.",
     "seo": {
-      "defaultTitle": "Blumora – blomsterleverans i Wien",
+      "defaultTitle": "Skicka blommor till Wien – samma dag och söndag | Blumora",
       "defaultDescription": "Blomsterleverans i hela Wien: nybundna buketter till alla 23 distrikt. Samma dag vid beställning före kl. 18.30 (söndagar 17.45), express inom 1–2 timmar utan extra kostnad."
     },
     "announcement": {

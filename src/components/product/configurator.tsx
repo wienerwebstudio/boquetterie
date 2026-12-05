@@ -23,6 +23,7 @@ import { useI18n } from "@/i18n/client";
 import { deliveryErrorText } from "@/components/shop/postal-code-check";
 import { routes } from "@/lib/urls";
 import { onRadioGroupKeyDown } from "@/lib/roving-radio";
+import { useSizeFromUrl } from "@/hooks/use-size-from-url";
 import { SMALL_BUSINESS } from "@/lib/vat";
 import { events, track } from "@/components/analytics/track";
 import { cartLineValue } from "@/components/analytics/event-props";
@@ -50,10 +51,14 @@ export function ProductConfigurator({ product, extras, greetingCard, onSizeChang
   const error = deliveryErrorText(delivery, messages.shop.postalCheck.errors);
 
   /* ---------- size ---------- */
-  const [sizeId, setSizeId] = useState(() => defaultSize(product).id);
+  // A variant URL (`?groesse=xl`, used by structured data and the Merchant feed) preselects that
+  // size until the visitor picks one; no select_item tracking for it – the visitor did not choose.
+  const urlSizeId = useSizeFromUrl(product);
+  const [chosenSizeId, setChosenSizeId] = useState<SizeId | null>(null);
+  const sizeId = chosenSizeId ?? urlSizeId ?? defaultSize(product).id;
   const size = findSize(product, sizeId);
   const selectSize = (id: SizeId) => {
-    setSizeId(id);
+    setChosenSizeId(id);
     const next = findSize(product, id);
     onSizeChange?.(next);
     if (id !== sizeId) track(events.selectVariant, { product_id: product.id, size: next.id, price: next.price });

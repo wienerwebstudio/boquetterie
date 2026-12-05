@@ -6,6 +6,7 @@
     "intro": "Bloemen bezorgen in heel Wenen, in alle 23 districten en zeven dagen per week. Kies een boeket, de bezorgdatum en een tijdvak van één uur – wij zorgen voor de rest.",
     "image": "/images/hero/hero-wide.jpg",
     "productFilter": {
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -43,7 +44,13 @@
     "intro": "Woont je moeder, vriendin of collega in Wenen? Je bestelt hier in het Nederlands, betaalt met je eigen kaart en een Weense bloemist bindt het boeket vers voor je.",
     "image": "/images/editorial/strauss-fenster-stephansdom.jpg",
     "productFilter": {
-      "occasions": ["geburtstag", "liebe", "danke", "einfach-so"],
+      "occasions": [
+        "geburtstag",
+        "liebe",
+        "danke",
+        "einfach-so"
+      ],
+      "diversify": 1,
       "limit": 8
     },
     "sections": [
@@ -120,6 +127,8 @@
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
     "productFilter": {
       "sameDayOnly": true,
+      "sort": "price-asc",
+      "diversify": 2,
       "limit": 8
     },
     "sections": [

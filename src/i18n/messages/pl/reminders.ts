@@ -131,6 +131,8 @@ const reminders: NonNullable<PartialMessages["reminders"]> = {
     },
     sentTitle: "Dziękujemy za opinię.",
     sentText: "Każdą opinię czytamy osobiście. Gdy tylko ją zatwierdzimy, pojawi się w sklepie.",
+    alsoPublicTitle: "Podzielić się także publicznie?",
+    alsoPublicText: "Jeśli chcesz, możesz podzielić się swoją opinią – pozytywną lub krytyczną – także na jednej z tych platform. To pomaga innym w wyborze.",
     toBouquets: "Do bukietów",
     label: "Napisz opinię",
     rating: "Twoja ocena",

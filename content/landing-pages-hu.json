@@ -6,6 +6,7 @@
     "intro": "Válassz csokrot, jelöld ki a kiszállítás napját, és mi Bécs mind a 23 kerületébe elvisszük. Hétfőtől vasárnapig, egyórás idősávokban.",
     "image": "/images/hero/hero-wide.jpg",
     "productFilter": {
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -139,6 +140,8 @@
     "image": "/images/products/sortiment/strahlender-tag-1.jpg",
     "productFilter": {
       "sameDayOnly": true,
+      "sort": "price-asc",
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -499,7 +502,12 @@
     "image": "/images/products/sortiment/rosenkuss-1.jpg",
     "productFilter": {
       "occasions": [
-        "hochzeit"
+        "hochzeit",
+        "jahrestag"
+      ],
+      "colors": [
+        "weiss",
+        "creme"
       ],
       "limit": 8
     },

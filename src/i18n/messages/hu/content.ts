@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Idősávok",
     chooseWindow: "A pénztárban választod ki, mikor történjen a kiszállítás: {windows}.",
     deliveryDaysNow: "Kiszállítási napok jelenleg: {days}.",
+    noDeliveryOn: "Ezeken a napokon nem szállítunk ki: {dates}.",
     nobodyHomeTitle: "Ha senki sincs otthon",
     nobodyHomeText: "A futár a címzett címére viszi a csokrot. Ha senki sincs ott, lehetőség szerint egy szomszédnál adja le. Kapsz egy e-mailt, amint a csokor úton van, és egy újabbat a kézbesítés után.",
     zonesLabel: "Kiszállítási területek",

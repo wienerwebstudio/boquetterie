@@ -16,6 +16,12 @@ Next.js 16 (App Router, `src/`), TypeScript, Tailwind v4, Zustand. Language of t
 - `src/store/*` – Zustand stores: `cart` (persisted), `ui` (drawer/search/toasts), `favorites`, `delivery` (PLZ context).
 - `src/components/ui/*` – design system primitives. `src/components/layout/*` – header/footer/shell.
 - `src/app/api/delivery/check` – PLZ check endpoint used by hero, PDP and checkout.
+- SEO overview: `docs/seo/README.md`. `src/lib/seo/*` + `/admin/seo` – SEO & KI module (Search Console CSV/API sync, opportunity score, tasks, organic revenue), see `docs/SEO-DASHBOARD.md`.
+- `src/lib/seo/indexability.ts` – shared quality gate: robots meta, sitemap and topic links all use its verdict (`docs/seo/INDEXIERBARKEIT.md`).
+- `src/lib/sitemap-entries.ts` – pure sitemap builder; `/sitemap.xml` is an index of `/sitemaps/{locale}-{core|products|landing}.xml`.
+- `src/lib/landing-topics.ts`, `src/lib/landing-hreflang.ts`, `src/lib/internal-links.ts` – topic table, cross-language hreflang groups and all contextual link modules.
+- `src/lib/merchant-feed.ts` + `src/lib/merchant-shipping.ts` – Google Merchant feed `/feeds/google-merchant(-en).xml` (`docs/seo/MERCHANT-CENTER.md`).
+- `src/lib/legacy-host.ts` – single-hop 301 bloomery.at → blumora.at, called first in `src/proxy.ts`. `src/lib/geo/*` – GEO/AI-search audit; `src/lib/indexnow.ts` – env-activated IndexNow.
 
 ## Design system (see `src/app/globals.css`)
 Colors: `ivory` bg, `forest` primary, `sand`/`stone`/`line` neutrals, `rose`/`burgundy` accents, `ink` text.

@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Créneaux horaires",
     chooseWindow: "Lors de la commande, vous choisissez le moment de la livraison : {windows}.",
     deliveryDaysNow: "Les jours de livraison sont actuellement : {days}.",
+    noDeliveryOn: "Pas de livraison ces jours-là : {dates}.",
     nobodyHomeTitle: "Si personne n’est à la maison",
     nobodyHomeText: "Le coursier apporte le bouquet à l’adresse de livraison. En l’absence du destinataire, il est remis si possible à des voisins. Vous recevez un e-mail dès que le bouquet est en route, puis un autre après la livraison.",
     zonesLabel: "Zones de livraison",

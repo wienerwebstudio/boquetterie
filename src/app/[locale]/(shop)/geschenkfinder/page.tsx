@@ -26,7 +26,7 @@ type SearchParams = Promise<Record<string, string | string[] | undefined>>;
  */
 export default async function GiftFinderPage({ searchParams }: { searchParams: SearchParams }) {
   const params = await searchParams;
-  const [occasions, products, settings, { m }] = await Promise.all([getOccasions(), getAllProducts(), getSettings(), getI18n()]);
+  const [occasions, products, settings, { m, locale }] = await Promise.all([getOccasions(), getAllProducts(), getSettings(), getI18n()]);
   const t = m.shop.giftFinder;
   const query = parseGiftFinderQuery(params, occasions);
   const result = isComplete(query) ? findGifts(products, query) : null;
@@ -42,7 +42,7 @@ export default async function GiftFinderPage({ searchParams }: { searchParams: S
       <div className="container-x py-12 sm:py-16 lg:py-20">
         <GiftFinder occasions={occasions.map((o) => ({ slug: o.slug, name: o.name }))} initialQuery={query} initialResult={result} />
       </div>
-      <JsonLd data={breadcrumbLd([{ name: m.shop.breadcrumbs.home, url: "/" }, { name: t.title, url: GIFT_FINDER_PATH }], settings)} />
+      <JsonLd data={breadcrumbLd([{ name: m.shop.breadcrumbs.home, url: "/" }, { name: t.title, url: GIFT_FINDER_PATH }], settings, locale)} />
     </article>
   );
 }

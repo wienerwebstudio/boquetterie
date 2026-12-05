@@ -5,7 +5,7 @@
     "headline": "Livrare flori în Viena, legate de mână.",
     "intro": "Buchete legate de mână pentru fiecare comandă și livrate prin curier în toate cele 23 de districte ale Vienei. Tu alegi buchetul, ziua și intervalul orar.",
     "image": "/images/hero/hero-wien-tram-wide.jpg",
-    "productFilter": { "limit": 8 },
+    "productFilter": {"diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Livrare flori Viena – cum funcționează",
@@ -40,7 +40,7 @@
     "headline": "Trimite flori din România la Viena.",
     "intro": "Ai pe cineva drag în Viena? Comanzi online din România, o florărie din Viena leagă buchetul, iar un curier îl duce la ușa destinatarului.",
     "image": "/images/editorial/strauss-fenster-stephansdom.jpg",
-    "productFilter": { "occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "limit": 8 },
+    "productFilter": {"occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "diversify": 1, "limit": 8},
     "sections": [
       {
         "heading": "Flori din România la Viena, fără griji",
@@ -110,7 +110,7 @@
     "headline": "Livrare flori în aceeași zi în Viena.",
     "intro": "Comanzi până la 18:30 (duminica până la 17:45), iar florile ajung încă azi, oriunde în Viena – cât timp mai este liber un interval orar.",
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
-    "productFilter": { "sameDayOnly": true, "limit": 8 },
+    "productFilter": {"sameDayOnly": true, "sort": "price-asc", "diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Până când poți comanda",
@@ -365,7 +365,7 @@
     "headline": "Flori pentru nuntă, trimise în Viena.",
     "intro": "Felicită mirii cu un buchet elegant – legat de mână de o florărie din Viena și livrat prin curier acasă sau la hotel.",
     "image": "/images/occasions/hochzeit.jpg",
-    "productFilter": { "occasions": ["hochzeit"], "limit": 8 },
+    "productFilter": {"occasions": ["hochzeit", "jahrestag"], "colors": ["weiss", "creme"], "limit": 8},
     "sections": [
       {
         "heading": "Un dar pentru miri",

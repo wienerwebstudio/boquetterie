@@ -80,6 +80,7 @@ const layout: NonNullable<PartialMessages["layout"]> = {
       giftFinder: "Ajándékkereső",
       reminder: "Emlékeztető",
       business: "Céges ügyfelek",
+      press: "Sajtó",
       imprint: "Impresszum",
       privacy: "Adatvédelem",
       terms: "ÁSZF",

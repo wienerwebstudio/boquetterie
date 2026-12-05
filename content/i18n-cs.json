@@ -2723,7 +2723,7 @@
     },
     "f-payment": {
       "question": "Jaké jsou možnosti platby?",
-      "answer": "Dostupné způsoby platby uvidíte v posledním kroku objednávky. Platí se bezpečně přes poskytovatele platebních služeb – údaje o vaší kartě se k nám nikdy nedostanou.",
+      "answer": "Způsoby platby: {zahlungsarten}. Dostupné způsoby platby uvidíte v posledním kroku objednávky. Platí se bezpečně přes poskytovatele platebních služeb – údaje o vaší kartě se k nám nikdy nedostanou.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "Mohu poslat květiny do firmy nebo hotelu?",
       "answer": "Ano. V pokladně uveďte název firmy nebo hotelu a – pokud je znáte – oddělení nebo číslo pokoje. Doručujeme na recepci.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Mohu poslat květiny do Vídně ze zahraničí?",
+      "answer": "Ano. Objednat můžete online odkudkoli na světě – obchod je dostupný ve 25 jazycích. Doručujeme do všech 23 vídeňských okresů, den doručení a časové okno si vyberete sami. Způsoby platby: {zahlungsarten}. S dotazy vám náš tým osobně pomůže přes WhatsApp.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,7 +2929,7 @@
   "settings": {
     "claim": "Květiny, které řeknou víc.",
     "seo": {
-      "defaultTitle": "Blumora – rozvoz květin ve Vídni",
+      "defaultTitle": "Rozvoz květin ve Vídni – týž den i v neděli | Blumora",
       "defaultDescription": "Rozvoz květin po celé Vídni: čerstvě vázané kytice do všech 23 okresů. Doručení týž den při objednávce do 18:30 (v neděli do 17:45), expres do 1–2 hodin bez příplatku."
     },
     "announcement": {

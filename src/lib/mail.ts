@@ -14,6 +14,7 @@ import { DEFAULT_LOCALE, isLocale, LOCALE_INFO, type Locale } from "@/i18n/confi
 import { loadMessages } from "@/i18n/messages";
 import { localizePath } from "@/i18n/paths";
 import { whatsappSupport } from "@/lib/social";
+import { reviewLinks } from "@/lib/review-links";
 
 /**
  * Transactional e-mail.
@@ -249,6 +250,7 @@ export function mailBrand(settings: SiteSettings): MailBrand {
     email: real(settings.brand.email),
     logoUrl: `${siteUrlOf(settings)}/images/brand/logo-horizontal.png`,
     whatsapp: whatsappSupport(settings) ?? undefined,
+    reviewLinks: reviewLinks(settings).map(({ label, href }) => ({ label, href })),
   };
 }
 

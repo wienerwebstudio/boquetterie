@@ -9,8 +9,9 @@ import type { OutreachContact, OutreachEvent, OutreachSend, OutreachTemplate, Ou
 import { contactLabel, normalizeEmail, STATUS_LABELS } from "./format";
 import { outreachBrand, renderOutreachMail, SAMPLE_CONTACT, type OutreachBrand } from "./render";
 import {
-  clickTarget, dailyLimit, dueSends, followUpOf, localDate, recentlyMailed, remainingToday, sendDecision, staleSending,
+  clickTarget, dailyLimit, dueSends, followUpOf, localDate, recentlyMailed, remainingToday, sendDecision, staleSending, unresolvedPlaceholders,
 } from "./queue";
+import { legalBlockReason, viennaToday } from "./legal";
 import { newId, outreachSecret, trackingToken, unsubscribeToken } from "./tokens";
 import { MAX_ATTACHMENTS_TOTAL } from "./validate";
 
@@ -94,8 +95,13 @@ export async function queueOutreach(input: QueueInput): Promise<QueueResult> {
   if (!template) return { ok: false, message: "Vorlage nicht gefunden.", queued: 0, skipped: [] };
   const followTemplate = input.followUp ? templates.find((t) => t.id === input.followUp!.templateId) : undefined;
   if (input.followUp && !followTemplate) return { ok: false, message: "Vorlage für das Nachfassen nicht gefunden.", queued: 0, skipped: [] };
+  for (const t of [template, followTemplate]) {
+    const open = t ? unresolvedPlaceholders(t) : [];
+    if (t && open.length) return { ok: false, message: `„${t.name}“ enthält noch Entwurfs-Platzhalter (${open.join(", ")}) – bitte in der Vorlage ersetzen.`, queued: 0, skipped: [] };
+  }
 
   const now = new Date();
+  const today = viennaToday(now);
   const at = input.scheduledFor ? new Date(input.scheduledFor) : now;
   if (Number.isNaN(at.getTime())) return { ok: false, message: "Ungültiger Zeitpunkt.", queued: 0, skipped: [] };
   const recent = recentlyMailed(contacts, now);
@@ -109,6 +115,8 @@ export async function queueOutreach(input: QueueInput): Promise<QueueResult> {
     if (!c) continue;
     const label = contactLabel(c);
     if (blocked.has(normalizeEmail(c.email))) { skipped.push({ id, label, reason: "hat sich abgemeldet" }); continue; }
+    const legal = legalBlockReason(c, today);
+    if (legal) { skipped.push({ id, label, reason: legal }); continue; }
     if (!input.allowRecent && recent.has(id)) { skipped.push({ id, label, reason: "in den letzten 30 Tagen angeschrieben" }); continue; }
     if (pending.has(`${id}:${template.id}`)) { skipped.push({ id, label, reason: "steht mit dieser Vorlage schon in der Warteschlange" }); continue; }
     created.push({
@@ -215,7 +223,7 @@ export async function processOutreachQueue(now = new Date()): Promise<ProcessRes
   for (const [i, send] of claimed.entries()) {
     if (Date.now() - started > TIME_BUDGET_MS) { released.push(...claimed.slice(i).map((s) => s.id)); break; }
     const contact = contacts.find((c) => c.id === send.contactId);
-    const decision = sendDecision(send, contact, blocked);
+    const decision = sendDecision(send, contact, blocked, viennaToday(now));
     if (!decision.send) {
       result.skipped++;
       await finishSend(send.id, { status: decision.cancel ? "cancelled" : "skipped", reason: decision.reason });
@@ -227,6 +235,15 @@ export async function processOutreachQueue(now = new Date()): Promise<ProcessRes
       result.failed++;
       await finishSend(send.id, { status: "failed", error: "Vorlage gelöscht" });
       await addEvents(contact!.id, [ev("failed", `„${send.templateName}“ nicht gesendet: Vorlage gelöscht`, send.id)]);
+      continue;
+    }
+    // The template may have been edited after queueing: never send draft placeholders.
+    const open = unresolvedPlaceholders(template);
+    if (open.length) {
+      const reason = `Vorlage enthält Entwurfs-Platzhalter (${open.join(", ")})`;
+      result.skipped++;
+      await finishSend(send.id, { status: "skipped", reason });
+      await addEvents(contact!.id, [ev("skipped", `„${send.templateName}“ nicht gesendet: ${reason}`, send.id)]);
       continue;
     }
 

@@ -6,7 +6,7 @@ import type { Category, FAQ, LandingPage, Occasion, Product } from "@/types";
 import { LANDING_PAGES_WAVE1 } from "@/lib/landing-pages-wave1";
 import { LANDING_GROUPS, relatedLandingPages } from "@/lib/landing-links";
 import { appendMissingBySlug } from "@/lib/content-migrations";
-import { applyFilter, sortProducts } from "@/lib/catalog";
+import { landingProducts } from "@/lib/landing-products";
 
 const read = <T,>(name: string) => JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", `${name}.json`), "utf8")) as T;
 const pages = read<LandingPage[]>("landing-pages");
@@ -64,12 +64,8 @@ describe("landing pages wave 1", () => {
 
   it("shows at least four fitting products on every page", () => {
     for (const p of LANDING_PAGES_WAVE1) {
-      const f = p.productFilter;
       // Same selection as src/app/[locale]/(shop)/[slug]/page.tsx.
-      const list = sortProducts(
-        applyFilter(products, { occasions: f.occasions, category: f.category, colors: f.colors, seasons: f.seasons, sameDayOnly: f.sameDayOnly }, categories),
-        f.sameDayOnly ? "bestseller" : "recommended",
-      ).slice(0, f.limit ?? 8);
+      const list = landingProducts(p.productFilter, products, categories);
       expect(list.length, p.slug).toBeGreaterThanOrEqual(FEW_PRODUCTS_OK.has(p.slug) ? 1 : 4);
       expect(list.some((x) => x.category === "trauer"), p.slug).toBe(false);
     }

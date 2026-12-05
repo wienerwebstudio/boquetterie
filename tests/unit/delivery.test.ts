@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   addDays, describeSameDayCutoff, sameDayCutoffOn, findZone, floristReadyTime, isSelfDeliveryDay, getAvailableDays, getLocalNow, isSameDayAvailable, isSameDayPossibleNow,
-  isValidAustrianPostalCode, normalizePostalCode, quoteDelivery, toMinutes, weekdayOf, zoneContains,
+  isValidAustrianPostalCode, normalizePostalCode, quoteDelivery, toMinutes, upcomingBlackoutDates, weekdayOf, zoneContains,
 } from "@/lib/delivery";
 import type { DeliveryZone } from "@/types";
 import { FRI, MON, SAT, SUN, THU, TUE, at, makeProduct, noeUmland, settings, wienAussen, wienZentrum, zones } from "./fixtures";
@@ -117,6 +117,16 @@ describe("delivery engine – Niederösterreich zone (Tue/Thu/Sat)", () => {
     // Ordering on Monday afternoon: Tuesday is skipped, Thursday is next.
     const monday = getAvailableDays({ zone: noeUmland, settings, now: at(MON, "13:00"), horizonDays: 14 });
     expect(monday[0].date).toBe("2026-09-17");
+  });
+});
+
+describe("upcomingBlackoutDates (text on /lieferung, llms.txt)", () => {
+  it("keeps today and later dates, sorted and unique, and drops malformed entries", () => {
+    const list = ["2027-01-01", "2026-12-25", "2026-12-04", "2026-12-25", "25.12.2026", "2026-12-05"];
+    expect(upcomingBlackoutDates(list, "2026-12-05")).toEqual(["2026-12-05", "2026-12-25", "2027-01-01"]);
+    expect(upcomingBlackoutDates(list)).toEqual(["2026-12-04", "2026-12-05", "2026-12-25", "2027-01-01"]);
+    expect(upcomingBlackoutDates(undefined, "2026-12-05")).toEqual([]);
+    expect(upcomingBlackoutDates(["2026-12-24"], "2026-12-25")).toEqual([]);
   });
 });
 

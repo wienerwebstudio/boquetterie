@@ -37,7 +37,8 @@ import { processOutreachQueue, queueOutreach, recordClick, recordOpen, unsubscri
 
 const contact = (id: string, email: string, over: Partial<OutreachContact> = {}): OutreachContact => ({
   id, company: `Firma ${id}`, salutation: "herr", firstName: "Max", lastName: `Muster${id}`, email, phone: "", district: "1010", category: "hotel",
-  website: "", notes: "", status: "neu", tags: [], noteEntries: [], history: [], createdAt: "2026-11-01T00:00:00Z", updatedAt: "2026-11-01T00:00:00Z", ...over,
+  website: "", notes: "", status: "neu", tags: [], noteEntries: [], history: [], createdAt: "2026-11-01T00:00:00Z", updatedAt: "2026-11-01T00:00:00Z",
+  legalBasis: "einwilligung", consentAt: "2026-11-01", consentNote: "Visitenkarte, Gespräch am 1.11.", ...over,
 });
 const tpl = (id: string, over: Partial<OutreachTemplate> = {}): OutreachTemplate => ({
   id, name: `Vorlage ${id}`, category: "hotel", language: "de", subject: "Blumen für {Firma}", body: "{Anrede}\n\n[Shop](https://blumora.at/firmenkunden)",

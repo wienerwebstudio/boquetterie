@@ -54,6 +54,8 @@ Beide Endpunkte akzeptieren `GET` und `POST`, brauchen `Authorization: Bearer $C
 | `/api/cron/reminders` | Verschickt bestätigte Anlass-Erinnerungen, deren Sendefenster (Anlass − Vorlauftage) heute (Europe/Vienna) erreicht ist. Jährliche Erinnerungen bekommen `lastSentYear`, einmalige werden nach dem Versand gelöscht. Unbestätigte Einträge älter als 30 Tage werden entfernt. | 1× täglich am Vormittag |
 | `/api/cron/review-requests` | Verschickt „Wie war der Strauß?“ einmalig für Bestellungen mit Status *Zugestellt*, **ab 1 Tag** und bis 30 Tage nach der Zustellung (Zeitpunkt = letzter Wechsel auf *Zugestellt* im Bestellverlauf). Bestellungen mit Eintrag in `data/review-requests.json` (automatisch oder von Hand gesendet, oder schon bewertet) werden übersprungen. | 1× täglich |
 
+Sind unter Admin → Einstellungen → „Bewertungsplattformen“ Links zu Google und/oder Trustpilot hinterlegt (`settings.reviewLinks`), enthält die Bewertungsanfrage zusätzlich den Satz „auch öffentlich teilen – ob gut oder kritisch“ mit diesen Links; dieselben Links stehen nach dem Absenden auf `/bewertung`. Für alle Kund:innen gleich (kein Filtern nach Sternen, keine Gegenleistung); leer = ausgeblendet (`src/lib/review-links.ts`).
+
 ### Netlify (Scheduled Functions) – Live-Betrieb
 
 Auf Netlify gibt es keinen Server-Cron. Deshalb liegen im Repo zwei [Scheduled Functions](https://docs.netlify.com/build/functions/scheduled-functions/), die Netlify beim Deploy automatisch erkennt (Ordner `netlify/functions/`, keine `netlify.toml` nötig):
@@ -64,6 +66,7 @@ Auf Netlify gibt es keinen Server-Cron. Deshalb liegen im Repo zwei [Scheduled F
 | `netlify/functions/cron-review-requests.mts` | `30 7 * * *` (09:30 / 08:30) | `POST /api/cron/review-requests` |
 | `netlify/functions/cron-partner-reminders.mts` | `*/10 * * * *` (alle 10 Min.) | `POST /api/cron/partner-reminders` |
 | `netlify/functions/cron-stale-orders.mts` | `17 * * * *` (stündlich) | `POST /api/cron/stale-orders` – unbezahlte Bestellungen nach 2 Std. als abgebrochen markieren, „Abgebrochene Kasse“ nach 30 Tagen löschen (`docs/PAYMENTS.md`) |
+| `netlify/functions/cron-seo-sync.mts` | `41 6 * * *` (täglich) | `POST /api/cron/seo-sync` – Search-Console-Daten für Admin → SEO & KI holen (nur lesend; ohne `GSC_*`-Variablen „skipped“, siehe `docs/SEO-DASHBOARD.md`) |
 
 Jede Function ruft den Endpunkt auf der veröffentlichten Adresse auf (`context.site.url`, also die Hauptdomain, z. B. `https://blumora.at`; Fallback `URL`, dann `NEXT_PUBLIC_SITE_URL`) und schickt `Authorization: Bearer $CRON_SECRET`. Die gemeinsame Logik steht in `netlify/lib/cron-trigger.ts`.
 

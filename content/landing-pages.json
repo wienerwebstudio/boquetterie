@@ -2,16 +2,18 @@
   {
     "slug": "blumenversand-wien",
     "title": "Blumenversand Wien",
-    "headline": "Blumen liefern lassen in Wien.",
+    "headline": "Blumenversand in Wien – so kommen deine Blumen an.",
     "intro": "Von Hand gebundene Sträuße, geliefert in alle 23 Wiener Bezirke. Wähle deinen Strauß und bestimme das Lieferdatum.",
     "image": "/images/hero/hero-wide.jpg",
-    "productFilter": {"limit": 8},
+    "productFilter": {"diversify": 2, "limit": 8},
     "sections": [
       {"heading": "Blumen in Wien verschicken – so geht’s", "paragraphs": ["Strauß auswählen, Größe bestimmen, Lieferdatum im Kalender wählen, Empfängeradresse eingeben, bezahlen. Danach bekommst du eine Bestätigung per E-Mail mit einem Link zum Status deiner Bestellung.", "Wir liefern in alle 23 Wiener Bezirke, von Montag bis Sonntag. Die Liefergebühr hängt vom Bezirk ab: gratis, 4,90 € oder 7,90 €. Welche Stufe für deine Adresse gilt, siehst du nach Eingabe der Postleitzahl. Zur Wahl stehen einstündige Zeitfenster zwischen 9 und 22 Uhr."]},
-      {"heading": "Von Hand gebunden, direkt geliefert", "paragraphs": ["Jeder Strauß wird für deine Bestellung von Hand gebunden – von einer Wiener Floristik, mit der wir fest zusammenarbeiten. Ein Kurier holt ihn dort ab und fährt ohne Zwischenstopp zur Empfängeradresse."]}
+      {"heading": "Heute, express oder am Sonntag", "paragraphs": ["Bestellst du Montag bis Samstag bis 18:30 Uhr oder sonntags bis 17:45 Uhr, kann der Strauß noch am selben Tag kommen, solange für die Adresse ein Zeitfenster frei ist. Das früheste Zeitfenster von heute ist in der Kasse mit „Express“ markiert: Lieferung in 1–2 Stunden ohne Aufpreis, je nach Verfügbarkeit. Mehr dazu unter [Blumen heute liefern](/blumen-heute-liefern-wien).", "Geliefert wird an allen sieben Tagen der Woche, auch am Sonntag – siehe [Blumen am Wochenende liefern](/blumen-am-wochenende-liefern)."]},
+      {"heading": "Von Hand gebunden, direkt geliefert", "paragraphs": ["Jeder Strauß wird für deine Bestellung von Hand gebunden – von einer Wiener Floristik, mit der wir fest zusammenarbeiten. Ein Kurier holt ihn dort ab und fährt ohne Zwischenstopp zur Empfängeradresse."]},
+      {"heading": "An Firmen, Hotels und Krankenhäuser", "paragraphs": ["Gib im Checkout den Namen der Firma, des Hotels oder des Krankenhauses an und – wenn bekannt – Abteilung, Station oder Zimmernummer. Bei Firmen und Hotels wird an die Rezeption bzw. den Empfang zugestellt.", "Mehr dazu: [Blumen ins Büro liefern](/blumen-ins-buero-liefern), [Blumen ins Hotel liefern](/blumen-ins-hotel-liefern-wien) und [Blumen ins Krankenhaus liefern](/blumen-ins-krankenhaus-liefern-wien)."]}
     ],
-    "faqIds": ["f-where", "f-date", "f-window", "f-nobody"],
-    "seo": {"title": "Blumenversand Wien – Blumen liefern lassen", "description": "Blumen in Wien liefern lassen: von Hand gebundene Sträuße mit Wunschdatum und Zeitfenster. Lieferung in alle 23 Bezirke."}
+    "faqIds": ["f-where", "f-today", "f-express", "f-date", "f-window", "f-nobody"],
+    "seo": {"title": "Blumenversand Wien: Ablauf, Kosten, Lieferzeit", "description": "Blumenversand in Wien: alle 23 Bezirke, Liefergebühr gratis, 4,90 € oder 7,90 €, Zeitfenster 9–22 Uhr – auch am selben Tag und am Sonntag."}
   },
   {
     "slug": "blumen-zum-geburtstag",
@@ -25,7 +27,7 @@
       {"heading": "Wenn das Geburtstagskind nicht zu Hause ist", "paragraphs": ["Ist niemand da, wird der Strauß nach Möglichkeit bei Nachbar:innen abgegeben. Du bekommst eine E-Mail, sobald der Strauß unterwegs ist, und eine weitere, wenn er zugestellt wurde."]}
     ],
     "faqIds": ["f-date", "f-window", "f-card", "f-nobody"],
-    "seo": {"title": "Geburtstagsblumen verschicken in Wien – Ablauf, Zeitfenster und Kosten", "description": "So lässt du Blumen zum Geburtstag in Wien liefern: Wunschdatum wählen, Zeitfenster bestimmen. Mit Lieferkosten nach Bezirk."}
+    "seo": {"title": "Geburtstagsblumen verschicken: Ablauf & Kosten", "description": "So lässt du Blumen zum Geburtstag in Wien liefern: Wunschdatum wählen, Zeitfenster bestimmen. Mit Lieferkosten nach Bezirk."}
   },
   {
     "slug": "rosen-liefern",
@@ -39,7 +41,7 @@
       {"heading": "Was die Lieferung kostet", "paragraphs": ["Wir liefern in alle 23 Wiener Bezirke. Je nach Bezirk ist die Lieferung gratis oder kostet 4,90 € bzw. 7,90 €. Den Betrag für deine Adresse siehst du nach Eingabe der Postleitzahl."]}
     ],
     "faqIds": ["f-where", "f-window", "f-nobody", "f-anon"],
-    "seo": {"title": "Rosen liefern lassen in Wien – Ablauf, Zeitfenster und Kosten", "description": "Rosen in Wien liefern lassen: So laufen Bestellung und Kurierlieferung ab – mit Wunschdatum, stündlichen Zeitfenstern und Lieferkosten nach Bezirk."}
+    "seo": {"title": "Rosen liefern lassen in Wien – so geht’s", "description": "Rosen in Wien liefern lassen: So laufen Bestellung und Kurierlieferung ab – mit Wunschdatum, stündlichen Zeitfenstern und Lieferkosten nach Bezirk."}
   },
   {
     "slug": "valentinstag-blumen-wien",
@@ -240,7 +242,7 @@
     "headline": "Blumen zu Weihnachten liefern lassen.",
     "intro": "Rote Rosen, eine blühende Pflanze oder ein Adventskranz: weihnachtliche Grüße, von Hand gebunden und in Wien geliefert – für alle, die du über die Feiertage nicht besuchen kannst.",
     "image": "/images/products/sortiment/xxl-rote-anthurien-im-topf-1.jpg",
-    "productFilter": {"occasions": ["liebe", "jahrestag", "danke", "geburtstag", "einfach-so"], "colors": ["rot"], "seasons": ["winter", "ganzjaehrig"], "limit": 8},
+    "productFilter": {"occasions": ["liebe", "jahrestag", "danke", "geburtstag", "einfach-so"], "colors": ["rot"], "seasons": ["winter", "ganzjaehrig"], "pin": ["weihnachtskranz-rot", "weihnachtskranz-gold-rot", "adventskraenze"], "limit": 8},
     "sections": [
       {"heading": "Rot, Weiß und Grün", "paragraphs": ["Rot ist die Farbe der Weihnachtszeit: rote Rosen, rote Anthurien oder eine Bromelie mit roter Blüte. Weiße Rosen und Orchideen wirken dagegen still und festlich.", "Pflanzen im Topf haben über die Feiertage einen Vorteil – sie bleiben weit über Weihnachten hinaus schön."]},
       {"heading": "Liefertermine rund um den 24. Dezember", "paragraphs": ["Der 24. Dezember fällt 2026 auf einen Donnerstag. Welche Tage rund um die Feiertage für die Lieferung frei sind, siehst du im Kalender: Tage ohne Lieferung sind ausgegraut.", "In der Woche vor Weihnachten ist viel los. Bestell früh, dann bekommst du das Zeitfenster, das zu eurem Tag passt – stündlich zwischen 9 und 22 Uhr."]},
@@ -524,13 +526,14 @@
     "headline": "Blumen heute noch liefern lassen in Wien.",
     "intro": "Vergessen, kurzfristig eingeladen oder spontan verliebt? In Wien ist eine Lieferung am selben Tag möglich, solange für die Adresse noch ein Zeitfenster frei ist.",
     "image": "/images/editorial/florist.jpg",
-    "productFilter": {"sameDayOnly": true, "limit": 8},
+    "productFilter": {"sameDayOnly": true, "sort": "price-asc", "diversify": 2, "limit": 8},
     "sections": [
       {"heading": "Bis wann du bestellen kannst", "paragraphs": ["Bestellst du von Montag bis Samstag bis 18:30 Uhr oder am Sonntag bis 17:45 Uhr, kann der Strauß noch am selben Tag kommen – solange für die Adresse ein Zeitfenster frei ist. Je später du bestellst, desto weniger Fenster bleiben übrig.", "Welche Fenster heute noch gehen, siehst du, sobald du die Postleitzahl eingibst, und noch einmal im Checkout. Versprechen können wir die Lieferung am selben Tag nicht – aber du siehst vor dem Bezahlen, was möglich ist."]},
+      {"heading": "Express in 1–2 Stunden", "paragraphs": ["Eilt es? Bestell wie gewohnt und wähl in der Kasse das früheste Zeitfenster von heute – es ist mit „Express“ markiert. Dann kommt der Strauß je nach Verfügbarkeit in 1–2 Stunden, ohne Aufpreis.", "Das klappt, wenn du Montag bis Samstag bis 18:30 Uhr oder sonntags bis 17:45 Uhr bestellst und für die Adresse noch ein Zeitfenster frei ist. Ob Express heute noch geht, siehst du nach Eingabe der Postleitzahl – vor dem Bezahlen."]},
       {"heading": "Auch heute von Hand gebunden", "paragraphs": ["Jeder Strauß wird für deine Bestellung gebunden, auch kurzfristig. Ein Kurier holt ihn in der Floristik ab und fährt direkt zur Empfängeradresse.", "Ist heute kein Fenster mehr frei, wähl den nächsten Tag – wir liefern an allen sieben Tagen der Woche."]}
     ],
-    "faqIds": ["f-today", "f-where", "f-window"],
-    "seo": {"title": "Blumen heute liefern lassen in Wien", "description": "Blumen am selben Tag in Wien: möglich, solange ein Zeitfenster frei ist. Mo–Sa bis 18:30 Uhr, So bis 17:45 Uhr bestellen."}
+    "faqIds": ["f-today", "f-express", "f-where", "f-window"],
+    "seo": {"title": "Blumen heute & express liefern lassen in Wien", "description": "Blumen heute in Wien liefern lassen: Mo–Sa bis 18:30, So bis 17:45 Uhr bestellen. Express in 1–2 Stunden ohne Aufpreis, solange ein Fenster frei ist."}
   },
   {
     "slug": "blumen-am-abend-liefern",
@@ -564,16 +567,17 @@
   {
     "slug": "blumen-am-wochenende-liefern",
     "title": "Blumen am Wochenende liefern",
-    "headline": "Blumen am Samstag und Sonntag liefern lassen.",
+    "headline": "Blumen am Sonntag und Samstag liefern lassen.",
     "intro": "Am Wochenende sind die meisten Menschen zu Hause – die beste Zeit für einen Strauß. In Wien liefern wir auch samstags und sonntags.",
     "image": "/images/hero/hero-blumen-wide.jpg",
-    "productFilter": {"limit": 8},
+    "productFilter": {"diversify": 1, "limit": 8},
     "sections": [
       {"heading": "Samstag und Sonntag", "paragraphs": ["Im Kalender kannst du jeden Tag der Woche wählen, auch Samstag und Sonntag. Zeitfenster gibt es stündlich zwischen 9 und 22 Uhr – für einen Strauß zum Wochenendfrühstück, zum Sonntagsbesuch bei den Eltern oder zum Abendessen.", "Auch am Wochenende ist eine Lieferung am selben Tag möglich, solange ein Fenster frei ist: samstags bei Bestellung bis 18:30 Uhr, sonntags bis 17:45 Uhr."]},
-      {"heading": "Feste, die auf einen Sonntag fallen", "paragraphs": ["Muttertag, Vatertag und Ostersonntag sind immer Sonntage, und auch der Valentinstag fällt 2027 auf einen Sonntag. Weil wir sonntags liefern, kann der Strauß am Tag selbst ankommen. An solchen Tagen ist viel los – bestell früh, damit dein Zeitfenster frei ist.", "Ob an einzelnen Feiertagen geliefert wird, zeigt dir der Kalender: Tage ohne Lieferung sind ausgegraut."]}
+      {"heading": "Express auch am Sonntag", "paragraphs": ["Auch am Wochenende gibt es die Express-Lieferung in 1–2 Stunden ohne Aufpreis, je nach Verfügbarkeit: Bestell sonntags bis 17:45 Uhr oder samstags bis 18:30 Uhr und wähl in der Kasse das früheste Zeitfenster von heute – es ist mit „Express“ markiert."]},
+      {"heading": "Feste, die auf einen Sonntag fallen", "paragraphs": ["[Muttertag](/muttertag-blumen-wien), [Vatertag](/vatertag-blumen) und Ostersonntag sind immer Sonntage, und auch der [Valentinstag](/valentinstag-blumen-wien) fällt 2027 auf einen Sonntag. Weil wir sonntags liefern, kann der Strauß am Tag selbst ankommen. An solchen Tagen ist viel los – bestell früh, damit dein Zeitfenster frei ist.", "Ob an einzelnen Feiertagen geliefert wird, zeigt dir der Kalender: Tage ohne Lieferung sind ausgegraut."]}
     ],
-    "faqIds": ["f-date", "f-window", "f-today"],
-    "seo": {"title": "Blumen am Wochenende liefern – Wien", "description": "Blumen am Samstag und Sonntag in Wien liefern lassen: stündliche Zeitfenster von 9 bis 22 Uhr, am selben Tag möglich, solange ein Fenster frei ist."}
+    "faqIds": ["f-date", "f-window", "f-today", "f-express"],
+    "seo": {"title": "Blumen am Sonntag liefern lassen in Wien", "description": "Blumen am Sonntag und Samstag in Wien liefern lassen: Zeitfenster 9–22 Uhr, am selben Tag bei Bestellung bis 17:45 (Sa 18:30), wenn ein Fenster frei ist."}
   },
   {
     "slug": "gratis-blumenlieferung-wien",
@@ -604,5 +608,37 @@
     ],
     "faqIds": ["f-where", "f-photo", "f-payment"],
     "seo": {"title": "Günstige Blumen in Wien – unter 40 €", "description": "Günstige Blumen in Wien: Sträuße und Pflanzen ab höchstens 40 €, von Hand gebunden. Liefergebühr je nach Bezirk gratis, 4,90 € oder 7,90 €."}
+  },
+  {
+    "slug": "blumen-ins-krankenhaus-liefern-wien",
+    "title": "Blumen ins Krankenhaus liefern",
+    "headline": "Blumen ins Krankenhaus liefern lassen in Wien.",
+    "intro": "Wer im Spital liegt, freut sich über ein Zeichen von draußen. Wir bringen von Hand gebundene Sträuße in Wiener Krankenhäuser – in alle 23 Bezirke, an allen sieben Tagen der Woche.",
+    "image": "/images/products/sortiment/gelb-bouquet-1.jpg",
+    "productFilter": {"occasions": ["gute-besserung", "einfach-so"], "colors": ["gelb", "orange", "rosa"], "limit": 8},
+    "sections": [
+      {"heading": "Vorher kurz auf der Station nachfragen", "paragraphs": ["Ob Schnittblumen im Zimmer erlaubt sind, regelt jedes Krankenhaus selbst – oft sogar jede Station. Frag deshalb vorher bei der Patientin oder dem Patienten, bei Angehörigen oder direkt auf der Station nach. So kommt der Strauß dort an, wo er Freude macht.", "Topfpflanzen haben wir hier bewusst weggelassen: Ob Pflanzen mit Erde im Patientenzimmer stehen dürfen, ist unterschiedlich geregelt. Ein Strauß lässt sich dagegen einfach ins Wasser stellen."]},
+      {"heading": "So findet der Strauß ins richtige Zimmer", "paragraphs": ["Gib im Checkout als Empfänger den vollen Namen der Patientin oder des Patienten an und als Adresse die Anschrift des Krankenhauses. Station und Zimmernummer schreibst du in den Hinweis für die Zustellung, damit der Kurier den Strauß richtig zuordnen kann.", "Wie die Übergabe im jeweiligen Haus abläuft – am Empfang oder direkt auf der Station –, hängt von den Regeln des Krankenhauses ab. Über den Status deiner Bestellung informieren wir dich per E-Mail."]},
+      {"heading": "Heute noch oder zum Wunschtermin", "paragraphs": ["Im Kalender wählst du den Liefertag und ein einstündiges Zeitfenster zwischen 9 und 22 Uhr, auch am Wochenende. Nimm lieber ein Fenster tagsüber als spät am Abend, damit der Strauß noch in Ruhe ins Zimmer kommen kann.", "Soll es schnell gehen: Bestellst du Montag bis Samstag bis 18:30 Uhr oder sonntags bis 17:45 Uhr, ist eine Lieferung am selben Tag möglich, solange für die Adresse ein Zeitfenster frei ist. Das früheste Fenster des Tages ist im Checkout als „Express“ markiert – Lieferung in 1–2 Stunden, ohne Aufpreis."]},
+      {"heading": "Welcher Strauß passt", "paragraphs": ["Helle, freundliche Farben wie Gelb, Orange und zartes Rosa bringen Farbe in ein Krankenzimmer. Ein kleiner oder mittlerer Strauß passt besser auf das Nachtkästchen als ein ausladendes Bouquet.", "Alle Sträuße für den Anlass findest du unter [Gute Besserung](/anlaesse/gute-besserung). Für das Team, das sich kümmert, gibt es eigene Ideen: [Blumen für Ärzt:innen und Praxisteam](/blumen-fuer-aerzte-und-praxisteam)."]}
+    ],
+    "faqIds": ["f-today", "f-express", "f-window", "f-anon"],
+    "seo": {"title": "Blumen ins Krankenhaus liefern lassen – Wien", "description": "Blumen ins Krankenhaus in Wien liefern lassen: Sträuße mit Wunschtermin und Zeitfenster 9–22 Uhr, auch am selben Tag. Tipps zu Station und Zimmer."}
+  },
+  {
+    "slug": "blumen-ins-hotel-liefern-wien",
+    "title": "Blumen ins Hotel liefern",
+    "headline": "Blumen ins Hotel oder Restaurant liefern lassen in Wien.",
+    "intro": "Ein Willkommensgruß für Gäste von weit her, eine Überraschung zum Jahrestag oder ein Strauß zum Geburtstagsessen: Wir liefern von Hand gebundene Blumen an Hotels und Restaurants in ganz Wien.",
+    "image": "/images/editorial/strauss-wiener-kaffeehaus.jpg",
+    "productFilter": {"occasions": ["jahrestag", "geburtstag", "liebe", "einfach-so"], "colors": ["weiss", "creme"], "diversify": 1, "limit": 8},
+    "sections": [
+      {"heading": "Lieferung ins Hotel", "paragraphs": ["Gib im Checkout Name und Adresse des Hotels an und den vollen Namen des Gastes, so wie er in der Buchung steht. Kennst du die Zimmernummer, schreib sie dazu. Zugestellt wird an die Rezeption; wie der Strauß ins Zimmer kommt, entscheidet das Hotel.", "Wähle einen Liefertag ab dem Anreisetag. Ist der Gast an diesem Tag noch nicht da, frag am besten vorher beim Hotel, ob die Rezeption den Strauß bis zur Ankunft aufbewahrt. Ein Hinweis für die Zustellung, etwa „Gast reist am Abend an“, hilft dem Team am Empfang."]},
+      {"heading": "Lieferung ins Restaurant", "paragraphs": ["Zum Essen am Jahrestag oder zum Geburtstag kann der Strauß direkt ins Restaurant kommen. Gib Name und Adresse des Restaurants an, dazu den Namen, auf den der Tisch reserviert ist, und wähle ein Zeitfenster vor der Reservierung.", "Sag dem Restaurant vorher Bescheid, dass Blumen kommen – dann weiß das Team, für wen der Strauß ist, und kann ihn bis zu eurer Ankunft ins Wasser stellen."]},
+      {"heading": "Termine – auch wenn du nicht in Wien bist", "paragraphs": ["Wir liefern in alle 23 Wiener Bezirke, von Montag bis Sonntag, in einstündigen Zeitfenstern zwischen 9 und 22 Uhr Wiener Zeit. Bestellst du Montag bis Samstag bis 18:30 Uhr oder sonntags bis 17:45 Uhr, kann der Strauß noch am selben Tag kommen, solange ein Zeitfenster frei ist.", "Bezahlt wird sicher über einen Zahlungsdienstleister. Den Shop gibt es in 25 Sprachen – praktisch, wenn Gäste aus dem Ausland selbst bestellen. Fragen beantworten wir persönlich, auch per WhatsApp."]},
+      {"heading": "Welche Blumen passen", "paragraphs": ["Weiß und Creme wirken im Hotelzimmer wie auf dem gedeckten Tisch ruhig und festlich. Für einen längeren Aufenthalt oder als Dank an das Team eines Hauses ist eine Orchidee im Topf eine Alternative zum Strauß.", "Für Geschäftspartner und Firmengäste findest du weitere Ideen unter [Kundengeschenke](/kundengeschenke-blumen) und auf der Seite für [Firmenkunden](/firmenkunden)."]}
+    ],
+    "faqIds": ["f-business", "f-window", "f-date", "f-today"],
+    "seo": {"title": "Blumen ins Hotel oder Restaurant liefern – Wien", "description": "Blumen ins Hotel oder Restaurant in Wien liefern lassen: Zustellung an die Rezeption, Zeitfenster 9–22 Uhr, Lieferung in alle 23 Bezirke."}
   }
 ]

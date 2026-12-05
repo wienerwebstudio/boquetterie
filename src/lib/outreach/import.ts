@@ -1,5 +1,6 @@
-import type { OutreachCategory, OutreachContact, OutreachSalutation } from "@/types/outreach";
+import type { OutreachCategory, OutreachContact, OutreachLegalBasis, OutreachSalutation } from "@/types/outreach";
 import { isValidEmail, normalizeEmail } from "./format";
+import { parseDay, parseLegalBasis } from "./legal";
 
 /**
  * CSV/TSV import for outreach contacts (pure).
@@ -10,7 +11,8 @@ import { isValidEmail, normalizeEmail } from "./format";
 
 export type ImportField =
   | "company" | "salutation" | "firstName" | "lastName" | "name" | "email" | "phone"
-  | "district" | "category" | "website" | "notes" | "tags";
+  | "district" | "category" | "website" | "notes" | "tags"
+  | "legalBasis" | "consentAt" | "consentNote" | "ecgCheckedAt";
 
 export const IMPORT_FIELD_LABELS: Record<ImportField, string> = {
   company: "Firma",
@@ -25,6 +27,10 @@ export const IMPORT_FIELD_LABELS: Record<ImportField, string> = {
   website: "Website",
   notes: "Notiz",
   tags: "Tags",
+  legalBasis: "Rechtsgrundlage",
+  consentAt: "Einwilligung am",
+  consentNote: "Nachweis",
+  ecgCheckedAt: "ECG geprüft am",
 };
 
 /** Header aliases (lower case, without spaces, dots, dashes, underscores). */
@@ -41,6 +47,10 @@ const ALIASES: Record<ImportField, string[]> = {
   website: ["website", "webseite", "homepage", "url", "web", "internet", "www"],
   notes: ["notiz", "notizen", "note", "notes", "bemerkung", "bemerkungen", "kommentar", "comment", "info"],
   tags: ["tags", "tag", "schlagworte", "labels"],
+  legalBasis: ["rechtsgrundlage", "grundlage", "legalbasis", "einwilligung", "consent"],
+  consentAt: ["einwilligungam", "einwilligungsdatum", "datumeinwilligung", "consentdate", "consentat"],
+  consentNote: ["nachweis", "einwilligungsnachweis", "consentnote", "consentproof"],
+  ecgCheckedAt: ["ecggeprüftam", "ecggeprueftam", "ecggeprüft", "ecggeprueft", "ecgcheck", "ecgcheckedat", "ecgliste", "ecglistegeprüft"],
 };
 
 const norm = (h: string) => h.trim().toLowerCase().replace(/^﻿/, "").replace(/[\s._\-/()]+/g, "");
@@ -123,7 +133,11 @@ export function parseCategory(raw: string): OutreachCategory {
   if (/bestatt|funeral|trauer|friedhof/.test(v)) return "bestattung";
   if (/hotel|pension|hostel|apartment/.test(v)) return "hotel";
   if (/büro|buero|firma|office|unternehmen|kanzlei|agentur|praxis|company|corporate/.test(v)) return "buero";
+  if (/presse|redaktion|magazin|zeitung|journal|blog|medien|press|media|radio|podcast/.test(v)) return "presse";
+  if (/communit|expat|diaspora/.test(v)) return "community";
+  if (/hochzeit|wedding|trauung|braut/.test(v)) return "hochzeit";
   if (/restaurant|café|cafe|kaffee|bar|gastro|bistro|heuriger|beisl/.test(v)) return "restaurant";
+  if (/location|event|palais|veranstalt|catering/.test(v)) return "event";
   return "sonstiges";
 }
 
@@ -139,6 +153,10 @@ export interface ImportDraft {
   website: string;
   notes: string;
   tags: string[];
+  legalBasis?: OutreachLegalBasis;
+  consentAt?: string;
+  consentNote?: string;
+  ecgCheckedAt?: string;
 }
 
 export type ImportRowState = "new" | "duplicate" | "duplicate-in-file" | "invalid" | "unsubscribed";
@@ -185,7 +203,18 @@ function rowToDraft(cells: string[], columns: (ImportField | null)[], defaultCat
     website: get("website").slice(0, 300),
     notes: get("notes").slice(0, 2000),
     tags: get("tags").split(/[,;|]/).map((s) => s.trim()).filter(Boolean).slice(0, 20),
+    ...optional({
+      legalBasis: parseLegalBasis(get("legalBasis")),
+      consentAt: parseDay(get("consentAt")),
+      consentNote: get("consentNote").slice(0, 500),
+      ecgCheckedAt: parseDay(get("ecgCheckedAt")),
+    }),
   };
+}
+
+/** Drops empty values so drafts without legal columns keep their old shape. */
+function optional<T extends Record<string, string | undefined>>(o: T): Partial<T> {
+  return Object.fromEntries(Object.entries(o).filter(([, v]) => v)) as Partial<T>;
 }
 
 /**
@@ -257,6 +286,11 @@ export function applyImport(
         website: pick(d.website, c.website),
         notes: pick(d.notes, c.notes),
         tags: [...new Set([...c.tags, ...d.tags])],
+        // Legal basis: only a non-empty imported value replaces the stored one.
+        legalBasis: d.legalBasis ?? c.legalBasis,
+        consentAt: d.consentAt || c.consentAt,
+        consentNote: d.consentNote || c.consentNote,
+        ecgCheckedAt: d.ecgCheckedAt || c.ecgCheckedAt,
         updatedAt: now,
         history: [...c.history, { at: now, type: "updated", text: "Per Import aktualisiert" }],
       };

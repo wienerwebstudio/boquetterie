@@ -15,6 +15,7 @@ const send = (over: Partial<OutreachSend> = {}): OutreachSend => ({
 const contact = (over: Partial<OutreachContact> = {}): OutreachContact => ({
   id: "c1", company: "", salutation: "", firstName: "", lastName: "", email: "a@b.at", phone: "", district: "", category: "hotel", website: "",
   notes: "", status: "angeschrieben", tags: [], noteEntries: [], history: [], createdAt: "", updatedAt: "",
+  legalBasis: "einwilligung", consentAt: "2026-11-01", consentNote: "im Gespräch an der Rezeption",
   ...over,
 });
 

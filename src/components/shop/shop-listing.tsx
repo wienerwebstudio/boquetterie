@@ -11,7 +11,9 @@ export type RawSearchParams = Record<string, string | string[] | undefined>;
 
 /**
  * Listing layout shared by /blumen, /blumen/[category] and /anlaesse/[slug]:
- * sticky filter rail on desktop, toolbar + sheet on mobile, streamed product grid.
+ * sticky filter rail on desktop, toolbar + sheet on mobile, product grid (streamed when filtered).
+ * There is deliberately no loading.tsx on these routes: it would move the whole page (H1 included)
+ * into a hidden streaming fragment behind the footer.
  */
 export async function ShopListing({ searchParams, pathname, fixed = {}, hide: hideProp = [] }: {
   searchParams: RawSearchParams; pathname: string; fixed?: FixedFilter; hide?: FilterKey[];
@@ -38,9 +40,16 @@ export async function ShopListing({ searchParams, pathname, fixed = {}, hide: hi
         </div>
       </div>
       <div className="min-w-0">
-        <Suspense key={key} fallback={<ProductGridSkeleton withToolbar label={m.shop.results.loading} />}>
+        {/* The unfiltered listing (the indexable URL) renders inline, so heading and products sit in
+            <main> of the first HTML response – also for crawlers that run no JavaScript.
+            Filtered variants stream behind a skeleton. */}
+        {key ? (
+          <Suspense key={key} fallback={<ProductGridSkeleton withToolbar label={m.shop.results.loading} />}>
+            <ProductResults params={params} pathname={pathname} fixed={fixed} hide={hide} options={options} />
+          </Suspense>
+        ) : (
           <ProductResults params={params} pathname={pathname} fixed={fixed} hide={hide} options={options} />
-        </Suspense>
+        )}
       </div>
     </div>
   );

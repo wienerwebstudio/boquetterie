@@ -5,7 +5,7 @@ import { usePathname, useSearchParams } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import {
   LayoutDashboard, ShoppingBag, Flower2, Layers, Sparkles, Gift, Truck, Ticket, MessageCircleQuestionMark,
-  Star, MessageSquareText, Repeat, Inbox, PanelsTopLeft, FileText, Globe, Images, Settings, Mail, BellRing, Menu, X, LogOut, ExternalLink, Wallet, Store, Send, FileSignature, HandCoins, BarChart3, CalendarDays, CalendarRange, UserX, Hourglass,
+  Star, MessageSquareText, Repeat, Inbox, PanelsTopLeft, FileText, Globe, Images, Settings, Mail, BellRing, Menu, X, LogOut, ExternalLink, Wallet, Store, Send, FileSignature, HandCoins, BarChart3, CalendarDays, CalendarRange, UserX, Hourglass, Bot,
 } from "lucide-react";
 import { cn } from "@/lib/format";
 
@@ -37,6 +37,7 @@ const NAV: { href: string; label: string; icon: typeof LayoutDashboard; group?: 
   { href: "/admin/startseite", label: "Startseite", icon: PanelsTopLeft },
   { href: "/admin/seiten", label: "Seiten", icon: FileText },
   { href: "/admin/landingpages", label: "Landingpages", icon: Globe },
+  { href: "/admin/seo", label: "SEO & KI", icon: Bot },
   { href: "/admin/medien", label: "Medien", icon: Images },
   { href: "/admin/einstellungen", label: "Einstellungen", icon: Settings, group: "System" },
   { href: "/admin/newsletter", label: "Newsletter", icon: Mail },

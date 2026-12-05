@@ -3,7 +3,8 @@ import {
   bodyLinks, bodyToHtml, bodyToText, escapeHtml, fillPlaceholders, inlineHtml, isSafeUrl, missingPlaceholders, parseBody, placeholderValues, salutationLine,
 } from "@/lib/outreach/format";
 import { outreachBrand, renderOutreachMail } from "@/lib/outreach/render";
-import { starterTemplates } from "@/lib/outreach/starter-templates";
+import { missingStarterTemplates, starterTemplates } from "@/lib/outreach/starter-templates";
+import { unresolvedPlaceholders } from "@/lib/outreach/queue";
 import type { SiteSettings } from "@/types";
 import type { OutreachTemplate } from "@/types/outreach";
 
@@ -127,7 +128,7 @@ describe("starter templates", () => {
     expect(all.map((t) => t.name)).toEqual(expect.arrayContaining([
       "Partneranfrage Florist", "B2B Bestattungshaus", "B2B Hotel", "B2B Büro & Firmen", "B2B Restaurant & Café", "Nachfass-Mail (kurz)",
     ]));
-    expect(all.filter((t) => t.language === "en").map((t) => t.category).sort()).toEqual(["buero", "hotel"]);
+    expect(all.filter((t) => t.language === "en" && !t.id.match(/^tpl_(pr|hotel_concierge|hochzeit)_/)).map((t) => t.category).sort()).toEqual(["buero", "hotel"]);
     expect(new Set(all.map((t) => t.id)).size).toBe(all.length);
   });
   it("invent no prices, discounts or partner names and start with the salutation", () => {
@@ -137,5 +138,56 @@ describe("starter templates", () => {
       expect(t.body.startsWith("{Anrede}"), t.name).toBe(true);
       for (const url of bodyLinks(t.body)) expect(url, t.name).toMatch(/^https:\/\/blumora\.at(\/|$)/);
     }
+  });
+
+  it("include the PR and network drafts V1–V7 (OP-11) with their categories", () => {
+    const byId = new Map(all.map((t) => [t.id, t]));
+    expect([...byId.keys()]).toEqual(expect.arrayContaining([
+      "tpl_pr_ratgeber", "tpl_pr_presse", "tpl_pr_presse_en", "tpl_pr_community", "tpl_pr_expat_en",
+      "tpl_hotel_concierge_en", "tpl_hochzeit", "tpl_hochzeit_en", "tpl_event",
+    ]));
+    expect(byId.get("tpl_pr_ratgeber")?.category).toBe("presse");
+    expect(byId.get("tpl_pr_presse_en")?.language).toBe("en");
+    expect(byId.get("tpl_pr_expat_en")?.category).toBe("community");
+    expect(byId.get("tpl_hochzeit")?.category).toBe("hochzeit");
+    expect(byId.get("tpl_event")?.category).toBe("event");
+  });
+
+  it("keep owner-only facts as [ ] placeholders, so the drafts cannot be queued unedited", () => {
+    for (const id of ["tpl_pr_ratgeber", "tpl_pr_presse", "tpl_pr_presse_en", "tpl_pr_community"]) {
+      expect(unresolvedPlaceholders(all.find((t) => t.id === id)!).length, id).toBeGreaterThan(0);
+    }
+    // Founding story, contact person, ChatGPT figures and the old domain need the owners' release.
+    const presse = all.find((t) => t.id === "tpl_pr_presse")!.body;
+    expect(presse).toMatch(/\[Gründungsdatum[^\]]*\]/);
+    expect(presse).toMatch(/\[optional, nur mit ausdrücklicher Freigabe[^\]]*ChatGPT[^\]]*\]/);
+    expect(presse).toMatch(/\[optional, nur nach rechtlicher Freigabe: „vorher bloomery\.at“\]/);
+    // The original B2B starters stay sendable as they are.
+    for (const id of ["tpl_partner_florist", "tpl_b2b_hotel", "tpl_followup", "tpl_b2b_buero_en"]) {
+      expect(unresolvedPlaceholders(all.find((t) => t.id === id)!), id).toEqual([]);
+    }
+  });
+
+  it("state express only with its condition", () => {
+    for (const t of all.filter((x) => /express/i.test(x.body))) {
+      expect(t.body, t.name).toMatch(/je nach Verfügbarkeit|wenn ein Fenster frei ist|depending on availability|when a window is free/);
+    }
+  });
+});
+
+describe("missingStarterTemplates", () => {
+  const now = "2026-12-05T10:00:00.000Z";
+  it("adds only starters whose id is missing and never touches existing ones", () => {
+    const existing = starterTemplates("2026-11-19T00:00:00.000Z").filter((t) => !t.id.startsWith("tpl_pr_"));
+    const missing = missingStarterTemplates(existing, now);
+    expect(missing.map((t) => t.id).sort()).toEqual(["tpl_pr_community", "tpl_pr_expat_en", "tpl_pr_presse", "tpl_pr_presse_en", "tpl_pr_ratgeber"]);
+    expect(missing.every((t) => t.starter && t.createdAt === now && t.attachments.length === 0)).toBe(true);
+  });
+  it("returns nothing when every starter exists, even if edited", () => {
+    const edited = starterTemplates(now).map((t) => ({ ...t, body: "geändert" }));
+    expect(missingStarterTemplates(edited, now)).toEqual([]);
+  });
+  it("returns all starters for an empty list", () => {
+    expect(missingStarterTemplates([], now)).toHaveLength(starterTemplates(now).length);
   });
 });

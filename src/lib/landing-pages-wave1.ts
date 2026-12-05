@@ -448,7 +448,7 @@ export const LANDING_PAGES_WAVE1: LandingPage[] = [
     headline: "Blumen zu Weihnachten liefern lassen.",
     intro: "Rote Rosen, eine blühende Pflanze oder ein Adventskranz: weihnachtliche Grüße, von Hand gebunden und in Wien geliefert – für alle, die du über die Feiertage nicht besuchen kannst.",
     image: "/images/products/sortiment/xxl-rote-anthurien-im-topf-1.jpg",
-    productFilter: { occasions: ["liebe", "jahrestag", "danke", "geburtstag", "einfach-so"], colors: ["rot"], seasons: ["winter", "ganzjaehrig"], limit: 8 },
+    productFilter: { occasions: ["liebe", "jahrestag", "danke", "geburtstag", "einfach-so"], colors: ["rot"], seasons: ["winter", "ganzjaehrig"], pin: ["weihnachtskranz-rot", "weihnachtskranz-gold-rot", "adventskraenze"], limit: 8 },
     sections: [
       {
         heading: "Rot, Weiß und Grün",
@@ -1078,13 +1078,20 @@ export const LANDING_PAGES_WAVE1: LandingPage[] = [
     headline: "Blumen heute noch liefern lassen in Wien.",
     intro: "Vergessen, kurzfristig eingeladen oder spontan verliebt? In Wien ist eine Lieferung am selben Tag möglich, solange für die Adresse noch ein Zeitfenster frei ist.",
     image: "/images/editorial/florist.jpg",
-    productFilter: { sameDayOnly: true, limit: 8 },
+    productFilter: { sameDayOnly: true, sort: "price-asc", diversify: 2, limit: 8 },
     sections: [
       {
         heading: "Bis wann du bestellen kannst",
         paragraphs: [
           "Bestellst du von Montag bis Samstag bis 18:30 Uhr oder am Sonntag bis 17:45 Uhr, kann der Strauß noch am selben Tag kommen – solange für die Adresse ein Zeitfenster frei ist. Je später du bestellst, desto weniger Fenster bleiben übrig.",
           "Welche Fenster heute noch gehen, siehst du, sobald du die Postleitzahl eingibst, und noch einmal im Checkout. Versprechen können wir die Lieferung am selben Tag nicht – aber du siehst vor dem Bezahlen, was möglich ist.",
+        ],
+      },
+      {
+        heading: "Express in 1–2 Stunden",
+        paragraphs: [
+          "Eilt es? Bestell wie gewohnt und wähl in der Kasse das früheste Zeitfenster von heute – es ist mit „Express“ markiert. Dann kommt der Strauß je nach Verfügbarkeit in 1–2 Stunden, ohne Aufpreis.",
+          "Das klappt, wenn du Montag bis Samstag bis 18:30 Uhr oder sonntags bis 17:45 Uhr bestellst und für die Adresse noch ein Zeitfenster frei ist. Ob Express heute noch geht, siehst du nach Eingabe der Postleitzahl – vor dem Bezahlen.",
         ],
       },
       {
@@ -1095,10 +1102,10 @@ export const LANDING_PAGES_WAVE1: LandingPage[] = [
         ],
       },
     ],
-    faqIds: ["f-today", "f-where", "f-window"],
+    faqIds: ["f-today", "f-express", "f-where", "f-window"],
     seo: {
-      title: "Blumen heute liefern lassen in Wien",
-      description: "Blumen am selben Tag in Wien: möglich, solange ein Zeitfenster frei ist. Mo–Sa bis 18:30 Uhr, So bis 17:45 Uhr bestellen.",
+      title: "Blumen heute & express liefern lassen in Wien",
+      description: "Blumen heute in Wien liefern lassen: Mo–Sa bis 18:30, So bis 17:45 Uhr bestellen. Express in 1–2 Stunden ohne Aufpreis, solange ein Fenster frei ist.",
     },
   },
   {
@@ -1166,10 +1173,10 @@ export const LANDING_PAGES_WAVE1: LandingPage[] = [
   {
     slug: "blumen-am-wochenende-liefern",
     title: "Blumen am Wochenende liefern",
-    headline: "Blumen am Samstag und Sonntag liefern lassen.",
+    headline: "Blumen am Sonntag und Samstag liefern lassen.",
     intro: "Am Wochenende sind die meisten Menschen zu Hause – die beste Zeit für einen Strauß. In Wien liefern wir auch samstags und sonntags.",
     image: "/images/hero/hero-blumen-wide.jpg",
-    productFilter: { limit: 8 },
+    productFilter: { diversify: 1, limit: 8 },
     sections: [
       {
         heading: "Samstag und Sonntag",
@@ -1179,17 +1186,23 @@ export const LANDING_PAGES_WAVE1: LandingPage[] = [
         ],
       },
       {
+        heading: "Express auch am Sonntag",
+        paragraphs: [
+          "Auch am Wochenende gibt es die Express-Lieferung in 1–2 Stunden ohne Aufpreis, je nach Verfügbarkeit: Bestell sonntags bis 17:45 Uhr oder samstags bis 18:30 Uhr und wähl in der Kasse das früheste Zeitfenster von heute – es ist mit „Express“ markiert.",
+        ],
+      },
+      {
         heading: "Feste, die auf einen Sonntag fallen",
         paragraphs: [
-          "Muttertag, Vatertag und Ostersonntag sind immer Sonntage, und auch der Valentinstag fällt 2027 auf einen Sonntag. Weil wir sonntags liefern, kann der Strauß am Tag selbst ankommen. An solchen Tagen ist viel los – bestell früh, damit dein Zeitfenster frei ist.",
+          "[Muttertag](/muttertag-blumen-wien), [Vatertag](/vatertag-blumen) und Ostersonntag sind immer Sonntage, und auch der [Valentinstag](/valentinstag-blumen-wien) fällt 2027 auf einen Sonntag. Weil wir sonntags liefern, kann der Strauß am Tag selbst ankommen. An solchen Tagen ist viel los – bestell früh, damit dein Zeitfenster frei ist.",
           "Ob an einzelnen Feiertagen geliefert wird, zeigt dir der Kalender: Tage ohne Lieferung sind ausgegraut.",
         ],
       },
     ],
-    faqIds: ["f-date", "f-window", "f-today"],
+    faqIds: ["f-date", "f-window", "f-today", "f-express"],
     seo: {
-      title: "Blumen am Wochenende liefern – Wien",
-      description: "Blumen am Samstag und Sonntag in Wien liefern lassen: stündliche Zeitfenster von 9 bis 22 Uhr, am selben Tag möglich, solange ein Fenster frei ist.",
+      title: "Blumen am Sonntag liefern lassen in Wien",
+      description: "Blumen am Sonntag und Samstag in Wien liefern lassen: Zeitfenster 9–22 Uhr, am selben Tag bei Bestellung bis 17:45 (Sa 18:30), wenn ein Fenster frei ist.",
     },
   },
   {

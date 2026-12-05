@@ -88,6 +88,8 @@ const layout = {
       giftFinder: "Geschenkfinder",
       reminder: "Erinnerung",
       business: "Firmenkunden",
+      /** Footer link to the press page (/presse) – shown in German and English only. */
+      press: "Presse",
       imprint: "Impressum",
       privacy: "Datenschutz",
       terms: "AGB",

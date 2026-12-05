@@ -4,7 +4,8 @@ import { getSettings } from "@/lib/cms";
 export default async function manifest(): Promise<MetadataRoute.Manifest> {
   const settings = await getSettings();
   return {
-    name: settings.seo.defaultTitle,
+    // The brand, not the home page's SEO title ("Blumen bestellen & liefern in Wien – … | Blumora").
+    name: settings.brand.name,
     short_name: settings.brand.name,
     description: settings.seo.defaultDescription,
     lang: "de-AT",

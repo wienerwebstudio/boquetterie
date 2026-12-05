@@ -12,6 +12,12 @@ import { COLOR_OPTIONS, STYLE_OPTIONS } from "@/lib/catalog";
 import { routes } from "@/lib/urls";
 import { VAT_TEXT } from "@/lib/vat";
 import { profileLinks, whatsappSupport } from "@/lib/social";
+import { DEFAULT_LOCALE, LOCALE_INFO, type Locale } from "@/i18n/config";
+import { localizePath } from "@/i18n/paths";
+import { resolveFaqTokens } from "@/lib/faq-tokens";
+import { isRequestOnly } from "@/lib/request-only";
+import { formatDateLong } from "@/lib/format";
+import { upcomingBlackoutDates } from "@/lib/delivery";
 
 export interface LlmsData {
   settings: SiteSettings;
@@ -24,6 +30,46 @@ export interface LlmsData {
   reviews: Review[];
   landingPages: LandingPage[];
   pages: CmsPage[];
+  /** Live shop languages (section "Sprachen"); omitted → German only. */
+  locales?: readonly Locale[];
+  /** English topic pages without placeholder sections, for the English entry points. */
+  landingPagesEn?: LandingPage[];
+  /** Shop-local date (YYYY-MM-DD, Europe/Vienna) the file was built – "Datenstand", upcoming blackout dates. */
+  today?: string;
+  /** Labels of the payment methods the checkout offers now (`getAvailablePaymentMethods`); omitted → enabled in settings. */
+  paymentMethods?: string[];
+  /** English FAQ (maintained translations) for llms-full.txt. */
+  faqsEn?: FAQ[];
+}
+
+/** English topic pages named in /llms.txt (when they exist and are listed). */
+const EN_ENTRY_PAGES = ["send-flowers-vienna", "same-day-flower-delivery-vienna", "send-flowers-from-abroad"];
+
+/**
+ * "Sprachen": the home page of every shop language and the English entry points. Facts only –
+ * the same shop (assortment, prices, delivery) in another language.
+ */
+function languageLines(data: LlmsData, abs: (path: string) => string): string[] {
+  const others = (data.locales ?? []).filter((l) => l !== DEFAULT_LOCALE);
+  if (!others.length) return [];
+  const en = others.includes("en") ? (data.landingPagesEn ?? []) : [];
+  const enPages = EN_ENTRY_PAGES.map((slug) => en.find((p) => p.slug === slug)).filter((p): p is LandingPage => Boolean(p));
+  return [
+    "## Sprachen",
+    "",
+    `Der Shop ist in ${others.length + 1} Sprachen verfügbar – mit demselben Sortiment, denselben Preisen und derselben Lieferung in Wien. Deutsch liegt ohne Sprachpräfix unter ${abs("/")}.`,
+    "",
+    ...others.map((l) => `- [${LOCALE_INFO[l].name}](${abs(localizePath(l, "/"))})`),
+    ...(others.includes("en") ? [
+      "",
+      "Englisch, wichtigste Seiten:",
+      "",
+      `- [Flowers](${abs(localizePath("en", routes.shop))}): the full assortment in English`,
+      `- [Delivery](${abs(localizePath("en", routes.delivery))}): areas, fees, time slots, same day`,
+      ...enPages.map((p) => `- [${p.title}](${abs(localizePath("en", `/${p.slug}`))})`),
+    ] : []),
+    "",
+  ];
 }
 
 const WEEKDAYS = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
@@ -44,6 +90,19 @@ function weekdayRange(days: number[]) {
   if (sorted.length === 7) return "Montag bis Sonntag";
   return sorted.map((d) => WEEKDAYS[d]).join(", ");
 }
+
+/** Payment methods named in the files – what the checkout offers now. */
+function paymentLabels(data: LlmsData): string[] {
+  return data.paymentMethods ?? data.settings.payments.filter((p) => p.enabled).map((p) => p.label);
+}
+
+/** German FAQ with live facts filled in (`{zahlungsarten}`); safe to call on already resolved answers. */
+function faqsDe(data: LlmsData) {
+  return resolveFaqTokens(data.faqs, paymentLabels(data), "de");
+}
+
+/** Vienna district postal codes 1010–1230 among the zones. */
+const VIENNA_DISTRICT = /^1(0[1-9]|1\d|2[0-3])0$/;
 
 function publicReviews(reviews: Review[]) {
   return reviews.filter((r) => r.verified && !r.demo).sort((a, b) => b.date.localeCompare(a.date));
@@ -69,13 +128,17 @@ function contactLines(data: LlmsData): string[] {
   return lines;
 }
 
+
 function deliverySummary(data: LlmsData): string[] {
   const { zones } = ctx(data);
   const out: string[] = [];
   const vienna = zones.filter((z) => z.region === "Wien");
   if (vienna.length) {
     const days = weekdayRange(vienna.flatMap((z) => z.deliveryDays));
-    out.push(`- Liefergebiet: Wien (${vienna.flatMap((z) => z.postalCodes).length} Postleitzahlen)${zones.some((z) => z.region !== "Wien") ? " und Umgebung" : ""}.`);
+    const districts = new Set(vienna.flatMap((z) => z.postalCodes).filter((c) => VIENNA_DISTRICT.test(c)));
+    const area = districts.size === 23 ? "alle 23 Wiener Bezirke (PLZ 1010–1230)" : `Wien (${districts.size} von 23 Bezirken)`;
+    const outside = zones.filter((z) => z.region !== "Wien").map((z) => z.name);
+    out.push(`- Liefergebiet: ${area}${outside.length ? `, außerdem ${outside.join(", ")}` : ""}.`);
     out.push(`- Liefertage in Wien: ${days}.`);
     const fees = [...new Set(vienna.map((z) => z.fee))].sort((a, b) => a - b);
     out.push(`- Liefergebühr in Wien je nach Bezirk: ${fees.map((f) => (f === 0 ? "kostenlos" : eur(f))).join(" / ")}.`);
@@ -86,7 +149,11 @@ function deliverySummary(data: LlmsData): string[] {
     }
     const windows = vienna[0].windows.filter((w) => w.active);
     if (windows.length) out.push(`- Zeitfenster: ${windows.length > 4 ? `stündlich von ${windows[0].from} bis ${windows[windows.length - 1].to} Uhr` : windows.map((w) => w.label).join(", ")}.`);
+    const express = sameDay.length ? faqsDe(data).find((f) => f.id === "f-express") : undefined;
+    if (express && !isPlaceholder(express.answer)) out.push(`- Express: ${clean(express.answer).replace(/^Ja\s*[–—.,:-]\s*/, "")}`);
   }
+  const blackout = upcomingBlackoutDates(data.settings.blackoutDates, data.today);
+  if (blackout.length) out.push(`- Keine Lieferung am: ${blackout.map(formatDateLong).join("; ")}.`);
   return out;
 }
 
@@ -101,11 +168,12 @@ export function buildLlmsTxt(data: LlmsData): string {
     "",
     `${brand.name} ist ein Online-Blumenversand für Wien (${abs("/")}). ${clean(brand.claim)} Jeder Strauß wird für die jeweilige Bestellung in Wien von Hand gebunden und per Kurier zugestellt.`,
     "",
+    ...(data.today ? [`Datenstand: ${data.today}. Diese Datei wird stündlich aus den aktuellen Shop-Daten erzeugt.`, ""] : []),
     "## Auf einen Blick",
     "",
     ...deliverySummary(data),
     ...(prices.length ? [`- Sortiment: ${products.length} Sträuße und Blumengeschenke, Preise von ${eur(Math.min(...prices))} bis ${eur(Math.max(...prices))}.`] : []),
-    `- Bezahlung: ${data.settings.payments.filter((p) => p.enabled).map((p) => p.label).join(", ")}.`,
+    ...(paymentLabels(data).length ? [`- Bezahlung: ${paymentLabels(data).join(", ")}.`] : []),
     ...contactLines(data),
     "",
     "## Ausführlich",
@@ -120,8 +188,10 @@ export function buildLlmsTxt(data: LlmsData): string {
     `- [Häufige Fragen](${abs(routes.faq)})`,
     `- [Firmenkunden](${abs(routes.business)})`,
     `- [Über uns](${abs(routes.about)})`,
+    ...(data.pages.some((p) => p.slug === "presse") ? [`- [Presse & Fakten](${abs(routes.press)}): Kurzbeschreibung, Fakten auf einen Blick, Logo, Pressekontakt`] : []),
     `- [Kontakt](${abs(routes.contact)})`,
     "",
+    ...languageLines(data, abs),
     "## Sträuße (Auswahl)",
     "",
     ...(products.some((p) => p.bestseller) ? products.filter((p) => p.bestseller) : [...products].sort((a, b) => (a.sortOrder ?? 0) - (b.sortOrder ?? 0)))
@@ -141,6 +211,7 @@ function productBlock(p: Product, c: ReturnType<typeof ctx>): string[] {
   const out = [`### ${p.name}`, "", `URL: ${c.abs(routes.product(p.slug))}`, ""];
   if (p.tagline) out.push(clean(p.tagline), "");
   if (p.description) out.push(clean(p.description), "");
+  if (isRequestOnly(p)) out.push(`- Bestellung: nur auf Anfrage (${c.abs(routes.customRequest)}) – das Team prüft die Verfügbarkeit und schickt ein Angebot mit Zahlungslink.`);
   if (p.pricePending) out.push("- Preis: folgt in Kürze (derzeit nicht bestellbar)");
   else {
     out.push("- Größen und Preise:");
@@ -195,7 +266,7 @@ export function buildLlmsFull(data: LlmsData): string {
   }
 
   // Payment
-  out.push("## Bezahlung", "", ...data.settings.payments.filter((p) => p.enabled).map((p) => `- ${p.label}`), "");
+  if (paymentLabels(data).length) out.push("## Bezahlung", "", ...paymentLabels(data).map((label) => `- ${label}`), "");
 
   // Products
   out.push("## Sortiment", "", `${products.length} Produkte. Alle Preise sind Endpreise in Euro. ${VAT_TEXT.note} Dazu kommt die Liefergebühr je Bezirk.`, "");
@@ -238,9 +309,15 @@ export function buildLlmsFull(data: LlmsData): string {
   }
 
   // FAQ
-  if (data.faqs.length) {
+  const faqs = faqsDe(data);
+  if (faqs.length) {
     out.push("## Häufige Fragen", "");
-    for (const f of data.faqs) out.push(`### ${clean(f.question)}`, "", clean(f.answer), "");
+    for (const f of faqs) out.push(`### ${clean(f.question)}`, "", clean(f.answer), "");
+  }
+  const faqsEn = resolveFaqTokens(data.faqsEn ?? [], paymentLabels(data), "en").filter((f) => !isPlaceholder(f.question) && !isPlaceholder(f.answer));
+  if (faqsEn.length) {
+    out.push("## Frequently asked questions (English)", "", `English version of the shop: ${abs(localizePath("en", "/"))} – FAQ: ${abs(localizePath("en", routes.faq))}`, "");
+    for (const f of faqsEn) out.push(`### ${clean(f.question)}`, "", clean(f.answer), "");
   }
 
   // Reviews (verified only)

@@ -5,7 +5,7 @@
     "headline": "Skicka blommor till Wien – handbundna och levererade med bud.",
     "intro": "Blomsterleverans i Wien till alla 23 distrikt, alla dagar i veckan. Välj en bukett, leveransdatum och ett tidsfönster på en timme – vi tar hand om resten.",
     "image": "/images/hero/hero-wide.jpg",
-    "productFilter": { "limit": 8 },
+    "productFilter": {"diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Så skickar du blommor till Wien",
@@ -40,7 +40,7 @@
     "headline": "Skicka blommor från Sverige till Wien.",
     "intro": "Bor du i Stockholm, Göteborg, Malmö eller någon annanstans och har någon särskild i Wien? Beställ online på svenska, betala med ditt vanliga kort och låt en handbunden bukett levereras ända fram till dörren.",
     "image": "/images/editorial/strauss-fenster-stephansdom.jpg",
-    "productFilter": { "occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "limit": 8 },
+    "productFilter": {"occasions": ["geburtstag", "liebe", "danke", "einfach-so"], "diversify": 1, "limit": 8},
     "sections": [
       {
         "heading": "Beställ från Sverige",
@@ -110,7 +110,7 @@
     "headline": "Blommor levererade i dag – samma dag och express i Wien.",
     "intro": "Beställer du måndag till lördag senast kl. 18.30 eller på söndagar senast kl. 17.45 levererar vi samma dag i hela Wien. Med express är buketten framme inom 1–2 timmar, utan extra kostnad.",
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
-    "productFilter": { "sameDayOnly": true, "limit": 8 },
+    "productFilter": {"sameDayOnly": true, "sort": "price-asc", "diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Blomsterleverans samma dag i Wien",

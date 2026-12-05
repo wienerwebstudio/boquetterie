@@ -131,6 +131,8 @@ const reminders: NonNullable<PartialMessages["reminders"]> = {
     },
     sentTitle: "Grazie per la tua recensione.",
     sentText: "Leggiamo personalmente ogni recensione. Appena l'avremo approvata, comparirà nello shop.",
+    alsoPublicTitle: "Vuoi condividerla anche pubblicamente?",
+    alsoPublicText: "Se ti va, puoi condividere la tua esperienza – positiva o critica – anche su una di queste piattaforme. Aiuta altre persone a scegliere.",
     toBouquets: "Vai ai bouquet",
     label: "Scrivi una recensione",
     rating: "La tua valutazione",

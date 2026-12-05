@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Franjas horarias",
     chooseWindow: "En el proceso de pago eliges cuándo se entrega: {windows}.",
     deliveryDaysNow: "Actualmente, los días de entrega son {days}.",
+    noDeliveryOn: "Estos días no hay entregas: {dates}.",
     nobodyHomeTitle: "Si no hay nadie en casa",
     nobodyHomeText: "El mensajero lleva el ramo a la dirección de entrega. Si no hay nadie, lo deja, siempre que sea posible, con algún vecino. Recibirás un correo electrónico en cuanto el ramo esté en camino y otro después de la entrega.",
     zonesLabel: "Zonas de entrega",

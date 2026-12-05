@@ -45,6 +45,7 @@ describe("price pending", () => {
   it("publishes no offer in structured data", () => {
     const settings = { seo: { siteUrl: "https://example.at" }, brand: { name: "Blumora" } } as unknown as SiteSettings;
     expect(productLd(pending, settings)).not.toHaveProperty("offers");
-    expect(productLd(cheap, settings)).toHaveProperty("offers.lowPrice", "30.00");
+    // One size → one Offer (merchant listings need an Offer, not an AggregateOffer).
+    expect(productLd(cheap, settings)).toHaveProperty("offers.price", "30.00");
   });
 });

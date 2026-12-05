@@ -1,7 +1,8 @@
 import type { OutreachTemplate } from "@/types/outreach";
 
 /**
- * Starter templates, seeded once into `outreach-templates` (then freely editable).
+ * Starter templates, seeded once into `outreach-templates` (then freely editable); later
+ * additions reach an existing list via `missingStarterTemplates` (admin button).
  *
  * Only facts that are true for Blumora (content/faqs.json, the Firmenkunden page,
  * content/delivery-zones.json, settings): delivery to all 23 Vienna districts,
@@ -182,6 +183,175 @@ We would be happy to discuss what suits {Firma} – including the easiest way to
   },
 ];
 
+/**
+ * PR and network drafts V1–V7 from docs/seo/OUTREACH-LISTEN.md (Off-Page OP-11): editorial
+ * suggestions, community and expat media, hotel concierge, wedding planners, event venues.
+ * Same fact rules as above, plus the owner's facts (25 languages, WhatsApp service, express
+ * within 1–2 hours depending on availability – no surcharge per FAQ f-express – deliveries to
+ * hotels, restaurants and hospitals). Everything only the owners can fill in stays in `[…]`
+ * brackets: the tool refuses to queue or send a template while such a bracket is left
+ * (`unresolvedPlaceholders` in queue.ts), so these drafts cannot go out half-finished. Who may be
+ * mailed at all is decided per contact by the legal basis (src/lib/outreach/legal.ts).
+ */
+const PR_DRAFTS: Starter[] = [
+  {
+    id: "tpl_pr_ratgeber",
+    name: "Entwurf V1: Ratgeberliste – Aufnahme anfragen",
+    category: "presse",
+    language: "de",
+    subject: "Ergänzung zu „[Artikeltitel]“ – Blumen in Wien auch sonntags und abends liefern lassen",
+    body: `{Anrede}
+
+in Ihrem Artikel „[Artikeltitel]“ stellen Sie Wiener Blumengeschäfte vor – eine schöne Übersicht. Eine Frage, die Leserinnen und Leser oft haben, beantwortet die Liste noch nicht ganz: Wo bekomme ich in Wien Blumen **geliefert**, wenn es schnell gehen muss oder Sonntag ist?
+
+Wir sind Blumora, ein Online-Blumenversand nur für Wien:
+- Lieferung in alle 23 Bezirke, Montag bis Sonntag, in einstündigen Zeitfenstern zwischen 9 und 22 Uhr
+- Bestellungen bis 18:30 Uhr (sonntags bis 17:45 Uhr) kommen noch am selben Tag, solange ein Fenster frei ist – je nach Verfügbarkeit auch als Express in 1–2 Stunden ohne Aufpreis
+- jeder Strauß wird von einer Wiener Partner-Floristik frisch gebunden
+- der Shop ist in 25 Sprachen bestellbar – auch für Menschen, die aus dem Ausland Blumen nach Wien schicken
+
+Falls Sie den Artikel aktualisieren und das für Ihre Leser:innen passt, freuen wir uns über eine Erwähnung. Fotos und Fakten schicken wir gerne, vieles steht auch unter [blumora.at/presse](https://blumora.at/presse). Und falls nicht: danke fürs Lesen!`,
+    starter: true,
+  },
+  {
+    id: "tpl_pr_presse",
+    name: "Entwurf V2: Presse – Themenvorschlag",
+    category: "presse",
+    language: "de",
+    subject: "Themenvorschlag: Wiener Blumenversand bestellt man in 25 Sprachen",
+    body: `{Anrede}
+
+ein Themenvorschlag für {Firma}: Blumora ist ein Blumenversand, der nur in Wien liefert – aber in 25 Sprachen bestellt wird. [Gründungsdatum und Gründer:in – Freigabe der Inhaber] Seit wenigen Wochen ist der Shop unter blumora.at online [optional, nur nach rechtlicher Freigabe: „vorher bloomery.at“], zahlende Kundinnen und Kunden kommen aus mehreren Ländern.
+
+Was dahintersteckt:
+- Lieferung in alle 23 Bezirke, Montag bis Sonntag, Zeitfenster bis 22 Uhr; Express in 1–2 Stunden, wenn ein Fenster frei ist
+- jede Bestellung wird von einer Wiener Partner-Floristik frisch gebunden und per Kurier zugestellt
+- persönlicher Kundenservice per WhatsApp, Lieferung auch in Hotels, Restaurants und Krankenhäuser
+- [optional, nur mit ausdrücklicher Freigabe der Inhaber: Kennzahlen zu Bestellungen über ChatGPT und aus nicht-deutschen Shopversionen – sonst Zeile löschen]
+
+Gerne erzählt [Name, Funktion] mehr dazu – am Telefon oder bei uns. Fakten und Logo: [blumora.at/presse](https://blumora.at/presse).`,
+    starter: true,
+  },
+  {
+    id: "tpl_pr_presse_en",
+    name: "Entwurf V2-EN: Press pitch (English)",
+    category: "presse",
+    language: "en",
+    subject: "Story idea: a Vienna-only flower delivery you can order in 25 languages",
+    body: `{Anrede}
+
+a story idea for {Firma}: Blumora is a flower delivery service that only delivers in Vienna – but customers order in 25 languages. [Founding date and founder – owner approval] The shop has been online at blumora.at for a few weeks [optional, only after legal approval: "formerly bloomery.at"], with paying customers from several countries.
+
+- delivery to all 23 districts, Monday to Sunday, one-hour windows until 10 pm; express within 1–2 hours when a window is free
+- every bouquet is hand-tied by a Viennese partner florist and delivered by courier
+- personal customer service on WhatsApp; deliveries to hotels, restaurants and hospitals
+
+[Name, role] would be happy to talk. Facts and logo: [blumora.at/en/press](https://blumora.at/en/press).`,
+    starter: true,
+  },
+  {
+    id: "tpl_pr_community",
+    name: "Entwurf V3: Communitymedien",
+    category: "community",
+    language: "de",
+    subject: "Blumen in Wien bestellen – jetzt auch auf [Sprache]",
+    body: `{Anrede}
+
+viele Ihrer Leserinnen und Leser haben Familie und Freunde in Wien – oder leben hier und möchten jemandem in Wien eine Freude machen. Bei Blumora kann man Blumen für ganz Wien auf [Sprache] bestellen: Den Shop gibt es in 25 Sprachen, bezahlt wird sicher online, und unser Kundenservice antwortet persönlich per WhatsApp.
+
+Geliefert wird in alle 23 Bezirke, auch sonntags, in einstündigen Zeitfenstern zwischen 9 und 22 Uhr. Gebunden wird jeder Strauß frisch von einer Wiener Partner-Floristik.
+
+Wenn das ein Thema für {Firma} ist – etwa als Service-Beitrag vor [Muttertag/Feiertag] – erzählen wir gerne mehr und schicken Fotos. Die [Sprache]-Version des Shops: [URL der Sprachversion].
+
+[Übersetzung in die Sprache des Mediums nur von Muttersprachler:in prüfen lassen – diese Zeile dann löschen]`,
+    starter: true,
+  },
+  {
+    id: "tpl_pr_expat_en",
+    name: "Entwurf V4: Expat organisation (English)",
+    category: "community",
+    language: "en",
+    subject: "A tip for newcomers: sending flowers across Vienna in English",
+    body: `{Anrede}
+
+many members of {Firma} arrive in Vienna without knowing where to order flowers for a colleague, a neighbour or a hospital visit – or want to send flowers to someone in Vienna while travelling.
+
+Blumora is a Vienna-only flower delivery service with a shop in 25 languages, including English. We deliver to all 23 districts, Monday to Sunday, in one-hour windows between 9 am and 10 pm; orders by 6:30 pm (Sundays 5:45 pm) still arrive the same day while a window is free. Every bouquet is hand-tied by a Viennese partner florist, payment is online, and our customer service answers personally on WhatsApp.
+
+If a short "how to send flowers in Vienna" note would be useful for your newsletter or welcome information, we would be glad to write it – no advertising, just the practical facts. Our English page for senders abroad: [blumora.at/en/send-flowers-from-abroad](https://blumora.at/en/send-flowers-from-abroad).`,
+    starter: true,
+  },
+  {
+    id: "tpl_hotel_concierge_en",
+    name: "Entwurf V5: Hotel concierge (English)",
+    category: "hotel",
+    language: "en",
+    subject: "Flowers for your guests – delivered to your reception in the window you choose",
+    body: `{Anrede}
+
+when a guest asks your concierge team for flowers – a birthday, an anniversary, a welcome in the room – Blumora can deliver to your reception anywhere in Vienna, Monday to Sunday, in the one-hour window you choose between 9 am and 10 pm. Orders by 6:30 pm (Sundays 5:45 pm) arrive the same day while a window is free, and depending on availability we deliver as express within 1–2 hours at no extra charge.
+
+Every bouquet is hand-tied by a Viennese partner florist. Guests can also order themselves in 25 languages. For quick questions, our team answers personally on WhatsApp.
+
+How it works for hotels: [blumora.at/en/flowers-for-hotel-guests-vienna](https://blumora.at/en/flowers-for-hotel-guests-vienna). How ordering and billing could work for {Firma} is something we would be glad to discuss in person.`,
+    starter: true,
+  },
+  {
+    id: "tpl_hochzeit",
+    name: "Entwurf V6: Hochzeitsplanung",
+    category: "hochzeit",
+    language: "de",
+    subject: "Sträuße für Ihre Brautpaare und ihre Gäste – in ganz Wien, auch sonntags",
+    body: `{Anrede}
+
+Ihre Paare – gerade die aus dem Ausland – bekommen rund um die Hochzeit viele Blumengrüße: von Gästen, die nicht anreisen können, als Willkommen im Hotel oder als Dank an die Eltern. Bei Blumora bestellen sie selbst in 25 Sprachen, wir liefern an Hotel oder Location in ganz Wien, Montag bis Sonntag, im gewünschten Stundenfenster zwischen 9 und 22 Uhr.
+
+Jeder Strauß wird von einer Wiener Partner-Floristik frisch gebunden. Wenn Sie Ihren Paaren einen unkomplizierten Tipp für Blumengrüße geben möchten, freuen wir uns. Gerne zeigen wir Ihnen alles persönlich.`,
+    starter: true,
+  },
+  {
+    id: "tpl_hochzeit_en",
+    name: "Entwurf V6-EN: Wedding planners (English)",
+    category: "hochzeit",
+    language: "en",
+    subject: "Flowers for your couples and their guests – anywhere in Vienna, also on Sundays",
+    body: `{Anrede}
+
+your couples – especially those from abroad – receive many flower greetings around the wedding: from guests who cannot travel, as a welcome at the hotel or as a thank-you to the parents. With Blumora, they and their guests order in 25 languages and we deliver to the hotel or venue anywhere in Vienna, Monday to Sunday, in the one-hour window they choose between 9 am and 10 pm.
+
+Every bouquet is hand-tied by a Viennese partner florist. If you would like to give your couples an easy tip for flower greetings, we would be delighted – and happy to show you everything in person.`,
+    starter: true,
+  },
+  {
+    id: "tpl_event",
+    name: "Entwurf V7: Eventlocation",
+    category: "event",
+    language: "de",
+    subject: "Blumen für Gäste und Gastgeber:innen bei {Firma}",
+    body: `{Anrede}
+
+bei Feiern in {Firma} kommen oft Blumen ins Spiel: Gäste möchten dem Brautpaar oder Geburtstagskind etwas schicken, Veranstalter:innen brauchen kurzfristig einen Strauß. Blumora liefert in alle 23 Wiener Bezirke, auch sonntags, im gewünschten Stundenfenster zwischen 9 und 22 Uhr – direkt an Ihre Adresse. Jeder Strauß wird von einer Wiener Partner-Floristik frisch gebunden.
+
+Wenn Sie Ihren Gästen dafür einen Tipp geben möchten oder für eine Veranstaltung Blumen brauchen (auf Anfrage), sprechen wir gerne persönlich mit Ihnen.`,
+    starter: true,
+  },
+];
+
+const ALL_STARTERS: Starter[] = [...STARTERS, ...PR_DRAFTS];
+
+const toTemplate = (t: Starter, now: string): OutreachTemplate => ({ ...t, attachments: t.attachments ?? [], createdAt: now, updatedAt: now });
+
 export function starterTemplates(now: string): OutreachTemplate[] {
-  return STARTERS.map((t) => ({ ...t, attachments: t.attachments ?? [], createdAt: now, updatedAt: now }));
+  return ALL_STARTERS.map((t) => toTemplate(t, now));
+}
+
+/**
+ * Starter templates whose id is not in `existing` yet – for the admin action "Fehlende
+ * Startvorlagen ergänzen" after new starters ship (the list is only seeded on first read).
+ * Never returns or touches a template that already exists, so edits are kept; a starter the
+ * admin deleted comes back only through this explicit action.
+ */
+export function missingStarterTemplates(existing: Pick<OutreachTemplate, "id">[], now: string): OutreachTemplate[] {
+  const have = new Set(existing.map((t) => t.id));
+  return ALL_STARTERS.filter((t) => !have.has(t.id)).map((t) => toTemplate(t, now));
 }

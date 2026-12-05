@@ -80,6 +80,7 @@ const layout: NonNullable<PartialMessages["layout"]> = {
       giftFinder: "СовгӀат лахар",
       reminder: "Дагадаийтар",
       business: "Компанешна",
+      press: "Пресса",
       imprint: "Импрессум",
       privacy: "Хаамаш ларбар",
       terms: "Юкъара хьелаш (AGB)",

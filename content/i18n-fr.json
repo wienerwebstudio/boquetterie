@@ -2718,7 +2718,7 @@
     },
     "f-payment": {
       "question": "Quels sont les moyens de paiement ?",
-      "answer": "Vous voyez les moyens de paiement disponibles à la dernière étape de la commande. Le paiement est traité de façon sécurisée par un prestataire de paiement – vos données de carte ne nous parviennent jamais.",
+      "answer": "Moyens de paiement : {zahlungsarten}. Vous voyez les moyens de paiement disponibles à la dernière étape de la commande. Le paiement est traité de façon sécurisée par un prestataire de paiement – vos données de carte ne nous parviennent jamais.",
       "category": "bestellung"
     },
     "f-change": {
@@ -2735,6 +2735,11 @@
       "question": "Proposez-vous une livraison express ?",
       "answer": "Oui – livraison express en 1 à 2 heures, sans supplément. Commandez comme d’habitude et choisissez au paiement le premier créneau du jour – il est marqué « Express ». C’est possible si vous commandez du lundi au samedi jusqu’à 18 h 30 ou le dimanche jusqu’à 17 h 45 et qu’un créneau est encore libre pour votre adresse.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Puis-je envoyer des fleurs à Vienne depuis l'étranger ?",
+      "answer": "Oui. Vous pouvez commander en ligne depuis n'importe où dans le monde – la boutique est disponible en 25 langues. Nous livrons dans les 23 arrondissements de Vienne, et vous choisissez vous-même le jour de livraison et le créneau horaire. Moyens de paiement : {zahlungsarten}. Pour toute question, notre équipe vous aide personnellement sur WhatsApp.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -2924,8 +2929,8 @@
   "settings": {
     "claim": "Des fleurs qui en disent plus.",
     "seo": {
-      "defaultTitle": "Blumora – livraison de fleurs à Vienne",
-      "defaultDescription": "Livraison de fleurs dans tout Vienne : bouquets fraîchement composés dans les 23 arrondissements. Le jour même jusqu’à 18 h 30 (dimanche 17 h 45), express en 1 à 2 heures sans supplément."
+      "defaultTitle": "Livraison de fleurs à Vienne (Autriche) – 7 j/7 | Blumora",
+      "defaultDescription": "Livraison de fleurs dans tout Vienne (Autriche), dans les 23 arrondissements. Le jour même avant 18 h 30 (dim. 17 h 45), express en 1 à 2 h selon disponibilité."
     },
     "announcement": {
       "messages": [

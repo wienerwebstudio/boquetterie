@@ -5,7 +5,7 @@
     "headline": "Rozvoz květin ve Vídni – ručně vázané kytice až ke dveřím.",
     "intro": "Vyberte kytici, den a časové okno a kurýr ji doveze na adresu příjemce. Doručujeme do všech 23 vídeňských okresů, od pondělí do neděle.",
     "image": "/images/hero/hero-wide.jpg",
-    "productFilter": { "limit": 8 },
+    "productFilter": {"diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Jak funguje rozvoz květin ve Vídni",
@@ -39,7 +39,7 @@
     "headline": "Poslat květiny z Česka do Vídně – snadno a česky.",
     "intro": "Máte ve Vídni rodinu, přátele nebo kolegy? Objednejte kytici online z Česka a vídeňské květinářství ji ručně uváže a kurýr doručí v den, který si vyberete.",
     "image": "/images/hero/hero-wien-tram-wide.jpg",
-    "productFilter": { "occasions": ["geburtstag", "danke", "liebe", "einfach-so"], "limit": 8 },
+    "productFilter": {"occasions": ["geburtstag", "danke", "liebe", "einfach-so"], "diversify": 1, "limit": 8},
     "sections": [
       {
         "heading": "Květiny do Vídně, i když jste daleko",
@@ -103,7 +103,7 @@
     "headline": "Doručení květin ještě dnes ve Vídni – i expresně do 1–2 hodin.",
     "intro": "Objednejte od pondělí do soboty do 18:30 nebo v neděli do 17:45 a vaše kytice dorazí po celé Vídni ještě týž den, dokud je volné časové okno.",
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
-    "productFilter": { "sameDayOnly": true, "limit": 8 },
+    "productFilter": {"sameDayOnly": true, "sort": "price-asc", "diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Doručení týž den",

@@ -1,6 +1,10 @@
 import { NEW_PHONE, OLD_PHONE, VIENNA_EXPRESS_TEXTS, type ViennaExpressTexts } from "@/lib/content-updates-vienna-express";
 import { jsonStore, type DocumentStore } from "@/lib/store";
 import { LANDING_PAGES_WAVE1 } from "@/lib/landing-pages-wave1";
+import { LANDING_PAGES_WAVE2_DE, LANDING_PAGES_WAVE2_EN } from "@/lib/landing-pages-wave2";
+import { updateLandingFilters } from "@/lib/landing-filter-updates";
+import { DELIVERY_PAGE_TITLE_UPDATES, HOME_SEO_UPDATES, type HomeSeoUpdate } from "@/lib/content-updates-home-seo";
+import { ONPAGE_FIELD_UPDATES, withFieldUpdates, withItemFieldUpdates, withLandingOnpageUpdates } from "@/lib/content-updates-onpage";
 
 /**
  * One-off, targeted changes to editorial content that already lives in the database.
@@ -16,7 +20,10 @@ import { LANDING_PAGES_WAVE1 } from "@/lib/landing-pages-wave1";
  */
 import { REQUEST_ONLY_CATEGORY } from "@/lib/request-only";
 import { REQUEST_ONLY_INTRO, REQUEST_ONLY_INTRO_NO_DAYS } from "@/lib/content-updates-request-only";
-import { LIVE_LOCALES } from "@/i18n/config";
+import { LIVE_LOCALES, type Locale } from "@/i18n/config";
+import {
+  ABROAD_FAQ, PAYMENT_FAQ_UPDATES, withAbroadFaq, withAbroadFaqOnPage, withAbroadFaqTranslation, withPaymentFaqList, withPaymentFaqTranslation,
+} from "@/lib/content-updates-geo";
 
 export interface ContentMigration {
   id: string;
@@ -449,7 +456,130 @@ export const CONTENT_MIGRATIONS: ContentMigration[] = [
     id: "2026-12-03-privacy-google-ads",
     transform: { pages: (doc) => mapList(doc, withPrivacyGoogleAds) },
   },
+  {
+    // SEO: topic pages with different intents no longer show the same eight rose bouquets
+    // (delivery hub, same day, from abroad, weekend, hotel), wedding/birth pages show enough
+    // products, the Christmas page leads with the wreaths. Only filters still equal to the
+    // repository's old value change (src/lib/landing-filter-updates.ts).
+    id: "2026-12-05-seo-landing-filters",
+    transform: Object.fromEntries(LIVE_LOCALES.map((l) => [
+      l === "de" ? "landing-pages" : `landing-pages-${l}`,
+      (doc: unknown) => updateLandingFilters(doc, l),
+    ])),
+  },
+  {
+    // SEO: new topic pages for the owners' strengths – hospital delivery (DE + EN) and
+    // hotel/restaurant delivery (DE). Only slugs that are missing are added.
+    id: "2026-12-05-seo-landing-wave2",
+    transform: {
+      "landing-pages": (doc) => appendMissingBySlug(doc, LANDING_PAGES_WAVE2_DE),
+      "landing-pages-en": (doc) => appendMissingBySlug(doc, LANDING_PAGES_WAVE2_EN),
+    },
+  },
+  {
+    // SEO (international): home page titles start with the keyword of each language instead of
+    // the still unknown brand ("Flower Delivery Vienna, Austria – Same Day & Sundays | Blumora"),
+    // French names Austria, long descriptions are shortened. Only values still equal to the
+    // previous repository text change (src/lib/content-updates-home-seo.ts).
+    id: "2026-12-05-seo-home-titles",
+    transform: Object.fromEntries(Object.entries(HOME_SEO_UPDATES).map(([l, u]) => [
+      l === "de" ? "settings" : `i18n-${l}`,
+      (doc: unknown) => (l === "de" ? withHomeSeo(doc, u!) : withHomeSeoTranslation(doc, u!)),
+    ])),
+  },
+  {
+    // SEO (international): the EN/TR delivery-hub topic pages no longer repeat the home page's
+    // keyword in their title (one URL per intent). Only while the title is unchanged.
+    id: "2026-12-05-seo-delivery-page-titles",
+    transform: Object.fromEntries(DELIVERY_PAGE_TITLE_UPDATES.map((u) => [
+      `landing-pages-${u.locale}`,
+      (doc: unknown) => withLandingSeoTitle(doc, u.slug, u.title),
+    ])),
+  },
+  {
+    // SEO on-page (DE/EN): express in 1–2 hours and Sunday delivery on the same-day, weekend,
+    // delivery-hub and from-abroad topic pages (+ FAQ f-express); one intent per URL – home H1
+    // "Blumen liefern lassen in ganz Wien", /blumenversand-wien = Ablauf/Kosten/Lieferzeit,
+    // /lieferung = Lieferkosten & Lieferzeiten; titles that were cut off in search results.
+    // Only values still equal to the previous repository text change; sections and FAQ ids are
+    // added once (src/lib/content-updates-onpage.ts). Runs after the hospital/hotel pages exist.
+    id: "2026-12-05-seo-onpage",
+    transform: {
+      "landing-pages": (doc) => withLandingOnpageUpdates(doc, "de"),
+      "landing-pages-en": (doc) => withLandingOnpageUpdates(doc, "en"),
+      homepage: (doc) => withFieldUpdates(doc, ONPAGE_FIELD_UPDATES.homepage),
+      pages: (doc) => withItemFieldUpdates(doc, "lieferung", ONPAGE_FIELD_UPDATES.lieferung),
+      occasions: (doc) => withItemFieldUpdates(doc, "geburtstag", ONPAGE_FIELD_UPDATES.occasionGeburtstag),
+      "i18n-en": (doc) => withFieldUpdates(doc, ONPAGE_FIELD_UPDATES["i18n-en"]),
+    },
+  },
+  {
+    // Off-page (OP-08): press page /presse (+ /en/press) with a short description, verified facts,
+    // logo links and the press contact. Added only where the page (or its English translation)
+    // is still missing – never over text edited in the admin.
+    id: "2026-12-05-seo-press-page",
+    pagesFromRepo: ["presse"],
+    fromRepo: { "i18n-en": (stored, repo) => addMissingPageTranslation(stored, repo, "presse") },
+  },
+  {
+    // GEO (G-2): the FAQ "Welche Zahlungsmöglichkeiten gibt es?" names no method. Every language gets
+    // a leading sentence with `{zahlungsarten}`, filled with the methods the checkout offers right now
+    // (src/lib/faq-tokens.ts). Only while the answer still starts with the old repository sentence.
+    id: "2026-12-05-geo-faq-payment-methods",
+    transform: Object.fromEntries((Object.keys(PAYMENT_FAQ_UPDATES) as Locale[]).map((l) => [
+      l === "de" ? "faqs" : `i18n-${l}`,
+      (doc: unknown) => (l === "de" ? withPaymentFaqList(doc) : withPaymentFaqTranslation(doc, PAYMENT_FAQ_UPDATES[l])),
+    ])),
+  },
+  {
+    // GEO (G-6): new FAQ "Kann ich aus dem Ausland Blumen nach Wien schicken?" in German and 23
+    // translations (owner facts only; payment methods via {zahlungsarten}), first FAQ on the English
+    // page /en/send-flowers-from-abroad. Added only where missing. Runs after the payment migration.
+    id: "2026-12-05-geo-faq-abroad",
+    transform: {
+      faqs: (doc) => withAbroadFaq(doc),
+      ...Object.fromEntries((Object.keys(ABROAD_FAQ) as Locale[]).filter((l) => l !== "de").map((l) => [`i18n-${l}`, (doc: unknown) => withAbroadFaqTranslation(doc, l)])),
+      "landing-pages-en": (doc) => withAbroadFaqOnPage(doc, "send-flowers-from-abroad"),
+    },
+  },
 ];
+
+/** Translation document: copies `pages[slug]` from the repository version when the stored one has none. */
+export function addMissingPageTranslation<T>(stored: T, repo: unknown, slug: string): T {
+  if (!stored || typeof stored !== "object" || Array.isArray(stored)) return stored;
+  const fresh = ((repo as Obj | null)?.pages as Obj | undefined)?.[slug];
+  const pages = ((stored as Obj).pages as Obj | undefined) ?? {};
+  if (!fresh || pages[slug]) return stored;
+  return { ...(stored as Obj), pages: { ...pages, [slug]: fresh } } as T;
+}
+
+/** Topic page list: `seo.title` of one slug, only while it still equals `from`. */
+export function withLandingSeoTitle<T>(doc: T, slug: string, [from, to]: [string, string]): T {
+  return mapList(doc, (p) => {
+    const seo = p.seo as Obj | undefined;
+    return p.slug === slug && seo && seo.title === from ? { ...p, seo: { ...seo, title: to } } : p;
+  });
+}
+
+/** Settings (German document or the `settings` part of a translation): home title/description, only while unchanged. */
+export function withHomeSeo<T>(settings: T, u: HomeSeoUpdate): T {
+  if (!settings || typeof settings !== "object" || Array.isArray(settings)) return settings;
+  const seo = (settings as Obj).seo as Obj | undefined;
+  if (!seo || typeof seo !== "object") return settings;
+  const next: Obj = { ...seo };
+  let changed = false;
+  if (u.title && seo.defaultTitle === u.title[0]) { next.defaultTitle = u.title[1]; changed = true; }
+  if (u.description && seo.defaultDescription === u.description[0]) { next.defaultDescription = u.description[1]; changed = true; }
+  return (changed ? { ...(settings as Obj), seo: next } : settings) as T;
+}
+
+/** Translation document `i18n-{locale}`: its `settings.seo` part. */
+export function withHomeSeoTranslation<T>(doc: T, u: HomeSeoUpdate): T {
+  if (!doc || typeof doc !== "object" || Array.isArray(doc)) return doc;
+  const settings = (doc as Obj).settings;
+  const next = withHomeSeo(settings, u);
+  return (next === settings ? doc : { ...(doc as Obj), settings: next }) as T;
+}
 
 /** Items of the repository list (matched by `key`) that `pick` selects and the stored list lacks are appended. */
 export function appendMissingFromRepo<T>(stored: T, repo: unknown, key: "id" | "slug", pick: (item: Obj) => boolean): T {

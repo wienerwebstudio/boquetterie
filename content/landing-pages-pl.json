@@ -5,7 +5,7 @@
     "headline": "Dostawa kwiatów Wiedeń – bukiety pod każdy adres w mieście",
     "intro": "Zamawiasz online, a bukiet trafia do bliskiej osoby w Wiedniu: ręcznie wiązany przez wiedeńską kwiaciarnię i dostarczony przez kuriera.",
     "image": "/images/hero/hero-wide.jpg",
-    "productFilter": { "limit": 8 },
+    "productFilter": {"diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Dostawa kwiatów w Wiedniu – jak to działa",
@@ -40,7 +40,7 @@
     "headline": "Kwiaty z Polski do Wiednia – zamów online, doręczymy na miejscu",
     "intro": "Mieszkasz w Polsce, a mama, przyjaciółka albo partner w Wiedniu? Zamów bukiet po polsku – zwiąże go wiedeńska kwiaciarnia, a kurier dostarczy go pod wskazany adres.",
     "image": "/images/editorial/delivery.jpg",
-    "productFilter": { "occasions": ["geburtstag", "danke", "liebe", "einfach-so"], "limit": 8 },
+    "productFilter": {"occasions": ["geburtstag", "danke", "liebe", "einfach-so"], "diversify": 1, "limit": 8},
     "sections": [
       {
         "heading": "Wysyłka kwiatów z Polski do Wiednia bez paczki",
@@ -108,7 +108,7 @@
     "headline": "Dostawa kwiatów tego samego dnia w Wiedniu",
     "intro": "Zapomniałeś o urodzinach albo chcesz po prostu zrobić komuś niespodziankę dziś? Zamów do 18:30, w niedzielę do 17:45 – a kwiaty dotrą jeszcze dziś.",
     "image": "/images/hero/hero-blumen-wide.jpg",
-    "productFilter": { "sameDayOnly": true, "limit": 8 },
+    "productFilter": {"sameDayOnly": true, "sort": "price-asc", "diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Kwiaty jeszcze dziś – terminy",
@@ -373,7 +373,7 @@
     "headline": "Kwiaty na ślub – bukiet dla pary młodej w Wiedniu",
     "intro": "Nie możesz przyjechać na ślub albo chcesz, by gratulacje dotarły osobno? Wyślij parze młodej elegancki bukiet w Wiedniu.",
     "image": "/images/products/sortiment/rosenkuss-1.jpg",
-    "productFilter": { "occasions": ["hochzeit"], "limit": 8 },
+    "productFilter": {"occasions": ["hochzeit", "jahrestag"], "colors": ["weiss", "creme"], "limit": 8},
     "sections": [
       {
         "heading": "Kwiaty dla nowożeńców",

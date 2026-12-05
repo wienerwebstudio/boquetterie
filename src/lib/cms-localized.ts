@@ -16,6 +16,7 @@ import {
   localizeSettings, localizeZone, type ContentTranslations,
 } from "@/lib/i18n-content";
 import type { Locale } from "@/i18n/config";
+import { resolveFaqTokens } from "@/lib/faq-tokens";
 
 /** Translation document of a language; `undefined` for German or when none exists yet. Read once per request. */
 export const getContentTranslations = cache(async (locale: Locale): Promise<ContentTranslations | undefined> => {
@@ -46,9 +47,16 @@ export async function getExtrasIn(locale: Locale, onlyActive = true) {
   const [list, t] = await Promise.all([getExtras(onlyActive), getContentTranslations(locale)]);
   return t ? list.map((e) => localizeExtra(e, t)) : list;
 }
+/**
+ * FAQ in the visitor's language with live facts filled in: `{zahlungsarten}` → the payment methods the
+ * checkout offers right now (src/lib/faq-tokens.ts). Payments are loaded lazily so routes that never
+ * read FAQs do not bundle the payment providers.
+ */
 export async function getFaqsIn(locale: Locale) {
-  const [list, t] = await Promise.all([getFaqs(), getContentTranslations(locale)]);
-  return t ? list.map((f) => localizeFaq(f, t)) : list;
+  const [list, settings, { getAvailablePaymentMethods }] = await Promise.all([getFaqs(), getSettingsIn(locale), import("@/lib/payments")]);
+  const t = await getContentTranslations(locale);
+  const faqs = t ? list.map((f) => localizeFaq(f, t)) : list;
+  return resolveFaqTokens(faqs, getAvailablePaymentMethods(settings).map((m) => m.label), locale);
 }
 export async function getFaqsByIdsIn(locale: Locale, ids: string[]) {
   const all = await getFaqsIn(locale);

@@ -5,7 +5,7 @@
     "headline": "Доставка на цветя във Виена – свежо аранжирани, до вратата",
     "intro": "Изпратете букет до всеки от 23-те района на Виена: аранжиран на ръка от виенски цветарски магазин и доставен с куриер в избран от вас часови интервал.",
     "image": "/images/hero/hero-wide.jpg",
-    "productFilter": { "limit": 8 },
+    "productFilter": {"diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Как работи доставката на цветя във Виена",
@@ -110,7 +110,7 @@
     "headline": "Доставка на цветя в същия ден във Виена",
     "intro": "Поръчайте от понеделник до събота до 18:30 ч. или в неделя до 17:45 ч. – и букетът пристига още днес, стига да има свободен часови интервал.",
     "image": "/images/hero/hero-blumen-wide.jpg",
-    "productFilter": { "sameDayOnly": true, "limit": 8 },
+    "productFilter": {"sameDayOnly": true, "sort": "price-asc", "diversify": 2, "limit": 8},
     "sections": [
       {
         "heading": "Кога е възможна доставка на цветя в същия ден",
@@ -309,7 +309,7 @@
     "headline": "Цветя за сватба – поздрав за младоженците във Виена",
     "intro": "Елегантни букети в бяло и крем за младоженците: аранжирани на ръка от виенски флорист и доставени с куриер у дома или в хотела.",
     "image": "/images/products/sortiment/rosenkuss-1.jpg",
-    "productFilter": { "occasions": ["hochzeit"], "limit": 8 },
+    "productFilter": {"occasions": ["hochzeit", "jahrestag"], "colors": ["weiss", "creme"], "limit": 8},
     "sections": [
       {
         "heading": "Поздрав за младоженците",

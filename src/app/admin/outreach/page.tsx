@@ -18,7 +18,7 @@ export default async function OutreachPage() {
     <>
       <PageHeader
         title="Outreach"
-        description="Persönliche E-Mails an Betriebe: Partneranfragen an Floristiken und Angebote an Bestatter, Hotels, Büros und Lokale. Jede Mail geht einzeln an genau einen Kontakt."
+        description="Persönliche E-Mails an Betriebe: Partneranfragen an Floristiken und Angebote an Bestatter, Hotels, Büros und Lokale. Jede Mail geht einzeln an genau einen Kontakt – und nur an Kontakte mit hinterlegter Rechtsgrundlage (§ 174 TKG)."
         actions={
           <>
             <a href="/admin/outreach/export" download className={btnOutline}><Download className="size-4" aria-hidden /> CSV-Export</a>

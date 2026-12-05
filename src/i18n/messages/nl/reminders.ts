@@ -131,6 +131,8 @@ const reminders: NonNullable<PartialMessages["reminders"]> = {
     },
     sentTitle: "Bedankt voor je beoordeling.",
     sentText: "We lezen elke beoordeling persoonlijk. Zodra we hem hebben goedgekeurd, verschijnt hij in de shop.",
+    alsoPublicTitle: "Ook openbaar delen?",
+    alsoPublicText: "Als je wilt, kun je je ervaring – positief of kritisch – ook op een van deze platforms delen. Dat helpt anderen bij hun keuze.",
     toBouquets: "Naar de boeketten",
     label: "Beoordeling schrijven",
     rating: "Je beoordeling",

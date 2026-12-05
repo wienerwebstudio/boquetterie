@@ -45,6 +45,8 @@ const median = (xs: number[]) => {
 
 /** Mock/test payments never count. */
 const isTest = (o: Order) => o.payment.provider === "mock" || /^MOCK/i.test(o.payment.reference ?? "");
+/** Test payment (mock provider) – left out of every revenue figure. Shared with the SEO module. */
+export const isTestOrder = isTest;
 
 function group<K extends string>(orders: Order[], keyOf: (o: Order) => K, labelOf: (k: K) => string): Row[] {
   const map = new Map<K, { orders: number; revenue: number }>();

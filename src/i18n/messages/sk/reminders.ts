@@ -131,6 +131,8 @@ const reminders: NonNullable<PartialMessages["reminders"]> = {
     },
     sentTitle: "Ďakujeme za vaše hodnotenie.",
     sentText: "Každé hodnotenie si prečítame osobne. Hneď ako ho schválime, zobrazí sa v obchode.",
+    alsoPublicTitle: "Zdieľať aj verejne?",
+    alsoPublicText: "Ak chcete, môžete svoju skúsenosť – pozitívnu aj kritickú – zdieľať aj na jednej z týchto platforiem. Pomôže to ostatným pri výbere.",
     toBouquets: "Na kytice",
     label: "Napísať hodnotenie",
     rating: "Vaše hodnotenie",

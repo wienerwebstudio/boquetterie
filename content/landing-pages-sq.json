@@ -6,6 +6,7 @@
     "intro": "Dërgesë lulesh në Vjenë, në të 23 rrethet, shtatë ditë në javë. Zgjidhni buqetën, datën e dërgesës dhe një interval kohor njëorësh – për pjesën tjetër kujdesemi ne.",
     "image": "/images/hero/hero-wide.jpg",
     "productFilter": {
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -54,6 +55,7 @@
         "danke",
         "einfach-so"
       ],
+      "diversify": 1,
       "limit": 8
     },
     "sections": [
@@ -135,6 +137,8 @@
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
     "productFilter": {
       "sameDayOnly": true,
+      "sort": "price-asc",
+      "diversify": 2,
       "limit": 8
     },
     "sections": [

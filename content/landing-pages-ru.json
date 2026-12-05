@@ -6,6 +6,7 @@
     "intro": "Выберите букет, дату и часовой интервал – курьер привезёт цветы в любой из 23 районов Вены. Ниже – как это работает и что важно знать.",
     "image": "/images/hero/hero-wien-tram-wide.jpg",
     "productFilter": {
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -54,6 +55,7 @@
         "danke",
         "jahrestag"
       ],
+      "diversify": 1,
       "limit": 8
     },
     "sections": [
@@ -145,6 +147,8 @@
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
     "productFilter": {
       "sameDayOnly": true,
+      "sort": "price-asc",
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -498,7 +502,12 @@
     "image": "/images/products/sortiment/rosenkuss-1.jpg",
     "productFilter": {
       "occasions": [
-        "hochzeit"
+        "hochzeit",
+        "jahrestag"
+      ],
+      "colors": [
+        "weiss",
+        "creme"
       ],
       "limit": 8
     },

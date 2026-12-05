@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Časová okna",
     chooseWindow: "V pokladně si zvolíte, kdy se má doručovat: {windows}.",
     deliveryDaysNow: "Dny doručení jsou v současnosti {days}.",
+    noDeliveryOn: "V tyto dny nedoručujeme: {dates}.",
     nobodyHomeTitle: "Když nikdo není doma",
     nobodyHomeText: "Kurýr přiveze kytici na adresu příjemce. Pokud nikdo není doma, předá ji podle možností sousedům. Jakmile bude kytice na cestě, dostanete e-mail, a další po doručení.",
     zonesLabel: "Oblasti doručení",

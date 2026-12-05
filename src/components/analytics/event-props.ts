@@ -32,7 +32,7 @@ export type PageType = "home" | "product" | "category" | "occasion" | "checkout"
 const STATIC_SEGMENTS = new Set([
   "agb", "anfrage", "angebot", "anlaesse", "auth", "bestellung", "bestellung-verfolgen", "bewertung", "blumen", "blumen-abo",
   "checkout", "datenschutz", "e-mail-abmelden", "erinnerung", "faq", "firmenkunden", "geschenkfinder", "geschenksets",
-  "impressum", "kontakt", "konto", "lieferung", "newsletter", "partner-auftrag", "produkt", "suche", "ueber-uns",
+  "impressum", "kontakt", "konto", "lieferung", "newsletter", "partner-auftrag", "presse", "produkt", "suche", "ueber-uns",
   "vertrag-widerrufen", "warenkorb", "widerruf",
 ]);
 

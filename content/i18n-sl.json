@@ -293,7 +293,7 @@
     },
     "f-payment": {
       "question": "Kakšne so možnosti plačila?",
-      "answer": "Razpoložljive načine plačila vidite v zadnjem koraku naročila. Plačilo poteka varno prek ponudnika plačilnih storitev – podatki vaše kartice nikoli ne pridejo do nas.",
+      "answer": "Načini plačila: {zahlungsarten}. Razpoložljive načine plačila vidite v zadnjem koraku naročila. Plačilo poteka varno prek ponudnika plačilnih storitev – podatki vaše kartice nikoli ne pridejo do nas.",
       "category": "bestellung"
     },
     "f-change": {
@@ -305,6 +305,11 @@
       "question": "Ali lahko rože pošljem podjetju ali hotelu?",
       "answer": "Da. V blagajni navedite ime podjetja ali hotela in – če ju poznate – oddelek ali številko sobe. Dostavimo na recepcijo oziroma sprejemno pisarno.",
       "category": "lieferung"
+    },
+    "f-abroad": {
+      "question": "Ali lahko iz tujine pošljem cvetje na Dunaj?",
+      "answer": "Da. Naročite lahko prek spleta od koder koli na svetu – trgovina je na voljo v 25 jezikih. Dostavljamo v vseh 23 dunajskih okrajih, dan dostave in časovno okno pa izberete sami. Načini plačila: {zahlungsarten}. Za vprašanja vam naša ekipa osebno pomaga prek WhatsAppa.",
+      "category": "bestellung"
     }
   },
   "pages": {
@@ -494,7 +499,7 @@
   "settings": {
     "claim": "Rože, ki povedo več.",
     "seo": {
-      "defaultTitle": "Blumora – dostava rož na Dunaju",
+      "defaultTitle": "Dostava rož na Dunaju – isti dan in ob nedeljah | Blumora",
       "defaultDescription": "Dostava rož po vsem Dunaju: sveže vezani šopki v vseh 23 okrajev. Isti dan do 18:30 (ob nedeljah do 17:45), ekspresno v 1–2 urah brez doplačila."
     },
     "announcement": {

@@ -131,6 +131,8 @@ const reminders: NonNullable<PartialMessages["reminders"]> = {
     },
     sentTitle: "Hvala na Vašoj recenziji.",
     sentText: "Svaku recenziju lično čitamo. Čim je odobrimo, pojavit će se u trgovini.",
+    alsoPublicTitle: "Podijeliti i javno?",
+    alsoPublicText: "Ako želite, svoje iskustvo – pozitivno ili kritično – možete podijeliti i na jednoj od ovih platformi. To pomaže drugima pri odabiru.",
     toBouquets: "Na bukete",
     label: "Napišite recenziju",
     rating: "Vaša ocjena",

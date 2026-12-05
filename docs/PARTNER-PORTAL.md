@@ -51,3 +51,20 @@ Jede Auftragsmail an den Partner enthält unten „Alle Aufträge im Partner-Por
 
 - Unit: `tests/unit/partner-ledger.test.ts` (Beträge Snapshot/aktuelle Liste/fehlend, bestätigt vs. Altbestand geliefert, „Abrechnung ab“, nur bezahlt, Korrekturen, FIFO, Partner-Sicht ohne Kundendaten, CSV, Portal-Link in der Auftragsmail), `tests/unit/partner-portal-auth.test.ts` (Sitzung, Token, Allow-List, Partner A kann B nicht bestätigen).
 - E2E: `tests/e2e/partner-portal.spec.ts` – Admin schaltet Adresse frei und erfasst eine Zahlung, Partner meldet sich per Link an (aus `data/mail-outbox.json`, nur mit `MAIL_CONSOLE_OUTBOX=true` und Konsolen-Mail – nie live), sieht „Offen“, bestätigt, Betrag steigt; ohne Anmeldung nur der Login.
+
+## Optional: Partner-Badge (Off-Page OP-15)
+
+Ein schlichtes Badge für die Website einer Partner-Floristik: `public/images/brand/partner-badge.svg`
+(„Partner-Floristik von Blumora“, 200 × 64 px). Zweck ist Vertrauen und Bekanntheit, **kein** Ranking-Ziel.
+
+```html
+<a href="https://blumora.at/" rel="nofollow">
+  <img src="https://blumora.at/images/brand/partner-badge.svg" width="200" height="64" alt="Partner-Floristik von Blumora">
+</a>
+```
+
+Regeln (docs/seo/OFFPAGE.md §9/§10):
+- nur für aktive Partner, freiwillig, keine Bedingung für Aufträge oder Konditionen;
+- Linktext/Alt-Text nur mit der Marke „Blumora“, keine Keyword-Anker („Blumenversand Wien“ o. Ä.), Ziel immer die Startseite;
+- `rel="nofollow"` empfehlen (die Partnerin darf es weglassen – wir verlangen keinen Link);
+- Blumora nennt eine Partner-Floristik selbst nur öffentlich (Shop, Presse, Social Media), wenn sie ausdrücklich zugestimmt hat.

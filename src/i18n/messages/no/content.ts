@@ -53,6 +53,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Tidsvinduer",
     chooseWindow: "I kassen velger du når leveringen skal skje: {windows}.",
     deliveryDaysNow: "Leveringsdager er for øyeblikket {days}.",
+    noDeliveryOn: "Vi leverer ikke disse dagene: {dates}.",
     nobodyHomeTitle: "Hvis ingen er hjemme",
     nobodyHomeText: "Budet bringer buketten til mottakeradressen. Er ingen hjemme, leveres den om mulig til en nabo. Du får en e-post så snart buketten er på vei, og en til etter leveringen.",
     zonesLabel: "Leveringsområder",

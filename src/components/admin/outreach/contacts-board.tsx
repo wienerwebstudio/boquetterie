@@ -8,7 +8,7 @@ import { CATEGORY_LABELS } from "@/lib/outreach/format";
 import { EMPTY_FILTER, filterRows, type ContactRow } from "@/lib/outreach/rows";
 import { formatDateShort } from "@/lib/format";
 import { ContactFilters } from "./contact-filters";
-import { OutreachStatusBadge, TrackingChips, UnsubscribedChip, btnPrimary, TRACKING_NOTE } from "./bits";
+import { LegalBlockChip, OutreachStatusBadge, TrackingChips, UnsubscribedChip, btnPrimary, TRACKING_NOTE } from "./bits";
 
 export const SELECTION_KEY = "blumora-outreach-selection";
 
@@ -95,7 +95,7 @@ export function ContactsBoard({ rows }: { rows: ContactRow[] }) {
               <Td>
                 <Link href={`/admin/outreach/kontakte/${r.id}`} className="font-semibold text-ink underline-offset-4 hover:text-forest hover:underline">{r.label}</Link>
                 <p className="text-[12px] text-ink-muted">{[r.company && r.name ? r.name : "", r.email].filter(Boolean).join(" · ")}</p>
-                {r.unsubscribed && <UnsubscribedChip />}
+                {r.unsubscribed ? <UnsubscribedChip /> : r.legalBlock && <LegalBlockChip reason={r.legalBlock} />}
               </Td>
               <Td className="whitespace-nowrap text-ink-muted">{CATEGORY_LABELS[r.category]}</Td>
               <Td className="whitespace-nowrap text-ink-muted">{r.district || "–"}</Td>

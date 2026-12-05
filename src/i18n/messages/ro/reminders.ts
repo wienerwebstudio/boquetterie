@@ -131,6 +131,8 @@ const reminders: NonNullable<PartialMessages["reminders"]> = {
     },
     sentTitle: "Mulțumim pentru recenzie.",
     sentText: "Citim personal fiecare recenzie. Imediat ce o aprobăm, apare în magazin.",
+    alsoPublicTitle: "O distribuiți și public?",
+    alsoPublicText: "Dacă doriți, puteți împărtăși experiența – pozitivă sau critică – și pe una dintre aceste platforme. Îi ajută pe alții să aleagă.",
     toBouquets: "Spre buchete",
     label: "Scrie o recenzie",
     rating: "Nota ta",

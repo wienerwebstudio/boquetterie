@@ -3,8 +3,9 @@ import { Eye, MousePointerClick, Send, CircleSlash, MessageSquare, Pencil, Uploa
 import { getOutreachContacts, getOutreachSends } from "@/lib/cms";
 import { CATEGORY_LABELS, contactLabel, contactName, normalizeEmail, SALUTATION_LABELS, SEND_STATUS_LABELS } from "@/lib/outreach/format";
 import { unsubscribedSet } from "@/lib/outreach/service";
+import { LEGAL_BASIS_LABELS, legalBlockReason } from "@/lib/outreach/legal";
 import { viennaDateTime } from "@/lib/format";
-import { Card, PageHeader, Table, Td, Th } from "@/components/admin/controls";
+import { Banner, Card, PageHeader, Table, Td, Th } from "@/components/admin/controls";
 import { OutreachNav, OutreachStatusBadge, TrackingChips, UnsubscribedChip, TRACKING_NOTE } from "@/components/admin/outreach/bits";
 import { ContactForm } from "@/components/admin/outreach/contact-form";
 import { ContactDangerZone, NotesPanel, StatusPicker } from "@/components/admin/outreach/contact-actions";
@@ -34,6 +35,7 @@ export default async function ContactPage({ params }: { params: Promise<{ id: st
   const unsubscribed = blocked.has(normalizeEmail(contact.email));
   const mine = sends.filter((s) => s.contactId === id).sort((a, b) => (b.sentAt ?? b.scheduledFor).localeCompare(a.sentAt ?? a.scheduledFor));
   const history = contact.history.slice().reverse();
+  const legalBlock = legalBlockReason(contact);
   const person = [contact.salutation ? SALUTATION_LABELS[contact.salutation] : "", contactName(contact)].filter(Boolean).join(" ");
 
   return (
@@ -46,6 +48,9 @@ export default async function ContactPage({ params }: { params: Promise<{ id: st
       <OutreachNav active="/admin/outreach" />
       <div className="grid gap-6 lg:grid-cols-[1fr_300px]">
         <div className="min-w-0 space-y-6">
+          {legalBlock && !unsubscribed && (
+            <Banner tone="warn">Kein E-Mail-Versand an diesen Kontakt: {legalBlock}. Unten unter „Daten bearbeiten“ eintragen (§ 174 TKG, siehe docs/OUTREACH.md).</Banner>
+          )}
           <Card title="Status"><StatusPicker id={contact.id} status={contact.status} /></Card>
           <Card title="Gesendete Mails" description={TRACKING_NOTE}>
             {mine.length === 0 ? (
@@ -104,6 +109,15 @@ export default async function ContactPage({ params }: { params: Promise<{ id: st
               {contact.website && <div><dt className="text-[12px] text-ink-muted">Website</dt><dd className="break-all"><a href={contact.website} target="_blank" rel="noreferrer noopener" className="text-forest">{contact.website.replace(/^https?:\/\//, "")}</a></dd></div>}
               {contact.tags.length > 0 && <div><dt className="text-[12px] text-ink-muted">Tags</dt><dd>{contact.tags.join(", ")}</dd></div>}
               {contact.notes && <div><dt className="text-[12px] text-ink-muted">Notiz</dt><dd className="whitespace-pre-line">{contact.notes}</dd></div>}
+              <div>
+                <dt className="text-[12px] text-ink-muted">Rechtsgrundlage</dt>
+                <dd>
+                  {contact.legalBasis ? LEGAL_BASIS_LABELS[contact.legalBasis] : "keine"}
+                  {contact.consentAt && <span className="block text-[12px] text-ink-muted">seit {contact.consentAt}</span>}
+                  {contact.consentNote && <span className="block text-[12px] text-ink-muted">Nachweis: {contact.consentNote}</span>}
+                  {contact.ecgCheckedAt && <span className="block text-[12px] text-ink-muted">ECG-Liste geprüft {contact.ecgCheckedAt}</span>}
+                </dd>
+              </div>
               <div><dt className="text-[12px] text-ink-muted">Angelegt</dt><dd>{viennaDateTime(new Date(contact.createdAt))}</dd></div>
             </dl>
           </Card>

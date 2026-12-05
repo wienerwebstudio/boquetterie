@@ -131,6 +131,8 @@ const reminders: NonNullable<PartialMessages["reminders"]> = {
     },
     sentTitle: "Köszönjük az értékelésedet.",
     sentText: "Minden értékelést személyesen elolvasunk. Amint jóváhagytuk, megjelenik a webshopban.",
+    alsoPublicTitle: "Megosztanád nyilvánosan is?",
+    alsoPublicText: "Ha szeretnéd, a tapasztalatodat – akár pozitív, akár kritikus – az alábbi platformok egyikén is megoszthatod. Ez másoknak segít a választásban.",
     toBouquets: "Tovább a csokrokhoz",
     label: "Értékelés írása",
     rating: "Az értékelésed",

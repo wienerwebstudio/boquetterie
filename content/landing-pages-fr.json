@@ -6,6 +6,7 @@
     "intro": "Des bouquets composés à la main par un fleuriste viennois et livrés par coursier dans les 23 arrondissements de Vienne, du lundi au dimanche. Choisissez le bouquet, la date et un créneau d’une heure.",
     "image": "/images/hero/hero-wide.jpg",
     "productFilter": {
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -54,6 +55,7 @@
         "danke",
         "einfach-so"
       ],
+      "diversify": 1,
       "limit": 8
     },
     "sections": [
@@ -141,6 +143,8 @@
     "image": "/images/editorial/kurier-uebergabe-haustuer.jpg",
     "productFilter": {
       "sameDayOnly": true,
+      "sort": "price-asc",
+      "diversify": 2,
       "limit": 8
     },
     "sections": [
@@ -343,7 +347,12 @@
     "image": "/images/products/sortiment/weiss-bouquet-1.jpg",
     "productFilter": {
       "occasions": [
-        "hochzeit"
+        "hochzeit",
+        "jahrestag"
+      ],
+      "colors": [
+        "weiss",
+        "creme"
       ],
       "limit": 8
     },
@@ -387,8 +396,10 @@
     "image": "/images/products/sortiment/zartrosa-zauber-1.jpg",
     "productFilter": {
       "occasions": [
-        "geburt"
+        "geburt",
+        "einfach-so"
       ],
+      "category": "pastell",
       "limit": 8
     },
     "sections": [

@@ -133,6 +133,9 @@ const reminders = {
     },
     sentTitle: "Danke für deine Bewertung.",
     sentText: "Wir lesen jede Bewertung persönlich. Sobald wir sie freigegeben haben, erscheint sie im Shop.",
+    /** Shown after sending when review links (Google/Trustpilot) are set in the settings – to everyone, whatever the rating. */
+    alsoPublicTitle: "Auch öffentlich teilen?",
+    alsoPublicText: "Wenn du magst, kannst du deine Erfahrung – ob gut oder kritisch – auch auf einer dieser Plattformen teilen. Das hilft anderen bei der Wahl.",
     toBouquets: "Zu den Sträußen",
     label: "Bewertung schreiben",
     rating: "Deine Bewertung",

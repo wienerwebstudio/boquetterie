@@ -9,6 +9,7 @@
     "lint": "eslint",
     "db:migrate": "node scripts/db-migrate.mjs",
     "db:seed": "node scripts/db-seed.mjs",
+    "geo:live": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/geo-live-check.mjs",
     "test": "npm run test:unit && npm run test:e2e",
     "test:unit": "vitest run",
     "test:e2e": "playwright test --project=e2e",

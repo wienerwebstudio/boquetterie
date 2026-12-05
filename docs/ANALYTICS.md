@@ -183,6 +183,8 @@ Hinweis GA4: Für E-Commerce-Berichte erwartet GA4 bei `add_to_cart` ein `items`
 
 Admin → **Analytics**: sechs Reiter (`?tab=ceo|marketing|checkout|i18n|produkte|lieferung`) und Zeitraum (`?range=7|30|90|all`, Standard 30 Tage). Berechnung rein und getestet in `src/lib/analytics-dashboard.ts` (Kennzahlen pro Bestellung: `src/lib/order-metrics.ts`), Test `tests/unit/analytics-dashboard.test.ts`, E2E `tests/e2e/admin-analytics.spec.ts`.
 
+Organische Suche (Search Console + organische Bestellungen je Landingpage, Chancen-Score, Aufgaben) steht im eigenen Modul **SEO & KI** (`/admin/seo`, `docs/SEO-DASHBOARD.md`); es nutzt `isTestOrder` aus `analytics-dashboard.ts` und zählt zusätzlich Verweise von DuckDuckGo, Ecosia, Yahoo, Yandex u. a. als organisch.
+
 - Basis sind die eigenen Daten: Bestellungen (Eingangstag, Wiener Zeit), abgebrochene Kassen, Floristen-Budget je Position. **Umsatz** = bezahlte Bestellungen (Erstattungen separat), **Testzahlungen (mock)** zählen nie. **Rohertrag** = Umsatz − Floristen-Einkauf netto (vor Kurier, Stripe-Gebühren, USt.); Bestellungen ohne Budget fließen nicht in die Marge ein.
 1. **CEO**: Umsatz, Ø Bestellwert, Rohertrag/Marge, Zahlungserfolg, Umsatz pro Tag, Umsatz nach Kanal, Hinweise (unbestätigte/unzugeordnete Partner-Aufträge, schwache Margen, niedriger Zahlungserfolg).
 2. **Marketing & Attribution**: Kanal (`order.analytics.channel`; ältere Bestellungen = „Unbekannt“), Referrer, UTM-Kampagnen, Einstiegsseiten, Gutscheine, „Wie hast du uns gefunden?“.

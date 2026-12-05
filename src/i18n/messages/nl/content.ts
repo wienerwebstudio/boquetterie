@@ -57,6 +57,7 @@ const content: NonNullable<PartialMessages["content"]> = {
     windows: "Tijdvakken",
     chooseWindow: "Bij het afrekenen kies je wanneer er bezorgd wordt: {windows}.",
     deliveryDaysNow: "Bezorgdagen zijn op dit moment {days}.",
+    noDeliveryOn: "Op deze dagen bezorgen we niet: {dates}.",
     nobodyHomeTitle: "Als er niemand thuis is",
     nobodyHomeText: "De koerier brengt het boeket naar het adres van de ontvanger. Is er niemand thuis, dan wordt het indien mogelijk bij de buren afgegeven. Je ontvangt een e-mail zodra het boeket onderweg is, en nog een na de bezorging.",
     zonesLabel: "Bezorggebieden",

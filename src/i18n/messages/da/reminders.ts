@@ -131,6 +131,8 @@ const reminders: NonNullable<PartialMessages["reminders"]> = {
     },
     sentTitle: "Tak for din anmeldelse.",
     sentText: "Vi læser hver anmeldelse personligt. Så snart vi har godkendt den, vises den i shoppen.",
+    alsoPublicTitle: "Vil du også dele den offentligt?",
+    alsoPublicText: "Hvis du har lyst, kan du også dele din oplevelse – positiv eller kritisk – på en af disse platforme. Det hjælper andre med at vælge.",
     toBouquets: "Til buketterne",
     label: "Skriv en anmeldelse",
     rating: "Din bedømmelse",

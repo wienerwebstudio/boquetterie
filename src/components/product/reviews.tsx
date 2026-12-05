@@ -6,6 +6,7 @@ import { ReviewVideo } from "@/components/reviews/review-video";
 import { ReviewLanguageNote } from "@/components/reviews/review-language";
 import { publicReviewPhotos } from "@/lib/review-submission";
 import { publicReviewVideo } from "@/lib/review-video";
+import { productRatingSummary } from "@/lib/review-rating";
 import { getI18n } from "@/i18n/server";
 import type { Locale } from "@/i18n/config";
 
@@ -15,14 +16,15 @@ function formatMonth(iso: string, locale: Locale) {
 }
 
 /**
- * Reviews for one product. Demo entries are labelled as examples; no aggregate score is shown
- * unless it comes from real data.
+ * Reviews for one product. Demo entries are labelled as examples; the average score is shown only
+ * from real, verified reviews – the same numbers as `aggregateRating` in the Product JSON-LD.
  */
 export async function ProductReviews({ reviews, productName }: { reviews: Review[]; productName: string }) {
   if (!reviews.length) return null;
   const { m, fmt, locale } = await getI18n();
   const t = m.product.reviews;
   const hasDemo = reviews.some((r) => r.demo);
+  const summary = productRatingSummary(reviews);
   return (
     <section className="border-t border-line bg-ivory-100/60 py-16 lg:py-24" aria-labelledby="reviews-title">
       <div className="container-x">
@@ -30,6 +32,7 @@ export async function ProductReviews({ reviews, productName }: { reviews: Review
           <div>
             <p className="eyebrow mb-3">{t.eyebrow}</p>
             <h2 id="reviews-title" className="display-3 text-ink">{fmt(t.title, { name: productName })}</h2>
+            {summary && <StarRating value={summary.value} count={summary.count} showValue size="md" className="mt-3" />}
           </div>
           {hasDemo && <p className="text-[12.5px] text-ink-muted">{t.demoNote}</p>}
         </div>

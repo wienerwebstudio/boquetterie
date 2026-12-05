@@ -8,18 +8,19 @@ import { getI18n } from "@/i18n/server";
 import Link from "@/components/ui/link";
 import { ArrowRight } from "lucide-react";
 import { REQUEST_ONLY_CATEGORY } from "@/lib/request-only";
+import { RelatedTopics } from "@/components/links/related-topics";
 
 /** Page body for /blumen and /blumen/[category]: compact header, collection strip, listing. */
 export async function ShopPage({ category, categories, settings, searchParams }: {
   category: Category; categories: Category[]; settings: SiteSettings; searchParams: RawSearchParams;
 }) {
-  const { m } = await getI18n();
+  const { m, locale } = await getI18n();
   const isAll = category.slug === "alle";
   const pathname = routes.category(category.slug);
   const crumbs = isAll ? [{ label: m.shop.breadcrumbs.flowers }] : [{ label: m.shop.breadcrumbs.flowers, href: routes.shop }, { label: category.name }];
   return (
     <div className="container-x pb-20 pt-6 sm:pt-8 lg:pb-28">
-      <JsonLd data={breadcrumbLd([{ name: m.shop.breadcrumbs.flowers, url: routes.shop }, ...(isAll ? [] : [{ name: category.name, url: pathname }])], settings)} />
+      <JsonLd data={breadcrumbLd([{ name: m.shop.breadcrumbs.home, url: "/" }, { name: m.shop.breadcrumbs.flowers, url: routes.shop }, ...(isAll ? [] : [{ name: category.name, url: pathname }])], settings, locale)} />
       <Breadcrumbs items={crumbs} />
       <header className="mt-6 max-w-3xl sm:mt-8">
         <p className="eyebrow mb-3">{isAll ? m.shop.listing.allBouquets : m.shop.listing.collection}</p>
@@ -37,6 +38,8 @@ export async function ShopPage({ category, categories, settings, searchParams }:
       <div className="mt-8 border-t border-line pt-8 sm:mt-10 sm:pt-10">
         <ShopListing searchParams={searchParams} pathname={pathname} fixed={{ category: category.slug }} />
       </div>
+      {/* Topic pages that fit this collection (e.g. Rosen → "Rosen liefern"); not on "alle". */}
+      {!isAll && <RelatedTopics kind="category" slug={category.slug} contained className="mt-16 lg:mt-20" />}
     </div>
   );
 }
